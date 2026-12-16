@@ -1,0 +1,835 @@
+{
+  "packages": {
+    "bg/field": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "8bb847232aed2dd35332b62fdf6a7479eaccd4929a9c5bdeaa2c1018925bb8c0",
+            "lumix.json": "0fb30a3e237018a9d4e6937fce81cb908025056274ef3ffdd7cacbcdf99291e3"
+          },
+          "path": "packages/bg/field",
+          "sha256": "cb7e856cba0ddbf6bf256e87047e8ed7ec436296d57bcae77928b3c056ebcde4",
+          "tag": "bg/field@0.1.0"
+        }
+      }
+    },
+    "bg/fire": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "990c3c78d7bfc422fe52dddafcbbd6359eb457bf970e67620b4f4e9d18b0c850",
+            "lumix.json": "f8ba7d42c4a985be26cd12b3ed79842e831ec15432ac5c5fd3703e8e010c9945"
+          },
+          "path": "packages/bg/fire",
+          "sha256": "7697edaf39a06094342ae84c826915c4dc9e53c07239d0640c0ca65404fb53eb",
+          "tag": "bg/fire@0.1.0"
+        }
+      }
+    },
+    "bg/gradient-shift": {
+      "latest": "2.0.0",
+      "versions": {
+        "2.0.0": {
+          "files": {
+            "index.djs": "b13017a575136e063782c82e2b565aa4029e407ce1b489fec70dcbfe47542bc9",
+            "lumix.json": "50ce1c7f7ad64d1449bd94912644f76d3b2dd0b7c8c8cace2145d8eb607cb82f"
+          },
+          "path": "packages/bg/gradient-shift",
+          "sha256": "81fdfc0e2d3136305038e2554255fd4e71dd8d8fc47c6e32f5eabd7896a5751c",
+          "tag": "bg/gradient-shift@2.0.0"
+        }
+      }
+    },
+    "bg/matrix": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "1642f0eb092d4006e522fea7b0e41b74628a4ace293a7fdc37eb88b7a6d14dd2",
+            "lumix.json": "bdc168575d4c4305f0e867822863336ed912a38ad1b698794eab26dc09c3645f"
+          },
+          "path": "packages/bg/matrix",
+          "sha256": "bd5e832a67c8380813e99ef54b519896150dfd3dc48d5a9931d9c7050e642e83",
+          "tag": "bg/matrix@0.1.0"
+        }
+      }
+    },
+    "bg/plasma": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "898e72eaccd7971e13899f6bb1e1d80c410c18c6c1594f98240b5202c19d4361",
+            "lumix.json": "7c5509d130509d1360d8756917508bc15e9f791b808a7f98b7a12c236663546f"
+          },
+          "path": "packages/bg/plasma",
+          "sha256": "f9d90f1f8008011e72b5c8d275c1bad45c4792025a32335cd6a957adc97d4aa3",
+          "tag": "bg/plasma@0.1.0"
+        }
+      }
+    },
+    "bg/starfield": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "a6e8a3c1ed10a63880879580579042ad9fea69473d3bcc47a29872bafd5abd55",
+            "lumix.json": "f571225b0b23999b48c6f722f042fe94fbd28e21bccad9a95e1a586ec8240307"
+          },
+          "path": "packages/bg/starfield",
+          "sha256": "f191721a19e9f6e2f49ca72d74bbf4fe8a519e1c43ec10cf0dce445929b95038",
+          "tag": "bg/starfield@0.1.0"
+        }
+      }
+    },
+    "bg/stars": {
+      "latest": "2.0.0",
+      "versions": {
+        "2.0.0": {
+          "files": {
+            "index.djs": "3117beeca4317d238fd95c77a5311fa55eda0b207e09e8b89052b0236456e01d",
+            "lumix.json": "75376154ff2f15214f8df649aed0986b67953e353c6de3fbf34a027a89098695"
+          },
+          "path": "packages/bg/stars",
+          "sha256": "bda2ab6031dabe0e6db9b81a3ba5618fa75d8d6999451fdeb19150f0059ec93a",
+          "tag": "bg/stars@2.0.0"
+        }
+      }
+    },
+    "bg/waves": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "e88d4d063dfe85cc60caeb77d3145325d5396fdef23f96967544d81ede9da89d",
+            "lumix.json": "ed3a6db3e4f58342c41383d7c615635c54353a4f162e3d3ccdcebb6ae2826d98"
+          },
+          "path": "packages/bg/waves",
+          "sha256": "093df1f5e475dd1e7637d0b1da8a3e6244eaccce8e146a44cebba3f3d20030ca",
+          "tag": "bg/waves@0.1.0"
+        }
+      }
+    },
+    "border/blink": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "fa7604004d3b33b07bba566b41601fce6c0427af9642b4aa551e59a891d9f720",
+            "lumix.json": "51308408513a746a1085e6cc13046e8d6d89da0c13b5aa0bd7157f428244bf92"
+          },
+          "path": "packages/border/blink",
+          "sha256": "471c3508affcb5df077833ba59c17f6a4379322ce7526655c5df37eecb4582ca",
+          "tag": "border/blink@0.1.0"
+        }
+      }
+    },
+    "border/chase": {
+      "latest": "2.0.0",
+      "versions": {
+        "2.0.0": {
+          "files": {
+            "index.djs": "86e43c8a26f22c3a8ec281e3802fd21bb1ab5f66863ade1cc0663d53001a2ecf",
+            "lumix.json": "15b4b5e7d969229e5c59c06e93397c1eea5c809f2f49f11e0a04368789b8be18"
+          },
+          "path": "packages/border/chase",
+          "sha256": "9dc493d41b7a7be25c395f2fcd3b30ede36fe55937ebe35f185bf70101c73efb",
+          "tag": "border/chase@2.0.0"
+        }
+      }
+    },
+    "border/corners": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "fa055d70aa5edadf4c7b5eb25d6056433bfb97c1b32e7750b2941b239f39e60f",
+            "lumix.json": "f6707e7388d8d9ceef58bf66b2ab30a0f726cee1c4df73d5c965bdb75999ffd3"
+          },
+          "path": "packages/border/corners",
+          "sha256": "b9c84e56b3787581f43c44e2001e1d34cf8584dc29c3dbda3461b4b75f99cae0",
+          "tag": "border/corners@0.1.0"
+        }
+      }
+    },
+    "border/lights": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "9ab3959b010a2a87ec09e6e6806f44d7d9068720cd1ae72e90c16a4995176d52",
+            "lumix.json": "4402b4520f5f7fd66ae5b5f85639cb0a4f719f797b41ea2f8755c2c3882aa305"
+          },
+          "path": "packages/border/lights",
+          "sha256": "3cc1c88511d34542d23f7b044ae42f5c5094c02155b6e92c5eeefc8eec583386",
+          "tag": "border/lights@0.1.0"
+        }
+      }
+    },
+    "border/rainbow": {
+      "latest": "2.0.0",
+      "versions": {
+        "2.0.0": {
+          "files": {
+            "index.djs": "6ee65833a6174bcba5e5abdd56872a6758fb793e6cb3cf533cce56c7e3b1ed14",
+            "lumix.json": "4bc3a2bf004d6570e3e9d0d491fdc0170b4c33ab23fa793538996173ed22d403"
+          },
+          "path": "packages/border/rainbow",
+          "sha256": "99a0211bc18f35fa85b3a9379f9644cadd6aec53b2daa6899a702207ed201287",
+          "tag": "border/rainbow@2.0.0"
+        }
+      }
+    },
+    "border/ring": {
+      "latest": "2.0.0",
+      "versions": {
+        "2.0.0": {
+          "files": {
+            "index.djs": "e61e4bfc3cb6cea0d691f64a6a02739f864b57b39b6d7277f0e20b03529b3e5b",
+            "lumix.json": "cd72f6a892dd6b68792ecb119725ea8abcf9cf352b33ad11fb372d2de50838c0"
+          },
+          "path": "packages/border/ring",
+          "sha256": "34260ff4cc2f27c90a52a9e9ef81c42d987b5386b3f8ed31b1f7ca63a197db71",
+          "tag": "border/ring@2.0.0"
+        }
+      }
+    },
+    "clock/countdown": {
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "files": {
+            "index.djs": "bf036df9aef9bd90aff66ad26ccd3f163b865c68c5a263a50b0c80adc09bee17",
+            "lumix.json": "488d8086bed045cb6ca3e1c081ff055ab21d4287ebd4eef14525dd3dce678286"
+          },
+          "path": "packages/clock/countdown",
+          "sha256": "e5d2aea45da786c1cdc118009987eb9e8fe0a69f2c4b79c40a2067b9f47e3eb0",
+          "tag": "clock/countdown@1.0.0"
+        }
+      }
+    },
+    "clock/digital": {
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "files": {
+            "index.djs": "6b4f36b29b1bf1ed1b1239d3ed943440d175fab5c3b5dfd40ab99f53345a1109",
+            "lumix.json": "bfbccfe9c45e6c58bd394387f926e499e84a78b276da36ecfe25126231f32364"
+          },
+          "path": "packages/clock/digital",
+          "sha256": "9aa5f6a5389db8d032edf40c9147f1b4e1ec57b5238cfa3541d668a6c5af3ff2",
+          "tag": "clock/digital@1.0.0"
+        }
+      }
+    },
+    "fx/confetti": {
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "files": {
+            "index.djs": "e25ba11aed16ffa1be4830cf0566b584e4ee552bf2266b0ad7c02e119f0624eb",
+            "lumix.json": "fb407bf3c87c938dd9ba66e43ccfac18a885916d58a8d90b8f50757e0f7a1abb"
+          },
+          "path": "packages/fx/confetti",
+          "sha256": "51df30300be729a0885d8912291fe47cfe0bb1f38db97e4caa62cc04189aad86",
+          "tag": "fx/confetti@1.0.0"
+        }
+      }
+    },
+    "fx/fire": {
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "files": {
+            "index.djs": "29f964f319d340a4d17c85ec6ad341842b12b76df87ef521aa146da5a214ed07",
+            "lumix.json": "ffaa2d634d6beac8b8b21eb4095d3001c93d57ea6336340223628004af265876"
+          },
+          "path": "packages/fx/fire",
+          "sha256": "d0d5b5d9994f1a1173eb7beab1fbcc9777351489dfaa4f7be46f0ae02a4f1f6e",
+          "tag": "fx/fire@1.0.0"
+        }
+      }
+    },
+    "fx/rain": {
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "files": {
+            "index.djs": "2bc6dc6171b883e50f26260575baeb41e1b6275da12c57c7b2a3a168f14b42cd",
+            "lumix.json": "2eb7808759bc73e10c1b23bd01ff2fd1e632d4c19ab9ac6848078ba2bc61b17e"
+          },
+          "path": "packages/fx/rain",
+          "sha256": "374167c86475afa408c0f7fc54976ac8f32061294522d485e4aef9b396b72221",
+          "tag": "fx/rain@1.0.0"
+        }
+      }
+    },
+    "fx/snow": {
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "files": {
+            "index.djs": "2ef308e82b1e7babfb24b8a5db4bccae5a17c4c7fa0a466e0a3c550a1d72bf38",
+            "lumix.json": "f200451616d501ec5e9554e19981b0a1aedffd55ca59768b1e51d05a6666b183"
+          },
+          "path": "packages/fx/snow",
+          "sha256": "cd4ecc8bbb9c691c754a864926243fc84a3d82e0aec4b7ebebc06c639b3549bc",
+          "tag": "fx/snow@1.0.0"
+        }
+      }
+    },
+    "fx/sparkle": {
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "files": {
+            "index.djs": "d1c9dd8442c8661b373c2e13afc17b2018c15cdd445b3dc2a31a6d636cba8ece",
+            "lumix.json": "63d77ddb6d8ffaec3b937f00f94a79dcca72c0e3e85aaa429e982c4e6f20af32"
+          },
+          "path": "packages/fx/sparkle",
+          "sha256": "91e5a083cd60882e93d5faa5f379317a35bc2d76a0f47ed5e6032771b80a1591",
+          "tag": "fx/sparkle@1.0.0"
+        }
+      }
+    },
+    "lumix/base": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.dcss": "ca2bf1124f87f7d4e4db9d5ceca3b12e912250a89d0b4e3cbe9de6348d1dd956",
+            "lumix.json": "1353c7104e8b1e12116e14b814d8e06a235d83ced5eaee97c4f770367d931840"
+          },
+          "path": "packages/lumix/base",
+          "sha256": "84c80d14ca3efd37f96fdb6b48d652dc8807f44bd0c891ca248c51faac7e1b22",
+          "tag": "lumix/base@0.1.0"
+        }
+      }
+    },
+    "lumix/calendar": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "a8f35cffd63e29b6067291f2d4c753f95bc2abe30ba070e1e0c6f4000f7d3bc7",
+            "lumix.json": "285c164975f4c803f14e0791876f0ca28573108e1f7bd5326bd6ee2885672ffd"
+          },
+          "path": "packages/lumix/calendar",
+          "sha256": "a61782fb827934ef90c181a01bf5e2132edfba1125655bd09d1cf99ee68e80ae",
+          "tag": "lumix/calendar@0.1.0"
+        }
+      }
+    },
+    "lumix/chart": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "4bcdc2938bc830707be7b9815a7f1710063b9fac10d6eeac283f3f035589d223",
+            "lumix.json": "c22f70737133c90cc9eb6db543716226eeb08a3ab3af07dc9b40c31bbbf29928"
+          },
+          "path": "packages/lumix/chart",
+          "sha256": "d796748efa75ce689ff42235617adb5db635d009f53d502d2f5cd0f01e3d7def",
+          "tag": "lumix/chart@0.1.0"
+        }
+      }
+    },
+    "lumix/clock": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "6f98fb6c992cbdcea25a3e81af3c30635098e855ef2dc7dbebb5358b227416c3",
+            "lumix.json": "1af4f64164c2d8263d6e72a7a256e09bed9486a8057cfc6353f54847f1af5b63"
+          },
+          "path": "packages/lumix/clock",
+          "sha256": "a4eeeac099abdd439bf7fb8d27293511063ca4f5825ffee467ca762015788a5f",
+          "tag": "lumix/clock@0.1.0"
+        }
+      }
+    },
+    "lumix/color": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "cc1ad91468152582467e82e6deb15db8b120072e0a9db1e1b64609698ff795ac",
+            "lumix.json": "aa52dd80c87abee6af77f2cb04b133c18ba292ea5a5544338b7b1dac58c0294e"
+          },
+          "path": "packages/lumix/color",
+          "sha256": "b06ce2cfefef75ba15f2f44d741b52560e473635aff9c4d85ebe2a3dfbb1218a",
+          "tag": "lumix/color@0.1.0"
+        }
+      }
+    },
+    "lumix/countdown": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "c48c95c76f3033303d26eda76412ca80632bd462baadb434b2a6e57b25015ee9",
+            "lumix.json": "a1a2608e997530a3e43cdd0c09a13653407106e51beaaa3b8ce217c67bc10366"
+          },
+          "path": "packages/lumix/countdown",
+          "sha256": "c6509415d7ddba20aee159ba3467a1de7bb87bf85741f67b1003c8152acf5b4f",
+          "tag": "lumix/countdown@0.1.0"
+        }
+      }
+    },
+    "lumix/data": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "47ae0fb2dd74d125e6a5f657e99ec95d44837a159a77aca3d03eed3386d0d984",
+            "lumix.json": "c9a3b1ed180abd3f53a07f30240e458e07f65e743789b445f3dc15cabb671bda"
+          },
+          "path": "packages/lumix/data",
+          "sha256": "ef89a45fc90ebed4a793f196d0cb9cc5763bc0eaa8a5ed3b86629e9d78eb453e",
+          "tag": "lumix/data@0.1.0"
+        }
+      }
+    },
+    "lumix/debug": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "209aba267a8b36f195c3fd4c18cba89f0022a2e051f792e8009149b7fe4183a9",
+            "lumix.json": "ecad00a0133b23038be54ddf1ca46438a4d9c340acf7eb00db68d3a1ad23e2f1"
+          },
+          "path": "packages/lumix/debug",
+          "sha256": "e7a8fa19d8d9232dac1872393fa12d5785589640fdfae8ec2219393888c2bb4b",
+          "tag": "lumix/debug@0.1.0"
+        }
+      }
+    },
+    "lumix/device": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "eeac49f6dce65ff99b2f496a5f55b7006754a74b62b225e81cf810d15c0fccba",
+            "lumix.json": "051d046739029b7ba147de6007237a2159713239edf0f532fa0b330fa10e2c2e"
+          },
+          "path": "packages/lumix/device",
+          "sha256": "32a9b56f497b889260245c9c969cb11a036a2123b0d39d2e97a7cbc9dce19b27",
+          "tag": "lumix/device@0.1.0"
+        }
+      }
+    },
+    "lumix/ease": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "76d5addbbedc959041b34ce7b0325c3f01a5e524feb9cad5e5f0d699a8104174",
+            "lumix.json": "65aa7f3a2b2a12aaaf2818c7ab68c1cc59748572681430a3c5a92e454de9f0a1"
+          },
+          "path": "packages/lumix/ease",
+          "sha256": "d9b617e80d7bd7d2c1eeb86fd43362cb7b20db88e14201b549ba6e15f78ac006",
+          "tag": "lumix/ease@0.1.0"
+        }
+      }
+    },
+    "lumix/feeds": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "36a72312366579634ccd7c5c6a6c63961f5b93d6981f4e11e093635cbb0e0d07",
+            "lumix.json": "b28a9576bf28446d37f97ba2f9b8afe357b07f43240f1e9bbca0ba40e893f2d9"
+          },
+          "path": "packages/lumix/feeds",
+          "sha256": "2f7d2048fb225f805fc037c00d801f5c135299d130a8c504b50743903254df71",
+          "tag": "lumix/feeds@0.1.0"
+        }
+      }
+    },
+    "lumix/format": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "069c166b7990cc6f33576e6d91fe825edd03660a9d3abeed3e68b34d9a343401",
+            "lumix.json": "2732e54377765f2e48a4b3379a9afe198d4041a4573e3cd806b82d613fd4411b"
+          },
+          "path": "packages/lumix/format",
+          "sha256": "739129afad49783af4b26414b3355b0b7a4b806d44bbe16ca43b11cea0b83eb9",
+          "tag": "lumix/format@0.1.0"
+        }
+      }
+    },
+    "lumix/game2d": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "08e7f05c85916a3389239a950ba90dd14724969d3c961c296a4118a186e016c8",
+            "lumix.json": "5589c60151d5827f2e916f7159413b0fa5400d2988342e88a38f361a322c4788"
+          },
+          "path": "packages/lumix/game2d",
+          "sha256": "ad57fc89c18e779f585afdb5979748a9ec7bbf29bc0a5a586f7bf4a78128aa43",
+          "tag": "lumix/game2d@0.1.0"
+        }
+      }
+    },
+    "lumix/i18n": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "a73d208038dde993f784da0ed199d6ad7b2f6edbc040efbb51edecadb396a76b",
+            "lumix.json": "677512cb7b4adcce8802aa8ae29361a04e5a63436c4a1f48514cc599ede01c47"
+          },
+          "path": "packages/lumix/i18n",
+          "sha256": "44dd094af398d5b320d17509e50352440d39dec88e01d1ded518390581b65014",
+          "tag": "lumix/i18n@0.1.0"
+        }
+      }
+    },
+    "lumix/icon": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "gen.py": "858c4f300ed0c866b46732c5b49263c16de67ba20147dbaa5e173754c95c87f9",
+            "index.djs": "9acee956d45ec5746af52f06ab0a12453f5cb3ba0537be2bc6b6277cf7ec0b66",
+            "lumix.json": "60c0a3115288bd2f2243eaae978044fe0867582d0575c10e784910ab2c85551d"
+          },
+          "path": "packages/lumix/icon",
+          "sha256": "e946ae54221f4de19fe6a505913f617b1e958a0dae6079e9d207275374c5f1a8",
+          "tag": "lumix/icon@0.1.0"
+        }
+      }
+    },
+    "lumix/interact": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "df1ccde9ec3aa0002f42af42f81483ed33db893bcb1ab33763c71a8c3d28762c",
+            "lumix.json": "04234e59008b1cc177e17692656a20dc660abcd2fa882f81726288170e18e6b7"
+          },
+          "path": "packages/lumix/interact",
+          "sha256": "65e203b4250b9f0dbefd5391f8e2e6109fd1bf424c16fca3ddf04acce06724f5",
+          "tag": "lumix/interact@0.1.0"
+        }
+      }
+    },
+    "lumix/layout": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "55950a341f6f16d646d96325efd9d15ea4fc34f76eb272d4350c8de5661d0bdd",
+            "lumix.json": "288f7ffbc76bdc96259c219a92f0017883e487f06d56d406affc7d3b816be8cb"
+          },
+          "path": "packages/lumix/layout",
+          "sha256": "55fcfbef109198ab15f6b307a1bb8cb6c24e1fc2bce9a56a5863dd2a0b779657",
+          "tag": "lumix/layout@0.1.0"
+        }
+      }
+    },
+    "lumix/lifecycle": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "d5e10a198995739145ff3ef58d75a76c53432c4a60173ba46a98e694781ade27",
+            "lumix.json": "8b13bd4feca5e6d777427f52b44332e0f8c3d61f200cc1cd62d28173d7efd1b9"
+          },
+          "path": "packages/lumix/lifecycle",
+          "sha256": "986ad3dc7f76e65777135fa83911dab15c3d2a36b9c8481f09b1828bd0390e34",
+          "tag": "lumix/lifecycle@0.1.0"
+        }
+      }
+    },
+    "lumix/list": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "bd5015cb427010e2dff6f81dbeeb06a5ab93963f8ff72c5b29a397c2bc3831f3",
+            "lumix.json": "6f3393f601a19e67b112a90871ca91a703c6bad7128f81de3dea469a0eff4924"
+          },
+          "path": "packages/lumix/list",
+          "sha256": "7463994c8899e19c0db8a90183e5f12d5b6c26bac0e06ffdf554b4beb1349522",
+          "tag": "lumix/list@0.1.0"
+        }
+      }
+    },
+    "lumix/mock": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "b7335ab3bd0c431eeb1dc7837580b45d3d775c4db0e60c74873d937ec7120fbb",
+            "lumix.json": "1e4040017258f2842441714e49bb0684b17b868efb1a928ff6de42cd156dea03"
+          },
+          "path": "packages/lumix/mock",
+          "sha256": "c463f772038a5c9e8af9c7db0402d51d1c0fa9ccaf49471e06793452fd694364",
+          "tag": "lumix/mock@0.1.0"
+        }
+      }
+    },
+    "lumix/motion": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "02c9f143e800399b1234afe82f55716b1d4c11bfbf7e0655b7b196e9b016a512",
+            "lumix.json": "67bba2c7ebf2606c31ef29cf818c52a744fc01a5133bb7732e38c1b305cddaef"
+          },
+          "path": "packages/lumix/motion",
+          "sha256": "03a06b0f687d4cc839444ff4433462561fb8153b297e683a7ca786ee3f1829e9",
+          "tag": "lumix/motion@0.1.0"
+        }
+      }
+    },
+    "lumix/motion-css": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.dcss": "eca221265ef746f12a96cb5ebfa712b0cf8dd5a3e163995b3b83ce2d20515857",
+            "lumix.json": "1b19e140d02b8680de108e5e7bb467a32eba6427144bd2acaa405d012e7c4658"
+          },
+          "path": "packages/lumix/motion-css",
+          "sha256": "6a2864d5d656c05c4782687793769e7e48af89b2bbe93d68e307934c86fd55bf",
+          "tag": "lumix/motion-css@0.1.0"
+        }
+      }
+    },
+    "lumix/pray": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "f93a19da925e4b25bb429a3b36fdee14e7681b0ceb155ebafa9c0366a294dbc4",
+            "lumix.json": "9f190588af8c69c5084d8680b3c71ee0c947876a92db3936f431715d3fbe8f85"
+          },
+          "path": "packages/lumix/pray",
+          "sha256": "31561e2b138cde9747c5c4c1ace326bcac3097a900c60be39fb7c873e6286edb",
+          "tag": "lumix/pray@0.1.0"
+        }
+      }
+    },
+    "lumix/qr": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "d2aa688c72461a74d0474135571b8d030b994e1fe471b8d4633efe8fa7f79588",
+            "lumix.json": "dbaf508ab134b42bc3c7ff7643b3b0ee9055501810f062db00b13c253ce828a2"
+          },
+          "path": "packages/lumix/qr",
+          "sha256": "3ff75d1bc356685b65e0034f5f2926b71c1d01ab09e548487ba47794742399d6",
+          "tag": "lumix/qr@0.1.0"
+        }
+      }
+    },
+    "lumix/random": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "fa2c5d40da09a5d280cf21e84f3059478aa1ebd2798779ebb170718d23f78440",
+            "lumix.json": "df716bafe318505b1678c048f8508fb40a67cee81d3db60a006f2331855391ad"
+          },
+          "path": "packages/lumix/random",
+          "sha256": "0f4d02cafc0f0191acea27f2dd729486de0c0d29cc3b80524fd5a7fa1bc2a33c",
+          "tag": "lumix/random@0.1.0"
+        }
+      }
+    },
+    "lumix/shape": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "c1b4408760662f80f6b95796ba2b5e47324c27f6bc8e2f146285b8d8f126c11d",
+            "lumix.json": "87f5c8906ae4afa8bf94035ad2ea4a6d7724a09b9a99dfe4d63fdcf725b5f6c0"
+          },
+          "path": "packages/lumix/shape",
+          "sha256": "6fa89891a62a5a5e2c67776c00abf64972fe2a3401750e7ee7cbb4629ec8012c",
+          "tag": "lumix/shape@0.1.0"
+        }
+      }
+    },
+    "lumix/slide": {
+      "latest": "2.0.0",
+      "versions": {
+        "2.0.0": {
+          "files": {
+            "index.djs": "e1bdd19ad5e8bc1114486684738b38d530695ee67e7467a9f4d3b5fbe1348795",
+            "lumix.json": "ac8848aba4bd785d1bbf42c948b7fc0691060b10b5bbb9b246e97175a4aefcac",
+            "pending/index.dcss": "2f04acf27897ec3efb268c6bcaf947d491050d572afd0dfcbb61dc16f49800af",
+            "pending/index.djs": "eb20813a6b0e19ac78024d60e148983bdb061e181e23101d0a7dd77764c10261",
+            "pending/sample.dom": "b19b3395743cc865eaa16abc2621ed005f2cf7e16c84bf6477aa9f3eb04de4f1"
+          },
+          "path": "packages/lumix/slide",
+          "sha256": "8828d7f6c1c203fc9622271dc496d3ec64bbd38b509d77f3d38c69c9bb03af77",
+          "tag": "lumix/slide@2.0.0"
+        }
+      }
+    },
+    "lumix/stagger": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "c92023ff72bc562d303308bed41dcd87340d1f6dade22fbf7a5314978a44d5ec",
+            "lumix.json": "7316189cec5c7ab74f73fec76684966f1fd59a650ff7d9c944aa28e5827f5001"
+          },
+          "path": "packages/lumix/stagger",
+          "sha256": "aebb650a57e2ae95957ddb7614ffe6b600cd80a16812af3fbc60e8e8ce761174",
+          "tag": "lumix/stagger@0.1.0"
+        }
+      }
+    },
+    "lumix/state": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "c2c56475687724930fc9c1892b1c833dc16951e919598b11fa0fff3afa950112",
+            "lumix.json": "c41af0ba881f5d70d173fe9c8ac99e9246c97465de0d49c470d3c335070f0d78"
+          },
+          "path": "packages/lumix/state",
+          "sha256": "5d307c53aff5fc8cd9e4af6d1e9cbc4a959a3ba3730f178a6baff5180bc1083f",
+          "tag": "lumix/state@0.1.0"
+        }
+      }
+    },
+    "lumix/sync": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "aaef8809dae668207b7bf8e017b39fe49ba678406eaacd6eed1cc7055ce351bc",
+            "lumix.json": "d0958c1dc62105cc0eced57af442e24538ff315aaca2dd136756f2c3b0d32109"
+          },
+          "path": "packages/lumix/sync",
+          "sha256": "a920251db0c0d271c512b6e11ba28928600c2618a007171215cc689c5b989a47",
+          "tag": "lumix/sync@0.1.0"
+        }
+      }
+    },
+    "lumix/text": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "210cca3d0d23be801e6014b399e34f21298dc1567ba7ec8e278d6e365c5fb678",
+            "lumix.json": "a914c9c9d1e00b0b9d3ab694abb8d2bf658532fdd9820182947d659fa07a83f8"
+          },
+          "path": "packages/lumix/text",
+          "sha256": "642309d3a675b2e1ba7fd2afcf6eb2c03eff8b61ce0e094beb8d529afe78d5d0",
+          "tag": "lumix/text@0.1.0"
+        }
+      }
+    },
+    "lumix/timeline": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "2a7d0d1bb2e27bbfaf1d9e332924c0f22a1c4121eda4764a79a661389696b84f",
+            "lumix.json": "c9ee419e623a03874ab83405effbe5e86ffc369ac48e8d5d96e11d72df800c0c"
+          },
+          "path": "packages/lumix/timeline",
+          "sha256": "87e1c65c671002333e60fc42d893c8fa484b9b755bc582a96e31a0dd394aee64",
+          "tag": "lumix/timeline@0.1.0"
+        }
+      }
+    },
+    "lumix/track": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "1a1680b054746cf0a909778c1883c3caaef3f659d97519a512c2a90737eb53e7",
+            "lumix.json": "f06f7ed60dbb523bac20e29c329d3bcd3fd7dc806fe8fd6453e563bff4aee4e0"
+          },
+          "path": "packages/lumix/track",
+          "sha256": "c467be59e6da1573e879bd4925c16931546062e835d6f28635a94b89a13abce7",
+          "tag": "lumix/track@0.1.0"
+        }
+      }
+    },
+    "lumix/transition": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "376aec1a8a78ce70627572a8791dc9235ac6a8e67c6e62c9673af2ac58e89184",
+            "lumix.json": "ba01ccc72cceef250cbd0db6ab1bd0f4452571277da7a23e5e89fbc75d270116"
+          },
+          "path": "packages/lumix/transition",
+          "sha256": "c500c8beaf17c4aeaeaca3ad3bd6271f092d2693e6035c5d3e826dd38a01eb91",
+          "tag": "lumix/transition@0.1.0"
+        }
+      }
+    },
+    "lumix/tween": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "e1310e55f5075b39462177c6dc9b30d89fddca60db1c2eaff09fdb01c02bd7f7",
+            "lumix.json": "4e2f31e698863de1c39f3772d972081d89cb39ecde0105472206bf8e5117c235"
+          },
+          "path": "packages/lumix/tween",
+          "sha256": "109d15f68fb858f1b1cf27c0d7d62e862102872cf399c899319c07c961a994ad",
+          "tag": "lumix/tween@0.1.0"
+        }
+      }
+    },
+    "typo/count-up": {
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "files": {
+            "index.djs": "64df285f17444541add432dba2e3f349baca928d25953b94e286927fa26883e9",
+            "lumix.json": "9609b4e9050d20b174760e14b21543b319fc239fb5105b6a18c5677fcd73a21c"
+          },
+          "path": "packages/typo/count-up",
+          "sha256": "188ab7e11e971ba9014cfa67b9d1ee0cde1574f3ed55d8482d9b90db8215a93c",
+          "tag": "typo/count-up@1.0.0"
+        }
+      }
+    },
+    "typo/typewriter": {
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "files": {
+            "index.djs": "f52ba6f56eb6bd3901c06d95aa7b131eaca105679f625a7948e2571ab7baa6ba",
+            "lumix.json": "d72536d2f7090138c27a7ed0b2eb6458f2d25494baffb79d040c62778a454ba7"
+          },
+          "path": "packages/typo/typewriter",
+          "sha256": "662151739d25181248da92804b3f758b51bedd1ab8c94755c4033ed28331dadc",
+          "tag": "typo/typewriter@1.0.0"
+        }
+      }
+    },
+    "typo/wave": {
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "files": {
+            "index.djs": "ba390bb3c35cccf33213da5f0d9590325a1637df3d2aa734be9ac495e729f044",
+            "lumix.json": "3c7fb4bbbae74330ab94a476503cfc6b07ed2b7d9d1150ee8fc6ad55b2eeeb6e"
+          },
+          "path": "packages/typo/wave",
+          "sha256": "5e173408afc23db1d6c8867e41c4aedaa54516694de2186541ef44595bb75c9f",
+          "tag": "typo/wave@1.0.0"
+        }
+      }
+    }
+  },
+  "schema": 1
+}

@@ -1,0 +1,66 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/slide 2.0.0 (card path): three slides travelling left, each a coloured rect (moved: slide_x) and
+     a text (crossfaded: slide_a, texts cannot move on the card); slide 1 holds 3 s; three position dots; a parallax
+     band (slide_par 50 %), a drifting strip (slide_drift), a carousel of three small bars (slide_car / 4) and a
+     Ken Burns pan of a wide bar (slide_kb, 40 px); slide_prev() once at 9 s. Then at 12 s the show
+     switches to 120 BPM, 2 beats per slide, and a beat lamp flashes on each beat.
+     marks: 100 450 999 -->
+<description>
+template: {id: test-slide, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="d0" rect="0,0,192,64" style="background: #002050"></div>
+<div id="d1" rect="0,0,192,64" style="background: #500020"></div>
+<div id="d2" rect="0,0,192,64" style="background: #204000"></div>
+<div id="p0" rect="20,40,40,6" style="background: #4080ff"></div>
+<div id="p1" rect="20,40,40,6" style="background: #ff4080"></div>
+<div id="p2" rect="20,40,40,6" style="background: #80ff40"></div>
+<div id="sky" rect="0,0,24,2" style="background: #ffffff"></div>
+<div id="kbr" rect="0,62,240,2" style="background: #606060"></div>
+<div id="k0" rect="76,32,40,4" style="background: #4080ff"></div>
+<div id="k1" rect="76,32,40,4" style="background: #ff4080"></div>
+<div id="k2" rect="76,32,40,4" style="background: #80ff40"></div>
+<div id="b0" rect="10,10,172,8"><text id="s0">SLIDE ONE: HELLO</text></div>
+<div id="b1" rect="10,10,172,8"><text id="s1">SLIDE TWO: 7.700.000</text></div>
+<div id="b2" rect="10,20,172,8"><text id="s2">SLIDE THREE: BYE</text></div>
+<div id="o0" rect="84,54,6,6" style="background: #ffffff"></div>
+<div id="o1" rect="92,54,6,6" style="background: #ffffff"></div>
+<div id="o2" rect="100,54,6,6" style="background: #ffffff"></div>
+<div id="lamp" rect="186,54,6,6" style="background: #ffcc00"></div>
+</scene>
+<script>
+import { slide_setup, slide_hold, slide_bpm, slide_step, slide_prev, slide_current, slide_x, slide_a, slide_par, slide_drift, slide_car, slide_kb, slide_dot_a, slide_beat, Dir } from "lumix/slide";
+let t = 0;
+let done_prev = false;
+let beat = false;
+function init() {
+  slide_setup(3, 192, 64, Dir.left, 2s, 400ms);
+  slide_hold(1, 3s);
+}
+function update(dt: time) {
+  t += int(dt);
+  if (!done_prev && t > 9000) { done_prev = true; slide_prev(); }
+  if (!beat && t > 12000) { beat = true; slide_bpm(120, 2); }
+  slide_step(dt);
+  d0.x = slide_x(0);
+  d1.x = slide_x(1);
+  d2.x = slide_x(2);
+  p0.x = 20 + slide_par(0, 50);
+  p1.x = 20 + slide_par(1, 50);
+  p2.x = 20 + slide_par(2, 50);
+  sky.x = 192 + slide_drift(100, 216);
+  kbr.x = slide_kb(slide_current(), 40);
+  k0.x = 76 + slide_car(0) / 4;
+  k1.x = 76 + slide_car(1) / 4;
+  k2.x = 76 + slide_car(2) / 4;
+  s0.alpha = slide_a(0);
+  s1.alpha = slide_a(1);
+  s2.alpha = slide_a(2);
+  o0.alpha = slide_dot_a(0);
+  o1.alpha = slide_dot_a(1);
+  o2.alpha = slide_dot_a(2);
+  lamp.alpha = slide_beat() > 160 ? 255 : 0;   // on / off: a rect alpha between 1 and 254 over a coloured rect rounds 1 apart on rt2 and the card
+}
+</script>

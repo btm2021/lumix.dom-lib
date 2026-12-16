@@ -1,0 +1,17 @@
+<!-- dom 2.0 -->
+<!-- Baseline for sizes and steps: the same 192x64 canvas scene as the fx/bg/border tests, with no package
+     (draw() only clears). "size a package adds" = test .pdom - this .pdom. -->
+<description>
+template: {id: test-base-canvas, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="nen" rect="0,0,192,64"><canvas id="cv"></canvas></div>
+</scene>
+<script for="cv" seed="7">
+let k = 0;
+function init() { }
+function update(dt: time) { k = (k + 1) & 1; }
+function draw() { clear(k == 0 ? #000000 : #000001); }
+</script>

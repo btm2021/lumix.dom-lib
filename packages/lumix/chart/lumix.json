@@ -1,0 +1,17 @@
+{
+  "name": "lumix/chart",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Mini charts on a canvas: bars coloured by rise/fall, a line, a trend arrow; up to 32 integer points, auto-scaled",
+  "script": "index.djs",
+  "native": [],
+  "requires": {
+    "lumix/shape": "0.1.0"
+  },
+  "cost": {
+    "steps_per_frame_avg": 130,
+    "steps_per_frame_max": 7620,
+    "pdom_bytes_added": null,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime, 1000 frames, 192x64, chart-mini.dom: 16 points, bars + line + trend redrawn once a second, budget 12000; dpv 3960 B"
+  }
+}

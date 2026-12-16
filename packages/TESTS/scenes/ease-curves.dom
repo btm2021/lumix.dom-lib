@@ -1,0 +1,144 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/ease: init() checks 112 points of the 28 curves against the reference formulas (a miss stops the script with a division by zero on that line); five dots run 0 -> 160 px and back with five curves. -->
+<description>
+template: {id: test-ease-curves, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="d1" rect="0,3,6,6" style="background: #ffcc00"></div>
+<div id="d2" rect="0,15,6,6" style="background: #ffcc00"></div>
+<div id="d3" rect="0,27,6,6" style="background: #ffcc00"></div>
+<div id="d4" rect="0,39,6,6" style="background: #ffcc00"></div>
+<div id="d5" rect="0,51,6,6" style="background: #ffcc00"></div>
+</scene>
+<script>
+import { ease, ease_lerp, ease_steps, ease_t, Ease } from "lumix/ease";
+let zz: int[1];
+let clk = 0;
+function init() {
+  let v = 0;
+  v = ease(Ease.linear, 16384); if (abs(v - 16384) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.linear, 32768); if (abs(v - 32768) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.linear, 49152); if (abs(v - 49152) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.linear, 6554); if (abs(v - 6554) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_quad, 16384); if (abs(v - 4096) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_quad, 32768); if (abs(v - 16384) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_quad, 49152); if (abs(v - 36864) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_quad, 6554); if (abs(v - 655) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_quad, 16384); if (abs(v - 28672) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_quad, 32768); if (abs(v - 49152) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_quad, 49152); if (abs(v - 61440) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_quad, 6554); if (abs(v - 12453) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_quad, 16384); if (abs(v - 8192) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_quad, 32768); if (abs(v - 32768) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_quad, 49152); if (abs(v - 57344) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_quad, 6554); if (abs(v - 1311) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_cubic, 16384); if (abs(v - 1024) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_cubic, 32768); if (abs(v - 8192) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_cubic, 49152); if (abs(v - 27648) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_cubic, 6554); if (abs(v - 66) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_cubic, 16384); if (abs(v - 37888) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_cubic, 32768); if (abs(v - 57344) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_cubic, 49152); if (abs(v - 64512) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_cubic, 6554); if (abs(v - 17761) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_cubic, 16384); if (abs(v - 4096) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_cubic, 32768); if (abs(v - 32768) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_cubic, 49152); if (abs(v - 61440) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_cubic, 6554); if (abs(v - 262) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_quart, 16384); if (abs(v - 256) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_quart, 32768); if (abs(v - 4096) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_quart, 49152); if (abs(v - 20736) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_quart, 6554); if (abs(v - 7) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_quart, 16384); if (abs(v - 44800) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_quart, 32768); if (abs(v - 61440) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_quart, 49152); if (abs(v - 65280) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_quart, 6554); if (abs(v - 22539) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_quart, 16384); if (abs(v - 2048) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_quart, 32768); if (abs(v - 32768) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_quart, 49152); if (abs(v - 63488) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_quart, 6554); if (abs(v - 52) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_quint, 16384); if (abs(v - 64) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_quint, 32768); if (abs(v - 2048) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_quint, 49152); if (abs(v - 15552) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_quint, 6554); if (abs(v - 1) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_quint, 16384); if (abs(v - 49984) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_quint, 32768); if (abs(v - 63488) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_quint, 49152); if (abs(v - 65472) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_quint, 6554); if (abs(v - 26839) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_quint, 16384); if (abs(v - 1024) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_quint, 32768); if (abs(v - 32768) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_quint, 49152); if (abs(v - 64512) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_quint, 6554); if (abs(v - 10) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_sine, 16384); if (abs(v - 4989) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_sine, 32768); if (abs(v - 19195) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_sine, 49152); if (abs(v - 40456) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_sine, 6554); if (abs(v - 807) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_sine, 16384); if (abs(v - 25080) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_sine, 32768); if (abs(v - 46341) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_sine, 49152); if (abs(v - 60547) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_sine, 6554); if (abs(v - 10253) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_sine, 16384); if (abs(v - 9598) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_sine, 32768); if (abs(v - 32768) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_sine, 49152); if (abs(v - 55938) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_sine, 6554); if (abs(v - 1604) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_expo, 16384); if (abs(v - 362) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_expo, 32768); if (abs(v - 2048) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_expo, 49152); if (abs(v - 11585) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_expo, 6554); if (abs(v - 128) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_expo, 16384); if (abs(v - 53951) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_expo, 32768); if (abs(v - 63488) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_expo, 49152); if (abs(v - 65174) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_expo, 6554); if (abs(v - 32769) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_expo, 16384); if (abs(v - 1024) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_expo, 32768); if (abs(v - 32768) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_expo, 49152); if (abs(v - 64512) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_expo, 6554); if (abs(v - 128) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_back, 16384); if (abs(v - -4203) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_back, 32768); if (abs(v - -5747) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_back, 49152); if (abs(v - 11966) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_back, 6554); if (abs(v - -938) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_back, 16384); if (abs(v - 53570) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_back, 32768); if (abs(v - 71283) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_back, 49152); if (abs(v - 69739) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_back, 6554); if (abs(v - 26794) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_back, 16384); if (abs(v - -2874) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_back, 32768); if (abs(v - 32768) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_back, 49152); if (abs(v - 68410) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_back, 6554); if (abs(v - -1522) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_elastic, 16384); if (abs(v - -362) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_elastic, 32768); if (abs(v - -1024) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_elastic, 49152); if (abs(v - 5793) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_elastic, 6554); if (abs(v - 128) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_elastic, 16384); if (abs(v - 59743) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_elastic, 32768); if (abs(v - 66560) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_elastic, 49152); if (abs(v - 65898) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_elastic, 6554); if (abs(v - 81923) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_elastic, 16384); if (abs(v - -512) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_elastic, 32768); if (abs(v - 32768) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_elastic, 49152); if (abs(v - 66048) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_elastic, 6554); if (abs(v - -64) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_bounce, 16384); if (abs(v - 1792) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_bounce, 32768); if (abs(v - 15360) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_bounce, 49152); if (abs(v - 34560) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.in_bounce, 6554); if (abs(v - 779) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_bounce, 16384); if (abs(v - 30976) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_bounce, 32768); if (abs(v - 50176) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_bounce, 49152); if (abs(v - 63744) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.out_bounce, 6554); if (abs(v - 4957) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_bounce, 16384); if (abs(v - 7680) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_bounce, 32768); if (abs(v - 32768) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_bounce, 49152); if (abs(v - 57856) > 400) { zz[0] = 1 / zz[0]; }
+  v = ease(Ease.inout_bounce, 6554); if (abs(v - 1966) > 400) { zz[0] = 1 / zz[0]; }
+  if (ease_steps(4, 20000) != 16384 || ease_steps(4, 65536) != 65536 || ease_t(500, 1000) != 32768) { zz[0] = 1 / zz[0]; }
+}
+function update(dt: time) {
+  clk = (clk + int(dt)) % 3000;
+  let p = ease_t(clk < 1500 ? clk : 3000 - clk, 1500);
+  #d1.x = ease_lerp(0, 160, Ease.linear, p);
+  #d2.x = ease_lerp(0, 160, Ease.inout_cubic, p);
+  #d3.x = ease_lerp(0, 160, Ease.out_back, p);
+  #d4.x = ease_lerp(0, 160, Ease.out_elastic, p);
+  #d5.x = ease_lerp(0, 160, Ease.out_bounce, p);
+}
+</script>

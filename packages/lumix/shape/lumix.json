@@ -1,0 +1,14 @@
+{
+  "name": "lumix/shape",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Canvas shapes: progress bars, rings, discs, pointer arrows, MỚI/NEW/SALE/HOT and discount badges; the LED palette (Ink) of the content packages",
+  "script": "index.djs",
+  "native": [],
+  "cost": {
+    "steps_per_frame_avg": 820,
+    "steps_per_frame_max": 6051,
+    "pdom_bytes_added": null,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime, 1000 frames, 192x64, shape-basic.dom: budget 8000, everything redrawn every 100 ms; dpv 2612 B"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "name": "lumix/pray",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Islamic prayer times computed on the card (fixed point, 6 methods) or set from a timetable; next prayer, time left, adhan edge, names in en/ms/vi/tr",
+  "script": "index.djs",
+  "native": [
+    64,
+    65
+  ],
+  "params": [
+    {
+      "name": "lat_e4",
+      "type": "int",
+      "default": 31390,
+      "min": -900000,
+      "max": 900000,
+      "label": "Vĩ độ x 10000"
+    },
+    {
+      "name": "lon_e4",
+      "type": "int",
+      "default": 1016869,
+      "min": -1800000,
+      "max": 1800000,
+      "label": "Kinh độ x 10000"
+    },
+    {
+      "name": "tz",
+      "type": "int",
+      "default": 480,
+      "min": -720,
+      "max": 840,
+      "label": "Múi giờ (phút)"
+    },
+    {
+      "name": "method",
+      "type": "enum",
+      "values": [
+        "mwl",
+        "isna",
+        "egypt",
+        "makkah",
+        "karachi",
+        "jakim"
+      ],
+      "default": "jakim",
+      "label": "Cách tính"
+    },
+    {
+      "name": "asr_factor",
+      "type": "int",
+      "default": 1,
+      "min": 1,
+      "max": 2,
+      "label": "Asr (1 Shafi, 2 Hanafi)"
+    }
+  ],
+  "cost": {
+    "steps_per_frame_avg": 69,
+    "steps_per_frame_max": 2136,
+    "pdom_bytes_added": 20138,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (one step per tree node), 1000 frames, 192x64, pray-times.dom; avg of pray-times.dom, max over the scenes; bytes = pray-times.pdom minus an empty canvas scene (548 B), test code included"
+  }
+}

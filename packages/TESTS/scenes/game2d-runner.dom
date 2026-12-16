@@ -1,0 +1,89 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/game2d: init() checks spawning, gravity landing on a tile, walls, AABB, the first overlapping box of a
+     kind, tiles and the camera; the run is a demo platformer driven by a small AI (no keys: the same frames every run):
+     the runner walks right over a 2-screen map, jumps gaps and walls, takes coins (+10), loses a life on the walker;
+     the camera follows it; at the end it starts again with new coins. budget 6000: ~3500 tree steps a frame on the host. With kind: game a scene adds key(...) from sys/input instead of the AI. -->
+<description>
+template: {id: test-game2d-runner, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="nen" rect="0,0,192,64"><canvas id="cv"></canvas></div>
+</scene>
+<script for="cv" budget="6000">
+import { G_GRAV, G_TILES, G_BOUNCE, G_CULL, g2_world, g2_spawn, g2_kill, g2_alive, g2_kind, g2_vel, g2_pos, g2_x, g2_y,
+  g2_vx, g2_vy, g2_ground, g2_map, g2_tile, g2_tiles_rect, g2_tile_at, g2_step, g2_hit, g2_first, g2_count, g2_follow,
+  g2_cam_x, g2_score_add, g2_score, g2_best, g2_lives_set, g2_lives_add, g2_lives, g2_paint, g2_paint_tiles } from "lumix/game2d";
+let zz: int[1];
+let me = -1;
+function coins() {
+  if (g2_count(2) > 0) { return; }
+  for (i in 0..6) { g2_spawn(2, 40 + i * 56, 34 - i % 2 * 12, 4, 4, 0); }
+}
+function level() {
+  g2_world(384, 64, 500);
+  g2_map(48, 8, 8);
+  g2_tiles_rect(0, 7, 47, 7, 1);
+  g2_tiles_rect(10, 7, 11, 7, 0);
+  g2_tiles_rect(26, 7, 28, 7, 0);
+  g2_tiles_rect(18, 5, 19, 6, 2);
+  g2_tiles_rect(34, 4, 38, 4, 2);
+  g2_tiles_rect(40, 6, 40, 6, 2);
+  coins();
+  let w = g2_spawn(3, 250, 40, 6, 6, G_GRAV + G_TILES + G_BOUNCE);
+  g2_vel(w, 25, 0);
+  me = g2_spawn(1, 4, 40, 5, 7, G_GRAV + G_TILES);
+}
+function init() {
+  g2_world(100, 50, 400);
+  g2_map(10, 5, 10);
+  g2_tile(0, 4, 1);
+  if (g2_tile_at(5, 45) != 1 || g2_tile_at(15, 45) != 0 || g2_tile_at(-1, 45) != 0 || g2_tile_at(5, 55) != 0) { zz[0] = 1 / zz[0]; }
+  let a = g2_spawn(1, 2, 10, 4, 4, G_GRAV + G_TILES);
+  for (i in 0..12) { g2_step(50ms); }
+  if (!g2_ground(a) || g2_y(a) != 36 || g2_vy(a) != 0) { zz[0] = 1 / zz[0]; }
+  let b = g2_spawn(2, 90, 10, 4, 4, G_BOUNCE);
+  g2_vel(b, 200, 0);
+  g2_step(50ms);
+  if (g2_x(b) != 96 || g2_vx(b) != -200 || g2_kind(b) != 2) { zz[0] = 1 / zz[0]; }
+  g2_pos(b, 3, 34);
+  if (!g2_hit(a, b) || g2_first(a, 2) != b || g2_first(a, 3) != -1 || g2_count(2) != 1) { zz[0] = 1 / zz[0]; }
+  let c = g2_spawn(3, 98, 10, 4, 4, G_CULL);
+  g2_vel(c, 200, 0);
+  g2_step(50ms);
+  if (g2_alive(c) || g2_count(3) != 0) { zz[0] = 1 / zz[0]; }
+  g2_kill(b);
+  if (g2_alive(b) || g2_first(a, 2) != -1) { zz[0] = 1 / zz[0]; }
+  g2_score_add(30);
+  g2_score_add(-10);
+  g2_lives_set(3);
+  g2_lives_add(-5);
+  if (g2_score() != 20 || g2_best() != 30 || g2_lives() != 0) { zz[0] = 1 / zz[0]; }
+  level();
+  g2_lives_set(3);
+}
+function update(dt: time) {
+  g2_step(dt);
+  let x = g2_x(me);
+  let y = g2_y(me);
+  let gap = g2_tile_at(x + 10, 60) == 0;
+  let wall = g2_tile_at(x + 9, y + 3) != 0;
+  if (g2_ground(me) && (gap || wall)) { g2_vel(me, 60, -190); } else { g2_vel(me, 60, g2_vy(me)); }
+  let coin = g2_first(me, 2);
+  if (coin >= 0) { g2_kill(coin); g2_score_add(10); }
+  if (g2_first(me, 3) >= 0 || y > 64) { g2_lives_add(-1); g2_pos(me, max(4, x - 40), 20); }
+  if (x > 370) { g2_pos(me, 4, 40); coins(); }
+  let w = 6;
+  if (g2_alive(w) && g2_vx(w) == 0) { g2_vel(w, g2_x(w) > 300 ? -25 : 25, g2_vy(w)); }
+  g2_follow(me, 192, 60);
+}
+function draw() {
+  clear(#000010);
+  g2_paint_tiles(192, #2a8f2a, #8f5a2a, #808080);
+  g2_paint(2, #ffd700);
+  g2_paint(3, #ff3030);
+  g2_paint(1, #ffffff);
+  text(2, 2, "DIEM " + str(g2_score()) + "  MANG " + str(g2_lives()), #ffffff);
+}
+</script>

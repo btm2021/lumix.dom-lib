@@ -1,0 +1,111 @@
+{
+  "name": "bg/plasma",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Plasma background: a field of four sines made once at setup, palette turned each frame (paints every pixel) (imports bg/field)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "pal",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 5,
+      "label": "Bảng màu",
+      "options": [
+        "neon",
+        "ocean",
+        "fire",
+        "rainbow",
+        "gold",
+        "sunset"
+      ]
+    },
+    {
+      "name": "cell",
+      "type": "int",
+      "default": 8,
+      "min": 2,
+      "max": 32,
+      "label": "Cỡ ô (px)"
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 4000,
+      "min": 0,
+      "max": 60000,
+      "label": "Chu kỳ màu (ms, 0 = đứng)"
+    },
+    {
+      "name": "scale",
+      "type": "int",
+      "default": 3,
+      "min": 1,
+      "max": 8,
+      "label": "Cỡ vệt"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "plasma",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "pal",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 5,
+        "label": "Bảng màu",
+        "options": [
+          "neon",
+          "ocean",
+          "fire",
+          "rainbow",
+          "gold",
+          "sunset"
+        ]
+      },
+      {
+        "name": "cell",
+        "type": "int",
+        "default": 8,
+        "min": 2,
+        "max": 32,
+        "label": "Cỡ ô (px)"
+      },
+      {
+        "name": "period",
+        "type": "int",
+        "default": 4000,
+        "min": 0,
+        "max": 60000,
+        "label": "Chu kỳ màu (ms, 0 = đứng)"
+      },
+      {
+        "name": "scale",
+        "type": "int",
+        "default": 3,
+        "min": 1,
+        "max": 8,
+        "label": "Cỡ vệt"
+      }
+    ]
+  },
+  "cost": {
+    "card_vm_steps_avg": 473.1,
+    "card_vm_steps_max": 1419,
+    "steps_per_frame_avg": 6808,
+    "steps_per_frame_max": 20614,
+    "scene_pdom_bytes": 12232,
+    "measured": "bg-plasma.dom 2026-12-17: card = script VM (.dpv, dom2pdp + vmstat), steps_per_frame = rt2 host runtime (packages/TESTS/run.py), 1000 frames"
+  }
+}

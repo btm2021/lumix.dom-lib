@@ -1,0 +1,16 @@
+{
+  "name": "lumix/clock",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Clock faces for a canvas: analog (hands, hour marks, sweeping seconds), 7-segment, retro dot-matrix (3x5), flip digits; time from sys/clock plus the frame clock",
+  "script": "index.djs",
+  "native": [
+    64
+  ],
+  "cost": {
+    "steps_per_frame_avg": 2221,
+    "steps_per_frame_max": 2673,
+    "pdom_bytes_added": 8443,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (one step per tree node), 1000 frames, 192x64, clock-analog.dom + clock-digits.dom + clock-retro.dom + clock-flip.dom; avg of clock-analog.dom, max over the scenes; bytes = clock-analog.pdom minus an empty canvas scene (548 B), test code included"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "lumix/track",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Proof-of-play and interaction events (play, view, scan, touch) counted per content id and sent through emit at a rate the card accepts",
+  "script": "index.djs",
+  "native": [
+    67
+  ],
+  "params": [
+    {
+      "name": "interval",
+      "type": "int",
+      "default": 2000,
+      "min": 250,
+      "max": 60000,
+      "label": "Khoảng gửi (ms)"
+    }
+  ],
+  "cost": {
+    "steps_per_frame_avg": 74,
+    "steps_per_frame_max": 498,
+    "pdom_bytes_added": 7782,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (one step per tree node), 1000 frames, 192x64, track-ads.dom; avg of track-ads.dom, max over the scenes; bytes = track-ads.pdom minus an empty canvas scene (548 B), test code included"
+  }
+}

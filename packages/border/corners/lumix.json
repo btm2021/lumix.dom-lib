@@ -1,0 +1,139 @@
+{
+  "name": "border/corners",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Glowing corner brackets, pulsing together or one after the other (imports border/ring)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "g",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 7,
+      "label": "Màu sáng",
+      "options": [
+        "gold",
+        "red",
+        "green",
+        "blue",
+        "white",
+        "pink",
+        "cyan",
+        "orange"
+      ]
+    },
+    {
+      "name": "thick",
+      "type": "int",
+      "default": 2,
+      "min": 1,
+      "max": 4,
+      "label": "Độ dày (px)"
+    },
+    {
+      "name": "arm",
+      "type": "int",
+      "default": 12,
+      "min": 3,
+      "max": 64,
+      "label": "Độ dài cạnh (px)"
+    },
+    {
+      "name": "mode",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "label": "Kiểu",
+      "options": [
+        "pulse",
+        "chase"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 1200,
+      "min": 200,
+      "max": 10000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "corners",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "g",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 7,
+        "label": "Màu sáng",
+        "options": [
+          "gold",
+          "red",
+          "green",
+          "blue",
+          "white",
+          "pink",
+          "cyan",
+          "orange"
+        ]
+      },
+      {
+        "name": "thick",
+        "type": "int",
+        "default": 2,
+        "min": 1,
+        "max": 4,
+        "label": "Độ dày (px)"
+      },
+      {
+        "name": "arm",
+        "type": "int",
+        "default": 12,
+        "min": 3,
+        "max": 64,
+        "label": "Độ dài cạnh (px)"
+      },
+      {
+        "name": "mode",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 1,
+        "label": "Kiểu",
+        "options": [
+          "pulse",
+          "chase"
+        ]
+      },
+      {
+        "name": "period",
+        "type": "int",
+        "default": 1200,
+        "min": 200,
+        "max": 10000,
+        "label": "Chu kỳ (ms)"
+      }
+    ]
+  },
+  "cost": {
+    "card_vm_steps_avg": 2.5,
+    "card_vm_steps_max": 16,
+    "steps_per_frame_avg": 190,
+    "steps_per_frame_max": 584,
+    "scene_pdom_bytes": 7938,
+    "measured": "border-corners.dom 2026-12-17: card = script VM (.dpv, dom2pdp + vmstat), steps_per_frame = rt2 host runtime (packages/TESTS/run.py), 1000 frames"
+  }
+}

@@ -1,0 +1,39 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/chart, fed by lumix/mock: the gold price (a seeded random walk, one step a second) as bars
+     coloured by rise/fall on the left, the same 16 points as a line on the right, the trend arrow and the price.
+     Redraws once a second: about 9000 host steps that frame (the line is ~60 host steps a run), so budget="12000".
+     marks: 100 450 999 -->
+<description>
+template: {id: test-chart-mini, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="nen" rect="0,0,192,64"><canvas id="cv"></canvas></div>
+</scene>
+<script for="cv" budget="12000">
+import { chart_setup, chart_push, chart_bars, chart_line, chart_trend, chart_last } from "lumix/chart";
+import { Ink } from "lumix/shape";
+import { Feed, mock_setup, mock_step, mock_val, mock_ticks, mock_tick } from "lumix/mock";
+let seen = -1;
+function init() {
+  mock_setup(7, 1s);
+  chart_setup(16);
+  let i = 0;
+  while (i < 16) { mock_tick(); chart_push(mock_val(Feed.gold)); i++; }
+}
+function update(dt: time) {
+  mock_step(dt);
+  if (mock_ticks() != seen) {
+    seen = mock_ticks();
+    chart_push(mock_val(Feed.gold));
+  }
+}
+function draw() {
+  clear(#000000);
+  chart_bars(2, 14, 90, 48, Ink.green, Ink.red);
+  chart_line(98, 14, 92, 48, Ink.cyan);
+  chart_trend(2, 2, 9, Ink.green, Ink.red, Ink.gray);
+  text(14, 3, vnd(chart_last()), #ffcc00);
+}
+</script>

@@ -1,0 +1,127 @@
+{
+  "name": "bg/waves",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Sea waves background: wavy bands made once at setup, rolling by palette turn (paints every pixel) (imports bg/field)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "pal",
+      "type": "enum",
+      "default": 1,
+      "min": 0,
+      "max": 5,
+      "label": "Bảng màu",
+      "options": [
+        "neon",
+        "ocean",
+        "fire",
+        "rainbow",
+        "gold",
+        "sunset"
+      ]
+    },
+    {
+      "name": "cell",
+      "type": "int",
+      "default": 6,
+      "min": 2,
+      "max": 16,
+      "label": "Cỡ ô (px)"
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 3000,
+      "min": 0,
+      "max": 60000,
+      "label": "Chu kỳ (ms, 0 = đứng)"
+    },
+    {
+      "name": "amp",
+      "type": "int",
+      "default": 6,
+      "min": 0,
+      "max": 32,
+      "label": "Độ cao sóng (px)"
+    },
+    {
+      "name": "bands",
+      "type": "int",
+      "default": 2,
+      "min": 1,
+      "max": 8,
+      "label": "Số dải"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "waves",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "pal",
+        "type": "enum",
+        "default": 1,
+        "min": 0,
+        "max": 5,
+        "label": "Bảng màu",
+        "options": [
+          "neon",
+          "ocean",
+          "fire",
+          "rainbow",
+          "gold",
+          "sunset"
+        ]
+      },
+      {
+        "name": "cell",
+        "type": "int",
+        "default": 6,
+        "min": 2,
+        "max": 16,
+        "label": "Cỡ ô (px)"
+      },
+      {
+        "name": "period",
+        "type": "int",
+        "default": 3000,
+        "min": 0,
+        "max": 60000,
+        "label": "Chu kỳ (ms, 0 = đứng)"
+      },
+      {
+        "name": "amp",
+        "type": "int",
+        "default": 6,
+        "min": 0,
+        "max": 32,
+        "label": "Độ cao sóng (px)"
+      },
+      {
+        "name": "bands",
+        "type": "int",
+        "default": 2,
+        "min": 1,
+        "max": 8,
+        "label": "Số dải"
+      }
+    ]
+  },
+  "cost": {
+    "card_vm_steps_avg": 430.8,
+    "card_vm_steps_max": 1332,
+    "steps_per_frame_avg": 6776,
+    "steps_per_frame_max": 21484,
+    "scene_pdom_bytes": 11927,
+    "measured": "bg-waves.dom 2026-12-17: card = script VM (.dpv, dom2pdp + vmstat), steps_per_frame = rt2 host runtime (packages/TESTS/run.py), 1000 frames"
+  }
+}

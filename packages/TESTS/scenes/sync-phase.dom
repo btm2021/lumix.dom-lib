@@ -1,0 +1,44 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/sync: init() checks the phase arithmetic against 64-bit results (periods up to 2^31 - 1 ms) and the phase
+     of the fake time (2026-12-11 10:00:00 + frame time); on screen three slides that change every 2 s in step with any
+     other card, a bar that sweeps every 4 s, and the same bar on a "second face" that lags 500 ms (offset). -->
+<description>
+template: {id: test-sync-phase, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="s0" rect="4,4,56,24" style="background: #ff3030"></div>
+<div id="s1" rect="68,4,56,24" style="background: #30ff30"></div>
+<div id="s2" rect="132,4,56,24" style="background: #3080ff"></div>
+<div id="bar" rect="0,36,8,8" style="background: #ffffff"></div>
+<div id="bar2" rect="0,50,8,8" style="background: #ffaa00"></div>
+</scene>
+<script>
+import { sy_phase_of, sy_tick, sy_ok, sy_locked, sy_offset, sy_ms, sy_phase, sy_index, sy_t } from "lumix/sync";
+let zz: int[1];
+function init() {
+  if (sy_phase_of(20433, 36000000, 7000) != 6000 || sy_phase_of(20433, 36000000, 86400000) != 36000000) { zz[0] = 1 / zz[0]; }
+  if (sy_phase_of(20433, 0, 2147483647) != 179642166 || sy_phase_of(1, 5, 1000003) != 399747) { zz[0] = 1 / zz[0]; }
+  if (sy_phase_of(20433, 86399999, 65536) != 30719 || sy_phase_of(5, 7, 1) != 0) { zz[0] = 1 / zz[0]; }
+  sy_tick(0ms);
+  if (!sy_ok() || sy_locked() || sy_ms() != 36000000 || sy_phase(7000) != 5000 || sy_phase(6000) != 0) { zz[0] = 1 / zz[0]; }
+  if (sy_index(2000, 3) != 0 || sy_t(4000) != 0) { zz[0] = 1 / zz[0]; }
+  sy_offset(1000);
+  if (sy_phase(7000) != 6000 || sy_index(2000, 3) != 0) { zz[0] = 1 / zz[0]; }
+  sy_offset(-1000);
+  if (sy_phase(7000) != 4000 || sy_ms() != 35999000) { zz[0] = 1 / zz[0]; }
+  sy_offset(0);
+}
+function update(dt: time) {
+  sy_tick(dt);
+  let i = sy_index(2000, 3);
+  #s0.alpha = i == 0 ? 255 : 40;
+  #s1.alpha = i == 1 ? 255 : 40;
+  #s2.alpha = i == 2 ? 255 : 40;
+  #bar.x = muldiv(sy_t(4000), 184, 65536);
+  sy_offset(-500);
+  #bar2.x = muldiv(sy_t(4000), 184, 65536);
+  sy_offset(0);
+}
+</script>

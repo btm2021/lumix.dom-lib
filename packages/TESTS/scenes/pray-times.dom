@@ -1,0 +1,62 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/pray: init() computes three days on the card's arithmetic and checks every time within 1 minute of
+     the same formulas in floating point (Hà Nội MWL, Kuala Lumpur JAKIM, Makkah), then sets a timetable around the
+     fake clock (10:00:00 + frame time) and checks next / left / current / the adhan edge. On screen the six times with
+     their names (language changes every 4 s: en, ms, vi, tr), the current one on a bar, and the time to the next. -->
+<description>
+template: {id: test-pray-times, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="b" rect="0,0,192,64"><canvas id="cv"></canvas></div>
+</scene>
+<script for="cv">
+import { Pr, Method, Lang, pr_setup, pr_calc_day, pr_set, pr_adjust, pr_tick, pr_ready, pr_time, pr_h, pr_m, pr_next,
+  pr_left, pr_current, pr_just, pr_name } from "lumix/pray";
+let zz: int[1];
+let lg = 0;
+let tl = 0;
+let adhan = 0;
+function near(i: int, m: int): bool { return abs(pr_time(i) - m) <= 1; }
+function init() {
+  pr_setup(210285, 1058542, 420, Method.mwl, 1);
+  pr_calc_day(20261211);
+  if (!near(int(Pr.fajr), 305) || !near(int(Pr.sunrise), 384) || !near(int(Pr.dhuhr), 710) || !near(int(Pr.asr), 895) || !near(int(Pr.maghrib), 1036) || !near(int(Pr.isha), 1111)) { zz[0] = 1 / zz[0]; }
+  pr_setup(31390, 1016869, 480, Method.jakim, 1);
+  pr_calc_day(20260621);
+  if (!near(int(Pr.fajr), 342) || !near(int(Pr.sunrise), 426) || !near(int(Pr.dhuhr), 795) || !near(int(Pr.asr), 1002) || !near(int(Pr.maghrib), 1164) || !near(int(Pr.isha), 1240)) { zz[0] = 1 / zz[0]; }
+  pr_setup(214225, 398262, 180, Method.makkah, 1);
+  pr_calc_day(20260320);
+  if (!near(int(Pr.fajr), 308) || !near(int(Pr.sunrise), 384) || !near(int(Pr.dhuhr), 748) || !near(int(Pr.asr), 953) || !near(int(Pr.maghrib), 1112) || !near(int(Pr.isha), 1202)) { zz[0] = 1 / zz[0]; }
+  pr_adjust(int(Pr.dhuhr), 2);
+  if (!near(int(Pr.dhuhr), 750)) { zz[0] = 1 / zz[0]; }
+  pr_adjust(int(Pr.dhuhr), 0);
+  pr_set(int(Pr.fajr), 600);
+  pr_set(int(Pr.sunrise), 640);
+  pr_set(int(Pr.dhuhr), 700);
+  pr_set(int(Pr.asr), 900);
+  pr_set(int(Pr.maghrib), 1036);
+  pr_set(int(Pr.isha), 1111);
+  pr_tick();
+  if (!pr_ready() || pr_current() != 0 || pr_next() != 2 || pr_left() != 6000 || !pr_just() || pr_h(int(Pr.asr)) != 15 || pr_m(int(Pr.isha)) != 31) { zz[0] = 1 / zz[0]; }
+}
+function update(dt: time) {
+  pr_tick();
+  if (pr_just()) { adhan = 3000; }
+  adhan = max(0, adhan - int(dt));
+  tl += int(dt);
+  if (tl >= 4000) { tl -= 4000; lg = (lg + 1) % 4; }
+}
+function draw() {
+  clear(#000000);
+  let cu = pr_current();
+  if (cu >= 0) { fill(cu % 2 * 96, cu / 2 * 16, 95, 15, adhan > 0 ? #cc6600 : #003366); }
+  for (i in 0..6) {
+    pr_name(i % 2 * 96 + 2, i / 2 * 16 + 4, i, lg == 0 ? Lang.en : lg == 1 ? Lang.ms : lg == 2 ? Lang.vi : Lang.tr, #ffffff);
+    text(i % 2 * 96 + 64, i / 2 * 16 + 4, pad(pr_time(i) / 60, 2) + ":" + pad(pr_time(i) % 60, 2), #ffcc00);
+  }
+  let l = pr_left();
+  text(2, 52, "-" + pad(l / 3600, 2) + ":" + pad(l / 60 % 60, 2) + ":" + pad(l % 60, 2), #00ff88);
+}
+</script>

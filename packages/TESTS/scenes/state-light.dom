@@ -1,0 +1,53 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/state: init() checks timed transitions (with the overshoot carried), the entered flag after sm_go and after a timer, restart on the same state, counts; on screen a three-state light (green 1.5 s, yellow 0.5 s, red 1 s) and a box that blinks 3 times each time red is entered. -->
+<description>
+template: {id: test-state-light, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="g" rect="10,8,20,20" style="background: #00ff00"></div>
+<div id="y" rect="40,8,20,20" style="background: #ffcc00"></div>
+<div id="r" rect="70,8,20,20" style="background: #ff0000"></div>
+<div id="blk" rect="110,8,20,20" style="background: #ffffff"></div>
+</scene>
+<script>
+import { sm_new, sm_go, sm_after, sm_step, sm_state, sm_prev, sm_is, sm_entered, sm_ms, sm_count } from "lumix/state";
+enum L { green, yellow, red }
+let zz: int[1];
+let m = 0;
+let bl = 0;
+function init() {
+  let t = sm_new(0);
+  sm_after(t, 300ms, 1);
+  sm_step(200ms);
+  if (sm_state(t) != 0 || sm_entered(t) == false) { zz[0] = 1 / zz[0]; }
+  sm_step(150ms);
+  if (sm_state(t) != 1 || sm_prev(t) != 0 || !sm_entered(t) || sm_ms(t) != 50) { zz[0] = 1 / zz[0]; }
+  sm_step(100ms);
+  if (sm_entered(t) || sm_ms(t) != 150 || sm_count(t) != 1) { zz[0] = 1 / zz[0]; }
+  sm_go(t, 1);
+  if (sm_ms(t) != 0 || sm_entered(t)) { zz[0] = 1 / zz[0]; }
+  sm_step(16ms);
+  if (!sm_entered(t) || !sm_is(t, 1) || sm_count(t) != 2) { zz[0] = 1 / zz[0]; }
+  sm_after(t, 100ms, 2);
+  sm_go(t, 2);
+  sm_step(500ms);
+  if (sm_state(t) != 2) { zz[0] = 1 / zz[0]; }
+  m = sm_new(int(L.green));
+  bl = sm_new(0);
+}
+function update(dt: time) {
+  sm_step(dt);
+  if (sm_entered(m)) {
+    if (sm_is(m, int(L.green))) { sm_after(m, 1500ms, int(L.yellow)); }
+    if (sm_is(m, int(L.yellow))) { sm_after(m, 500ms, int(L.red)); }
+    if (sm_is(m, int(L.red))) { sm_after(m, 1000ms, int(L.green)); sm_go(bl, 1); }
+  }
+  if (sm_entered(bl) && sm_is(bl, 1)) { sm_after(bl, 600ms, 0); }
+  #g.alpha = sm_is(m, int(L.green)) ? 255 : 40;
+  #y.alpha = sm_is(m, int(L.yellow)) ? 255 : 40;
+  #r.alpha = sm_is(m, int(L.red)) ? 255 : 40;
+  #blk.alpha = sm_is(bl, 1) && (sm_ms(bl) / 100) % 2 == 0 ? 255 : 0;
+}
+</script>

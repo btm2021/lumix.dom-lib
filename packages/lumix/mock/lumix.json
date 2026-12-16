@@ -1,0 +1,30 @@
+{
+  "name": "lumix/mock",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Fake live data for previews and tests: gold, USD rate, temperature, visitors, percent as seeded random walks; own LCG",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "seed",
+      "type": "int",
+      "default": 1,
+      "label": "Hạt ngẫu nhiên"
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 1000,
+      "min": 100,
+      "max": 60000,
+      "label": "Chu kỳ đổi (ms)"
+    }
+  ],
+  "cost": {
+    "steps_per_frame_avg": 51,
+    "steps_per_frame_max": 1184,
+    "pdom_bytes_added": null,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime, 1000 frames, 192x64, mock-feed.dom: 5 feeds, a step every 500 ms; dpv 1200 B"
+  }
+}

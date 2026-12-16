@@ -1,0 +1,49 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/qr: a static <qr> (baked by the compiler) over a canvas that draws breathing corner brackets, four
+     chasing lights and, after a scan (here simulated at 6 s; a real scene calls qr_scanned() from on("command:…")), a
+     burst and blinking brackets for 4 s; a scan line element and a pulsing label take their numbers from the package.
+     init() checks the states and the numbers. marks: 100 390 999 -->
+<description>
+template: {id: test-qr-styled, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="nen" rect="0,0,80,64"><canvas id="cv"></canvas></div>
+<div id="ma" rect="12,4,56,56"><qr id="qr" value="HTTPS://LUMIX.VN" style="color: #000000; background: #ffffff" /></div>
+<div id="line" rect="12,4,56,1" style="background: #ff2020"></div>
+<div id="r1" rect="90,26,100,10"><text id="nhan">QUET MA</text></div>
+</scene>
+<script for="cv">
+import { Qs, qr_hold, qr_scanned, qr_reset, qr_tick, qr_state, qr_count, qr_ms, qr_just, qr_alpha, qr_scan_y, qr_frame,
+  qr_chase, qr_burst } from "lumix/qr";
+let zz: int[1];
+let t = 0;
+function init() {
+  if (qr_state() != int(Qs.idle) || qr_alpha() != 60 || qr_scan_y(56) != 0) { zz[0] = 1 / zz[0]; }
+  qr_tick(800ms);
+  if (qr_alpha() != 255 || qr_scan_y(56) != 22) { zz[0] = 1 / zz[0]; }
+  qr_scanned();
+  if (qr_state() != int(Qs.scanned) || !qr_just() || qr_count() != 1 || qr_alpha() != 255) { zz[0] = 1 / zz[0]; }
+  qr_hold(1000);
+  qr_tick(600ms);
+  if (qr_just() || qr_ms() != 600) { zz[0] = 1 / zz[0]; }
+  qr_tick(600ms);
+  if (qr_state() != int(Qs.idle) || qr_ms() != 0) { zz[0] = 1 / zz[0]; }
+  qr_reset();
+  qr_hold(4000);
+}
+function update(dt: time) {
+  qr_tick(dt);
+  t += int(dt);
+  if (t >= 6000 && t - int(dt) < 6000) { qr_scanned(); }
+  #line.y = 4 + qr_scan_y(56);
+  #nhan.alpha = qr_alpha();
+}
+function draw() {
+  clear(#000000);
+  qr_frame(12, 4, 56, 1, #00c0ff, #ffff00);
+  qr_chase(12, 4, 56, 1, 4, #ffffff);
+  qr_burst(12, 4, 56, #ffcc00);
+}
+</script>

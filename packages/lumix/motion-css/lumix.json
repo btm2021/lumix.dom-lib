@@ -1,0 +1,7 @@
+{
+  "name": "lumix/motion-css",
+  "version": "0.1.0",
+  "description": "Enter/exit effects, loops, timing and stagger of docs/08 4.5-4.6 as @utility + @track (docs/09 9)",
+  "requires": {"lumix/base": "0.1.0"},
+  "entry": "index.dcss"
+}

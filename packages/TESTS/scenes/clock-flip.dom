@@ -1,0 +1,21 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/clock (4/4): flip digits for the seconds (400 ms flip) on a 40x32 canvas; frame 625 (10:00:10.00)
+     is the double flip 09 -> 10 (the most expensive frame), 637 is past its middle. Fake clock 10:00:00 + frame time.
+     marks: 100 630 637 -->
+<description>
+template: {id: test-clock-flip, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="b" rect="76,16,40,32"><canvas id="cv"></canvas></div>
+</scene>
+<script for="cv">
+import { clk_tick, clk_flip } from "lumix/clock";
+function update(dt: time) { clk_tick(dt); }
+function draw() {
+  clear(#000000);
+  clk_flip(3, 2, 16, 28, 4, 400, #ffffff, #303030);
+  clk_flip(21, 2, 16, 28, 5, 400, #ffffff, #303030);
+}
+</script>

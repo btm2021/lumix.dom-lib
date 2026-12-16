@@ -1,0 +1,89 @@
+{
+  "name": "bg/matrix",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Digital rain: lit glyphs running down columns with a fading trail; draws only the glyphs",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "cols",
+      "type": "int",
+      "default": 16,
+      "min": 1,
+      "max": 16,
+      "label": "Số cột"
+    },
+    {
+      "name": "speed",
+      "type": "int",
+      "default": 4,
+      "min": 1,
+      "max": 10,
+      "label": "Tốc độ"
+    },
+    {
+      "name": "tone",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Màu",
+      "options": [
+        "green",
+        "gold",
+        "blue"
+      ]
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "matrix",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "cols",
+        "type": "int",
+        "default": 16,
+        "min": 1,
+        "max": 16,
+        "label": "Số cột"
+      },
+      {
+        "name": "speed",
+        "type": "int",
+        "default": 4,
+        "min": 1,
+        "max": 10,
+        "label": "Tốc độ"
+      },
+      {
+        "name": "tone",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Màu",
+        "options": [
+          "green",
+          "gold",
+          "blue"
+        ]
+      }
+    ]
+  },
+  "cost": {
+    "card_vm_steps_avg": 529,
+    "card_vm_steps_max": 791,
+    "steps_per_frame_avg": 4264,
+    "steps_per_frame_max": 5700,
+    "scene_pdom_bytes": 5043,
+    "measured": "bg-matrix.dom 2026-12-17: card = script VM (.dpv, dom2pdp + vmstat), steps_per_frame = rt2 host runtime (packages/TESTS/run.py), 1000 frames"
+  }
+}

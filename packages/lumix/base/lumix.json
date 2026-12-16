@@ -1,0 +1,6 @@
+{
+  "name": "lumix/base",
+  "version": "0.1.0",
+  "description": "Layout, colour, opacity and text utilities and the shipped components (docs/08 4.1-4.4, 4.9; docs/09 7)",
+  "entry": "index.dcss"
+}

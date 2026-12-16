@@ -1,0 +1,18 @@
+<!-- dom 2.0 -->
+<!-- Test of border/blink: red, 2 px, pulse mode (8 levels up and down), 1 s, text over the canvas.
+     marks: 100 110 120 (levels 6, 4, 2) -->
+<description>
+template: {id: test-border-blink, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="nen" rect="0,0,192,64"><canvas id="cv"></canvas></div>
+<div id="r1" rect="40,28,112,8"><text id="t1">GIA VANG 9999</text></div>
+</scene>
+<script for="cv" seed="7">
+import { setup, step, paint } from "border/blink";
+function init() { setup(cv.w, cv.h, 1, 2, 1, 1000, 50); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>

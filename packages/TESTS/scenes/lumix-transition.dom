@@ -1,0 +1,130 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/transition: every kind once (300 ms per half, 1.5 s apart) between two pages. Page A / B: a coloured
+     rect (moved by push) and a text (swapped with alpha at tr_mid(): texts cannot move on the card). Covers: four
+     full-size black rects (wipe, fade, curtain, iris, flip), four strips (blinds), 8 x 4 cells (dissolve, pixels).
+     marks: 30 330 410 -->
+<description>
+template: {id: test-lumix-transition, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="pa" rect="0,0,192,64" style="background: #003070"></div>
+<div id="pb" rect="0,0,192,64" style="background: #602000"></div>
+<div id="ra" rect="20,28,152,8"><text id="ta">TRANG A: GIA VANG</text></div>
+<div id="rb" rect="20,28,152,8"><text id="tb">TRANG B: TY GIA</text></div>
+<div id="f0" rect="0,0,192,64" style="background: #000000"></div>
+<div id="f1" rect="0,0,192,64" style="background: #000000"></div>
+<div id="f2" rect="0,0,192,64" style="background: #000000"></div>
+<div id="f3" rect="0,0,192,64" style="background: #000000"></div>
+<div id="s0" rect="0,0,192,16" style="background: #000000"></div>
+<div id="s1" rect="0,16,192,16" style="background: #000000"></div>
+<div id="s2" rect="0,32,192,16" style="background: #000000"></div>
+<div id="s3" rect="0,48,192,16" style="background: #000000"></div>
+<div id="c0" rect="0,0,24,16" style="background: #000000"></div>
+<div id="c1" rect="24,0,24,16" style="background: #000000"></div>
+<div id="c2" rect="48,0,24,16" style="background: #000000"></div>
+<div id="c3" rect="72,0,24,16" style="background: #000000"></div>
+<div id="c4" rect="96,0,24,16" style="background: #000000"></div>
+<div id="c5" rect="120,0,24,16" style="background: #000000"></div>
+<div id="c6" rect="144,0,24,16" style="background: #000000"></div>
+<div id="c7" rect="168,0,24,16" style="background: #000000"></div>
+<div id="c8" rect="0,16,24,16" style="background: #000000"></div>
+<div id="c9" rect="24,16,24,16" style="background: #000000"></div>
+<div id="c10" rect="48,16,24,16" style="background: #000000"></div>
+<div id="c11" rect="72,16,24,16" style="background: #000000"></div>
+<div id="c12" rect="96,16,24,16" style="background: #000000"></div>
+<div id="c13" rect="120,16,24,16" style="background: #000000"></div>
+<div id="c14" rect="144,16,24,16" style="background: #000000"></div>
+<div id="c15" rect="168,16,24,16" style="background: #000000"></div>
+<div id="c16" rect="0,32,24,16" style="background: #000000"></div>
+<div id="c17" rect="24,32,24,16" style="background: #000000"></div>
+<div id="c18" rect="48,32,24,16" style="background: #000000"></div>
+<div id="c19" rect="72,32,24,16" style="background: #000000"></div>
+<div id="c20" rect="96,32,24,16" style="background: #000000"></div>
+<div id="c21" rect="120,32,24,16" style="background: #000000"></div>
+<div id="c22" rect="144,32,24,16" style="background: #000000"></div>
+<div id="c23" rect="168,32,24,16" style="background: #000000"></div>
+<div id="c24" rect="0,48,24,16" style="background: #000000"></div>
+<div id="c25" rect="24,48,24,16" style="background: #000000"></div>
+<div id="c26" rect="48,48,24,16" style="background: #000000"></div>
+<div id="c27" rect="72,48,24,16" style="background: #000000"></div>
+<div id="c28" rect="96,48,24,16" style="background: #000000"></div>
+<div id="c29" rect="120,48,24,16" style="background: #000000"></div>
+<div id="c30" rect="144,48,24,16" style="background: #000000"></div>
+<div id="c31" rect="168,48,24,16" style="background: #000000"></div>
+</scene>
+<script>
+import { tr_setup, tr_start, tr_step, tr_mid, tr_x, tr_y, tr_a, tr_strip_x, tr_cell_a, tr_push } from "lumix/transition";
+let tm = 0;
+let k = 0;
+let page = 0;
+function init() {
+  tr_setup(192, 64, 8, 4);
+  tb.alpha = 0;
+}
+function update(dt: time) {
+  tm += int(dt);
+  if (tm >= 1500 && k < 13) {
+    tm -= 1500;
+    tr_start(k, 300ms);
+    k++;
+  }
+  tr_step(dt);
+  if (tr_mid()) {
+    page = 1 - page;
+    ta.alpha = page == 0 ? 255 : 0;
+    tb.alpha = page == 1 ? 255 : 0;
+  }
+  pa.x = page == 0 ? tr_push(0) : tr_push(1);
+  pb.x = page == 1 ? tr_push(0) : tr_push(1);
+  f0.x = tr_x(0);
+  f0.y = tr_y(0);
+  f0.alpha = tr_a(0);
+  f1.x = tr_x(1);
+  f1.y = tr_y(1);
+  f1.alpha = tr_a(1);
+  f2.x = tr_x(2);
+  f2.y = tr_y(2);
+  f2.alpha = tr_a(2);
+  f3.x = tr_x(3);
+  f3.y = tr_y(3);
+  f3.alpha = tr_a(3);
+  s0.x = tr_strip_x(0);
+  s1.x = tr_strip_x(1);
+  s2.x = tr_strip_x(2);
+  s3.x = tr_strip_x(3);
+  c0.alpha = tr_cell_a(0);
+  c1.alpha = tr_cell_a(1);
+  c2.alpha = tr_cell_a(2);
+  c3.alpha = tr_cell_a(3);
+  c4.alpha = tr_cell_a(4);
+  c5.alpha = tr_cell_a(5);
+  c6.alpha = tr_cell_a(6);
+  c7.alpha = tr_cell_a(7);
+  c8.alpha = tr_cell_a(8);
+  c9.alpha = tr_cell_a(9);
+  c10.alpha = tr_cell_a(10);
+  c11.alpha = tr_cell_a(11);
+  c12.alpha = tr_cell_a(12);
+  c13.alpha = tr_cell_a(13);
+  c14.alpha = tr_cell_a(14);
+  c15.alpha = tr_cell_a(15);
+  c16.alpha = tr_cell_a(16);
+  c17.alpha = tr_cell_a(17);
+  c18.alpha = tr_cell_a(18);
+  c19.alpha = tr_cell_a(19);
+  c20.alpha = tr_cell_a(20);
+  c21.alpha = tr_cell_a(21);
+  c22.alpha = tr_cell_a(22);
+  c23.alpha = tr_cell_a(23);
+  c24.alpha = tr_cell_a(24);
+  c25.alpha = tr_cell_a(25);
+  c26.alpha = tr_cell_a(26);
+  c27.alpha = tr_cell_a(27);
+  c28.alpha = tr_cell_a(28);
+  c29.alpha = tr_cell_a(29);
+  c30.alpha = tr_cell_a(30);
+  c31.alpha = tr_cell_a(31);
+}
+</script>

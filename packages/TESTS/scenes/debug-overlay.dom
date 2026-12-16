@@ -1,0 +1,34 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/debug: a progress bar (lumix/shape) under the overlay: 16 px grid, the bar's box outlined, a cross
+     at its end, fps / worst dt top right. const DEBUG = false removes the overlay from the card program (.dpv).
+     marks: 100 450 999 -->
+<description>
+template: {id: test-debug-overlay, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="nen" rect="0,0,192,64"><canvas id="cv"></canvas></div>
+</scene>
+<script for="cv">
+import { dbg_step, dbg_grid, dbg_box, dbg_cross, dbg_hud } from "lumix/debug";
+import { Ink, bar } from "lumix/shape";
+const DEBUG = true;
+let t = 0;
+let pct = 0;
+function update(dt: time) {
+  if (DEBUG) { dbg_step(dt); }
+  t += int(dt);
+  pct = (t / 100) % 101;
+}
+function draw() {
+  clear(#000000);
+  if (DEBUG) { dbg_grid(192, 64, 16); }
+  bar(20, 30, 120, 8, pct, Ink.green, Ink.dim);
+  if (DEBUG) {
+    dbg_box(19, 29, 122, 10);
+    dbg_cross(20 + 120 * pct / 100, 34);
+    dbg_hud(110, 2);
+  }
+}
+</script>

@@ -1,0 +1,28 @@
+{
+  "name": "clock/digital",
+  "version": "1.0.0",
+  "lang": "2.0",
+  "description": "Digital clock HH:MM[:SS] with blinking colon and optional date line from the card clock",
+  "script": "index.djs",
+  "native": [
+    64,
+    65,
+    66
+  ],
+  "register": {
+    "kind": "clock",
+    "name": "digital",
+    "functions": [
+      "clock_setup",
+      "clock_date",
+      "clock_tick"
+    ],
+    "step": "clock_tick"
+  },
+  "cost": {
+    "steps_per_frame_avg": 13,
+    "steps_per_frame_max": 70,
+    "pdom_bytes_added": null,
+    "measured": "packages/TESTS/run.py 2026-12-12, host runtime, 1000 frames, clock-digital.dom via .lsb, HH:MM:SS + date (whole scene .pdom 3164 B)"
+  }
+}

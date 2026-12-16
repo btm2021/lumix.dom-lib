@@ -1,0 +1,21 @@
+{
+  "name": "lumix/calendar",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Dates for signs: today (sys/clock date, weekday, lunar), civil-date arithmetic in integers, month grid and desk-calendar page with the lunar date",
+  "script": "index.djs",
+  "native": [
+    65,
+    66,
+    70
+  ],
+  "requires": {
+    "lumix/clock": "0.1.0"
+  },
+  "cost": {
+    "steps_per_frame_avg": 32,
+    "steps_per_frame_max": 2964,
+    "pdom_bytes_added": 11355,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (one step per tree node), 1000 frames, 192x64, calendar-month.dom + calendar-sheet.dom; avg of calendar-month.dom, max over the scenes; bytes = calendar-month.pdom minus an empty canvas scene (548 B), test code included"
+  }
+}

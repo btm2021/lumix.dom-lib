@@ -1,0 +1,54 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/tween: init() checks tw_at (delay, passes, yoyo, end value) and a stepped slot; four boxes: once with delay, yoyo forever, three passes, and a retarget every 2 s. -->
+<description>
+template: {id: test-tween-basic, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<!-- marks: 60 150 999 -->
+<scene size="192x64">
+<div id="b1" rect="0,2,8,8" style="background: #ff4400"></div>
+<div id="b2" rect="0,18,8,8" style="background: #44ff00"></div>
+<div id="b3" rect="0,34,8,8" style="background: #0088ff"></div>
+<div id="b4" rect="0,50,8,8" style="background: #ffffff"></div>
+</scene>
+<script>
+import { tw_new, tw_delay, tw_repeat, tw_yoyo, tw_step, tw_val, tw_done, tw_to, tw_at, tw_seek } from "lumix/tween";
+import { Ease } from "lumix/ease";
+let zz: int[1];
+let s1 = 0;
+let s2 = 0;
+let s3 = 0;
+let s4 = 0;
+let goal = 0;
+function init() {
+  let v = tw_at(0, 100, 1000, 200, 0, 0, false, 100);
+  if (v != 0) { zz[0] = 1 / zz[0]; }
+  v = tw_at(0, 100, 1000, 200, 0, 0, false, 700);
+  if (v != 50) { zz[0] = 1 / zz[0]; }
+  v = tw_at(0, 100, 1000, 0, 0, 3, true, 1250);
+  if (v != 75) { zz[0] = 1 / zz[0]; }
+  v = tw_at(0, 100, 1000, 0, 0, 1, true, 5000);
+  if (v != 0) { zz[0] = 1 / zz[0]; }
+  v = tw_at(10, 20, 1000, 0, 0, -1, false, 123500);
+  if (v != 15) { zz[0] = 1 / zz[0]; }
+  s1 = tw_delay(tw_new(0, 184, 1500ms, Ease.out_cubic), 500ms);
+  s2 = tw_yoyo(tw_repeat(tw_new(0, 184, 1200ms, Ease.inout_sine), -1), true);
+  s3 = tw_repeat(tw_new(0, 184, 800ms, Ease.out_bounce), 2);
+  s4 = tw_new(0, 90, 1000ms, Ease.out_back);
+  tw_seek(s3, 400ms);
+  if (tw_val(s3) == 0 || tw_done(s3)) { zz[0] = 1 / zz[0]; }
+  tw_seek(s3, 0ms);
+}
+function update(dt: time) {
+  tw_step(dt);
+  #b1.x = tw_val(s1);
+  #b2.x = tw_val(s2);
+  #b3.x = tw_val(s3);
+  #b4.x = tw_val(s4);
+  if (tw_done(s4)) {
+    goal = goal == 90 ? 30 : 90;
+    tw_to(s4, goal + 60, 2000ms);
+  }
+}
+</script>

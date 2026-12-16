@@ -1,0 +1,17 @@
+{
+  "name": "lumix/timeline",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Sequence tweens on numbered channels: append, overlap (\"-=200\"), with previous, labels, waits, cues (call), seek, pause, repeat, yoyo, nested timelines; pull model",
+  "script": "index.djs",
+  "native": [],
+  "requires": {
+    "lumix/ease": "0.1.0"
+  },
+  "cost": {
+    "steps_per_frame_avg": 932,
+    "steps_per_frame_max": 1009,
+    "pdom_bytes_added": 10832,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (rt_script, one step per tree node), 1000 frames, 192x64, timeline-seq.dom (8 tweens, 1 cue, 1 nested timeline); 4 tweens running together 876, 16 in a row 1238; bytes include lumix/ease"
+  }
+}

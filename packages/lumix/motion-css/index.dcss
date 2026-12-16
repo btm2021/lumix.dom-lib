@@ -1,0 +1,119 @@
+/* lumix/motion-css 0.1.0: the effects of docs/08 4.5-4.6 (in:/out:, keep, speed, dur, delay, stagger, animate-*,
+   repeat, ease) as @utility + @track (docs/09 9). Needs lumix/base. Write @use "lumix/motion-css@0.1.0"; a scene
+   that does not keeps the built-in path of css.py (in/out/animation attributes), unchanged.
+
+   How it composes (Tailwind style): every utility only sets variables; the rules at the end give each content
+   element (p h1 h2 h3 span div img video) an enter, an exit and a loop track, and each area a loop track, all read
+   from those variables (delay-* sets the core delay property, which the core adds to enter/loop/once tracks with
+   the container's stagger). The variables of in:/out:/dur/speed are inherited (a class on an area reaches its
+   content, as before); the loop ones are reset on every element, so animate-* acts on its own element only.
+   in:X / out:X in class are the utilities in-X / out-X (the core turns the in:/out: prefix into in-/out-).
+   Track values: alpha N% = N % of the element's own alpha; src_x/src_y N% = N % of its box; fx 0..1. */
+
+/* ---- enter / exit tracks: the runtime steps of docs/08 5 (fade = ALPHA, move-* = SRC_X/SRC_Y from the edge,
+   the rest = RT_FX position 0..1) */
+@track fade-in { property: alpha; keys: 0% 0, 100% 100%; }
+@track fade-out { property: alpha; keys: 0% 100%, 100% 0; }
+@track move-left-in { property: src_x; keys: 0% -100%, 100% 0; mode: relative; }
+@track move-left-out { property: src_x; keys: 0% 0, 100% 100%; mode: relative; }
+@track move-right-in { property: src_x; keys: 0% 100%, 100% 0; mode: relative; }
+@track move-right-out { property: src_x; keys: 0% 0, 100% -100%; mode: relative; }
+@track move-up-in { property: src_y; keys: 0% -100%, 100% 0; mode: relative; }
+@track move-up-out { property: src_y; keys: 0% 0, 100% 100%; mode: relative; }
+@track move-down-in { property: src_y; keys: 0% 100%, 100% 0; mode: relative; }
+@track move-down-out { property: src_y; keys: 0% 0, 100% -100%; mode: relative; }
+@track slide-left-in { property: fx(slide-left); keys: 0% 0, 100% 1; }
+@track slide-left-out { property: fx(slide-left); keys: 0% 1, 100% 0; }
+@track slide-right-in { property: fx(slide-right); keys: 0% 0, 100% 1; }
+@track slide-right-out { property: fx(slide-right); keys: 0% 1, 100% 0; }
+@track slide-up-in { property: fx(slide-up); keys: 0% 0, 100% 1; }
+@track slide-up-out { property: fx(slide-up); keys: 0% 1, 100% 0; }
+@track slide-down-in { property: fx(slide-down); keys: 0% 0, 100% 1; }
+@track slide-down-out { property: fx(slide-down); keys: 0% 1, 100% 0; }
+@track wipe-left-in { property: fx(wipe-left); keys: 0% 0, 100% 1; }
+@track wipe-left-out { property: fx(wipe-left); keys: 0% 1, 100% 0; }
+@track wipe-right-in { property: fx(wipe-right); keys: 0% 0, 100% 1; }
+@track wipe-right-out { property: fx(wipe-right); keys: 0% 1, 100% 0; }
+@track wipe-up-in { property: fx(wipe-up); keys: 0% 0, 100% 1; }
+@track wipe-up-out { property: fx(wipe-up); keys: 0% 1, 100% 0; }
+@track wipe-down-in { property: fx(wipe-down); keys: 0% 0, 100% 1; }
+@track wipe-down-out { property: fx(wipe-down); keys: 0% 1, 100% 0; }
+@track curtain-in { property: fx(curtain); keys: 0% 0, 100% 1; }
+@track curtain-out { property: fx(curtain); keys: 0% 1, 100% 0; }
+@track blinds-in { property: fx(blinds); keys: 0% 0, 100% 1; }
+@track blinds-out { property: fx(blinds); keys: 0% 1, 100% 0; }
+@track dissolve-in { property: fx(dissolve); keys: 0% 0, 100% 1; }
+@track dissolve-out { property: fx(dissolve); keys: 0% 1, 100% 0; }
+
+/* ---- loops (the shipped @keyframes of docs/08 4.6, same key times and values) */
+@track pulse { property: alpha; keys: 0% 255, 50% 89, 100% 255; }
+@track blink { property: alpha; keys: 0% 255, 49.9% 255, 50% 0, 100% 0; }
+@track bounce { property: y; keys: 0% 0, 50% -2, 100% 0; mode: relative; }
+@track shake { property: x; keys: 0% 0, 25% -1, 75% 1, 100% 0; mode: relative; }
+@track rainbow { property: color; keys: 0% #ff0000, 17% #ffff00, 33% #00ff00, 50% #00ffff, 67% #0040ff, 83% #ff00ff, 100% #ff0000; }
+
+/* ---- utilities: they set variables only */
+@utility in-fade { --in-t: fade-in; }
+@utility out-fade { --out-t: fade-out; }
+@utility in-move-left { --in-t: move-left-in; }
+@utility out-move-left { --out-t: move-left-out; }
+@utility in-move-right { --in-t: move-right-in; }
+@utility out-move-right { --out-t: move-right-out; }
+@utility in-move-up { --in-t: move-up-in; }
+@utility out-move-up { --out-t: move-up-out; }
+@utility in-move-down { --in-t: move-down-in; }
+@utility out-move-down { --out-t: move-down-out; }
+@utility in-slide-left { --in-t: slide-left-in; }
+@utility out-slide-left { --out-t: slide-left-out; }
+@utility in-slide-right { --in-t: slide-right-in; }
+@utility out-slide-right { --out-t: slide-right-out; }
+@utility in-slide-up { --in-t: slide-up-in; }
+@utility out-slide-up { --out-t: slide-up-out; }
+@utility in-slide-down { --in-t: slide-down-in; }
+@utility out-slide-down { --out-t: slide-down-out; }
+@utility in-wipe-left { --in-t: wipe-left-in; }
+@utility out-wipe-left { --out-t: wipe-left-out; }
+@utility in-wipe-right { --in-t: wipe-right-in; }
+@utility out-wipe-right { --out-t: wipe-right-out; }
+@utility in-wipe-up { --in-t: wipe-up-in; }
+@utility out-wipe-up { --out-t: wipe-up-out; }
+@utility in-wipe-down { --in-t: wipe-down-in; }
+@utility out-wipe-down { --out-t: wipe-down-out; }
+@utility in-curtain { --in-t: curtain-in; }
+@utility out-curtain { --out-t: curtain-out; }
+@utility in-blinds { --in-t: blinds-in; }
+@utility out-blinds { --out-t: blinds-out; }
+@utility in-dissolve { --in-t: dissolve-in; }
+@utility out-dissolve { --out-t: dissolve-out; }
+@utility in-none { --in-t: none; }
+@utility out-none { --out-t: none; }
+@utility keep { --keep-exit: none; }
+@utility speed-* { --speed-dur: calc(3000ms / --value(int)); speed: --value(int); }
+@utility dur-* { --fx-dur: --value(ms); --loop-dur: --value(ms); }
+@utility delay-* { delay: --value(ms); }
+@utility stagger-* { stagger: --value(ms); }
+@utility animate-pulse { --loop-t: pulse; --loop-def: 1500ms; }
+@utility animate-blink { --loop-t: blink; --loop-def: 1000ms; }
+@utility animate-bounce { --loop-t: bounce; --loop-def: 800ms; }
+@utility animate-shake { --loop-t: shake; --loop-def: 400ms; }
+@utility animate-rainbow { --loop-t: rainbow; --loop-def: 3000ms; }
+@utility animate-none { --loop-t: none; }
+@utility animate-* { --loop-t: --value(track); --loop-def: 1000ms; }
+@utility repeat-infinite { --loop-rep: infinite; }
+@utility repeat-* { --loop-rep: --value(int); }
+@utility ease-linear { --loop-ease: linear; }
+@utility ease-in-out { --loop-ease: ease; }
+
+/* ---- the tracks each element gets. Enter/exit: eased, 3000/speed ms (speed 8: 375 ms) unless dur-*, enter after
+   delay-* (and stagger), exit at once when the program leaves; keep = no exit. Loop: its own default length unless
+   dur-* on the same element, repeat-* (default infinite), ease-* (default ease), after delay-*. */
+p, h1, h2, h3, span, div, img, video {
+  --loop-t: none; --loop-dur: var(--loop-def, 1000ms); --loop-rep: infinite; --loop-ease: ease;
+  tracks: var(--in-t, none) var(--fx-dur, var(--speed-dur, 375ms)) enter ease,
+          var(--keep-exit, var(--out-t, none)) var(--fx-dur, var(--speed-dur, 375ms)) 0ms exit ease,
+          var(--loop-t) var(--loop-dur) loop var(--loop-rep) var(--loop-ease);
+}
+area {
+  --loop-t: none; --loop-dur: var(--loop-def, 1000ms); --loop-rep: infinite; --loop-ease: ease;
+  tracks: var(--loop-t) var(--loop-dur) loop var(--loop-rep) var(--loop-ease);
+}

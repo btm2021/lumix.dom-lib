@@ -1,0 +1,14 @@
+{
+  "name": "lumix/game2d",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Small sign-game engine: 24 AABB boxes with velocity, gravity, walls; tile map with collision; camera; score, lives, mode; fill-drawn",
+  "script": "index.djs",
+  "native": [],
+  "cost": {
+    "steps_per_frame_avg": 4294,
+    "steps_per_frame_max": 4840,
+    "pdom_bytes_added": 21609,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (one step per tree node), 1000 frames, 192x64, game2d-runner.dom; avg of game2d-runner.dom, max over the scenes; bytes = game2d-runner.pdom minus an empty canvas scene (548 B), test code included"
+  }
+}

@@ -1,0 +1,70 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/text. Canvas a (192 x 12): "GIA VANG HOM NAY" bounces in letter by letter with a running rainbow,
+     falls out at 7 s and types in again with a gold gradient. Canvas b: "Xin chao 2026" drops in, then waves.
+     Canvas text() has the 5x7 ASCII font only (Vietnamese letters draw as "??"), so the canvas strings are plain.
+     Main script (live elements: the card drives only alpha / colour / text of a text element): a price counting up
+     with vnd() (the live text slot is as long as the element's first text: "0.000.000.000"; the landing hop needs y,
+     which a text element cannot take on the card); a "KHUYEN MAI" line breathing (alpha) and changing colour.
+     marks: 40 200 600 -->
+<description>
+template: {id: test-lumix-text, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="na" rect="0,2,192,12"><canvas id="ca"></canvas></div>
+<div id="nb" rect="0,18,192,12"><canvas id="cb"></canvas></div>
+<div id="rg" rect="40,36,112,8"><text id="gia">0.000.000.000</text></div>
+<div id="rk" rect="56,50,80,8"><text id="km">KHUYEN MAI</text></div>
+<script for="ca" budget="12000">
+import { tx_start, tx_shape, tx_step, tx_out, tx_gone, tx_on, tx_dx, tx_dy, tx_col, TX_BOUNCE, TX_RAINBOW, TX_FALL, TX_TYPE, TX_GRADIENT } from "lumix/text";
+let s: str(32) = "GIA VANG HOM NAY";
+let t = 0;
+let again = false;
+function init() { tx_shape(12, 2, 1500ms); tx_start(len(s), TX_BOUNCE, TX_RAINBOW, 70ms, 600ms); }
+function update(dt: time) {
+  t += int(dt);
+  if (t >= 7000 && t - int(dt) < 7000) { tx_out(TX_FALL, 300ms); }
+  if (tx_gone() && !again) { again = true; tx_start(len(s), TX_TYPE, TX_GRADIENT, 90ms, 100ms); }
+  tx_step(dt);
+}
+function draw() {
+  clear(#000000);
+  let x = 48;
+  for (i in 0..24) {
+    if (i >= len(s)) { break; }
+    let dy = tx_dy(i);
+    let c = tx_col(i, #ffcc00, #ff4000);
+    if (tx_on(i)) { text(x + tx_dx(i), 2 + dy, sub(s, i, 1), c); }
+    x += text_width(sub(s, i, 1));
+  }
+}
+</script>
+<script for="cb" budget="12000">
+import { tx_start, tx_shape, tx_step, tx_on, tx_dx, tx_dy, tx_col, TX_DROP, TX_WAVE } from "lumix/text";
+let s: str(32) = "Xin chao 2026";
+function init() { tx_shape(12, 2, 1200ms); tx_start(len(s), TX_DROP, TX_WAVE, 80ms, 500ms); }
+function update(dt: time) { tx_step(dt); }
+function draw() {
+  clear(#000000);
+  let x = 60;
+  for (i in 0..16) {
+    if (i >= len(s)) { break; }
+    let dy = tx_dy(i);
+    let c = tx_col(i, #80e0ff, #ffffff);
+    if (tx_on(i)) { text(x + tx_dx(i), 3 + dy, sub(s, i, 1), c); }
+    x += text_width(sub(s, i, 1));
+  }
+}
+</script>
+</scene>
+<script>
+import { tx_start, tx_step, tx_count_start, tx_count, tx_breathe_a, tx_blend, TX_NONE, TX_BREATHE } from "lumix/text";
+function init() { tx_start(1, TX_NONE, TX_BREATHE, 0ms, 50ms); tx_count_start(0, 7700000, 2500ms); }
+function update(dt: time) {
+  tx_step(dt);
+  gia.text = vnd(tx_count());
+  km.alpha = tx_breathe_a(60);
+  km.color = tx_blend(#ffcc00, #ff4000);
+}
+</script>

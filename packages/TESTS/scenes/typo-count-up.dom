@@ -1,0 +1,20 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/count-up: a price counting up with thousands dots, and a plain counter counting down. -->
+<description>
+template: {id: test-typo-count-up, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="r1" rect="4,8,120,10"><text id="gia">0000000000000</text></div>
+<div id="r2" rect="126,8,60,10"><text id="dv">VND</text></div>
+<div id="r3" rect="4,30,120,10"><text id="dem">0000000</text></div>
+</scene>
+<script>
+import { countup_start, countup_step, Fmt } from "typo/count-up";
+function init() {
+  countup_start(#gia, 0, 7700000, 6s, Fmt.vnd);
+  countup_start(#dem, 1000, 0, 15s, Fmt.plain);
+}
+function update(dt: time) { countup_step(dt); }
+</script>

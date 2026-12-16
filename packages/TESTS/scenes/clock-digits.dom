@@ -1,0 +1,21 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/clock (2/4): 7-segment HH:MM:SS with blinking colons on a 160x32 canvas. Fake clock 10:00:00 + frame time. -->
+<description>
+template: {id: test-clock-digits, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="b" rect="16,16,160,32"><canvas id="cv"></canvas></div>
+</scene>
+<script for="cv">
+import { clk_tick, clk_h, clk_m, clk_s, clk_blink, clk_seg2, clk_colon } from "lumix/clock";
+function update(dt: time) { clk_tick(dt); }
+function draw() {
+  clear(#000000);
+  clk_seg2(4, 4, clk_h(), 13, 24, 3, 3, #00ff00);
+  if (clk_blink()) { clk_colon(37, 4, 3, 24, #00ff00); clk_colon(84, 4, 3, 24, #00ff00); }
+  clk_seg2(47, 4, clk_m(), 13, 24, 3, 3, #00ff00);
+  clk_seg2(94, 4, clk_s(), 13, 24, 3, 3, #00ff00);
+}
+</script>

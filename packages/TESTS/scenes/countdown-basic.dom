@@ -1,0 +1,49 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/countdown: init() checks the slots (date, every day, duration) against the fake clock (2026-12-11
+     10:00:00 + frame time) and the done edge; on screen a countdown to tomorrow 08:30 ("0N 22:29:58"), a 6 s duration
+     with a progress bar that restarts when done, and an every-day 10:00:12 countdown (HH:MM:SS). -->
+<description>
+template: {id: test-countdown-basic, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="bar" rect="0,56,192,8"><canvas id="cv"></canvas></div>
+<div id="r1" rect="4,4,184,10"><text id="t1">00N 00:00:00</text></div>
+<div id="r2" rect="4,20,184,10"><text id="t2">HET GIO</text></div>
+<div id="r3" rect="4,36,184,10"><text id="t3">00:00:00</text></div>
+</scene>
+<script for="cv">
+import { cd_date, cd_daily, cd_in, cd_set, cd_restart, cd_tick, cd_left, cd_left_ms, cd_days, cd_hours, cd_mins, cd_secs,
+  cd_done, cd_just_done, cd_changed, cd_progress, cd_bar } from "lumix/countdown";
+let zz: int[1];
+let a = 0;
+let b = 0;
+let c = 0;
+function init() {
+  a = cd_date(20261212, 830);
+  b = cd_in(6000);
+  c = cd_daily(36012);
+  cd_tick(0ms);
+  if (a != 0 || b != 1 || c != 2 || cd_left(a) != 81000 || cd_days(a) != 0 || cd_hours(a) != 22 || cd_mins(a) != 30) { zz[0] = 1 / zz[0]; }
+  if (cd_left(b) != 6 || cd_left_ms(b) != 6000 || cd_left(c) != 12 || cd_done(a) || !cd_changed(a) || cd_progress(a) != 0) { zz[0] = 1 / zz[0]; }
+  let x = cd_date(20261211, 1000);
+  cd_tick(16ms);
+  if (cd_left(x) != 0 || !cd_done(x) || !cd_just_done(x) || cd_changed(a)) { zz[0] = 1 / zz[0]; }
+  cd_tick(16ms);
+  if (!cd_done(x) || cd_just_done(x) || x != 3 || cd_date(20300101, 0) != -1 || cd_in(1) != -1) { zz[0] = 1 / zz[0]; }
+  cd_set(x, 20271211, 1000);
+  cd_tick(0ms);
+  if (cd_days(x) != 365 || cd_done(x) || cd_left(9) != -1 || cd_done(9)) { zz[0] = 1 / zz[0]; }
+}
+function update(dt: time) {
+  cd_tick(dt);
+  if (cd_changed(a)) {
+    #t1.text = str(cd_days(a)) + "N " + pad(cd_hours(a), 2) + ":" + pad(cd_mins(a), 2) + ":" + pad(cd_secs(a), 2);
+    #t3.text = pad(cd_hours(c), 2) + ":" + pad(cd_mins(c), 2) + ":" + pad(cd_secs(c), 2);
+  }
+  if (cd_changed(b)) { #t2.text = cd_done(b) ? "HET GIO" : str(cd_left(b)) + " s"; }
+  if (cd_just_done(b)) { cd_restart(b, 6000); }
+}
+function draw() { cd_bar(0, 2, 192, 4, b, #00cc44, #202020); }
+</script>

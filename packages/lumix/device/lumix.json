@@ -1,0 +1,14 @@
+{
+  "name": "lumix/device",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Board readings (temp, uptime, RSSI, fps, RAM, fw, panel size, colour bits), control (brightness cap, screen, next/prev/hold, emit), brightness schedule by time of day, card clock (time, date, weekday, lunar, has-time) through sys/ (ADR-0156)",
+  "script": "index.djs",
+  "native": [],
+  "cost": {
+    "steps_per_frame_avg": 121,
+    "steps_per_frame_max": 292,
+    "pdom_bytes_added": null,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (rt_script, one step per tree node), 1000 frames, 192x64, device-info.dom via .lsb with fake sys/ natives; per call: board read 4, dev_hour 11, dev_light unchanged 15, dev_sched_step (3 points) 16 avg / 177 max; .dpv of the test scene 2976 B"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "clock/countdown",
+  "version": "1.0.0",
+  "lang": "2.0",
+  "description": "Countdown to a time of day (daily or once) or to a date and time, from the card clock",
+  "script": "index.djs",
+  "native": [
+    64,
+    65
+  ],
+  "register": {
+    "kind": "clock",
+    "name": "countdown",
+    "functions": [
+      "countdown_setup",
+      "countdown_to_date",
+      "countdown_tick",
+      "countdown_left",
+      "countdown_done"
+    ],
+    "step": "countdown_tick"
+  },
+  "cost": {
+    "steps_per_frame_avg": 16,
+    "steps_per_frame_max": 266,
+    "pdom_bytes_added": null,
+    "measured": "packages/TESTS/run.py 2026-12-12, host runtime, 1000 frames, clock-countdown.dom via .lsb, two slots (whole scene .pdom 4711 B)"
+  }
+}

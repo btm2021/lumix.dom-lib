@@ -1,0 +1,107 @@
+{
+  "name": "bg/gradient-shift",
+  "version": "2.0.0",
+  "lang": "2.0",
+  "description": "Bands of a palette drifting across the canvas (paints every pixel; runs on the card) (imports bg/field)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "pal",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 5,
+      "label": "Bảng màu",
+      "options": [
+        "neon",
+        "ocean",
+        "fire",
+        "rainbow",
+        "gold",
+        "sunset"
+      ]
+    },
+    {
+      "name": "band",
+      "type": "int",
+      "default": 8,
+      "min": 2,
+      "max": 32,
+      "label": "Bề rộng dải (px)"
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 4000,
+      "min": 1000,
+      "max": 60000,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "vertical",
+      "type": "bool",
+      "default": true,
+      "label": "Dải dọc"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "gradient-shift",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "pal",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 5,
+        "label": "Bảng màu",
+        "options": [
+          "neon",
+          "ocean",
+          "fire",
+          "rainbow",
+          "gold",
+          "sunset"
+        ]
+      },
+      {
+        "name": "band",
+        "type": "int",
+        "default": 8,
+        "min": 2,
+        "max": 32,
+        "label": "Bề rộng dải (px)"
+      },
+      {
+        "name": "period",
+        "type": "int",
+        "default": 4000,
+        "min": 1000,
+        "max": 60000,
+        "label": "Chu kỳ (ms)"
+      },
+      {
+        "name": "vertical",
+        "type": "bool",
+        "default": true,
+        "label": "Dải dọc"
+      }
+    ]
+  },
+  "cost": {
+    "card_vm_steps_avg": 271.1,
+    "card_vm_steps_max": 809,
+    "steps_per_frame_avg": 706,
+    "steps_per_frame_max": 2069,
+    "scene_pdom_bytes": 10674,
+    "measured": "bg-gradient-shift.dom 2026-12-17: card = script VM (.dpv, dom2pdp + vmstat), steps_per_frame = rt2 host runtime (packages/TESTS/run.py), 1000 frames"
+  }
+}

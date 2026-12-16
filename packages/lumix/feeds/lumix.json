@@ -1,0 +1,14 @@
+{
+  "name": "lumix/feeds",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Standard live-data fields (gold, FX, weather, lottery): value, previous, trend, age, staleness, change flash; weather icons and trend arrows",
+  "script": "index.djs",
+  "native": [],
+  "cost": {
+    "steps_per_frame_avg": 1668,
+    "steps_per_frame_max": 1938,
+    "pdom_bytes_added": 15992,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (one step per tree node), 1000 frames, 192x64, feeds-board.dom; avg of feeds-board.dom, max over the scenes; bytes = feeds-board.pdom minus an empty canvas scene (548 B), test code included"
+  }
+}

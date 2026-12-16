@@ -1,0 +1,111 @@
+{
+  "name": "bg/fire",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Fire background: flame tongues made once at setup (sines + seeded noise), climbing by palette turn (paints every pixel) (imports bg/field)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "pal",
+      "type": "enum",
+      "default": 2,
+      "min": 0,
+      "max": 5,
+      "label": "Bảng màu",
+      "options": [
+        "neon",
+        "ocean",
+        "fire",
+        "rainbow",
+        "gold",
+        "sunset"
+      ]
+    },
+    {
+      "name": "cell",
+      "type": "int",
+      "default": 4,
+      "min": 2,
+      "max": 16,
+      "label": "Cỡ ô (px)"
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 1500,
+      "min": 500,
+      "max": 60000,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "rough",
+      "type": "int",
+      "default": 24,
+      "min": 0,
+      "max": 64,
+      "label": "Độ nhiễu"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "fire",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "pal",
+        "type": "enum",
+        "default": 2,
+        "min": 0,
+        "max": 5,
+        "label": "Bảng màu",
+        "options": [
+          "neon",
+          "ocean",
+          "fire",
+          "rainbow",
+          "gold",
+          "sunset"
+        ]
+      },
+      {
+        "name": "cell",
+        "type": "int",
+        "default": 4,
+        "min": 2,
+        "max": 16,
+        "label": "Cỡ ô (px)"
+      },
+      {
+        "name": "period",
+        "type": "int",
+        "default": 1500,
+        "min": 500,
+        "max": 60000,
+        "label": "Chu kỳ (ms)"
+      },
+      {
+        "name": "rough",
+        "type": "int",
+        "default": 24,
+        "min": 0,
+        "max": 64,
+        "label": "Độ nhiễu"
+      }
+    ]
+  },
+  "cost": {
+    "card_vm_steps_avg": 576.8,
+    "card_vm_steps_max": 1497,
+    "steps_per_frame_avg": 10324,
+    "steps_per_frame_max": 27040,
+    "scene_pdom_bytes": 11842,
+    "measured": "bg-fire.dom 2026-12-17: card = script VM (.dpv, dom2pdp + vmstat), steps_per_frame = rt2 host runtime (packages/TESTS/run.py), 1000 frames"
+  }
+}

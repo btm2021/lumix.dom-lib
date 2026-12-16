@@ -1,0 +1,14 @@
+{
+  "name": "lumix/format",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Numbers for signs, as integer parts the scene joins into text: short numbers (1,2K), countdown parts, 12-hour clock, civil dates (days since 1970, weekday, days in month), rounding, percent",
+  "script": "index.djs",
+  "native": [],
+  "cost": {
+    "steps_per_frame_avg": 202,
+    "steps_per_frame_max": 209,
+    "pdom_bytes_added": 3396,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (rt_script, one step per tree node), 1000 frames, 192x64, format-count.dom (countdown + short number text per frame); short form (3 calls) 113, countdown 4 parts 50, year+month+day 291"
+  }
+}

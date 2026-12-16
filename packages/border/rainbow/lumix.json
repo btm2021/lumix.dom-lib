@@ -1,0 +1,107 @@
+{
+  "name": "border/rainbow",
+  "version": "2.0.0",
+  "lang": "2.0",
+  "description": "A colour wheel (rainbow, gold, ice, fire) running around the canvas edge (draws only frame pixels; runs on the card; imports border/ring)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "thick",
+      "type": "int",
+      "default": 2,
+      "min": 1,
+      "max": 4,
+      "label": "Độ dày (px)"
+    },
+    {
+      "name": "segv",
+      "type": "int",
+      "default": 16,
+      "min": 4,
+      "max": 64,
+      "label": "Độ dài đoạn màu (px)"
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 3000,
+      "min": 500,
+      "max": 60000,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "wheel",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 3,
+      "label": "Dải màu",
+      "options": [
+        "rainbow",
+        "gold",
+        "ice",
+        "fire"
+      ]
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "rainbow",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "thick",
+        "type": "int",
+        "default": 2,
+        "min": 1,
+        "max": 4,
+        "label": "Độ dày (px)"
+      },
+      {
+        "name": "segv",
+        "type": "int",
+        "default": 16,
+        "min": 4,
+        "max": 64,
+        "label": "Độ dài đoạn màu (px)"
+      },
+      {
+        "name": "period",
+        "type": "int",
+        "default": 3000,
+        "min": 500,
+        "max": 60000,
+        "label": "Chu kỳ (ms)"
+      },
+      {
+        "name": "wheel",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 3,
+        "label": "Dải màu",
+        "options": [
+          "rainbow",
+          "gold",
+          "ice",
+          "fire"
+        ]
+      }
+    ]
+  },
+  "cost": {
+    "card_vm_steps_avg": 15.9,
+    "card_vm_steps_max": 128,
+    "steps_per_frame_avg": 285,
+    "steps_per_frame_max": 2145,
+    "scene_pdom_bytes": 9811,
+    "measured": "border-rainbow.dom 2026-12-17: card = script VM (.dpv, dom2pdp + vmstat), steps_per_frame = rt2 host runtime (packages/TESTS/run.py), 1000 frames"
+  }
+}

@@ -1,0 +1,50 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/random: init() checks hash, stream and noise values against a JavaScript model of the same int32 arithmetic (wrapping multiply), range and coverage of rnd_int; four bars follow 1D noise, one box walks by 2D noise. -->
+<description>
+template: {id: test-random-noise, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="n0" rect="4,40,6,6" style="background: #33ccff"></div>
+<div id="n1" rect="27,40,6,6" style="background: #33ccff"></div>
+<div id="n2" rect="50,40,6,6" style="background: #33ccff"></div>
+<div id="n3" rect="73,40,6,6" style="background: #33ccff"></div>
+<div id="walker" rect="90,10,6,6" style="background: #ffcc00"></div>
+</scene>
+<script>
+import { rnd_hash, rnd_seed, rnd_next, rnd_int, rnd_range, rnd_chance, rnd_noise1, rnd_noise2 } from "lumix/random";
+let zz: int[1];
+let seen: int[1];
+let x = 0;
+function init() {
+  if (rnd_hash(5, 42) != 793405573 || rnd_hash(-77, 0) != 1999658816 || rnd_hash(123456789, 99) != 192569949) { zz[0] = 1 / zz[0]; }
+  rnd_seed(3, 2026);
+  if (rnd_next(3) != 272684384 || rnd_next(3) != 1467912918 || rnd_next(3) != 565074116) { zz[0] = 1 / zz[0]; }
+  if (rnd_noise1(1000, 7) != 61850 || rnd_noise1(-300, 7) != 50853 || rnd_noise2(700, 1300, 9) != 60545) { zz[0] = 1 / zz[0]; }
+  rnd_seed(0, 1);
+  let k = 0;
+  let hits = 0;
+  while (k < 40) {
+    let v = rnd_int(0, 10);
+    if (v < 0 || v > 9) { zz[0] = 1 / zz[0]; }
+    seen[0] = seen[0] | (1 << v);
+    let w = rnd_range(0, -3, 3);
+    if (w < -3 || w > 3) { zz[0] = 1 / zz[0]; }
+    if (rnd_chance(0, 25)) { hits++; }
+    k++;
+  }
+  if (seen[0] != 1023 || hits < 3 || hits > 20) { zz[0] = 1 / zz[0]; }
+  let d = abs(rnd_noise1(5001, 3) - rnd_noise1(5000, 3));
+  if (d > 800) { zz[0] = 1 / zz[0]; }
+}
+function update(dt: time) {
+  x = x + int(dt) / 4;
+  #n0.y = 8 + rnd_noise1(x + 0, 11) / 2048;
+  #n1.y = 8 + rnd_noise1(x + 300, 11) / 2048;
+  #n2.y = 8 + rnd_noise1(x + 600, 11) / 2048;
+  #n3.y = 8 + rnd_noise1(x + 900, 11) / 2048;
+  #walker.x = 20 + rnd_noise2(x, 0, 5) / 455;
+  #walker.y = rnd_noise2(0, x, 6) / 2731;
+}
+</script>

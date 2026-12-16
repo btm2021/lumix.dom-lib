@@ -1,0 +1,115 @@
+{
+  "name": "bg/stars",
+  "version": "2.0.0",
+  "lang": "2.0",
+  "description": "Parallax star field scrolling sideways, twinkling; black or preset sky (runs on the card)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "count",
+      "type": "int",
+      "default": 40,
+      "min": 1,
+      "max": 64,
+      "label": "Số sao"
+    },
+    {
+      "name": "tint",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Màu sao",
+      "options": [
+        "white",
+        "warm",
+        "cold"
+      ]
+    },
+    {
+      "name": "sky",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Nền trời",
+      "options": [
+        "black",
+        "night",
+        "navy"
+      ]
+    },
+    {
+      "name": "speedv",
+      "type": "int",
+      "default": -2,
+      "min": -10,
+      "max": 10,
+      "label": "Tốc độ trôi"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "stars",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "count",
+        "type": "int",
+        "default": 40,
+        "min": 1,
+        "max": 64,
+        "label": "Số sao"
+      },
+      {
+        "name": "tint",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Màu sao",
+        "options": [
+          "white",
+          "warm",
+          "cold"
+        ]
+      },
+      {
+        "name": "sky",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Nền trời",
+        "options": [
+          "black",
+          "night",
+          "navy"
+        ]
+      },
+      {
+        "name": "speedv",
+        "type": "int",
+        "default": -2,
+        "min": -10,
+        "max": 10,
+        "label": "Tốc độ trôi"
+      }
+    ]
+  },
+  "cost": {
+    "card_vm_steps_avg": 197.5,
+    "card_vm_steps_max": 200,
+    "steps_per_frame_avg": 3122,
+    "steps_per_frame_max": 3195,
+    "scene_pdom_bytes": 4420,
+    "measured": "bg-stars.dom 2026-12-17: card = script VM (.dpv, dom2pdp + vmstat), steps_per_frame = rt2 host runtime (packages/TESTS/run.py), 1000 frames"
+  }
+}

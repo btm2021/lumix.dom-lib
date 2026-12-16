@@ -1,0 +1,55 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/device: readings, time, lunar date and a brightness schedule on the deterministic fake natives
+     (clock() = 10:00:00 + now, date 2026-12-11 Friday, lunar 23/10). init() and update() check values: a wrong value
+     divides by zero on that line (status stop:...@line N). marks: 100 500 999 -->
+<description>
+template: {id: test-device-info, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="r1" rect="2,2,188,10"><text id="gio">--:--:--</text></div>
+<div id="r2" rect="2,14,188,10"><text id="ngay">-</text></div>
+<div id="r3" rect="2,26,188,10"><text id="bang">-</text></div>
+<div id="r4" rect="2,38,188,10"><text id="lich">-</text></div>
+<div id="r5" rect="2,50,188,10"><text id="mang">-</text></div>
+</scene>
+<script>
+import { dev_ok, dev_temp, dev_uptime, dev_fps, dev_ram, dev_fw, dev_fw_at_least, dev_panel_w, dev_bits,
+         dev_rssi_bars, dev_has_time, dev_synced, dev_hour, dev_minute, dev_second, dev_year, dev_month, dev_day,
+         dev_weekday, dev_lunar_day, dev_lunar_month, dev_lunar_leap, dev_epoch, dev_tz, dev_until, dev_hm,
+         dev_sched_at, dev_sched_step, dev_light, dev_screen, dev_hold, dev_next, dev_prev, dev_emit, DEV_NA } from "lumix/device";
+let zero = 0;
+let bad = 0;
+let lv = -1;
+let changes = 0;
+function init() {
+  if (!dev_has_time() || dev_synced() != 2) { bad = 1 / zero; }
+  if (dev_hour() != 10 || dev_minute() != 0 || dev_year() != 2026 || dev_month() != 12 || dev_day() != 11) { bad = 1 / zero; }
+  if (dev_weekday() != 4 || dev_lunar_day() != 23 || dev_lunar_month() != 10 || dev_lunar_leap()) { bad = 1 / zero; }
+  if (dev_tz() != 420 || dev_epoch() != 1796958000) { bad = 1 / zero; }
+  if (dev_until(dev_hm(10, 1)) != 60 || dev_until(dev_hm(9, 0)) != 82800) { bad = 1 / zero; }
+  if (!dev_ok(dev_temp()) || dev_ok(DEV_NA) || !dev_fw_at_least(0, 0, 1)) { bad = 1 / zero; }
+  // fake board: get(item) = item * 10 + 1, so control state is tested on the lib's own bookkeeping
+  if (!dev_light(70) || dev_light(70) || !dev_hold(true) || dev_hold(true) || !dev_next()) { bad = 1 / zero; }
+  if (!dev_screen(true) || dev_prev()) { bad = 1 / zero; }   // 4th call of this frame passes, 5th is refused
+  dev_emit(1, 42);
+  // 10:00:05 -> 40 %, 10:00:09 -> screen off, 10:00:12 -> 80 %; before 10:00:05 the last point (80) holds
+  dev_sched_at(36005, 40);
+  dev_sched_at(36012, 80);
+  dev_sched_at(36009, 0);
+  ngay.text = "T" + str(dev_weekday() + 2) + " " + pad(dev_day(), 2) + "/" + pad(dev_month(), 2) + "/" + str(dev_year())
+    + " AL " + str(dev_lunar_day()) + "/" + str(dev_lunar_month());
+  bang.text = "t" + str(dev_temp()) + " fps" + str(dev_fps()) + " ram" + str(dev_ram()) + " fw" + str(dev_fw())
+    + " " + str(dev_panel_w()) + " b" + str(dev_bits()) + " w" + str(dev_rssi_bars());
+}
+function update(dt: time) {
+  let l = dev_sched_step();
+  let s = dev_second();
+  if (l != lv) { lv = l; changes = changes + 1; }
+  if ((s >= 5 && s < 9 && l != 40) || (s >= 9 && s < 12 && l != 0) || (s >= 12 && l != 80) || (s < 5 && l != 80 && s > 0)) { bad = 1 / zero; }
+  gio.text = pad(dev_hour(), 2) + ":" + pad(dev_minute(), 2) + ":" + pad(s, 2);
+  lich.text = "muc " + str(l) + " doi " + str(changes);
+  mang.text = "up " + str(dev_uptime());
+}
+</script>

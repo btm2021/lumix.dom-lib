@@ -1,0 +1,14 @@
+{
+  "name": "lumix/layout",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Frame-aware boxes: K1..K7 frame of a panel, golden-ratio splits, main/side/head/body slots, equal columns with gaps; pure integer functions (folded at compile time on the card)",
+  "script": "index.djs",
+  "native": [],
+  "cost": {
+    "steps_per_frame_avg": 30,
+    "steps_per_frame_max": 1661,
+    "pdom_bytes_added": null,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime, 1000 frames, 192x64, layout-k3.dom: boxes computed in init(); 0 on the card with constant arguments; dpv 2028 B"
+  }
+}

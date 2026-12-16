@@ -1,0 +1,141 @@
+{
+  "name": "border/blink",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Canvas edge blinking, pulsing, or blinking top/bottom against left/right (imports border/ring)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "g",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 7,
+      "label": "Màu sáng",
+      "options": [
+        "gold",
+        "red",
+        "green",
+        "blue",
+        "white",
+        "pink",
+        "cyan",
+        "orange"
+      ]
+    },
+    {
+      "name": "thick",
+      "type": "int",
+      "default": 2,
+      "min": 1,
+      "max": 4,
+      "label": "Độ dày (px)"
+    },
+    {
+      "name": "mode",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Kiểu",
+      "options": [
+        "blink",
+        "pulse",
+        "alternate"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 1000,
+      "min": 100,
+      "max": 10000,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "duty",
+      "type": "int",
+      "default": 50,
+      "min": 5,
+      "max": 95,
+      "label": "% thời gian sáng"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "blink",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "g",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 7,
+        "label": "Màu sáng",
+        "options": [
+          "gold",
+          "red",
+          "green",
+          "blue",
+          "white",
+          "pink",
+          "cyan",
+          "orange"
+        ]
+      },
+      {
+        "name": "thick",
+        "type": "int",
+        "default": 2,
+        "min": 1,
+        "max": 4,
+        "label": "Độ dày (px)"
+      },
+      {
+        "name": "mode",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Kiểu",
+        "options": [
+          "blink",
+          "pulse",
+          "alternate"
+        ]
+      },
+      {
+        "name": "period",
+        "type": "int",
+        "default": 1000,
+        "min": 100,
+        "max": 10000,
+        "label": "Chu kỳ (ms)"
+      },
+      {
+        "name": "duty",
+        "type": "int",
+        "default": 50,
+        "min": 5,
+        "max": 95,
+        "label": "% thời gian sáng"
+      }
+    ]
+  },
+  "cost": {
+    "card_vm_steps_avg": 14.7,
+    "card_vm_steps_max": 66,
+    "steps_per_frame_avg": 82,
+    "steps_per_frame_max": 254,
+    "scene_pdom_bytes": 6897,
+    "measured": "border-blink.dom 2026-12-17: card = script VM (.dpv, dom2pdp + vmstat), steps_per_frame = rt2 host runtime (packages/TESTS/run.py), 1000 frames"
+  }
+}

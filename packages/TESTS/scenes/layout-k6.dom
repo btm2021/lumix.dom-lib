@@ -1,0 +1,58 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/layout at 64x128 (frame K6): the boxes are computed once in init() (on the card the compiler
+     folds these calls to constants); the side, head and body slots (2 px gap) as outlines, one of main / side / head /
+     body filled at a time (one a second), and 4 equal columns in the body (the last one red, with the remainder).
+     marks: 30 100 170 -->
+<description>
+template: {id: test-layout-k6, version: 1.0.0, lang: "2.0", target: led}
+frames: [K6]
+license: "Lumix, test"
+</description>
+<scene size="64x128">
+<div id="nen" rect="0,0,64,128"><canvas id="cv"></canvas></div>
+</scene>
+<script for="cv">
+import { Slot, slot_x, slot_y, slot_w, slot_h, col_x, col_w, col_last_w } from "lumix/layout";
+import { Ink, frame } from "lumix/shape";
+const G = 2;
+const W = 64;             // scene.w / scene.h read 0 under prepare.py --pdom 3 today (report): the size is written here
+const H = 128;
+let bx: int[5];
+let by: int[5];
+let bw: int[5];
+let bh: int[5];
+let cx: int[4];
+let cw: int[4];
+let sec = 0;
+let t = 0;
+function box(i: int, s: Slot) {
+  bx[i] = slot_x(s, W, H, G);
+  by[i] = slot_y(s, W, H, G);
+  bw[i] = slot_w(s, W, H, G);
+  bh[i] = slot_h(s, W, H, G);
+}
+function init() {
+  box(0, Slot.full);
+  box(1, Slot.main);
+  box(2, Slot.side);
+  box(3, Slot.head);
+  box(4, Slot.body);
+  for (i in 0..4) { cx[i] = bx[4] + 2 + col_x(i, 4, bw[4] - 4, 1); cw[i] = col_w(4, bw[4] - 4, 1); }
+  cw[3] = col_last_w(4, bw[4] - 4, 1);
+}
+function update(dt: time) { t += int(dt); sec = t / 1000; }
+function draw() {
+  clear(#000000);
+  switch (sec % 4) {
+    case 0: fill(bx[1], by[1], bw[1], bh[1], #002040);
+    case 1: fill(bx[2], by[2], bw[2], bh[2], #402000);
+    case 2: fill(bx[3], by[3], bw[3], bh[3], #004020);
+    default: fill(bx[4], by[4], bw[4], bh[4], #400040);
+  }
+  frame(bx[2], by[2], bw[2], bh[2], Ink.amber);
+  frame(bx[3], by[3], bw[3], bh[3], Ink.lime);
+  frame(bx[4], by[4], bw[4], bh[4], Ink.cyan);
+  for (i in 0..3) { fill(cx[i], by[4] + 2, cw[i], 3, #ffffff); }
+  fill(cx[3], by[4] + 2, cw[3], 3, #ff0000);
+}
+</script>

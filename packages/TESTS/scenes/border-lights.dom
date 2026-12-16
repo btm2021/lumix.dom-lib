@@ -1,0 +1,18 @@
+<!-- dom 2.0 -->
+<!-- Test of border/lights at its defaults (gold bulbs 2 px every 8 px, 150 ms per step), text over the canvas.
+     marks: 100 110 120 (three steps of the 3-step pattern; frames 100 and 999 have the same step) -->
+<description>
+template: {id: test-border-lights, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="nen" rect="0,0,192,64"><canvas id="cv"></canvas></div>
+<div id="r1" rect="40,28,112,8"><text id="t1">GIA VANG 9999</text></div>
+</scene>
+<script for="cv" seed="7">
+import { setup, step, paint } from "border/lights";
+function init() { setup(cv.w, cv.h, 0, 2, 8, 150, false); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>

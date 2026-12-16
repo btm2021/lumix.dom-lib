@@ -1,0 +1,25 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/list in scroll mode: 8 gold prices, 5 rows of 10 px shown, one row up every 1.5 s (300 ms smooth
+     move), looping back to the first. The canvas is the list area (below the title), so a row leaving the top is
+     cut by its edge. marks: 100 450 999 -->
+<description>
+template: {id: test-list-scroll, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="tieu" rect="0,0,192,12"><text id="tt">BANG GIA VANG</text></div>
+<div id="ds" rect="0,12,192,52"><canvas id="cv"></canvas></div>
+</scene>
+<script for="cv">
+import { Mode, list_setup, list_step, list_item, list_y } from "lumix/list";
+function init() { list_setup(8, 5, 10, Mode.scroll, 1500ms, 300ms); }
+function update(dt: time) { list_step(dt); }
+function draw() {
+  clear(#000000);
+  for (r in 0..6) {
+    let k = list_item(r);
+    if (k == 0) { text(2, list_y(r) + 1, "SJC 1L     85.500", #ffcc00); } else if (k == 1) { text(2, list_y(r) + 1, "SJC 1C     85.700", #ffffff); } else if (k == 2) { text(2, list_y(r) + 1, "PNJ 24K    84.900", #ffcc00); } else if (k == 3) { text(2, list_y(r) + 1, "DOJI       85.400", #ffffff); } else if (k == 4) { text(2, list_y(r) + 1, "NHAN 9999  84.200", #ffcc00); } else if (k == 5) { text(2, list_y(r) + 1, "VANG 18K   63.100", #ffffff); } else if (k == 6) { text(2, list_y(r) + 1, "VANG 14K   49.000", #ffcc00); } else if (k == 7) { text(2, list_y(r) + 1, "BAC        1.020", #ffffff); }
+  }
+}
+</script>

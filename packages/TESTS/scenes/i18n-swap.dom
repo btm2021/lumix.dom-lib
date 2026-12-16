@@ -1,0 +1,26 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/i18n: Việt / English every 3 s with a 400 ms fade, on plain text elements (bind-visible +
+     bind-alpha) and on a canvas line (text chosen with ?:). marks: 100 170 220 -->
+<description>
+template: {id: test-i18n-swap, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="a" rect="4,4,184,12"><text id="vi1" bind-visible="i18n_is(Lang.vi)" bind-alpha="i18n_alpha()">GIÁ VÀNG HÔM NAY</text></div>
+<div id="b" rect="4,4,184,12"><text id="en1" bind-visible="i18n_is(Lang.en)" bind-alpha="i18n_alpha()">GOLD PRICE TODAY</text></div>
+<div id="c" rect="0,40,192,24"><canvas id="cv"></canvas></div>
+</scene>
+<script for="cv">
+import { Lang, i18n_setup, i18n_add, i18n_step, i18n_is, i18n_alpha } from "lumix/i18n";
+function init() {
+  i18n_setup(3s, 400ms);
+  i18n_add(Lang.vi);
+  i18n_add(Lang.en);
+}
+function update(dt: time) { i18n_step(dt); }
+function draw() {
+  clear(#000000);
+  text(4, 8, i18n_is(Lang.vi) ? "MO CUA 8:00 - 22:00" : "OPEN 8 AM - 10 PM", #ffcc00);
+}
+</script>

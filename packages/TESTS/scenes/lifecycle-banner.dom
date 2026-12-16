@@ -1,0 +1,58 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/lifecycle: init() steps a 200/500/300 ms component through every phase (alpha, progress, changed flag, a frame that crosses two phases, loop) and checks it; on screen two looping banners fade in, hold and slide out, the second one started 1 s later. -->
+<description>
+template: {id: test-lifecycle-banner, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="ban1" rect="10,8,120,16" style="background: #ffcc00"></div>
+<div id="ban2" rect="10,36,120,16" style="background: #00ccff"></div>
+</scene>
+<script>
+import { lc_new, lc_start, lc_stop, lc_loop, lc_step, lc_phase, lc_changed, lc_ms, lc_t, lc_alpha, lc_duration, Phase } from "lumix/lifecycle";
+let zz: int[1];
+let b1 = 0;
+let b2 = 0;
+let clk = 0;
+function init() {
+  let c = lc_new(200ms, 500ms, 300ms);
+  if (lc_phase(c) != Phase.idle || lc_duration(c) != 1000) { zz[0] = 1 / zz[0]; }
+  lc_start(c);
+  lc_step(100ms);
+  if (lc_phase(c) != Phase.enter || lc_alpha(c) != 127 || !lc_changed(c) || lc_t(c) != 32768) { zz[0] = 1 / zz[0]; }
+  lc_step(150ms);
+  if (lc_phase(c) != Phase.run || lc_ms(c) != 50 || lc_alpha(c) != 255 || !lc_changed(c)) { zz[0] = 1 / zz[0]; }
+  lc_step(100ms);
+  if (lc_changed(c)) { zz[0] = 1 / zz[0]; }
+  lc_step(400ms);
+  if (lc_phase(c) != Phase.exit || lc_ms(c) != 50) { zz[0] = 1 / zz[0]; }
+  lc_stop(c);
+  if (lc_phase(c) != Phase.exit) { zz[0] = 1 / zz[0]; }
+  lc_step(300ms);
+  if (lc_phase(c) != Phase.done || lc_alpha(c) != 0) { zz[0] = 1 / zz[0]; }
+  lc_start(c);
+  lc_step(800ms);
+  if (lc_phase(c) != Phase.exit || lc_ms(c) != 100) { zz[0] = 1 / zz[0]; }
+  let f = lc_new(0ms, 0ms, 100ms);
+  lc_start(f);
+  lc_step(5000ms);
+  if (lc_phase(f) != Phase.run || lc_duration(f) != -1) { zz[0] = 1 / zz[0]; }
+  lc_stop(f);
+  lc_step(16ms);
+  if (lc_phase(f) != Phase.exit || !lc_changed(f)) { zz[0] = 1 / zz[0]; }
+  b1 = lc_new(400ms, 1500ms, 400ms);
+  b2 = lc_new(400ms, 1500ms, 400ms);
+  lc_loop(b1, true);
+  lc_loop(b2, true);
+  lc_start(b1);
+}
+function update(dt: time) {
+  clk = clk + int(dt);
+  if (clk >= 1000 && lc_phase(b2) == Phase.idle) { lc_start(b2); }
+  lc_step(dt);
+  #ban1.alpha = lc_alpha(b1);
+  #ban2.alpha = lc_alpha(b2);
+  #ban2.x = lc_phase(b2) == Phase.exit ? 10 + lc_t(b2) / 360 : 10;
+}
+</script>

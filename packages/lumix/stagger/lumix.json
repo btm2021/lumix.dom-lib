@@ -1,0 +1,18 @@
+{
+  "name": "lumix/stagger",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Delays by index for a row or grid of items: from start, end, center, edges or a seeded shuffle, or spread along an ease",
+  "script": "index.djs",
+  "native": [],
+  "requires": {
+    "lumix/ease": "0.1.0",
+    "lumix/random": "0.1.0"
+  },
+  "cost": {
+    "steps_per_frame_avg": 943,
+    "steps_per_frame_max": 2410,
+    "pdom_bytes_added": 3344,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (rt_script, one step per tree node), 1000 frames, 192x64, stagger-row.dom (with lumix/tween, 8 slots); stg_rank start/end/center/edges 44 steps a call, random 242"
+  }
+}

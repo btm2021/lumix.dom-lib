@@ -1,0 +1,81 @@
+{
+  "name": "lumix/slide",
+  "version": "2.0.0",
+  "lang": "2.0",
+  "description": "Slide shows for the card: numbers per slide (travel in 4 directions, crossfade, dots, parallax, drift, carousel, Ken Burns pan, beat) that the scene writes into its rect / img / text elements",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "n",
+      "type": "int",
+      "default": 3,
+      "min": 1,
+      "max": 8,
+      "label": "Số slide"
+    },
+    {
+      "name": "dir",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 3,
+      "label": "Hướng",
+      "options": [
+        "left",
+        "right",
+        "up",
+        "down"
+      ]
+    },
+    {
+      "name": "hold",
+      "type": "int",
+      "default": 2000,
+      "min": 100,
+      "max": 600000,
+      "label": "Giữ mỗi slide (ms)"
+    },
+    {
+      "name": "move",
+      "type": "int",
+      "default": 400,
+      "min": 100,
+      "max": 5000,
+      "label": "Thời gian chuyển (ms)"
+    }
+  ],
+  "register": {
+    "kind": "helper",
+    "name": "slide",
+    "functions": [
+      "slide_setup",
+      "slide_hold",
+      "slide_bpm",
+      "slide_next",
+      "slide_prev",
+      "slide_goto",
+      "slide_pause",
+      "slide_current",
+      "slide_step",
+      "slide_x",
+      "slide_y",
+      "slide_a",
+      "slide_par",
+      "slide_drift",
+      "slide_car",
+      "slide_kb",
+      "slide_dot_a",
+      "slide_beat"
+    ],
+    "step": "slide_step"
+  },
+  "cost": {
+    "card_vm_steps_avg": 3,
+    "card_vm_steps_max": 11,
+    "steps_per_frame_avg": 864,
+    "steps_per_frame_max": 1294,
+    "scene_pdom_bytes": 10523,
+    "measured": "slide.dom 2026-12-17: card = script VM (.dpv, dom2pdp + vmstat), steps_per_frame = rt2 host runtime (packages/TESTS/run.py), 1000 frames"
+  }
+}

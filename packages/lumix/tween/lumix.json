@@ -1,0 +1,17 @@
+{
+  "name": "lumix/tween",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Values that go A -> B over time: ease, delay, repeat (count or forever), yoyo, pause, seek, retarget; 16 slots, pull model (read tw_val each frame)",
+  "script": "index.djs",
+  "native": [],
+  "requires": {
+    "lumix/ease": "0.1.0"
+  },
+  "cost": {
+    "steps_per_frame_avg": 771,
+    "steps_per_frame_max": 1190,
+    "pdom_bytes_added": 6658,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (rt_script, one step per tree node), 1000 frames, 192x64, tween-basic.dom (4 slots); tw_step about 250 steps per running slot, 40 per finished slot; bytes include lumix/ease"
+  }
+}

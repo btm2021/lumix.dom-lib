@@ -1,0 +1,46 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/shape: a progress bar and a vertical bar filling over 10 s, a round progress, a ring and a disc
+     growing, four pointer arrows, the four word badges (one a second) and a discount badge. Everything redraws
+     when pct changes (every 100 ms): about 5000 host steps, so the script asks budget="8000".
+     marks: 100 450 999 -->
+<description>
+template: {id: test-shape-basic, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="nen" rect="0,0,192,64"><canvas id="cv"></canvas></div>
+</scene>
+<script for="cv" budget="8000">
+import { Ink, Dir, Badge, frame, bar, vbar, disc, ring, ring_pct, arrow, badge_box, badge_text } from "lumix/shape";
+let t = 0;
+let pct = 0;
+let b: Badge = Badge.moi;
+function update(dt: time) {
+  t += int(dt);
+  pct = (t / 100) % 101;
+  switch ((t / 1000) % 4) {
+    case 0: b = Badge.moi;
+    case 1: b = Badge.neww;
+    case 2: b = Badge.sale;
+    default: b = Badge.hot;
+  }
+}
+function draw() {
+  clear(#000000);
+  frame(0, 0, 192, 64, Ink.dim);
+  bar(4, 4, 80, 6, pct, Ink.green, Ink.dim);
+  vbar(88, 4, 6, 40, pct, Ink.amber, Ink.dim);
+  ring_pct(114, 22, 10, pct, Ink.cyan, Ink.dim);
+  disc(144, 22, pct / 10, Ink.red);
+  ring(172, 22, 2 + pct / 10, Ink.yellow);
+  arrow(10, 22, 6, Dir.up, Ink.lime);
+  arrow(26, 33, 6, Dir.down, Ink.orange);
+  arrow(36, 28, 6, Dir.left, Ink.white);
+  arrow(60, 28, 6, Dir.right, Ink.pink);
+  badge_box(4, 50, b, 0, Ink.red, Ink.white);
+  badge_box(60, 50, Badge.pct, 30, Ink.yellow, Ink.black);
+  badge_text(4, 50, b, 0, Ink.white);
+  badge_text(60, 50, Badge.pct, 30, Ink.black);
+}
+</script>

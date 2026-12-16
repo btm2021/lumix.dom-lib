@@ -1,0 +1,22 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/clock (3/3): retro dot-matrix HH:MM:SS (3x5 cells of 4 px, 1 px gap) with blinking colons on a 128x64
+     canvas; draw() runs once a second (it reads the second and the blink). Fake clock 10:00:00 + frame time. -->
+<description>
+template: {id: test-clock-retro, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="b" rect="32,0,128,64"><canvas id="cv"></canvas></div>
+</scene>
+<script for="cv">
+import { clk_tick, clk_h, clk_m, clk_s, clk_blink, clk_dot2, clk_colon } from "lumix/clock";
+function update(dt: time) { clk_tick(dt); }
+function draw() {
+  clear(#000000);
+  clk_dot2(2, 22, clk_h(), 4, 1, #ffaa00);
+  if (clk_blink()) { clk_colon(31, 22, 3, 20, #ffaa00); clk_colon(73, 22, 3, 20, #ffaa00); }
+  clk_dot2(44, 22, clk_m(), 4, 1, #ffaa00);
+  clk_dot2(86, 22, clk_s(), 4, 1, #ffaa00);
+}
+</script>

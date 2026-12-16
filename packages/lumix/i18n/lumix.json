@@ -1,0 +1,32 @@
+{
+  "name": "lumix/i18n",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Language rotation for signs (Việt / English ...): each language held for a time, optional fade; the scene holds the texts",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "hold",
+      "type": "time",
+      "min": 500,
+      "max": 600000,
+      "default": 4000,
+      "label": "Giữ mỗi ngôn ngữ (ms)"
+    },
+    {
+      "name": "fade",
+      "type": "time",
+      "min": 0,
+      "max": 5000,
+      "default": 300,
+      "label": "Mờ chuyển (ms)"
+    }
+  ],
+  "cost": {
+    "steps_per_frame_avg": 68,
+    "steps_per_frame_max": 475,
+    "pdom_bytes_added": null,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime, 1000 frames, 192x64, i18n-swap.dom: vi/en every 3 s, 400 ms fade; dpv 1052 B"
+  }
+}

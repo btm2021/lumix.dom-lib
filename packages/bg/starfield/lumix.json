@@ -1,0 +1,89 @@
+{
+  "name": "bg/starfield",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Stars flying out of the centre (warp); draws only the stars",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "count",
+      "type": "int",
+      "default": 48,
+      "min": 1,
+      "max": 64,
+      "label": "Số sao"
+    },
+    {
+      "name": "speed",
+      "type": "int",
+      "default": 6,
+      "min": 1,
+      "max": 20,
+      "label": "Tốc độ"
+    },
+    {
+      "name": "tint",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Màu sao",
+      "options": [
+        "white",
+        "warm",
+        "cold"
+      ]
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "starfield",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "count",
+        "type": "int",
+        "default": 48,
+        "min": 1,
+        "max": 64,
+        "label": "Số sao"
+      },
+      {
+        "name": "speed",
+        "type": "int",
+        "default": 6,
+        "min": 1,
+        "max": 20,
+        "label": "Tốc độ"
+      },
+      {
+        "name": "tint",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Màu sao",
+        "options": [
+          "white",
+          "warm",
+          "cold"
+        ]
+      }
+    ]
+  },
+  "cost": {
+    "card_vm_steps_avg": 240,
+    "card_vm_steps_max": 240,
+    "steps_per_frame_avg": 7236,
+    "steps_per_frame_max": 8369,
+    "scene_pdom_bytes": 4874,
+    "measured": "bg-starfield.dom 2026-12-17: card = script VM (.dpv, dom2pdp + vmstat), steps_per_frame = rt2 host runtime (packages/TESTS/run.py), 1000 frames"
+  }
+}

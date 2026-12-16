@@ -1,0 +1,8 @@
+{
+  "name": "border/ring",
+  "version": "2.0.0",
+  "lang": "2.0",
+  "description": "Helper for border/* packages: perimeter coordinate, frame and dash drawers, 8 glow colours x 8 levels (constant colours for the card); no effect of its own",
+  "script": "index.djs",
+  "native": []
+}

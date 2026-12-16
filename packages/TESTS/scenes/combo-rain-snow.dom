@@ -1,0 +1,24 @@
+<!-- dom 2.0 -->
+<!-- Two effects on one canvas, one script: a clear() sky, then fx/rain and fx/snow over it (counts lowered so
+     that both fit the default budget). Also the scene of the "only what is used" check: every package of
+     packages/ is installed, only these two may appear in the .pdom. The packages come in through the scene-side
+     glue files glue_*.djs (import has no "as", and both export setup/step/paint). -->
+<description>
+template: {id: test-combo-rain-snow, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="nen" rect="0,0,192,64"><canvas id="cv"></canvas></div>
+<div id="r1" rect="0,26,192,10"><text id="t1">MUA DONG</text></div>
+</scene>
+<script for="cv" seed="3">
+import { rain_setup, rain_step, rain_paint } from "./glue_rain.djs";
+import { snow_setup, snow_step, snow_paint } from "./glue_snow.djs";
+function init() {
+  rain_setup(cv.w, cv.h, 16, #6688cc, 2);
+  snow_setup(cv.w, cv.h, 12, #ffffff, 2);
+}
+function update(dt: time) { rain_step(dt); snow_step(dt); }
+function draw() { clear(#000010); rain_paint(); snow_paint(); }
+</script>

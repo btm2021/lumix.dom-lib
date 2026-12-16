@@ -1,0 +1,25 @@
+{
+  "name": "typo/wave",
+  "version": "1.0.0",
+  "lang": "2.0",
+  "description": "Letters (one text element each) bobbing in a travelling sine wave",
+  "script": "index.djs",
+  "native": [],
+  "register": {
+    "kind": "text-effect",
+    "name": "wave",
+    "functions": [
+      "wave_add",
+      "wave_setup",
+      "wave_step",
+      "wave_pause"
+    ],
+    "step": "wave_step"
+  },
+  "cost": {
+    "steps_per_frame_avg": 236,
+    "steps_per_frame_max": 239,
+    "pdom_bytes_added": null,
+    "measured": "packages/TESTS/run.py 2026-12-12, host runtime, 1000 frames, typo-wave.dom, 10 letters (whole scene .pdom 3784 B)"
+  }
+}

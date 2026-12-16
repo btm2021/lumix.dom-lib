@@ -1,0 +1,14 @@
+{
+  "name": "lumix/debug",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Preview overlay: fps and worst frame time, pixel grid, box outlines, cross; behind const DEBUG (dropped from the card program when false)",
+  "script": "index.djs",
+  "native": [],
+  "cost": {
+    "steps_per_frame_avg": 249,
+    "steps_per_frame_max": 1400,
+    "pdom_bytes_added": null,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime, 1000 frames, 192x64, debug-overlay.dom: grid + box + cross + hud over a bar; DEBUG=false: dpv 808 -> 404 B"
+  }
+}

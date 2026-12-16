@@ -1,0 +1,8 @@
+{
+  "name": "lumix/motion",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Motions on element handles built on tween (lumix.DOMScript docs/11 section 4); test package of DOM Script 2 modules",
+  "script": "index.djs",
+  "native": []
+}

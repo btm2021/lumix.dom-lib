@@ -1,0 +1,20 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/calendar (2/2): a desk-calendar page (tờ lịch) 64x64 with the lunar date (the test host's fake
+     lunar() is 3/11) next to a text line built from the date parts. Fake date 2026-12-11 (Friday). -->
+<description>
+template: {id: test-calendar-sheet, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="b" rect="0,0,64,64"><canvas id="cv"></canvas></div>
+<div id="r1" rect="72,28,120,10"><text id="ngay">--/--/----</text></div>
+</scene>
+<script for="cv">
+import { cal_tick, cal_changed, cal_y, cal_m, cal_d, cal_sheet } from "lumix/calendar";
+function update(dt: time) {
+  cal_tick();
+  if (cal_changed()) { #ngay.text = pad(cal_d(), 2) + "/" + pad(cal_m(), 2) + "/" + str(cal_y()); }
+}
+function draw() { cal_sheet(0, 0, 64, 64, #ffffff, #000000, #cc0000); }
+</script>

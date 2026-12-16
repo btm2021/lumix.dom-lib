@@ -1,0 +1,20 @@
+<!-- dom 2.0 -->
+<!-- lumix/slide 2.0.0 (PENDING) sample: three programs as slides, script for the indicator and controls. -->
+<description>
+template: {id: sample-slide-2, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, sample"
+</description>
+<scene size="192x64">
+<program id="s1" dur="3s" class="slide-left"><div id="b0" rect="10,10,172,10"><text id="t0">SLIDE ONE</text></div></program>
+<program id="s2" dur="4s" class="slide-left"><div id="b1" rect="10,10,172,10"><text id="t1">SLIDE TWO</text></div></program>
+<program id="s3" dur="3s" class="slide-left"><div id="b2" rect="10,10,172,10"><text id="t2">SLIDE THREE</text></div></program>
+</scene>
+<script>
+import { slide_setup, slide_enter, slide_step } from "lumix/slide";
+function init() { slide_setup(3, 0ms); }
+on("enter:s1", () => { slide_enter(0); });
+on("enter:s2", () => { slide_enter(1); });
+on("enter:s3", () => { slide_enter(2); });
+function update(dt: time) { slide_step(dt); }
+</script>

@@ -1,0 +1,19 @@
+<!-- dom 2.0 -->
+<!-- Version pinning, control: asks for the installed fx/rain@1.0.0 (pin with a dummy sha256). Should bake. -->
+<description>
+template: {id: test-pin-100, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+packages:
+  fx/rain: {version: 1.0.0, sha256: "0000000000000000000000000000000000000000000000000000000000000000"}
+</description>
+<scene size="192x64">
+<use package="fx/rain@1.0.0"/>
+<div id="nen" rect="0,0,192,64"><canvas id="cv"></canvas></div>
+</scene>
+<script for="cv">
+import { setup, step, paint } from "fx/rain";
+function init() { setup(cv.w, cv.h, 32, #66aaff, 3); }
+function update(dt: time) { step(dt); }
+function draw() { clear(#000000); paint(); }
+</script>

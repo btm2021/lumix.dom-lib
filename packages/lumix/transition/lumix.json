@@ -1,0 +1,83 @@
+{
+  "name": "lumix/transition",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "In-scene transitions for the card: wipe, fade, curtain, box iris, blinds, dissolve, pixel mosaic, flip (squash), push; computes the cover rects the scene owns",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "kind",
+      "type": "enum",
+      "default": 1,
+      "min": 0,
+      "max": 12,
+      "label": "Kiểu",
+      "options": [
+        "fade",
+        "wipe_left",
+        "wipe_right",
+        "wipe_up",
+        "wipe_down",
+        "curtain",
+        "iris",
+        "blinds",
+        "dissolve",
+        "pixels",
+        "flip",
+        "push_left",
+        "push_right"
+      ]
+    },
+    {
+      "name": "ms",
+      "type": "int",
+      "default": 400,
+      "min": 50,
+      "max": 5000,
+      "label": "Thời gian mỗi nửa (ms)"
+    },
+    {
+      "name": "cols",
+      "type": "int",
+      "default": 8,
+      "min": 1,
+      "max": 64,
+      "label": "Số cột ô"
+    },
+    {
+      "name": "rows",
+      "type": "int",
+      "default": 4,
+      "min": 1,
+      "max": 64,
+      "label": "Số hàng ô / dải"
+    }
+  ],
+  "register": {
+    "kind": "helper",
+    "name": "transition",
+    "functions": [
+      "tr_setup",
+      "tr_start",
+      "tr_step",
+      "tr_busy",
+      "tr_mid",
+      "tr_x",
+      "tr_y",
+      "tr_a",
+      "tr_strip_x",
+      "tr_cell_a",
+      "tr_push"
+    ],
+    "step": "tr_step"
+  },
+  "cost": {
+    "card_vm_steps_avg": 50,
+    "card_vm_steps_max": 50,
+    "steps_per_frame_avg": 1738,
+    "steps_per_frame_max": 2952,
+    "scene_pdom_bytes": 14854,
+    "measured": "lumix-transition.dom 2026-12-17: card = script VM (.dpv, dom2pdp + vmstat), steps_per_frame = rt2 host runtime (packages/TESTS/run.py), 1000 frames"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "lumix/lifecycle",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Component life: idle, enter, run, exit, done with timings, start/stop, loop, phase progress and alpha; the contract component packages follow",
+  "script": "index.djs",
+  "native": [],
+  "cost": {
+    "steps_per_frame_avg": 387,
+    "steps_per_frame_max": 529,
+    "pdom_bytes_added": 3237,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (rt_script, one step per tree node), 1000 frames, 192x64, lifecycle-banner.dom (2 looping components); lc_step with 4 components 330 avg, 628 max"
+  }
+}

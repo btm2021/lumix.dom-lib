@@ -1,0 +1,115 @@
+{
+  "name": "border/chase",
+  "version": "2.0.0",
+  "lang": "2.0",
+  "description": "Bright dashes running around the canvas edge over a dim frame (draws only frame pixels; runs on the card; imports border/ring)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "g",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 7,
+      "label": "Màu sáng",
+      "options": [
+        "gold",
+        "red",
+        "green",
+        "blue",
+        "white",
+        "pink",
+        "cyan",
+        "orange"
+      ]
+    },
+    {
+      "name": "thick",
+      "type": "int",
+      "default": 1,
+      "min": 1,
+      "max": 4,
+      "label": "Độ dày (px)"
+    },
+    {
+      "name": "dashv",
+      "type": "int",
+      "default": 6,
+      "min": 2,
+      "max": 32,
+      "label": "Độ dài vạch (px)"
+    },
+    {
+      "name": "speed",
+      "type": "int",
+      "default": 8,
+      "min": -20,
+      "max": 20,
+      "label": "Tốc độ"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "chase",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "g",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 7,
+        "label": "Màu sáng",
+        "options": [
+          "gold",
+          "red",
+          "green",
+          "blue",
+          "white",
+          "pink",
+          "cyan",
+          "orange"
+        ]
+      },
+      {
+        "name": "thick",
+        "type": "int",
+        "default": 1,
+        "min": 1,
+        "max": 4,
+        "label": "Độ dày (px)"
+      },
+      {
+        "name": "dashv",
+        "type": "int",
+        "default": 6,
+        "min": 2,
+        "max": 32,
+        "label": "Độ dài vạch (px)"
+      },
+      {
+        "name": "speed",
+        "type": "int",
+        "default": 8,
+        "min": -20,
+        "max": 20,
+        "label": "Tốc độ"
+      }
+    ]
+  },
+  "cost": {
+    "card_vm_steps_avg": 62.4,
+    "card_vm_steps_max": 126,
+    "steps_per_frame_avg": 1366,
+    "steps_per_frame_max": 2757,
+    "scene_pdom_bytes": 9306,
+    "measured": "border-chase.dom 2026-12-17: card = script VM (.dpv, dom2pdp + vmstat), steps_per_frame = rt2 host runtime (packages/TESTS/run.py), 1000 frames"
+  }
+}

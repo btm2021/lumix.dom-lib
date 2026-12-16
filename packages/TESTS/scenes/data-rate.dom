@@ -1,0 +1,45 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/data against the card's fetch rate limit: two jobs ask every 500 ms for URLs the fake answers 200
+     after 300 ms. The card's bucket (4, one more each 5 s) would refuse with E_RATE (-3); the lib keeps a slower copy
+     of it, so the scene must never see -3 and must send exactly 4 + 3 requests by 15.8 s (the lib refills at 5.2, 10.4 and 15.6 s; the card at 5, 10, 15). marks: 100 500 999 -->
+<description>
+template: {id: test-data-rate, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="r1" rect="2,2,188,10"><text id="ta" max="40">A</text></div>
+<div id="r2" rect="2,14,188,10"><text id="tb" max="40">B</text></div>
+<div id="r3" rect="2,26,188,10"><text id="tn" max="40">-</text></div>
+</scene>
+<script>
+import { get } from "sys/net";
+import { dt_job, dt_step, dt_due, dt_sent, dt_status, dt_age, dt_fails } from "lumix/data";
+data va: str(32) = "";
+data vb: str(32) = "";
+let ja = -1;
+let jb = -1;
+let zero = 0;
+let bad = 0;
+let sent = 0;
+let checked = false;
+function init() {
+  ja = dt_job(500ms, 3, 1s);
+  jb = dt_job(500ms, 3, 1s);
+}
+function update(dt: time) {
+  dt_step();
+  let rc = 1;
+  if (dt_due(ja)) { rc = get(va, "http://h/fast/a"); dt_sent(ja, rc); }
+  if (dt_due(jb)) { rc = get(vb, "http://h/fast/b"); dt_sent(jb, rc); }
+  if (rc < 0) { bad = 1 / zero; }
+  if (rc == 0) { sent = sent + 1; }
+  if (!checked && now() >= 15800) {
+    checked = true;
+    if (sent != 7 || dt_fails(ja) != 0 || dt_fails(jb) != 0 || dt_status(ja) != 200 || dt_status(jb) != 200) { bad = 1 / zero; }
+  }
+  ta.text = "A " + str(dt_status(ja)) + " age " + str(int(dt_age(ja)));
+  tb.text = "B " + str(dt_status(jb)) + " age " + str(int(dt_age(jb)));
+  tn.text = "gui " + str(sent);
+}
+</script>

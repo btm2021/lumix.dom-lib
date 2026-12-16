@@ -1,0 +1,72 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/data: three fetch jobs on the deterministic fake sys/net of the test copy (one request at a time,
+     bucket 4 + 1 / 5 s; request k ends after 300 ms with 200, 503, timeout after 10 s, 200, ... in turn). The scene
+     faults (divide by zero, status stop:...@line N) if a get() is ever refused for rate (-3) or busy (-4), if a status
+     is outside what the fake gives, or if the jobs did not run as planned by the end. marks: 100 500 999 -->
+<description>
+template: {id: test-data-fetch, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="r1" rect="2,2,188,10"><text id="ta" max="40">A</text></div>
+<div id="r2" rect="2,14,188,10"><text id="tb" max="40">B</text></div>
+<div id="r3" rect="2,26,188,10"><text id="tc" max="40">C</text></div>
+<div id="r4" rect="2,38,188,10"><text id="tv" max="40">-</text></div>
+<div id="r5" rect="2,50,188,10"><text id="tn" max="40">-</text></div>
+</scene>
+<script>
+import { get, post, add, pick } from "sys/net";
+import { subscribe, age } from "sys/data";
+import { dt_job, dt_step, dt_due, dt_sent, dt_done, dt_ok, dt_status, dt_fails, dt_age, dt_fresh, dt_busy, dt_running, dt_kick,
+         dt_isnan, dt_or, dt_check, DT_NAN, DT_E_TIMEOUT } from "lumix/data";
+param url_gia: str(96) = "https://example.com/gold.json#sjc.ban" "URL giá vàng";
+data gia: int = -2147483648 stale 10min;
+data mua: int = -2147483648;
+data tin: str(64) = "";
+data tiet: str(32) = "";
+let ja = -1;
+let jb = -1;
+let jc = -1;
+let zero = 0;
+let bad = 0;
+let sent = 0;
+let dones = 0;
+let fa = 0;
+let checked = false;
+function init() {
+  ja = dt_job(3s, 3, 1s);
+  jb = dt_job(4s, 2, 1s);
+  jc = dt_job(0ms, 2, 1s);
+  subscribe(tin, "tin");
+  if (ja != 0 || jc != 2 || !dt_isnan(dt_status(ja)) || dt_age(ja) != -1ms || dt_ok(9) || dt_status(-1) != DT_NAN) { bad = 1 / zero; }
+  if (dt_or(gia, 7) != 7 || dt_check(5, 0, 4) != DT_NAN || dt_check(4, 0, 4) != 4) { bad = 1 / zero; }
+}
+function update(dt: time) {
+  dt_step();
+  let rc = 1;
+  if (dt_due(ja)) { rc = get(gia, url_gia); dt_sent(ja, rc); }
+  if (dt_due(jb)) { add(header, "Accept: application/json"); add(body, "{\"q\":1}"); rc = post(tiet, "http://192.168.1.2/api"); dt_sent(jb, rc); }
+  if (dt_due(jc)) { rc = get(tiet, "https://example.com/w#now.desc"); dt_sent(jc, rc); }
+  if (rc == -3 || rc == -4) { bad = 1 / zero; }
+  if (rc == 0) { sent = sent + 1; }
+  if (dt_done(ja)) { dones = dones + 1; pick(mua, "sjc.mua"); }
+  if (dt_done(jb) || dt_done(jc)) { dones = dones + 1; }
+  let s = dt_status(jb);
+  if (s != DT_NAN && s != 200 && s != 503 && s != DT_E_TIMEOUT) { bad = 1 / zero; }
+  fa = max(fa, dt_fails(jb));
+  if (!checked && now() >= 15800) {
+    checked = true;
+    // A 200 at 0.3 s; B 503; C times out (10 s, A and B wait: one request at a time); B 200, A 200 at ~11 s,
+    // C 503 (second try: gives up, one-shot job); A sent again at ~14 s (request 7: times out later)
+    if (sent != 7 || dones != 3 || !dt_ok(ja) || !dt_fresh(ja, 6s) || fa != 1 || dt_fails(jc) != 2) { bad = 1 / zero; }
+    if (!dt_running(ja) || !dt_busy() || dt_status(jb) != 200 || dt_status(jc) != 503) { bad = 1 / zero; }
+  }
+  ta.text = "A " + str(dt_status(ja)) + " ok" + str(dt_ok(ja) ? 1 : 0) + " age" + str(int(dt_age(ja)) / 1000);
+  tb.text = "B " + str(dt_status(jb)) + " f" + str(dt_fails(jb));
+  tc.text = "C " + str(dt_status(jc)) + " f" + str(dt_fails(jc));
+  tv.text = "gia " + str(dt_or(gia, 0)) + " tin " + tin + " " + str(int(age(tin)) / 1000);
+  tn.text = (dt_running(ja) ? "A.. " : "") + "gui " + str(sent) + " xong " + str(dones) + (dt_busy() ? " .." : "");
+}
+on("command:refresh", () => { dt_kick(ja); });
+</script>

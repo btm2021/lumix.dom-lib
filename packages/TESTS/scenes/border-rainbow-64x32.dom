@@ -1,0 +1,17 @@
+<!-- dom 2.0 -->
+<!-- border/rainbow on a 64x32 panel, 1 px thick, pieces of 8 px, gold wheel: the canvas size reaches the package through setup(). -->
+<description>
+template: {id: test-border-rainbow-64x32, version: 1.0.0, lang: "2.0", target: led}
+frames: [K4]
+license: "Lumix, test"
+</description>
+<scene size="64x32">
+<div id="nen" rect="0,0,64,32"><canvas id="cv"></canvas></div>
+<div id="r1" rect="8,12,48,8"><text id="t1">LUMIX</text></div>
+</scene>
+<script for="cv" seed="7">
+import { setup, step, paint } from "border/rainbow";
+function init() { setup(cv.w, cv.h, 1, 8, 2000, 1); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>

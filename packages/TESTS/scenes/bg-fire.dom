@@ -1,0 +1,16 @@
+<!-- dom 2.0 -->
+<!-- Test of bg/fire at its defaults (fire palette, cells 8x4) on a full 192x64 canvas. -->
+<description>
+template: {id: test-bg-fire, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="nen" rect="0,0,192,64"><canvas id="cv"></canvas></div>
+</scene>
+<script for="cv" seed="7" budget="30000">
+import { setup, step, paint } from "bg/fire";
+function init() { setup(cv.w, cv.h, 2, 4, 1500, 24); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>

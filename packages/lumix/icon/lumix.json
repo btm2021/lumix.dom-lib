@@ -1,0 +1,17 @@
+{
+  "name": "lumix/icon",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Pixel icons 8/12/16 px for canvases: sun, cloud, rain, four arrows, cart, phone, clock; two colours",
+  "script": "index.djs",
+  "native": [],
+  "requires": {
+    "lumix/shape": "0.1.0"
+  },
+  "cost": {
+    "steps_per_frame_avg": 86,
+    "steps_per_frame_max": 5424,
+    "pdom_bytes_added": null,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime, 1000 frames, 192x64, icon-weather.dom: 7 icons redrawn once a second, budget 8000; per icon 8/12/16 px ~530/820/1010; .dpv blocked by dpvm array-initialiser bug"
+  }
+}

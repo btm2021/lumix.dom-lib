@@ -1,0 +1,79 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/timeline: a title drops in, a price fades in 200 ms before it ends ("-=200"), a cue fires at a label, a nested blink (yoyo x4) starts 200 ms after the label, then two bars run together ("<"); repeats forever. init() checks values after seeks, that seeks fire no cue, and the length. -->
+<description>
+template: {id: test-timeline-seq, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<!-- marks: 30 70 150 -->
+<scene size="192x64">
+<div id="title" rect="10,0,100,8" style="background: #ffcc00"></div>
+<div id="price" rect="10,14,60,8" style="background: #ff3300"></div>
+<div id="blink" rect="80,14,8,8" style="background: #00ffcc"></div>
+<div id="bar1" rect="0,30,8,8" style="background: #3388ff"></div>
+<div id="bar2" rect="0,44,8,8" style="background: #ff88ff"></div>
+<div id="flag" rect="180,54,8,8" style="background: #ffffff"></div>
+<div id="t" rect="100,54,4,4" style="background: #222222"></div>
+</scene>
+<script>
+import { tl_new, tl_to, tl_offset, tl_with, tl_label, tl_at_label, tl_cue, tl_wait, tl_nest, tl_repeat, tl_yoyo,
+  tl_play, tl_seek, tl_restart, tl_step, tl_val, tl_poll, tl_len } from "lumix/timeline";
+import { Ease } from "lumix/ease";
+let zz: int[1];
+let m = 0;
+let hits = 0;
+let ms = 0;
+function init() {
+  m = tl_new();
+  let c = tl_new();
+  tl_to(m, 0, -8, 4, 500ms, Ease.out_cubic);
+  tl_offset(m, -200ms);
+  tl_to(m, 1, 0, 255, 400ms, Ease.linear);
+  tl_label(m, 0);
+  tl_cue(m, 7);
+  tl_wait(m, 1000ms);
+  tl_to(c, 2, 0, 100, 200ms, Ease.linear);
+  tl_repeat(c, 3);
+  tl_yoyo(c, true);
+  tl_at_label(m, 0, 200ms);
+  tl_nest(m, c);
+  tl_to(m, 3, 0, 180, 1000ms, Ease.inout_quad);
+  tl_with(m, 0ms);
+  tl_to(m, 4, 180, 0, 1000ms, Ease.linear);
+  tl_repeat(m, -1);
+  if (tl_len(m) != 2700) { zz[0] = 1 / zz[0]; }
+  tl_seek(m, 400ms);
+  tl_step(0ms);
+  if (tl_val(1) != 63) { zz[0] = 1 / zz[0]; }
+  tl_seek(m, 600ms);
+  tl_step(0ms);
+  if (tl_val(0) != 4 || tl_val(1) != 191) { zz[0] = 1 / zz[0]; }
+  tl_seek(m, 1000ms);
+  tl_step(0ms);
+  if (tl_val(2) != 50 || tl_val(3) != 0 || tl_val(4) != 180) { zz[0] = 1 / zz[0]; }
+  tl_seek(m, 1150ms);
+  tl_step(0ms);
+  if (tl_val(2) != 75) { zz[0] = 1 / zz[0]; }
+  tl_seek(m, 2200ms);
+  tl_step(0ms);
+  if (tl_val(3) != 90 || tl_val(4) != 90 || tl_val(2) != 0) { zz[0] = 1 / zz[0]; }
+  if (tl_poll() != -1) { zz[0] = 1 / zz[0]; }
+  tl_restart(m);
+}
+function update(dt: time) {
+  tl_step(dt);
+  #title.y = tl_val(0);
+  #price.alpha = tl_val(1);
+  #blink.y = 14 + tl_val(2) / 10;
+  #bar1.x = tl_val(3);
+  #bar2.x = tl_val(4);
+  let q = tl_poll();
+  while (q >= 0) {
+    if (q == 7) { hits++; }
+    q = tl_poll();
+  }
+  #flag.x = 180 - (hits % 4) * 20;
+  ms = ms + int(dt);
+  if ((ms > 800 && hits < 1) || (ms > 6300 && hits < 3) || hits > ms / 2700 + 1) { zz[0] = 1 / zz[0]; }   // one cue per pass
+}
+</script>

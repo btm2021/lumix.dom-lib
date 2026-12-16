@@ -1,0 +1,127 @@
+{
+  "name": "border/lights",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Chasing marquee bulbs around the canvas edge (imports border/ring)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "g",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 7,
+      "label": "Màu sáng",
+      "options": [
+        "gold",
+        "red",
+        "green",
+        "blue",
+        "white",
+        "pink",
+        "cyan",
+        "orange"
+      ]
+    },
+    {
+      "name": "size",
+      "type": "int",
+      "default": 2,
+      "min": 1,
+      "max": 4,
+      "label": "Cỡ bóng (px)"
+    },
+    {
+      "name": "gap",
+      "type": "int",
+      "default": 8,
+      "min": 4,
+      "max": 32,
+      "label": "Khoảng cách (px)"
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 150,
+      "min": 40,
+      "max": 2000,
+      "label": "Nhịp (ms)"
+    },
+    {
+      "name": "reverse",
+      "type": "bool",
+      "default": false,
+      "label": "Chạy ngược"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "lights",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "g",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 7,
+        "label": "Màu sáng",
+        "options": [
+          "gold",
+          "red",
+          "green",
+          "blue",
+          "white",
+          "pink",
+          "cyan",
+          "orange"
+        ]
+      },
+      {
+        "name": "size",
+        "type": "int",
+        "default": 2,
+        "min": 1,
+        "max": 4,
+        "label": "Cỡ bóng (px)"
+      },
+      {
+        "name": "gap",
+        "type": "int",
+        "default": 8,
+        "min": 4,
+        "max": 32,
+        "label": "Khoảng cách (px)"
+      },
+      {
+        "name": "period",
+        "type": "int",
+        "default": 150,
+        "min": 40,
+        "max": 2000,
+        "label": "Nhịp (ms)"
+      },
+      {
+        "name": "reverse",
+        "type": "bool",
+        "default": false,
+        "label": "Chạy ngược"
+      }
+    ]
+  },
+  "cost": {
+    "card_vm_steps_avg": 13.7,
+    "card_vm_steps_max": 129,
+    "steps_per_frame_avg": 327,
+    "steps_per_frame_max": 2975,
+    "scene_pdom_bytes": 8285,
+    "measured": "border-lights.dom 2026-12-17: card = script VM (.dpv, dom2pdp + vmstat), steps_per_frame = rt2 host runtime (packages/TESTS/run.py), 1000 frames"
+  }
+}

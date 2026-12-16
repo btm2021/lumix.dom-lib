@@ -1,0 +1,35 @@
+{
+  "name": "lumix/countdown",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Up to 4 countdowns: to a date and time, to a time of day (daily) or for a duration; days/hours/minutes/seconds, done edge, progress bar",
+  "script": "index.djs",
+  "native": [
+    64,
+    65
+  ],
+  "params": [
+    {
+      "name": "ymd",
+      "type": "int",
+      "default": 20270206,
+      "min": 19700101,
+      "max": 21001231,
+      "label": "Ngày đích (yyyymmdd)"
+    },
+    {
+      "name": "hhmm",
+      "type": "int",
+      "default": 0,
+      "min": 0,
+      "max": 2359,
+      "label": "Giờ đích (hhmm)"
+    }
+  ],
+  "cost": {
+    "steps_per_frame_avg": 426,
+    "steps_per_frame_max": 749,
+    "pdom_bytes_added": 10934,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (one step per tree node), 1000 frames, 192x64, countdown-basic.dom; avg of countdown-basic.dom, max over the scenes; bytes = countdown-basic.pdom minus an empty canvas scene (548 B), test code included"
+  }
+}

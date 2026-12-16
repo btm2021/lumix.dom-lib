@@ -1,0 +1,89 @@
+/* lumix/base 0.1.0: the layout, colour, opacity and text utilities of docs/08 4.1-4.4 and the shipped components
+   of 4.9, written as @utility rules and plain rules (docs/09 7). Same names, same results as the former Python
+   tables of css.py. Values are in the internal vocabulary of css.py (layout: row, not display: flex).
+   Effects and motion (in: out: animate-* marquee speed dur delay cycle stay stagger repeat ease border-*) are
+   still in the core of css.py; they move to lumix/motion-css later. */
+
+/* LED-friendly colours: saturated, no dark mid-tones that vanish next to lit pixels; navy maroon forest night
+   are for backgrounds. They give text-NAME and bg-NAME here, border-NAME in the core. */
+@theme {
+  --color-black: #000000; --color-white: #ffffff; --color-red: #ff0000; --color-green: #00ff00;
+  --color-blue: #0040ff; --color-yellow: #ffff00; --color-amber: #ffb000; --color-orange: #ff6000;
+  --color-gold: #ffcc00; --color-lime: #80ff00; --color-cyan: #00ffff; --color-magenta: #ff00ff;
+  --color-pink: #ff4080; --color-gray: #808080; --color-navy: #000050; --color-maroon: #500000;
+  --color-forest: #003000; --color-night: #101828;
+}
+
+/* 4.1 layout */
+@utility row { layout: row; }
+@utility col { layout: col; }
+@utility stack { layout: stack; }
+@utility center { justify-content: center; align-items: center; }
+@utility grow { flex-grow: 1; }
+@utility hidden { display: none; }
+@utility block { display: block; }
+@utility invisible { visibility: hidden; }
+@utility visible { visibility: visible; }
+@utility justify-start { justify-content: start; }
+@utility justify-center { justify-content: center; }
+@utility justify-end { justify-content: end; }
+@utility justify-between { justify-content: between; }
+@utility items-start { align-items: start; }
+@utility items-center { align-items: center; }
+@utility items-end { align-items: end; }
+@utility items-stretch { align-items: stretch; }
+@utility w-full { width: 1/1; }
+@utility h-full { height: 1/1; }
+@utility w-* { width: --value(px, fraction); }
+@utility h-* { height: --value(px, fraction); }
+@utility p-* { padding-top: --value(px); padding-right: --value(px); padding-bottom: --value(px); padding-left: --value(px); }
+@utility px-* { padding-right: --value(px); padding-left: --value(px); }
+@utility py-* { padding-top: --value(px); padding-bottom: --value(px); }
+@utility pt-* { padding-top: --value(px); }
+@utility pr-* { padding-right: --value(px); }
+@utility pb-* { padding-bottom: --value(px); }
+@utility pl-* { padding-left: --value(px); }
+@utility inset-* { top: --value(px); right: --value(px); bottom: --value(px); left: --value(px); }
+@utility inset-x-* { left: --value(px); right: --value(px); }
+@utility inset-y-* { top: --value(px); bottom: --value(px); }
+@utility top-* { top: --value(px); }
+@utility left-* { left: --value(px); }
+@utility right-* { right: --value(px); }
+@utility bottom-* { bottom: --value(px); }
+@utility gap-* { gap: --value(px); }
+@utility z-* { z-index: --value(int); }
+
+/* 4.2 colour (border-NAME stays in the core with the other border-* utilities) */
+@utility text-* { color: --value(color); }
+@utility bg-* { background: --value(color); }
+
+/* 4.3 opacity (border, border-N, border-STYLE, border-speed-N stay in the core) */
+@utility opacity-* { opacity: --value(percent); }
+
+/* 4.4 text */
+@utility text-5x7 { font-family: 5x7; }
+@utility text-8 { font-family: pixel8; }
+@utility text-16 { font-family: pixel16; }
+@utility text-auto { font-family: auto; }
+@utility text-left { text-align: left; }
+@utility text-center { text-align: center; }
+@utility text-right { text-align: right; }
+@utility align-top { vertical-align: top; }
+@utility align-middle { vertical-align: middle; }
+@utility align-bottom { vertical-align: bottom; }
+@utility wrap { white-space: normal; }
+@utility nowrap { white-space: nowrap; }
+@utility truncate { text-overflow: ellipsis; }
+@utility text-scroll { text-overflow: scroll; }
+@utility text-clip { text-overflow: clip; }
+@utility text-plain { text-overflow: none; }
+@utility text-shrink { text-overflow: shrink; }
+
+/* 4.9 shipped components: plain rules, so a utility in class still beats them (docs/08 3.3) */
+.badge { @apply bg-red text-white text-center text-auto; }
+.headline { @apply text-auto text-center text-white; }
+.ticker { @apply marquee text-amber; }
+.clock-line { @apply text-auto text-center text-cyan; }
+.price-row { @apply row items-stretch gap-1; }
+.price-row .label { @apply grow text-left text-auto text-white; }
+.price-row .price { @apply w-1/2 text-right text-auto text-gold; }

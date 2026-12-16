@@ -1,0 +1,14 @@
+{
+  "name": "lumix/ease",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Easing curves on Q16 integers (power, sine, expo, back, elastic, bounce, steps; in, out, in-out); one fixed-point table, card-safe",
+  "script": "index.djs",
+  "native": [],
+  "cost": {
+    "steps_per_frame_avg": 618,
+    "steps_per_frame_max": 635,
+    "pdom_bytes_added": 6128,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (rt_script, one step per tree node), 1000 frames, 192x64, ease-curves.dom (5 ease_lerp per frame); one call 28 (linear) to 168 (out_elastic) steps"
+  }
+}

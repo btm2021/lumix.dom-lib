@@ -1,0 +1,58 @@
+{
+  "name": "lumix/list",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Long lists on small panels: pages or a smooth line-by-line scroll that loops; keeps the position, the scene draws the rows",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "rows",
+      "type": "int",
+      "min": 1,
+      "max": 32,
+      "default": 4,
+      "label": "Số dòng hiện"
+    },
+    {
+      "name": "row_h",
+      "type": "int",
+      "min": 1,
+      "max": 64,
+      "default": 10,
+      "label": "Cao mỗi dòng (px)"
+    },
+    {
+      "name": "mode",
+      "type": "enum",
+      "values": [
+        "page",
+        "scroll"
+      ],
+      "default": "scroll",
+      "label": "Kiểu"
+    },
+    {
+      "name": "hold",
+      "type": "time",
+      "min": 500,
+      "max": 60000,
+      "default": 2000,
+      "label": "Giữ mỗi trang/dòng (ms)"
+    },
+    {
+      "name": "move",
+      "type": "time",
+      "min": 0,
+      "max": 5000,
+      "default": 300,
+      "label": "Thời gian cuộn (ms)"
+    }
+  ],
+  "cost": {
+    "steps_per_frame_avg": 172,
+    "steps_per_frame_max": 1420,
+    "pdom_bytes_added": null,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime, 1000 frames, 192x64, list-scroll.dom: 8 items, 5 rows, canvas; list-pages.dom (elements) avg 29 max 281; dpv 1360 / 1128 B"
+  }
+}

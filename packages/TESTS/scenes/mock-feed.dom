@@ -1,0 +1,23 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/mock: the five feeds as numbers, one step every 500 ms, seed 3. marks: 100 450 999 -->
+<description>
+template: {id: test-mock-feed, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="nen" rect="0,0,192,64"><canvas id="cv"></canvas></div>
+</scene>
+<script for="cv">
+import { Feed, mock_setup, mock_step, mock_val } from "lumix/mock";
+function init() { mock_setup(3, 500ms); }
+function update(dt: time) { mock_step(dt); }
+function draw() {
+  clear(#000000);
+  text(2, 2, "SJC " + vnd(mock_val(Feed.gold)), #ffcc00);
+  text(2, 14, "USD " + str(mock_val(Feed.usd)), #00ff00);
+  text(2, 26, "T " + str(mock_val(Feed.temp)) + "C", #00ffff);
+  text(2, 38, "KHACH " + str(mock_val(Feed.visitors)), #ffffff);
+  text(2, 50, str(mock_val(Feed.pct)) + "%", #ff6000);
+}
+</script>

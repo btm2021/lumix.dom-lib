@@ -1,0 +1,31 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/typewriter: two lines typed at different speeds, the first with a blinking caret; the first
+     line restarts 2 s after it is done (scene logic, not the package). -->
+<description>
+template: {id: test-typo-typewriter, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="r1" rect="4,8,180,10"><text id="l1">KHAI TRUONG CUA HANG MOI</text></div>
+<div id="r2" rect="4,26,180,10"><text id="l2">GIAM 30% TOAN BO</text></div>
+<div id="r3" rect="4,8,8,10"><text id="car">_</text></div>
+</scene>
+<script>
+import { typewriter_start, typewriter_caret, typewriter_step, typewriter_done, typewriter_restart } from "typo/typewriter";
+let a = 0;
+let b = 0;
+let wait = 0;
+function init() {
+  a = typewriter_start(#l1, 24, 6, 120ms);
+  typewriter_caret(a, #car);
+  b = typewriter_start(#l2, 16, 6, 250ms);
+}
+function update(dt: time) {
+  typewriter_step(dt);
+  if (typewriter_done(a)) {
+    wait += int(dt);
+    if (wait > 2000) { wait = 0; typewriter_restart(a); }
+  }
+}
+</script>

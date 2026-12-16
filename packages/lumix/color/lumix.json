@@ -1,0 +1,14 @@
+{
+  "name": "lumix/color",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Colour math on the color type: channels, blend, multi-stop gradients, HSV, eight theme palettes, brightness, additive mix, cut to the panel bit depth (6 bit)",
+  "script": "index.djs",
+  "native": [],
+  "cost": {
+    "steps_per_frame_avg": 1438,
+    "steps_per_frame_max": 1447,
+    "pdom_bytes_added": 3033,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (rt_script, one step per tree node), 1000 frames, 192x64, color-grad.dom (10 colour writes per frame); a call: col_pal 38, col_6bit 44, col_hsv 86, col_lerp 102, col_grad 151"
+  }
+}

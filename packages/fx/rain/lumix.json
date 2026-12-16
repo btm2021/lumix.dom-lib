@@ -1,0 +1,49 @@
+{
+  "name": "fx/rain",
+  "version": "1.0.0",
+  "lang": "2.0",
+  "description": "Falling rain streaks in three depth layers, drawn on a canvas (overlay: never clears)",
+  "script": "index.djs",
+  "native": [],
+  "register": {
+    "kind": "effect",
+    "name": "rain",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "count",
+        "type": "int",
+        "default": 32,
+        "min": 1,
+        "max": 64,
+        "label": "Số giọt"
+      },
+      {
+        "name": "c",
+        "type": "color",
+        "default": "#66aaff",
+        "label": "Màu giọt gần"
+      },
+      {
+        "name": "speed",
+        "type": "int",
+        "default": 3,
+        "min": 1,
+        "max": 10,
+        "label": "Tốc độ rơi"
+      }
+    ]
+  },
+  "cost": {
+    "steps_per_frame_avg": 2146,
+    "steps_per_frame_max": 2373,
+    "pdom_bytes_added": 2216,
+    "measured": "packages/TESTS/run.py 2026-12-12, host runtime, 1000 frames, fx-rain.dom, 32 drops, with the scene's clear() (776)"
+  }
+}

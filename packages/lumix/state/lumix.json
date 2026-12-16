@@ -1,0 +1,14 @@
+{
+  "name": "lumix/state",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Small state machines: states as ints (int(MyEnum.x)), go, timed transitions (after ms go to), time in state, entered flag; up to 4 machines",
+  "script": "index.djs",
+  "native": [],
+  "cost": {
+    "steps_per_frame_avg": 266,
+    "steps_per_frame_max": 445,
+    "pdom_bytes_added": 1863,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (rt_script, one step per tree node), 1000 frames, 192x64, state-light.dom (2 machines); sm_step with 2 machines 123 avg, 195 max"
+  }
+}

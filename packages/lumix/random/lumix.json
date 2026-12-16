@@ -1,0 +1,14 @@
+{
+  "name": "lumix/random",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Seeded randomness on integers: stateless hash, 8 xorshift32 streams, value noise 1D/2D (Q8 coordinates); same seed, same numbers on host and card",
+  "script": "index.djs",
+  "native": [],
+  "cost": {
+    "steps_per_frame_avg": 1922,
+    "steps_per_frame_max": 1922,
+    "pdom_bytes_added": 2706,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (rt_script, one step per tree node), 1000 frames, 192x64, random-noise.dom (6 noise values per frame); a call: rnd_int 49, rnd_hash 83, rnd_noise1 233, rnd_noise2 293"
+  }
+}

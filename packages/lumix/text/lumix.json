@@ -1,0 +1,116 @@
+{
+  "name": "lumix/text",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Text effects for the card: per-letter in / loop / out on a canvas (drop, rise, slide, fade, bounce, typewriter; wave, jump, rainbow, breathe, running gradient; fall, up, fade, untype), whole-element alpha / colour for live data text, number count with ease",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "in",
+      "type": "enum",
+      "default": 1,
+      "min": 0,
+      "max": 6,
+      "label": "Hiệu ứng vào",
+      "options": [
+        "none",
+        "drop",
+        "rise",
+        "slide",
+        "fade",
+        "bounce",
+        "type"
+      ]
+    },
+    {
+      "name": "loop",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 5,
+      "label": "Hiệu ứng lặp",
+      "options": [
+        "none",
+        "wave",
+        "jump",
+        "rainbow",
+        "breathe",
+        "gradient"
+      ]
+    },
+    {
+      "name": "stagger",
+      "type": "int",
+      "default": 60,
+      "min": 0,
+      "max": 1000,
+      "label": "Lệch giữa hai chữ (ms)"
+    },
+    {
+      "name": "ms",
+      "type": "int",
+      "default": 400,
+      "min": 50,
+      "max": 5000,
+      "label": "Thời gian vào một chữ (ms)"
+    },
+    {
+      "name": "dist",
+      "type": "int",
+      "default": 12,
+      "min": 1,
+      "max": 64,
+      "label": "Quãng bay (px)"
+    },
+    {
+      "name": "amp",
+      "type": "int",
+      "default": 2,
+      "min": 1,
+      "max": 16,
+      "label": "Biên độ sóng / nảy (px)"
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 1200,
+      "min": 200,
+      "max": 20000,
+      "label": "Chu kỳ lặp (ms)"
+    }
+  ],
+  "register": {
+    "kind": "helper",
+    "name": "text",
+    "functions": [
+      "tx_start",
+      "tx_shape",
+      "tx_out",
+      "tx_gone",
+      "tx_step",
+      "tx_on",
+      "tx_dx",
+      "tx_dy",
+      "tx_col",
+      "tx_cursor",
+      "tx_cursor_on",
+      "tx_breathe_a",
+      "tx_hue",
+      "tx_blend",
+      "tx_count_start",
+      "tx_count",
+      "tx_count_done",
+      "tx_count_dy"
+    ],
+    "step": "tx_step"
+  },
+  "cost": {
+    "card_vm_steps_avg": 812,
+    "card_vm_steps_max": 826,
+    "steps_per_frame_avg": 8056,
+    "steps_per_frame_max": 9011,
+    "scene_pdom_bytes": 26241,
+    "measured": "lumix-text.dom 2026-12-17: card = script VM (.dpv, dom2pdp + vmstat), steps_per_frame = rt2 host runtime (packages/TESTS/run.py), 1000 frames"
+  }
+}

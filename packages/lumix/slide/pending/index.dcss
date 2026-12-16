@@ -1,0 +1,16 @@
+/* lumix/slide 2.0.0 (PENDING): transitions of a program-based slide show as enter/exit tracks (docs/09 section 9).
+   A program with class "slide-left" pushes in from the right when it enters and out to the left when it leaves.
+   Waits for: a scene with a script AND several programs (prepare.py refuses it today), class on <program>
+   reaching the tracks of its content, exit tracks run by the runtime (docs/10_pdom_3 section 3). */
+@track slide-in-left { property: fx(slide-left); keys: 0% 0, 100% 1; }
+@track slide-out-left { property: fx(slide-left); keys: 0% 1, 100% 0; }
+@track slide-in-right { property: fx(slide-right); keys: 0% 0, 100% 1; }
+@track slide-out-right { property: fx(slide-right); keys: 0% 1, 100% 0; }
+@track slide-in-up { property: fx(slide-up); keys: 0% 0, 100% 1; }
+@track slide-out-up { property: fx(slide-up); keys: 0% 1, 100% 0; }
+@track slide-in-down { property: fx(slide-down); keys: 0% 0, 100% 1; }
+@track slide-out-down { property: fx(slide-down); keys: 0% 1, 100% 0; }
+@utility slide-left { tracks: slide-in-left 400ms enter ease, slide-out-left 400ms exit ease; }
+@utility slide-right { tracks: slide-in-right 400ms enter ease, slide-out-right 400ms exit ease; }
+@utility slide-up { tracks: slide-in-up 400ms enter ease, slide-out-up 400ms exit ease; }
+@utility slide-down { tracks: slide-in-down 400ms enter ease, slide-out-down 400ms exit ease; }

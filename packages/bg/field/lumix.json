@@ -1,0 +1,8 @@
+{
+  "name": "bg/field",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Helper for cell-grid backgrounds: a value per cell made once, palette turned each frame, 6 constant palettes (no effect of its own)",
+  "script": "index.djs",
+  "native": []
+}

@@ -1,0 +1,19 @@
+<!-- dom 2.0 -->
+<!-- Test of clock/digital: HH:MM:SS with blinking colons and a date line with the weekday. -->
+<description>
+template: {id: test-clock-digital, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="r1" rect="60,16,80,10"><text id="gio">00:00:00</text></div>
+<div id="r2" rect="50,36,100,10"><text id="ngay">T0 00/00/0000</text></div>
+</scene>
+<script>
+import { clock_setup, clock_date, clock_tick } from "clock/digital";
+function init() {
+  clock_setup(#gio, true, true);
+  clock_date(#ngay, true);
+}
+function update(dt: time) { clock_tick(); }
+</script>

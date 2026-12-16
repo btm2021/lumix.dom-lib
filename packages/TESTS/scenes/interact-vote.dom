@@ -1,0 +1,61 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/interact: init() checks the vote (counts, total, percent, leader and ties, eased bars) and the draw
+     (no winner twice, the same seed gives the same winners, the reel lands on the winner); the run takes a vote every
+     200 ms in a fixed pattern (as key() or a command would) and spins the reel every 5 s to the next winner of 30. -->
+<description>
+template: {id: test-interact-vote, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="nen" rect="0,0,192,64"><canvas id="cv"></canvas></div>
+</scene>
+<script for="cv">
+import { iv_setup, iv_vote, iv_set, iv_count, iv_total, iv_n, iv_pct10, iv_lead, iv_tick, iv_bar, iv_bars, sp_seed, sp_pick,
+  sp_start, sp_tick, sp_pos, sp_frac, sp_spinning, sp_just_done, sp_done, sp_reel } from "lumix/interact";
+let zz: int[1];
+let t = 0;
+let k = 0;
+let ts = 0;
+let win = -1;
+function init() {
+  iv_setup(3);
+  if (iv_total() != 0 || iv_lead() != -1 || iv_pct10(0) != 0 || iv_n() != 3) { zz[0] = 1 / zz[0]; }
+  iv_vote(0); iv_vote(1); iv_vote(1); iv_vote(5);
+  if (iv_total() != 3 || iv_count(1) != 2 || iv_lead() != 1 || iv_pct10(1) != 666 || iv_count(5) != 0) { zz[0] = 1 / zz[0]; }
+  iv_set(0, 2);
+  if (iv_lead() != -1) { zz[0] = 1 / zz[0]; }
+  for (i in 0..10) { iv_tick(100ms); }
+  if (iv_bar(1, 100) != 100 || iv_bar(0, 100) != 100 || iv_bar(2, 100) != 0) { zz[0] = 1 / zz[0]; }
+  sp_seed(7);
+  let a = sp_pick(3);
+  let b = sp_pick(3);
+  let c = sp_pick(3);
+  if (a == b || b == c || a == c || a < 0 || sp_pick(3) != -1) { zz[0] = 1 / zz[0]; }
+  sp_seed(7);
+  if (sp_pick(3) != a) { zz[0] = 1 / zz[0]; }
+  sp_start(10, 7, 1000, 2);
+  sp_tick(500ms);
+  if (!sp_spinning() || sp_done()) { zz[0] = 1 / zz[0]; }
+  sp_tick(500ms);
+  if (!sp_just_done() || sp_pos() != 7 || sp_frac() != 0) { zz[0] = 1 / zz[0]; }
+  sp_tick(16ms);
+  if (sp_just_done() || !sp_done()) { zz[0] = 1 / zz[0]; }
+  iv_setup(4);
+  sp_seed(2026);
+}
+function update(dt: time) {
+  iv_tick(dt);
+  sp_tick(dt);
+  t += int(dt);
+  ts += int(dt);
+  if (t >= 200) { t -= 200; k++; iv_vote(k * 7 % 11 % 4); }
+  if (ts >= 5000) { ts -= 5000; win = sp_pick(30); sp_start(30, win, 3000, 2); }
+}
+function draw() {
+  clear(#000000);
+  iv_bars(2, 4, 110, 11, 4, #3060c0, #ffcc00);
+  sp_reel(140, 4, 48, 18, #ffffff, #803000);
+  for (i in 0..4) { text(115, 6 + i * 15, str(iv_pct10(i) / 10) + "%", #ffffff); }
+}
+</script>

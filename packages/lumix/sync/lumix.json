@@ -1,0 +1,17 @@
+{
+  "name": "lumix/sync",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Same animation phase on every card at the same moment, from real time: phase, index and Q16 progress of any period, without 64-bit math",
+  "script": "index.djs",
+  "native": [
+    64,
+    65
+  ],
+  "cost": {
+    "steps_per_frame_avg": 477,
+    "steps_per_frame_max": 504,
+    "pdom_bytes_added": 7001,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (one step per tree node), 1000 frames, 192x64, sync-phase.dom; avg of sync-phase.dom, max over the scenes; bytes = sync-phase.pdom minus an empty canvas scene (548 B), test code included"
+  }
+}

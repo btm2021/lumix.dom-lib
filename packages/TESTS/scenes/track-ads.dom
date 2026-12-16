@@ -1,0 +1,64 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/track: init() checks counting, coalescing (3 plays of one id = one pending pair), the send interval and
+     views (seconds, under 1 s not sent); the run plays content 0..3 in turn every 2 s (proof of play + a view each),
+     a scan every 5 s and two touches every 7 s; on screen the counters and a box per content (lit = playing). -->
+<description>
+template: {id: test-track-ads, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="c0" rect="4,40,40,20" style="background: #ff3030"></div>
+<div id="c1" rect="50,40,40,20" style="background: #30ff30"></div>
+<div id="c2" rect="96,40,40,20" style="background: #3080ff"></div>
+<div id="c3" rect="142,40,40,20" style="background: #ffcc00"></div>
+<div id="r1" rect="4,4,184,10"><text id="t1">P000 V000 S000 T000</text></div>
+<div id="r2" rect="4,20,184,10"><text id="t2">SENT 0000 WAIT 00</text></div>
+</scene>
+<script>
+import { Ev, trk_interval, trk_play, trk_scan, trk_touch, trk_view_begin, trk_view_end, trk_tick, trk_count, trk_sent,
+  trk_pending, trk_view_ms } from "lumix/track";
+let zz: int[1];
+let t = 0;
+let k = 0;
+let now_c = 0;
+function init() {
+  trk_play(1); trk_play(1); trk_play(1); trk_play(2); trk_play(9);
+  if (trk_count(int(Ev.play)) != 4 || trk_pending() != 2 || trk_sent() != 0) { zz[0] = 1 / zz[0]; }
+  trk_tick(16ms);
+  if (trk_sent() != 1 || trk_pending() != 1) { zz[0] = 1 / zz[0]; }
+  trk_tick(100ms);
+  if (trk_sent() != 1) { zz[0] = 1 / zz[0]; }
+  trk_tick(200ms);
+  if (trk_sent() != 2 || trk_pending() != 0) { zz[0] = 1 / zz[0]; }
+  trk_view_begin(3);
+  trk_tick(1000ms);
+  trk_tick(1000ms);
+  trk_tick(500ms);
+  if (trk_view_ms() != 2500) { zz[0] = 1 / zz[0]; }
+  trk_view_begin(4);
+  if (trk_count(int(Ev.view)) != 1 || trk_pending() != 1) { zz[0] = 1 / zz[0]; }
+  trk_tick(300ms);
+  trk_tick(500ms);
+  trk_view_end();
+  if (trk_count(int(Ev.view)) != 1 || trk_pending() != 0 || trk_sent() != 3) { zz[0] = 1 / zz[0]; }
+  trk_interval(250);
+}
+function update(dt: time) {
+  trk_tick(dt);
+  t += int(dt);
+  if (t >= 1000) {
+    t -= 1000;
+    k++;
+    if (k % 2 == 0) { now_c = k / 2 % 4; trk_play(now_c); trk_view_begin(now_c); }
+    if (k % 5 == 0) { trk_scan(now_c); }
+    if (k % 7 == 0) { trk_touch(now_c); trk_touch(now_c); }
+    #t1.text = "P" + str(trk_count(int(Ev.play))) + " V" + str(trk_count(int(Ev.view))) + " S" + str(trk_count(int(Ev.scan))) + " T" + str(trk_count(int(Ev.touch)));
+    #t2.text = "SENT " + str(trk_sent()) + " WAIT " + str(trk_pending());
+  }
+  #c0.alpha = now_c == 0 ? 255 : 50;
+  #c1.alpha = now_c == 1 ? 255 : 50;
+  #c2.alpha = now_c == 2 ? 255 : 50;
+  #c3.alpha = now_c == 3 ? 255 : 50;
+}
+</script>

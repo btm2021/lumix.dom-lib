@@ -1,0 +1,65 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/feeds: init() checks set / previous / trend / delta / percent / age / stale / flash and the WMO sky
+     table; the run feeds a deterministic series (a pushed field would call fd_set from on("data:...") the same way):
+     gold every 2 s, USD every 3 s, the weather code every 4 s. On screen: gold and USD with trend arrows (a changed
+     price blinks for 3 s), a weather icon with the temperature. -->
+<description>
+template: {id: test-feeds-board, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="b" rect="0,0,192,64"><canvas id="cv"></canvas></div>
+</scene>
+<script for="cv">
+import { Feed, Sky, fd_set, fd_reset, fd_tick, fd_get, fd_prev, fd_trend, fd_delta, fd_has, fd_age, fd_stale, fd_flash,
+  fd_flash_ms, fd_pct10, fd_sky, fd_icon, fd_arrow } from "lumix/feeds";
+let zz: int[1];
+let t = 0;
+let k = 0;
+function init() {
+  fd_reset();
+  let g = int(Feed.gold_buy);
+  if (fd_has(g) || fd_age(g) != -1 || !fd_stale(g, 1000) || fd_get(g) != 0) { zz[0] = 1 / zz[0]; }
+  fd_set(g, 85000);
+  if (!fd_has(g) || fd_trend(g) != 0 || fd_prev(g) != 85000 || fd_flash(g) || fd_stale(g, 1000)) { zz[0] = 1 / zz[0]; }
+  fd_set(g, 85500);
+  if (fd_trend(g) != 1 || fd_delta(g) != 500 || fd_pct10(g) != 5 || !fd_flash(g) || fd_flash_ms(g) != 3000) { zz[0] = 1 / zz[0]; }
+  fd_tick(1000ms);
+  fd_tick(1500ms);
+  if (fd_age(g) != 2000 || fd_flash_ms(g) != 1000 || !fd_stale(g, 1999) || fd_stale(g, 2000)) { zz[0] = 1 / zz[0]; }
+  fd_set(g, 85500);
+  if (fd_trend(g) != 1 || fd_age(g) != 0) { zz[0] = 1 / zz[0]; }
+  fd_set(g, 84000);
+  if (fd_trend(g) != -1 || fd_pct10(g) != -17 || fd_get(99) != 0 || fd_has(-1)) { zz[0] = 1 / zz[0]; }
+  if (fd_sky(0) != Sky.clear || fd_sky(2) != Sky.partly || fd_sky(45) != Sky.fog || fd_sky(63) != Sky.rain) { zz[0] = 1 / zz[0]; }
+  if (fd_sky(81) != Sky.rain || fd_sky(73) != Sky.snow || fd_sky(96) != Sky.storm || fd_sky(53) != Sky.drizzle) { zz[0] = 1 / zz[0]; }
+  fd_reset();
+  fd_set(int(Feed.temp), 285);
+  fd_set(int(Feed.wcode), 0);
+}
+function update(dt: time) {
+  fd_tick(dt);
+  t += int(dt);
+  if (t >= 1000) {
+    t -= 1000;
+    k++;
+    if (k % 2 == 0) { fd_set(int(Feed.gold_buy), 85000 + (k * 37 % 11 - 5) * 100); }
+    if (k % 3 == 0) { fd_set(int(Feed.usd_sell), 25400 + (k * 13 % 7 - 3) * 10); }
+    if (k % 4 == 0) { fd_set(int(Feed.wcode), k % 16 == 0 ? 3 : k % 12 == 0 ? 95 : k % 8 == 0 ? 63 : 1); }
+  }
+}
+function draw() {
+  clear(#000000);
+  let g = int(Feed.gold_buy);
+  let u = int(Feed.usd_sell);
+  fd_arrow(2, 6, fd_trend(g), #00ff00, #ff3030, #808080);
+  fd_arrow(2, 22, fd_trend(u), #00ff00, #ff3030, #808080);
+  fd_icon(150, 40, int(fd_sky(fd_get(int(Feed.wcode)))), t / 150, #ffcc00, #c0c0c0, #4080ff);
+  let blink = fd_flash(g) && fd_flash_ms(g) / 250 % 2 == 0;
+  text(10, 4, "SJC " + (fd_stale(g, 10000) ? "--" : vnd(fd_get(g) * 1000)), blink ? #ffff00 : #ffffff);
+  text(10, 20, "USD " + (fd_stale(u, 10000) ? "--" : vnd(fd_get(u))), #ffffff);
+  let tc = fd_get(int(Feed.temp));
+  text(110, 44, str(tc / 10) + "," + str(tc % 10) + "C", #ffffff);
+}
+</script>

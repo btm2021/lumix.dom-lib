@@ -1,0 +1,41 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/data retry: one job (period 30 s, 4 tries, first wait 1 s) on a URL the fake always answers 503
+     after 300 ms. Sends at 0, 1.3, 3.6 and 7.9 s (waits 1, 2, 4 s), then gives up until the next period: exactly 4
+     sends by 15.8 s, the 4th between 7.8 and 8.0 s, 4 failures, status 503, never a success. marks: 100 500 999 -->
+<description>
+template: {id: test-data-retry, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="r1" rect="2,2,188,10"><text id="ta" max="40">A</text></div>
+<div id="r2" rect="2,14,188,10"><text id="tn" max="40">-</text></div>
+</scene>
+<script>
+import { get } from "sys/net";
+import { dt_job, dt_step, dt_due, dt_sent, dt_status, dt_fails, dt_ok, dt_age, dt_isnan } from "lumix/data";
+data v: int = -2147483648;
+let j = -1;
+let zero = 0;
+let bad = 0;
+let sent = 0;
+let t4 = 0;
+let checked = false;
+function init() { j = dt_job(30s, 4, 1s); }
+function update(dt: time) {
+  dt_step();
+  if (dt_due(j)) {
+    let rc = get(v, "http://h/fail#x");
+    dt_sent(j, rc);
+    sent = sent + 1;
+    if (sent == 4) { t4 = now(); }
+  }
+  if (!checked && now() >= 15800) {
+    checked = true;
+    if (sent != 4 || t4 < 7800 || t4 > 8000 || dt_fails(j) != 4 || dt_status(j) != 503 || dt_ok(j)) { bad = 1 / zero; }
+    if (dt_age(j) != -1ms || !dt_isnan(v)) { bad = 1 / zero; }
+  }
+  ta.text = "st " + str(dt_status(j)) + " f" + str(dt_fails(j));
+  tn.text = "gui " + str(sent) + " t4 " + str(t4);
+}
+</script>

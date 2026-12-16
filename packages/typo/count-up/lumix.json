@@ -1,0 +1,26 @@
+{
+  "name": "typo/count-up",
+  "version": "1.0.0",
+  "lang": "2.0",
+  "description": "Counts a number up or down in a text element with an ease-out, plain or with thousands dots; up to 4 at once",
+  "script": "index.djs",
+  "native": [],
+  "register": {
+    "kind": "text-effect",
+    "name": "count-up",
+    "functions": [
+      "countup_start",
+      "countup_step",
+      "countup_done",
+      "countup_value",
+      "countup_restart"
+    ],
+    "step": "countup_step"
+  },
+  "cost": {
+    "steps_per_frame_avg": 127,
+    "steps_per_frame_max": 183,
+    "pdom_bytes_added": null,
+    "measured": "packages/TESTS/run.py 2026-12-12, host runtime, 1000 frames, typo-count-up.dom, two counters (whole scene .pdom 3341 B)"
+  }
+}

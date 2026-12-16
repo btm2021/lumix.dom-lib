@@ -1,0 +1,57 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/color: init() checks channels, blend, HSV both ways, gradient stops, palette, brightness, bit cuts; eight boxes scroll a looping 4-stop gradient, one cycles hue, one shows the tet palette. -->
+<description>
+template: {id: test-color-grad, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="c0" rect="4,8,18,18" style="background: #000000"></div>
+<div id="c1" rect="27,8,18,18" style="background: #000000"></div>
+<div id="c2" rect="50,8,18,18" style="background: #000000"></div>
+<div id="c3" rect="73,8,18,18" style="background: #000000"></div>
+<div id="c4" rect="96,8,18,18" style="background: #000000"></div>
+<div id="c5" rect="119,8,18,18" style="background: #000000"></div>
+<div id="c6" rect="142,8,18,18" style="background: #000000"></div>
+<div id="c7" rect="165,8,18,18" style="background: #000000"></div>
+<div id="hue" rect="4,40,40,16" style="background: #000000"></div>
+<div id="pal" rect="60,40,40,16" style="background: #000000"></div>
+</scene>
+<script>
+import { col_r, col_g, col_b, col_hex, col_lerp, col_grad_new, col_grad_add, col_grad, col_grad_loop, col_hsv, col_hue,
+  col_sat, col_val, col_scale, col_add, col_bits, col_6bit, col_pal, Pal } from "lumix/color";
+let zz: int[1];
+let g = 0;
+let tt = 0;
+function init() {
+  if (col_r(#102030) != 16 || col_g(#102030) != 32 || col_b(#102030) != 48 || int(col_hex(0x123456)) != 0x123456) { zz[0] = 1 / zz[0]; }
+  if (int(col_lerp(#000000, #ff8000, 32768)) != 0x7f4000 || int(col_lerp(#000000, #ff8000, 70000)) != 0xff8000) { zz[0] = 1 / zz[0]; }
+  if (int(col_hsv(0, 255, 255)) != 0xff0000 || int(col_hsv(120, 255, 255)) != 0x00ff00 || int(col_hsv(-120, 255, 255)) != 0x0000ff) { zz[0] = 1 / zz[0]; }
+  if (int(col_hsv(60, 255, 255)) != 0xffff00 || int(col_hsv(77, 0, 200)) != 0xc8c8c8) { zz[0] = 1 / zz[0]; }
+  if (col_hue(#00ff00) != 120 || col_hue(#ff00ff) != 300 || col_sat(#808080) != 0 || col_sat(#ff0000) != 255 || col_val(#123456) != 0x56) { zz[0] = 1 / zz[0]; }
+  if (int(col_6bit(#ffffff)) != 0xfcfcfc || int(col_bits(#ffffff, 4)) != 0xf0f0f0 || int(col_bits(#c3c3c3, 8)) != 0xc3c3c3) { zz[0] = 1 / zz[0]; }
+  if (int(col_scale(#808080, 128)) != 0x404040 || int(col_add(#f08000, #20ff10)) != 0xffff10) { zz[0] = 1 / zz[0]; }
+  if (int(col_pal(Pal.tet, 2)) != 0xe01b24 || int(col_pal(Pal.mono, 7)) != 0x808080 || int(col_pal(Pal.mono, -1)) != 0xffffff) { zz[0] = 1 / zz[0]; }
+  g = col_grad_new();
+  col_grad_add(g, #ff0000);
+  col_grad_add(g, #00ff00);
+  col_grad_add(g, #0000ff);
+  if (int(col_grad(g, 32768)) != 0x00ff00 || int(col_grad(g, 0)) != 0xff0000 || int(col_grad(g, 65536)) != 0x0000ff) { zz[0] = 1 / zz[0]; }
+  if (int(col_grad(g, 16384)) != 0x807f00) { zz[0] = 1 / zz[0]; }
+  col_grad_add(g, #ffcc00);
+  if (int(col_grad_loop(g, 65536)) != 0xff0000) { zz[0] = 1 / zz[0]; }
+}
+function update(dt: time) {
+  tt = tt + int(dt) * 16;
+  #c0.color = col_6bit(col_grad_loop(g, tt + 0));
+  #c1.color = col_6bit(col_grad_loop(g, tt + 8192));
+  #c2.color = col_6bit(col_grad_loop(g, tt + 16384));
+  #c3.color = col_6bit(col_grad_loop(g, tt + 24576));
+  #c4.color = col_6bit(col_grad_loop(g, tt + 32768));
+  #c5.color = col_6bit(col_grad_loop(g, tt + 40960));
+  #c6.color = col_6bit(col_grad_loop(g, tt + 49152));
+  #c7.color = col_6bit(col_grad_loop(g, tt + 57344));
+  #hue.color = col_hsv(tt / 512, 255, 255);
+  #pal.color = col_pal(Pal.tet, tt / 65536);
+}
+</script>

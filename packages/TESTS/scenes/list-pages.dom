@@ -1,0 +1,23 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/list in page mode with plain text elements (no canvas): 7 items, 3 rows, a page every 2 s; item i
+     sits at row i % 3 and shows when list_on(i); the page number is a live text. marks: 30 150 260 -->
+<description>
+template: {id: test-list-pages, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="h" rect="0,0,192,12"><text id="ht">THONG BAO {{ str(list_page() + 1) }}/{{ str(list_pages()) }}</text></div>
+<div id="r0" rect="4,14,184,10"><text id="i0" bind-visible="list_on(0)">MO CUA 8:00 - 22:00</text></div>
+<div id="r1" rect="4,26,184,10"><text id="i1" bind-visible="list_on(1)">GIU XE MIEN PHI</text></div>
+<div id="r2" rect="4,38,184,10"><text id="i2" bind-visible="list_on(2)">WIFI: LUMIX-FREE</text></div>
+<div id="r3" rect="4,14,184,10"><text id="i3" bind-visible="list_on(3)">GIAM 10% THE THANH VIEN</text></div>
+<div id="r4" rect="4,26,184,10"><text id="i4" bind-visible="list_on(4)">TANG 2: KHU AN UONG</text></div>
+<div id="r5" rect="4,38,184,10"><text id="i5" bind-visible="list_on(5)">TANG 3: RAP PHIM</text></div>
+<div id="r6" rect="4,14,184,10"><text id="i6" bind-visible="list_on(6)">HOTLINE 1900 0000</text></div>
+</scene>
+<script>
+import { Mode, list_setup, list_step, list_on, list_page, list_pages } from "lumix/list";
+function init() { list_setup(7, 3, 12, Mode.page, 2s, 0ms); }
+function update(dt: time) { list_step(dt); }
+</script>

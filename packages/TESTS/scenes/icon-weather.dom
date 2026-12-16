@@ -1,0 +1,37 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/icon: a weather and price strip. Left: the weather icon (16 px) changes every 2 s through sun,
+     cloud, rain; middle: a cart and a phone (12 px); right: a price arrow (8 px) up or down every second, and a
+     clock icon. Redraws once a second (draw reads only the second counter): about 4700 host steps that frame, so budget="8000".
+     marks: 100 250 999 -->
+<description>
+template: {id: test-icon-weather, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="nen" rect="0,0,192,64"><canvas id="cv"></canvas></div>
+</scene>
+<script for="cv" budget="8000">
+import { Icon, icon8, icon12, icon16 } from "lumix/icon";
+import { Ink } from "lumix/shape";
+let t = 0;
+let sec = 0;
+function update(dt: time) {
+  t += int(dt);
+  sec = t / 1000;
+}
+function draw() {
+  clear(#000000);
+  switch ((sec / 2) % 3) {
+    case 0: icon16(4, 4, Icon.sun, Ink.yellow, Ink.orange);
+    case 1: icon16(4, 4, Icon.cloud, Ink.white, Ink.gray);
+    default: icon16(4, 4, Icon.rain, Ink.gray, Ink.cyan);
+  }
+  icon12(40, 6, Icon.cart, Ink.white, Ink.amber);
+  icon12(60, 6, Icon.phone, Ink.cyan, Ink.red);
+  if (sec % 2 == 0) { icon8(100, 8, Icon.up, Ink.green, Ink.green); } else { icon8(100, 8, Icon.down, Ink.red, Ink.red); }
+  icon16(120, 4, Icon.clock, Ink.white, Ink.amber);
+  icon8(150, 8, Icon.left, Ink.lime, Ink.lime);
+  icon8(162, 8, Icon.right, Ink.lime, Ink.lime);
+}
+</script>

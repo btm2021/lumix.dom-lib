@@ -1,0 +1,29 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/wave: "LUMIX SALE!" as ten one-letter text elements in a travelling wave.
+     marks: 100 450 990 (period 1.2 s: frames 100 and 999 are 12 periods apart, same picture) -->
+<description>
+template: {id: test-typo-wave, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="c0" rect="60,28,6,8"><text id="w0">L</text></div>
+<div id="c1" rect="66,28,6,8"><text id="w1">U</text></div>
+<div id="c2" rect="72,28,6,8"><text id="w2">M</text></div>
+<div id="c3" rect="78,28,6,8"><text id="w3">I</text></div>
+<div id="c4" rect="84,28,6,8"><text id="w4">X</text></div>
+<div id="c5" rect="96,28,6,8"><text id="w5">S</text></div>
+<div id="c6" rect="102,28,6,8"><text id="w6">A</text></div>
+<div id="c7" rect="108,28,6,8"><text id="w7">L</text></div>
+<div id="c8" rect="114,28,6,8"><text id="w8">E</text></div>
+<div id="c9" rect="120,28,6,8"><text id="w9">!</text></div>
+</scene>
+<script>
+import { wave_add, wave_setup, wave_step } from "typo/wave";
+function init() {
+  wave_add(#w0); wave_add(#w1); wave_add(#w2); wave_add(#w3); wave_add(#w4);
+  wave_add(#w5); wave_add(#w6); wave_add(#w7); wave_add(#w8); wave_add(#w9);
+  wave_setup(3, 1200, 36);
+}
+function update(dt: time) { wave_step(dt); }
+</script>

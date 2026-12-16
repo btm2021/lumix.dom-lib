@@ -1,0 +1,46 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/calendar (1/2): init() checks civil-date arithmetic (against JavaScript Date), weekday, days in month,
+     adding days, the shown month; on screen the month grid with its header: today (fake date 2026-12-11, a Friday) for 4 s, then the shown
+     month moves forward every 4 s (redraw cost). -->
+<description>
+template: {id: test-calendar-month, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="b" rect="0,0,192,64"><canvas id="cv"></canvas></div>
+</scene>
+<script for="cv">
+import { cal_tick, cal_ok, cal_changed, cal_ymd, cal_y, cal_m, cal_d, cal_wd, cal_lm, cal_ld, cal_leap, cal_days, cal_civil,
+  cal_add, cal_wd_of, cal_dim, cal_view, cal_view_shift, cal_view_y, cal_view_m, cal_month, cal_month_head } from "lumix/calendar";
+let zz: int[1];
+function init() {
+  cal_tick();
+  if (!cal_ok() || !cal_changed() || cal_ymd() != 20261211 || cal_y() != 2026 || cal_m() != 12 || cal_d() != 11) { zz[0] = 1 / zz[0]; }
+  if (cal_wd() != 4 || cal_wd_of(2026, 12, 11) != 4 || cal_wd_of(2000, 1, 1) != 5 || cal_wd_of(1970, 1, 1) != 3) { zz[0] = 1 / zz[0]; }
+  if (cal_lm() != 11 || cal_ld() != 3 || cal_leap()) { zz[0] = 1 / zz[0]; }
+  if (cal_days(1970, 1, 1) != 0 || cal_days(2026, 12, 17) != 20804 || cal_days(2000, 2, 29) != 11016) { zz[0] = 1 / zz[0]; }
+  if (cal_civil(11016) != 20000229 || cal_civil(-1) != 19691231 || cal_civil(20804) != 20261217) { zz[0] = 1 / zz[0]; }
+  if (cal_add(20261231, 1) != 20270101 || cal_add(20240301, -1) != 20240229 || cal_add(20261211, 365) != 20271211) { zz[0] = 1 / zz[0]; }
+  if (cal_dim(2024, 2) != 29 || cal_dim(1900, 2) != 28 || cal_dim(2000, 2) != 29 || cal_dim(2026, 4) != 30) { zz[0] = 1 / zz[0]; }
+  cal_view_shift(1);
+  if (cal_view_y() != 2027 || cal_view_m() != 1) { zz[0] = 1 / zz[0]; }
+  cal_view_shift(-13);
+  if (cal_view_y() != 2025 || cal_view_m() != 12) { zz[0] = 1 / zz[0]; }
+  cal_view(0, 0);
+  if (cal_view_y() != 2026 || cal_view_m() != 12) { zz[0] = 1 / zz[0]; }
+  cal_tick();
+  if (cal_changed()) { zz[0] = 1 / zz[0]; }
+}
+let tv = 0;
+function update(dt: time) {
+  cal_tick();
+  tv += int(dt);
+  if (tv >= 4000) { tv -= 4000; cal_view_shift(1); }
+}
+function draw() {
+  clear(#000000);
+  cal_month(2, 8, 27, 9, #ffffff, #ff4040, #000000, #ffcc00);   // fills (today) before any text(): card layer order
+  cal_month_head(2, 0, 27, #8080ff, #ff4040);
+}
+</script>
