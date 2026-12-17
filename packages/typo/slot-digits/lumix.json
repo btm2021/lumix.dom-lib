@@ -1,0 +1,23 @@
+{
+  "name": "typo/slot-digits",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A number spins like a slot machine and settles digit by digit from the left, holds, spins again",
+  "script": "index.djs",
+  "native": [],
+  "register": {
+    "kind": "text-effect",
+    "name": "slot-digits",
+    "functions": [
+      "slot_setup",
+      "slot_step"
+    ],
+    "step": "slot_step"
+  },
+  "cost": {
+    "card_vm_steps_max": 16,
+    "scene_pdp_bytes": 3616,
+    "scene_dpv_bytes": 692,
+    "measured": "packages/TESTS/run.py 2026-12-17, dpv_play (card dp + script VM on the host), 1000 frames, typo-slot-digits.dom"
+  }
+}

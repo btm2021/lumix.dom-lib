@@ -1,0 +1,36 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/fade-in: Letters fade in one after another, hold, fade out and loop.
+     marks: 46 185 291 -->
+<description>
+template: {id: test-typo-fade-in, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="c0" rect="57,22,6,8"><text id="w0" style="color: #ffd040">L</text></div>
+<div id="c1" rect="65,22,6,8"><text id="w1" style="color: #ffd040">U</text></div>
+<div id="c2" rect="73,22,6,8"><text id="w2" style="color: #ffd040">M</text></div>
+<div id="c3" rect="81,22,6,8"><text id="w3" style="color: #ffd040">I</text></div>
+<div id="c4" rect="89,22,6,8"><text id="w4" style="color: #ffd040">X</text></div>
+<div id="c6" rect="105,22,6,8"><text id="w6" style="color: #ffd040">S</text></div>
+<div id="c7" rect="113,22,6,8"><text id="w7" style="color: #ffd040">A</text></div>
+<div id="c8" rect="121,22,6,8"><text id="w8" style="color: #ffd040">L</text></div>
+<div id="c9" rect="129,22,6,8"><text id="w9" style="color: #ffd040">E</text></div>
+<div id="cap" rect="0,46,192,8"><text id="cp" style="color: #3a5a7a; text-align: center">typo/fade-in</text></div>
+</scene>
+<script>
+import { fadein_add, fadein_setup, fadein_step } from "typo/fade-in";
+function init() {
+  fadein_add(#w0);
+  fadein_add(#w1);
+  fadein_add(#w2);
+  fadein_add(#w3);
+  fadein_add(#w4);
+  fadein_add(#w6);
+  fadein_add(#w7);
+  fadein_add(#w8);
+  fadein_add(#w9);
+  fadein_setup(120ms, 500ms, 3s);
+}
+function update(dt: time) { fadein_step(dt); }
+</script>

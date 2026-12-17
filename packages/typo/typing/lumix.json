@@ -1,0 +1,25 @@
+{
+  "name": "typo/typing",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Typewriter: letters appear one by one, hold, clear and type again",
+  "script": "index.djs",
+  "native": [],
+  "register": {
+    "kind": "text-effect",
+    "name": "typing",
+    "functions": [
+      "typing_add",
+      "typing_setup",
+      "typing_step",
+      "typing_count"
+    ],
+    "step": "typing_step"
+  },
+  "cost": {
+    "card_vm_steps_max": 12,
+    "scene_pdp_bytes": 2688,
+    "scene_dpv_bytes": 1652,
+    "measured": "packages/TESTS/run.py 2026-12-17, dpv_play (card dp + script VM on the host), 1000 frames, typo-typing.dom"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "typo/slide-in",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Letters slide in from left, right, top or bottom while fading in, hold, fade out, loop",
+  "script": "index.djs",
+  "native": [],
+  "register": {
+    "kind": "text-effect",
+    "name": "slide-in",
+    "functions": [
+      "slidein_add",
+      "slidein_setup",
+      "slidein_step"
+    ],
+    "step": "slidein_step"
+  },
+  "cost": {
+    "card_vm_steps_max": 12,
+    "scene_pdp_bytes": 3264,
+    "scene_dpv_bytes": 2492,
+    "measured": "packages/TESTS/run.py 2026-12-17, dpv_play (card dp + script VM on the host), 1000 frames, typo-slide-in.dom"
+  }
+}

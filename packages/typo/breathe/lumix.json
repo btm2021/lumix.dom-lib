@@ -1,0 +1,24 @@
+{
+  "name": "typo/breathe",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Letters breathe: smooth brightness up and down, optional phase lag between letters; also fits one live text element",
+  "script": "index.djs",
+  "native": [],
+  "register": {
+    "kind": "text-effect",
+    "name": "breathe",
+    "functions": [
+      "breathe_add",
+      "breathe_setup",
+      "breathe_step"
+    ],
+    "step": "breathe_step"
+  },
+  "cost": {
+    "card_vm_steps_max": 14,
+    "scene_pdp_bytes": 1952,
+    "scene_dpv_bytes": 1080,
+    "measured": "packages/TESTS/run.py 2026-12-17, dpv_play (card dp + script VM on the host), 1000 frames, typo-breathe.dom"
+  }
+}

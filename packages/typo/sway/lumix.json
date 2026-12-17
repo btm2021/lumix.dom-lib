@@ -1,0 +1,24 @@
+{
+  "name": "typo/sway",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Letters sway sideways in a travelling sine wave (horizontal counterpart of typo/wave)",
+  "script": "index.djs",
+  "native": [],
+  "register": {
+    "kind": "text-effect",
+    "name": "sway",
+    "functions": [
+      "sway_add",
+      "sway_setup",
+      "sway_step"
+    ],
+    "step": "sway_step"
+  },
+  "cost": {
+    "card_vm_steps_max": 10,
+    "scene_pdp_bytes": 1520,
+    "scene_dpv_bytes": 904,
+    "measured": "packages/TESTS/run.py 2026-12-17, dpv_play (card dp + script VM on the host), 1000 frames, typo-sway.dom"
+  }
+}

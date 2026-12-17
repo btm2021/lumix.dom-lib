@@ -1,0 +1,24 @@
+{
+  "name": "typo/underline",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "An underline made of small segments draws left to right, holds, then wipes out left to right, loop",
+  "script": "index.djs",
+  "native": [],
+  "register": {
+    "kind": "text-effect",
+    "name": "underline",
+    "functions": [
+      "underline_add",
+      "underline_setup",
+      "underline_step"
+    ],
+    "step": "underline_step"
+  },
+  "cost": {
+    "card_vm_steps_max": 17,
+    "scene_pdp_bytes": 3392,
+    "scene_dpv_bytes": 1560,
+    "measured": "packages/TESTS/run.py 2026-12-17, dpv_play (card dp + script VM on the host), 1000 frames, typo-underline.dom"
+  }
+}

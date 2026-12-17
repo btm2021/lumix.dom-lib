@@ -1,0 +1,24 @@
+{
+  "name": "typo/blink",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Soft blink: on for a while, fade down, dim for a while, fade up (no hard flash); fits live text too",
+  "script": "index.djs",
+  "native": [],
+  "register": {
+    "kind": "text-effect",
+    "name": "blink",
+    "functions": [
+      "blink_add",
+      "blink_setup",
+      "blink_step"
+    ],
+    "step": "blink_step"
+  },
+  "cost": {
+    "card_vm_steps_max": 5,
+    "scene_pdp_bytes": 1568,
+    "scene_dpv_bytes": 1080,
+    "measured": "packages/TESTS/run.py 2026-12-17, dpv_play (card dp + script VM on the host), 1000 frames, typo-blink.dom"
+  }
+}

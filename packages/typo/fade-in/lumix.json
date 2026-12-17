@@ -1,0 +1,24 @@
+{
+  "name": "typo/fade-in",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Letters fade in one after another, hold, fade out and loop",
+  "script": "index.djs",
+  "native": [],
+  "register": {
+    "kind": "text-effect",
+    "name": "fade-in",
+    "functions": [
+      "fadein_add",
+      "fadein_setup",
+      "fadein_step"
+    ],
+    "step": "fadein_step"
+  },
+  "cost": {
+    "card_vm_steps_max": 10,
+    "scene_pdp_bytes": 2336,
+    "scene_dpv_bytes": 1444,
+    "measured": "packages/TESTS/run.py 2026-12-17, dpv_play (card dp + script VM on the host), 1000 frames, typo-fade-in.dom"
+  }
+}

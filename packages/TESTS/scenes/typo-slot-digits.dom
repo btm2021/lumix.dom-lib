@@ -1,0 +1,17 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/slot-digits: A number spins like a slot machine and settles digit by digit from the left, holds, spins again.
+     marks: 30 60 130 -->
+<description>
+template: {id: test-typo-slot-digits, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="a" rect="0,22,192,8"><text id="so" style="color: #ffd040; text-align: center">00000</text></div>
+<div id="cap" rect="0,46,192,8"><text id="cp" style="color: #3a5a7a; text-align: center">typo/slot-digits</text></div>
+</scene>
+<script seed="5">
+import { slot_setup, slot_step } from "typo/slot-digits";
+function init() { slot_setup(#so, 24680, 1400ms, 2500ms); }
+function update(dt: time) { slot_step(dt); }
+</script>

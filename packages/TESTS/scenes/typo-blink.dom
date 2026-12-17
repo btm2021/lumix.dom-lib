@@ -1,0 +1,28 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/blink: Soft blink: on for a while, fade down, dim for a while, fade up (no hard flash); fits live text too.
+     marks: 30 80 120 -->
+<description>
+template: {id: test-typo-blink, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="c0" rect="73,22,6,8"><text id="w0" style="color: #ff9060">M</text></div>
+<div id="c1" rect="81,22,6,8"><text id="w1" style="color: #ff9060">O</text></div>
+<div id="c3" rect="97,22,6,8"><text id="w3" style="color: #ff9060">C</text></div>
+<div id="c4" rect="105,22,6,8"><text id="w4" style="color: #ff9060">U</text></div>
+<div id="c5" rect="113,22,6,8"><text id="w5" style="color: #ff9060">A</text></div>
+<div id="cap" rect="0,46,192,8"><text id="cp" style="color: #3a5a7a; text-align: center">typo/blink</text></div>
+</scene>
+<script>
+import { blink_add, blink_setup, blink_step } from "typo/blink";
+function init() {
+  blink_add(#w0);
+  blink_add(#w1);
+  blink_add(#w3);
+  blink_add(#w4);
+  blink_add(#w5);
+  blink_setup(1200ms, 400ms, 40);
+}
+function update(dt: time) { blink_step(dt); }
+</script>

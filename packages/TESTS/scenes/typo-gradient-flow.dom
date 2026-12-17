@@ -1,0 +1,38 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/gradient-flow: A two-colour gradient flowing slowly along the letters; fits live text too (colour only).
+     marks: 60 150 300 -->
+<description>
+template: {id: test-typo-gradient-flow, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="c0" rect="53,22,6,8"><text id="w0" style="color: #ffd040">L</text></div>
+<div id="c1" rect="61,22,6,8"><text id="w1" style="color: #ffd040">U</text></div>
+<div id="c2" rect="69,22,6,8"><text id="w2" style="color: #ffd040">M</text></div>
+<div id="c3" rect="77,22,6,8"><text id="w3" style="color: #ffd040">I</text></div>
+<div id="c4" rect="85,22,6,8"><text id="w4" style="color: #ffd040">X</text></div>
+<div id="c6" rect="101,22,6,8"><text id="w6" style="color: #ffd040">S</text></div>
+<div id="c7" rect="109,22,6,8"><text id="w7" style="color: #ffd040">T</text></div>
+<div id="c8" rect="117,22,6,8"><text id="w8" style="color: #ffd040">O</text></div>
+<div id="c9" rect="125,22,6,8"><text id="w9" style="color: #ffd040">R</text></div>
+<div id="c10" rect="133,22,6,8"><text id="w10" style="color: #ffd040">E</text></div>
+<div id="cap" rect="0,46,192,8"><text id="cp" style="color: #3a5a7a; text-align: center">typo/gradient-flow</text></div>
+</scene>
+<script>
+import { gflow_add, gflow_setup, gflow_step } from "typo/gradient-flow";
+function init() {
+  gflow_add(#w0);
+  gflow_add(#w1);
+  gflow_add(#w2);
+  gflow_add(#w3);
+  gflow_add(#w4);
+  gflow_add(#w6);
+  gflow_add(#w7);
+  gflow_add(#w8);
+  gflow_add(#w9);
+  gflow_add(#w10);
+  gflow_setup(#ffd040, #ff4080, 4s, 48);
+}
+function update(dt: time) { gflow_step(dt); }
+</script>

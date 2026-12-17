@@ -1,0 +1,24 @@
+{
+  "name": "typo/bounce-in",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Letters drop in from above with a small bounce on landing, hold, fade out, loop",
+  "script": "index.djs",
+  "native": [],
+  "register": {
+    "kind": "text-effect",
+    "name": "bounce-in",
+    "functions": [
+      "bouncein_add",
+      "bouncein_setup",
+      "bouncein_step"
+    ],
+    "step": "bouncein_step"
+  },
+  "cost": {
+    "card_vm_steps_max": 11,
+    "scene_pdp_bytes": 2816,
+    "scene_dpv_bytes": 1880,
+    "measured": "packages/TESTS/run.py 2026-12-17, dpv_play (card dp + script VM on the host), 1000 frames, typo-bounce-in.dom"
+  }
+}

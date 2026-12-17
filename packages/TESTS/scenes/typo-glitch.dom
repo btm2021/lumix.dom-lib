@@ -1,0 +1,34 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/glitch: Rare, gentle glitch: now and then a letter jitters a few pixels and flashes cyan or magenta for a moment.
+     marks: 20 77 186 -->
+<description>
+template: {id: test-typo-glitch, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="c0" rect="61,22,6,8"><text id="w0" style="color: #d8e8ff">L</text></div>
+<div id="c1" rect="69,22,6,8"><text id="w1" style="color: #d8e8ff">U</text></div>
+<div id="c2" rect="77,22,6,8"><text id="w2" style="color: #d8e8ff">M</text></div>
+<div id="c3" rect="85,22,6,8"><text id="w3" style="color: #d8e8ff">I</text></div>
+<div id="c4" rect="93,22,6,8"><text id="w4" style="color: #d8e8ff">X</text></div>
+<div id="c6" rect="109,22,6,8"><text id="w6" style="color: #d8e8ff">L</text></div>
+<div id="c7" rect="117,22,6,8"><text id="w7" style="color: #d8e8ff">E</text></div>
+<div id="c8" rect="125,22,6,8"><text id="w8" style="color: #d8e8ff">D</text></div>
+<div id="cap" rect="0,46,192,8"><text id="cp" style="color: #3a5a7a; text-align: center">typo/glitch</text></div>
+</scene>
+<script seed="3">
+import { glitch_add, glitch_setup, glitch_step } from "typo/glitch";
+function init() {
+  glitch_add(#w0);
+  glitch_add(#w1);
+  glitch_add(#w2);
+  glitch_add(#w3);
+  glitch_add(#w4);
+  glitch_add(#w6);
+  glitch_add(#w7);
+  glitch_add(#w8);
+  glitch_setup(#d8e8ff, 1200ms, 2);
+}
+function update(dt: time) { glitch_step(dt); }
+</script>

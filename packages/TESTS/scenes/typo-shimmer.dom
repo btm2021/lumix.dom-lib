@@ -1,0 +1,32 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/shimmer: A band of light sweeps across letters (base colour to highlight colour), then rests, loop.
+     marks: 40 55 120 -->
+<description>
+template: {id: test-typo-shimmer, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="c0" rect="65,22,6,8"><text id="w0" style="color: #e0a020">G</text></div>
+<div id="c1" rect="73,22,6,8"><text id="w1" style="color: #e0a020">I</text></div>
+<div id="c2" rect="81,22,6,8"><text id="w2" style="color: #e0a020">A</text></div>
+<div id="c4" rect="97,22,6,8"><text id="w4" style="color: #e0a020">V</text></div>
+<div id="c5" rect="105,22,6,8"><text id="w5" style="color: #e0a020">A</text></div>
+<div id="c6" rect="113,22,6,8"><text id="w6" style="color: #e0a020">N</text></div>
+<div id="c7" rect="121,22,6,8"><text id="w7" style="color: #e0a020">G</text></div>
+<div id="cap" rect="0,46,192,8"><text id="cp" style="color: #3a5a7a; text-align: center">typo/shimmer</text></div>
+</scene>
+<script>
+import { shimmer_add, shimmer_setup, shimmer_step } from "typo/shimmer";
+function init() {
+  shimmer_add(#w0);
+  shimmer_add(#w1);
+  shimmer_add(#w2);
+  shimmer_add(#w4);
+  shimmer_add(#w5);
+  shimmer_add(#w6);
+  shimmer_add(#w7);
+  shimmer_setup(#e0a020, #ffffff, 1600ms, 3);
+}
+function update(dt: time) { shimmer_step(dt); }
+</script>

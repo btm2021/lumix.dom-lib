@@ -1,0 +1,23 @@
+{
+  "name": "typo/scan-bar",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A soft highlight bar sweeps across behind the text, fading in and out at the ends, then rests, loop",
+  "script": "index.djs",
+  "native": [],
+  "register": {
+    "kind": "text-effect",
+    "name": "scan-bar",
+    "functions": [
+      "scanbar_setup",
+      "scanbar_step"
+    ],
+    "step": "scanbar_step"
+  },
+  "cost": {
+    "card_vm_steps_max": 0,
+    "scene_pdp_bytes": 1248,
+    "scene_dpv_bytes": 520,
+    "measured": "packages/TESTS/run.py 2026-12-17, dpv_play (card dp + script VM on the host), 1000 frames, typo-scan-bar.dom"
+  }
+}

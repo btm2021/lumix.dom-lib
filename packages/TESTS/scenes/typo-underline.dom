@@ -1,0 +1,51 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/underline: An underline made of small segments draws left to right, holds, then wipes out left to right, loop.
+     marks: 25 100 190 -->
+<description>
+template: {id: test-typo-underline, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="a" rect="0,20,192,8"><text id="t1" style="color: #ffffff; text-align: center">LUMIX STORE</text></div>
+<div id="s0" rect="64,31,4,2" style="background: #ffd040"></div>
+<div id="s1" rect="68,31,4,2" style="background: #ffd040"></div>
+<div id="s2" rect="72,31,4,2" style="background: #ffd040"></div>
+<div id="s3" rect="76,31,4,2" style="background: #ffd040"></div>
+<div id="s4" rect="80,31,4,2" style="background: #ffd040"></div>
+<div id="s5" rect="84,31,4,2" style="background: #ffd040"></div>
+<div id="s6" rect="88,31,4,2" style="background: #ffd040"></div>
+<div id="s7" rect="92,31,4,2" style="background: #ffd040"></div>
+<div id="s8" rect="96,31,4,2" style="background: #ffd040"></div>
+<div id="s9" rect="100,31,4,2" style="background: #ffd040"></div>
+<div id="s10" rect="104,31,4,2" style="background: #ffd040"></div>
+<div id="s11" rect="108,31,4,2" style="background: #ffd040"></div>
+<div id="s12" rect="112,31,4,2" style="background: #ffd040"></div>
+<div id="s13" rect="116,31,4,2" style="background: #ffd040"></div>
+<div id="s14" rect="120,31,4,2" style="background: #ffd040"></div>
+<div id="s15" rect="124,31,4,2" style="background: #ffd040"></div>
+<div id="cap" rect="0,46,192,8"><text id="cp" style="color: #3a5a7a; text-align: center">typo/underline</text></div>
+</scene>
+<script>
+import { underline_add, underline_setup, underline_step } from "typo/underline";
+function init() {
+  underline_add(#s0);
+  underline_add(#s1);
+  underline_add(#s2);
+  underline_add(#s3);
+  underline_add(#s4);
+  underline_add(#s5);
+  underline_add(#s6);
+  underline_add(#s7);
+  underline_add(#s8);
+  underline_add(#s9);
+  underline_add(#s10);
+  underline_add(#s11);
+  underline_add(#s12);
+  underline_add(#s13);
+  underline_add(#s14);
+  underline_add(#s15);
+  underline_setup(700ms, 2s);
+}
+function update(dt: time) { underline_step(dt); }
+</script>
