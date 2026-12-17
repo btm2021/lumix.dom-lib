@@ -1,0 +1,68 @@
+{
+  "name": "fx/focus-lock",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A moving subject tracked by four focusing brackets that gradually lock (opaque canvas, card VM).",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 7300,
+      "min": 2200,
+      "max": 14000,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "tint",
+      "type": "enum",
+      "default": 3,
+      "min": 0,
+      "max": 3,
+      "label": "Bảng màu",
+      "options": [
+        "lagoon",
+        "honey",
+        "orchid",
+        "spring"
+      ]
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "focus-lock",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "period",
+        "type": "int",
+        "default": 7300,
+        "min": 2200,
+        "max": 14000,
+        "label": "Chu kỳ (ms)"
+      },
+      {
+        "name": "tint",
+        "type": "enum",
+        "default": 3,
+        "min": 0,
+        "max": 3,
+        "label": "Bảng màu",
+        "options": [
+          "lagoon",
+          "honey",
+          "orchid",
+          "spring"
+        ]
+      }
+    ]
+  },
+  "requires": {}
+}

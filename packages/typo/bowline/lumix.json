@@ -1,0 +1,37 @@
+{
+  "name": "typo/bowline",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A parabolic baseline arches in and out while its two end letters stay pinned.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 5300,
+      "label": "Chu kỳ (ms)",
+      "min": 2000,
+      "max": 16000
+    },
+    {
+      "name": "distance",
+      "type": "int",
+      "default": 8,
+      "label": "Biên độ (px)",
+      "min": 2,
+      "max": 12
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "bowline",
+    "functions": [
+      "bowline_add",
+      "bowline_setup",
+      "bowline_step"
+    ],
+    "step": "bowline_step"
+  },
+  "requires": {}
+}

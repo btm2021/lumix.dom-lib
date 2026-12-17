@@ -1,0 +1,37 @@
+{
+  "name": "typo/split-reveal",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Left and right halves slide together as two rigid groups, hold and reopen on a loop.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 6000,
+      "label": "Chu kỳ (ms)",
+      "min": 2000,
+      "max": 16000
+    },
+    {
+      "name": "distance",
+      "type": "int",
+      "default": 18,
+      "label": "Khoảng mở mỗi bên (px)",
+      "min": 2,
+      "max": 40
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "split-reveal",
+    "functions": [
+      "splitreveal_add",
+      "splitreveal_setup",
+      "splitreveal_step"
+    ],
+    "step": "splitreveal_step"
+  },
+  "requires": {}
+}

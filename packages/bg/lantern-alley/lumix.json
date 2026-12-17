@@ -1,0 +1,45 @@
+{
+  "name": "bg/lantern-alley",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Ribbed silk lanterns swaying on a suspended cable with golden tassels (opaque canvas, on-card script)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 5200,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "lantern-alley",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "period",
+        "type": "int",
+        "default": 5200,
+        "min": 3600,
+        "max": 24000,
+        "label": "Chu kỳ (ms)"
+      }
+    ]
+  },
+  "requires": {},
+  "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 812,
+    "measured": "devkit 92cced0, bg-lantern-alley.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+  }
+}

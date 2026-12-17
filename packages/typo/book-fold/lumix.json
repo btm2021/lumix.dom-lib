@@ -1,0 +1,37 @@
+{
+  "name": "typo/book-fold",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A hinged book fold compresses both sides toward the spine, then opens back to the full title.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 6300,
+      "label": "Chu kỳ (ms)",
+      "min": 4200,
+      "max": 16000
+    },
+    {
+      "name": "distance",
+      "type": "int",
+      "default": 9,
+      "label": "Biên độ (px)",
+      "min": 2,
+      "max": 12
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "book-fold",
+    "functions": [
+      "bookfold_add",
+      "bookfold_setup",
+      "bookfold_step"
+    ],
+    "step": "bookfold_step"
+  },
+  "requires": {}
+}

@@ -1,0 +1,71 @@
+{
+  "name": "bg/dunes",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Three silhouettes of drifting sand dunes with parallax and a sunlit ridge (opaque canvas, on-card script)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tone",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Bảng màu",
+      "options": [
+        "tea",
+        "marine",
+        "berry"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 18600,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "dunes",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "tone",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Bảng màu",
+        "options": [
+          "tea",
+          "marine",
+          "berry"
+        ]
+      },
+      {
+        "name": "period",
+        "type": "int",
+        "default": 18600,
+        "min": 3600,
+        "max": 24000,
+        "label": "Chu kỳ (ms)"
+      }
+    ]
+  },
+  "requires": {},
+  "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 884,
+    "measured": "devkit 92cced0, bg-dunes.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+  }
+}

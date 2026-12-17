@@ -1,0 +1,33 @@
+<!-- dom 2.0 -->
+<!-- typo/row-focus · marks: 30 216 413 -->
+<description>
+template: {id: test-typo-row-focus, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="basebg" rect="0,0,192,64" style="background: #0c191d"></div>
+<div rect="24,5,82,13"><text id="t0" style="font-family: pixel8; text-align: center; color: #ffc968">Cà phê đen</text></div>
+<div rect="115,5,56,13"><text id="v0" style="font-family: pixel8; text-align: center; color: #ffc968">25.000</text></div>
+<div rect="24,23,82,13"><text id="t1" style="font-family: pixel8; text-align: center; color: #ffc968">Trà đen</text></div>
+<div rect="115,23,56,13"><text id="v1" style="font-family: pixel8; text-align: center; color: #ffc968">30.000</text></div>
+<div rect="24,41,82,13"><text id="t2" style="font-family: pixel8; text-align: center; color: #ffc968">Mơ đá</text></div>
+<div rect="115,41,56,13"><text id="v2" style="font-family: pixel8; text-align: center; color: #ffc968">35.000</text></div>
+<div id="pin" rect="15,8,4,8" style="background: #66efb0"></div>
+</scene>
+<script seed="37">
+import { rowfocus_add, rowfocus_setup, rowfocus_step } from "typo/row-focus";
+function init() {
+  rowfocus_add(#t0);
+  rowfocus_add(#v0);
+  rowfocus_add(#t1);
+  rowfocus_add(#v1);
+  rowfocus_add(#t2);
+  rowfocus_add(#v2);
+  rowfocus_add(#pin);
+  rowfocus_setup(#89a2bd, #ffda77, 2900ms);
+}
+function update(dt: time) {
+  rowfocus_step(dt);
+}
+</script>

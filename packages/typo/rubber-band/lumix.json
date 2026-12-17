@@ -1,0 +1,37 @@
+{
+  "name": "typo/rubber-band",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "An elastic pull anchored at the first glyph releases into a damped horizontal oscillation.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 4600,
+      "label": "Chu kỳ (ms)",
+      "min": 3600,
+      "max": 16000
+    },
+    {
+      "name": "distance",
+      "type": "int",
+      "default": 20,
+      "label": "Độ kéo tổng (px)",
+      "min": 4,
+      "max": 32
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "rubber-band",
+    "functions": [
+      "rubberband_add",
+      "rubberband_setup",
+      "rubberband_step"
+    ],
+    "step": "rubberband_step"
+  },
+  "requires": {}
+}

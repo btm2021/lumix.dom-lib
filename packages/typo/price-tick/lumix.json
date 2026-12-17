@@ -1,0 +1,30 @@
+{
+  "name": "typo/price-tick",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A real price update adds an up or down indicator and briefly tints the value before returning to neutral.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "duration",
+      "type": "time",
+      "default": 1100,
+      "label": "Thời gian báo đổi giá (ms)",
+      "min": 500,
+      "max": 4000
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "price-tick",
+    "functions": [
+      "pricetick_add",
+      "pricetick_setup",
+      "pricetick_set",
+      "pricetick_step"
+    ],
+    "step": "pricetick_step"
+  },
+  "requires": {}
+}

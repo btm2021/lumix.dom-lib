@@ -1,0 +1,25 @@
+<!-- dom 2.0 -->
+<!-- typo/scramble · marks: 6 35 132 -->
+<description>
+template: {id: test-typo-scramble, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="basebg" rect="0,0,192,64" style="background: #0a111e"></div>
+<div id="rl" rect="7,52,31,1" style="background: #b1ea97"></div>
+<div id="rr" rect="154,52,31,1" style="background: #b1ea97"></div>
+<div rect="0,45,192,13"><text id="note" style="font-family: pixel8; text-align: center; color: #b1ea97">Mở khóa ưu đãi</text></div>
+<div rect="4,13,184,26"><text id="code" max="48" style="font-family: pixel16; text-align: center; color: #75ffcb">MẬT MÃ</text></div>
+</scene>
+<script seed="37">
+import { scramble_add, scramble_setup, scramble_show, scramble_step } from "typo/scramble";
+function init() {
+  scramble_add(#code);
+  scramble_setup(2400ms);
+  scramble_show("MẬT MÃ");
+}
+function update(dt: time) {
+  scramble_step(dt);
+}
+</script>

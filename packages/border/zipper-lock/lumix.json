@@ -1,0 +1,56 @@
+{
+  "name": "border/zipper-lock",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Paired zipper teeth slide into a closed seam behind two travelling sliders on an opaque canvas.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "theme",
+      "type": "enum",
+      "default": 3,
+      "min": 0,
+      "max": 3,
+      "label": "Bộ màu",
+      "options": [
+        "ocean",
+        "amber",
+        "jade",
+        "orchid"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 13700,
+      "min": 3200,
+      "max": 18000,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "reverse",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "label": "Chiều diễn hoạt",
+      "options": [
+        "forward",
+        "reverse"
+      ]
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "zipper-lock",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

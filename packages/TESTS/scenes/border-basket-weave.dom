@@ -1,0 +1,17 @@
+<!-- dom 2.0 -->
+<!-- Test of border/basket-weave at its defaults; three phases of the first cycle. -->
+<!-- marks: 12 73 143 -->
+<description>
+template: {id: test-border-basket-weave, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64"><canvas id="cv"></canvas></div>
+<script for="cv">
+import { setup, step, paint } from "border/basket-weave";
+function init() { setup(cv.w, cv.h, 0, 4900); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>
+</scene>

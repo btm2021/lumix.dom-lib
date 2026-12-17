@@ -1,0 +1,28 @@
+<!-- dom 2.0 -->
+<!-- typo/price-tick · marks: 8 124 240 -->
+<description>
+template: {id: test-typo-price-tick, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="basebg" rect="0,0,192,64" style="background: #0a111e"></div>
+<div id="rl" rect="7,52,17,1" style="background: #f1b35e"></div>
+<div id="rr" rect="168,52,17,1" style="background: #f1b35e"></div>
+<div rect="0,45,192,13"><text id="note" style="font-family: pixel8; text-align: center; color: #f1b35e">Đơn giá theo phiên</text></div>
+<div rect="4,13,184,26"><text id="tag" max="24" style="font-family: pixel16; text-align: center; color: #ffeed4">29000</text></div>
+</scene>
+<script seed="37">
+import { pricetick_add, pricetick_setup, pricetick_set, pricetick_step } from "typo/price-tick";
+let ageDemo = 0;
+function init() {
+  pricetick_add(#tag);
+  pricetick_setup(1100ms);
+  pricetick_set(29000);
+}
+function update(dt: time) {
+  pricetick_step(dt);
+  ageDemo = (ageDemo + clamp(int(dt), 0, 100)) % 4800;
+  pricetick_set(ageDemo < 1600 ? 29000 : (ageDemo < 3200 ? 32000 : 27000));
+}
+</script>

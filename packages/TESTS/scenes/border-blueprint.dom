@@ -1,0 +1,17 @@
+<!-- dom 2.0 -->
+<!-- Test of border/blueprint at its defaults; three phases of the first cycle. -->
+<!-- marks: 13 81 158 -->
+<description>
+template: {id: test-border-blueprint, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64"><canvas id="cv"></canvas></div>
+<script for="cv">
+import { setup, step, paint } from "border/blueprint";
+function init() { setup(cv.w, cv.h, 2, 5400); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>
+</scene>

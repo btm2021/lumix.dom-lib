@@ -1,0 +1,50 @@
+{
+  "name": "border/honey-cells",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A honeycomb rim with staggered cells filling and draining on an opaque card canvas.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "theme",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 7,
+      "label": "Cặp màu",
+      "options": [
+        "gold-orange",
+        "jade-gold",
+        "cyan-blue",
+        "pink-cyan",
+        "red-gold",
+        "silver-blue",
+        "pink-gold",
+        "green-cyan"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 6200,
+      "min": 2800,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "honey-cells",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {
+    "border/ring": "2.0.0"
+  }
+}

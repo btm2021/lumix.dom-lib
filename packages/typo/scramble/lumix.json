@@ -1,0 +1,30 @@
+{
+  "name": "typo/scramble",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Seeded code-wheel reveal on one text element; the complete original Unicode string is restored.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "duration",
+      "type": "time",
+      "default": 2400,
+      "label": "Thời gian chạy (ms)",
+      "min": 1600,
+      "max": 8000
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "scramble",
+    "functions": [
+      "scramble_add",
+      "scramble_setup",
+      "scramble_show",
+      "scramble_step"
+    ],
+    "step": "scramble_step"
+  },
+  "requires": {}
+}

@@ -1,0 +1,37 @@
+{
+  "name": "typo/crossroads",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Two static destinations exchange lanes in wide opposing arcs without swapping text data.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 11300,
+      "label": "Chu kỳ (ms)",
+      "min": 8000,
+      "max": 16000
+    },
+    {
+      "name": "distance",
+      "type": "int",
+      "default": 15,
+      "label": "Độ cao cung (px)",
+      "min": 10,
+      "max": 17
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "crossroads",
+    "functions": [
+      "crossroads_add",
+      "crossroads_setup",
+      "crossroads_step"
+    ],
+    "step": "crossroads_step"
+  },
+  "requires": {}
+}

@@ -1,0 +1,23 @@
+<!-- dom 2.0 -->
+<!-- typo/crossroads · marks: 25 262 406 -->
+<description>
+template: {id: test-typo-crossroads, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="basebg" rect="0,0,192,64" style="background: #131423"></div>
+<div rect="6,17,76,26"><text id="l0" style="font-family: pixel16; text-align: center; color: #ff90a3">HUẾ</text></div>
+<div rect="110,17,76,26"><text id="l1" style="font-family: pixel16; text-align: center; color: #67e4ff">HỘI AN</text></div>
+</scene>
+<script seed="37">
+import { crossroads_add, crossroads_setup, crossroads_step } from "typo/crossroads";
+function init() {
+  crossroads_add(#l0);
+  crossroads_add(#l1);
+  crossroads_setup(11300ms, 15);
+}
+function update(dt: time) {
+  crossroads_step(dt);
+}
+</script>

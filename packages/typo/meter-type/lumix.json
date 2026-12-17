@@ -1,0 +1,49 @@
+{
+  "name": "typo/meter-type",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A pair of slow harmonics drives a peak marker below each letter and tints its face by the level.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "base",
+      "type": "color",
+      "default": "#50afa6",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "accent",
+      "type": "color",
+      "default": "#ffdf73",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 6100,
+      "label": "Chu kỳ (ms)",
+      "min": 2000,
+      "max": 16000
+    },
+    {
+      "name": "distance",
+      "type": "int",
+      "default": 7,
+      "label": "Hành trình đỉnh (px)",
+      "min": 2,
+      "max": 9
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "meter-type",
+    "functions": [
+      "metertype_add",
+      "metertype_setup",
+      "metertype_step"
+    ],
+    "step": "metertype_step"
+  },
+  "requires": {}
+}

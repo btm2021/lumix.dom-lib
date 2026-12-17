@@ -1,0 +1,71 @@
+{
+  "name": "bg/ferris-wheel",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Eight suspended gondolas turning on a lit observation wheel (opaque canvas, on-card script)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tone",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Bảng màu",
+      "options": [
+        "orchid",
+        "lagoon",
+        "citrine"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 19700,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "ferris-wheel",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "tone",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Bảng màu",
+        "options": [
+          "orchid",
+          "lagoon",
+          "citrine"
+        ]
+      },
+      {
+        "name": "period",
+        "type": "int",
+        "default": 19700,
+        "min": 3600,
+        "max": 24000,
+        "label": "Chu kỳ (ms)"
+      }
+    ]
+  },
+  "requires": {},
+  "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 1660,
+    "measured": "devkit 92cced0, bg-ferris-wheel.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+  }
+}

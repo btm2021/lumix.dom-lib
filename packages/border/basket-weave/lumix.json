@@ -1,0 +1,50 @@
+{
+  "name": "border/basket-weave",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Overlapping strips that alternate between over and under in a woven frame on an opaque card canvas.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "theme",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 7,
+      "label": "Cặp màu",
+      "options": [
+        "gold-orange",
+        "jade-gold",
+        "cyan-blue",
+        "pink-cyan",
+        "red-gold",
+        "silver-blue",
+        "pink-gold",
+        "green-cyan"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 4900,
+      "min": 2800,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "basket-weave",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {
+    "border/ring": "2.0.0"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "typo/spiral-in",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Each letter follows a shrinking spiral into its typeset position, then locks in place.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "duration",
+      "type": "time",
+      "default": 3200,
+      "label": "Thời gian chạy (ms)",
+      "min": 2200,
+      "max": 8000
+    },
+    {
+      "name": "distance",
+      "type": "int",
+      "default": 10,
+      "label": "Biên độ (px)",
+      "min": 2,
+      "max": 12
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "spiral-in",
+    "functions": [
+      "spiralin_add",
+      "spiralin_setup",
+      "spiralin_step"
+    ],
+    "step": "spiralin_step"
+  },
+  "requires": {}
+}

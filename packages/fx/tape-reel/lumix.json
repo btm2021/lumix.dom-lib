@@ -1,0 +1,68 @@
+{
+  "name": "fx/tape-reel",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A cassette window with moving tape, rotating hubs and transferring reels (opaque canvas, card VM).",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 11500,
+      "min": 2200,
+      "max": 14000,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "tint",
+      "type": "enum",
+      "default": 1,
+      "min": 0,
+      "max": 3,
+      "label": "Bảng màu",
+      "options": [
+        "lagoon",
+        "honey",
+        "orchid",
+        "spring"
+      ]
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "tape-reel",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "period",
+        "type": "int",
+        "default": 11500,
+        "min": 2200,
+        "max": 14000,
+        "label": "Chu kỳ (ms)"
+      },
+      {
+        "name": "tint",
+        "type": "enum",
+        "default": 1,
+        "min": 0,
+        "max": 3,
+        "label": "Bảng màu",
+        "options": [
+          "lagoon",
+          "honey",
+          "orchid",
+          "spring"
+        ]
+      }
+    ]
+  },
+  "requires": {}
+}

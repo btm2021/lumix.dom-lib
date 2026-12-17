@@ -1,0 +1,37 @@
+{
+  "name": "typo/word-brackets",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A pair of inward-facing brackets closes around one headline and lights the lock point.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 4500,
+      "label": "Chu kỳ (ms)",
+      "min": 2000,
+      "max": 16000
+    },
+    {
+      "name": "distance",
+      "type": "int",
+      "default": 20,
+      "label": "Khoảng đóng (px)",
+      "min": 3,
+      "max": 36
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "word-brackets",
+    "functions": [
+      "wordbrackets_add",
+      "wordbrackets_setup",
+      "wordbrackets_step"
+    ],
+    "step": "wordbrackets_step"
+  },
+  "requires": {}
+}

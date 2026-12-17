@@ -1,0 +1,32 @@
+<!-- dom 2.0 -->
+<!-- typo/lyric-ball · marks: 2 81 148 -->
+<description>
+template: {id: test-typo-lyric-ball, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="basebg" rect="0,0,192,64" style="background: #11142c"></div>
+<div id="rl" rect="7,52,27,1" style="background: #9db2f5"></div>
+<div id="rr" rect="158,52,27,1" style="background: #9db2f5"></div>
+<div rect="0,45,192,13"><text id="note" style="font-family: pixel8; text-align: center; color: #9db2f5">Nhịp đọc cho bé</text></div>
+<div rect="2,27,46,13"><text id="s0" style="font-family: pixel8; text-align: center; color: #9bcaff">LÊN</text></div>
+<div rect="49,27,46,13"><text id="s1" style="font-family: pixel8; text-align: center; color: #9bcaff">RỪNG</text></div>
+<div rect="96,27,46,13"><text id="s2" style="font-family: pixel8; text-align: center; color: #9bcaff">XUỐNG</text></div>
+<div rect="143,27,46,13"><text id="s3" style="font-family: pixel8; text-align: center; color: #9bcaff">BIỂN</text></div>
+<div id="dot" rect="23,26,4,4" style="background: #ffe461"></div>
+</scene>
+<script seed="37">
+import { lyricball_add, lyricball_setup, lyricball_step } from "typo/lyric-ball";
+function init() {
+  lyricball_add(#s0);
+  lyricball_add(#s1);
+  lyricball_add(#s2);
+  lyricball_add(#s3);
+  lyricball_add(#dot);
+  lyricball_setup(#addaff, #ffcc55, 4500ms, 14);
+}
+function update(dt: time) {
+  lyricball_step(dt);
+}
+</script>

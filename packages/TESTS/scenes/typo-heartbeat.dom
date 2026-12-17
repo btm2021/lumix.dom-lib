@@ -1,0 +1,38 @@
+<!-- dom 2.0 -->
+<!-- typo/heartbeat · marks: 4 28 78 -->
+<description>
+template: {id: test-typo-heartbeat, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="basebg" rect="0,0,192,64" style="background: #1b0812"></div>
+<div id="rl" rect="7,52,20,1" style="background: #f8909b"></div>
+<div id="rr" rect="165,52,20,1" style="background: #f8909b"></div>
+<div rect="0,45,192,13"><text id="note" style="font-family: pixel8; text-align: center; color: #f8909b">Ngày mới khỏe hơn</text></div>
+<div rect="28,13,16,26"><text id="l0" style="font-family: pixel16; text-align: center; color: #ffe1a9">N</text></div>
+<div rect="43,13,16,26"><text id="l1" style="font-family: pixel16; text-align: center; color: #ffe1a9">H</text></div>
+<div rect="58,13,16,26"><text id="l2" style="font-family: pixel16; text-align: center; color: #ffe1a9">Ị</text></div>
+<div rect="73,13,16,26"><text id="l3" style="font-family: pixel16; text-align: center; color: #ffe1a9">P</text></div>
+<div rect="101,13,16,26"><text id="l4" style="font-family: pixel16; text-align: center; color: #ffe1a9">S</text></div>
+<div rect="116,13,18,26"><text id="l5" style="font-family: pixel16; text-align: center; color: #ffe1a9">Ố</text></div>
+<div rect="133,13,16,26"><text id="l6" style="font-family: pixel16; text-align: center; color: #ffe1a9">N</text></div>
+<div rect="148,13,16,26"><text id="l7" style="font-family: pixel16; text-align: center; color: #ffe1a9">G</text></div>
+</scene>
+<script seed="37">
+import { heartbeat_add, heartbeat_setup, heartbeat_step } from "typo/heartbeat";
+function init() {
+  heartbeat_add(#l0);
+  heartbeat_add(#l1);
+  heartbeat_add(#l2);
+  heartbeat_add(#l3);
+  heartbeat_add(#l4);
+  heartbeat_add(#l5);
+  heartbeat_add(#l6);
+  heartbeat_add(#l7);
+  heartbeat_setup(#ff5683, #fff8c4, 3200ms);
+}
+function update(dt: time) {
+  heartbeat_step(dt);
+}
+</script>

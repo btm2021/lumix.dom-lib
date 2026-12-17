@@ -1,0 +1,49 @@
+{
+  "name": "typo/seesaw",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A straight baseline rocks about its midpoint and shifts warmth to the higher end.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "base",
+      "type": "color",
+      "default": "#5f9bff",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "accent",
+      "type": "color",
+      "default": "#ffd455",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 5900,
+      "label": "Chu kỳ (ms)",
+      "min": 2000,
+      "max": 16000
+    },
+    {
+      "name": "distance",
+      "type": "int",
+      "default": 8,
+      "label": "Biên độ (px)",
+      "min": 2,
+      "max": 12
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "seesaw",
+    "functions": [
+      "seesaw_add",
+      "seesaw_setup",
+      "seesaw_step"
+    ],
+    "step": "seesaw_step"
+  },
+  "requires": {}
+}

@@ -1,0 +1,29 @@
+{
+  "name": "typo/flap-board",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Character tiles exchange two preprinted captions with a staggered split-flap motion.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 8100,
+      "label": "Chu kỳ (ms)",
+      "min": 5200,
+      "max": 16000
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "flap-board",
+    "functions": [
+      "flapboard_add",
+      "flapboard_setup",
+      "flapboard_step"
+    ],
+    "step": "flapboard_step"
+  },
+  "requires": {}
+}

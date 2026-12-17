@@ -1,0 +1,29 @@
+{
+  "name": "typo/neon-flicker",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Sequential tube ignition with two soft voltage dips before each letter reaches steady light.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "duration",
+      "type": "time",
+      "default": 2700,
+      "label": "Thời gian chạy (ms)",
+      "min": 2400,
+      "max": 9000
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "neon-flicker",
+    "functions": [
+      "neonflicker_add",
+      "neonflicker_setup",
+      "neonflicker_step"
+    ],
+    "step": "neonflicker_step"
+  },
+  "requires": {}
+}

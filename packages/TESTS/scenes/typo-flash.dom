@@ -1,0 +1,38 @@
+<!-- dom 2.0 -->
+<!-- typo/flash · marks: 2 22 68 -->
+<description>
+template: {id: test-typo-flash, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="basebg" rect="0,0,192,64" style="background: #0a111e"></div>
+<div id="rl" rect="7,52,31,1" style="background: #edab80"></div>
+<div id="rr" rect="154,52,31,1" style="background: #edab80"></div>
+<div rect="0,45,192,13"><text id="note" style="font-family: pixel8; text-align: center; color: #edab80">Bộ sưu tập mới</text></div>
+<div rect="28,13,16,26"><text id="l0" style="font-family: pixel16; text-align: center; color: #ffe1a9">B</text></div>
+<div rect="43,13,18,26"><text id="l1" style="font-family: pixel16; text-align: center; color: #ffe1a9">Ừ</text></div>
+<div rect="60,13,16,26"><text id="l2" style="font-family: pixel16; text-align: center; color: #ffe1a9">N</text></div>
+<div rect="75,13,16,26"><text id="l3" style="font-family: pixel16; text-align: center; color: #ffe1a9">G</text></div>
+<div rect="103,13,16,26"><text id="l4" style="font-family: pixel16; text-align: center; color: #ffe1a9">S</text></div>
+<div rect="118,13,16,26"><text id="l5" style="font-family: pixel16; text-align: center; color: #ffe1a9">Á</text></div>
+<div rect="133,13,16,26"><text id="l6" style="font-family: pixel16; text-align: center; color: #ffe1a9">N</text></div>
+<div rect="148,13,16,26"><text id="l7" style="font-family: pixel16; text-align: center; color: #ffe1a9">G</text></div>
+</scene>
+<script seed="37">
+import { flash_add, flash_setup, flash_step } from "typo/flash";
+function init() {
+  flash_add(#l0);
+  flash_add(#l1);
+  flash_add(#l2);
+  flash_add(#l3);
+  flash_add(#l4);
+  flash_add(#l5);
+  flash_add(#l6);
+  flash_add(#l7);
+  flash_setup(#ff8744, 1150ms);
+}
+function update(dt: time) {
+  flash_step(dt);
+}
+</script>

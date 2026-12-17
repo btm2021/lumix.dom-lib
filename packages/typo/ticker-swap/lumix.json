@@ -1,0 +1,29 @@
+{
+  "name": "typo/ticker-swap",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A vertical two-line exchange crossfades the outgoing and incoming headlines at the ends of their travel.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 3500,
+      "label": "Thời gian cho mỗi câu (ms)",
+      "min": 2400,
+      "max": 20000
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "ticker-swap",
+    "functions": [
+      "tickerswap_add",
+      "tickerswap_setup",
+      "tickerswap_step"
+    ],
+    "step": "tickerswap_step"
+  },
+  "requires": {}
+}

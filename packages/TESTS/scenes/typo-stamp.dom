@@ -1,0 +1,36 @@
+<!-- dom 2.0 -->
+<!-- typo/stamp · marks: 6 20 35 -->
+<description>
+template: {id: test-typo-stamp, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="basebg" rect="0,0,192,64" style="background: #0a111e"></div>
+<div rect="0,45,192,13"><text id="note" style="font-family: pixel8; text-align: center; color: #8ebdc6">Xin cảm ơn quý khách</text></div>
+<div rect="19,13,18,26"><text id="l0" style="font-family: pixel16; text-align: center; color: #31efba">Đ</text></div>
+<div rect="36,13,16,26"><text id="l1" style="font-family: pixel16; text-align: center; color: #31efba">Ã</text></div>
+<div rect="64,13,18,26"><text id="l2" style="font-family: pixel16; text-align: center; color: #31efba">Đ</text></div>
+<div rect="81,13,16,26"><text id="l3" style="font-family: pixel16; text-align: center; color: #31efba">Ặ</text></div>
+<div rect="96,13,16,26"><text id="l4" style="font-family: pixel16; text-align: center; color: #31efba">T</text></div>
+<div rect="124,13,16,26"><text id="l5" style="font-family: pixel16; text-align: center; color: #31efba">C</text></div>
+<div rect="139,13,16,26"><text id="l6" style="font-family: pixel16; text-align: center; color: #31efba">H</text></div>
+<div rect="154,13,18,26"><text id="l7" style="font-family: pixel16; text-align: center; color: #31efba">Ỗ</text></div>
+</scene>
+<script seed="37">
+import { stamp_add, stamp_setup, stamp_step } from "typo/stamp";
+function init() {
+  stamp_add(#l0);
+  stamp_add(#l1);
+  stamp_add(#l2);
+  stamp_add(#l3);
+  stamp_add(#l4);
+  stamp_add(#l5);
+  stamp_add(#l6);
+  stamp_add(#l7);
+  stamp_setup(1000ms);
+}
+function update(dt: time) {
+  stamp_step(dt);
+}
+</script>

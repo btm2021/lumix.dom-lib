@@ -1,0 +1,35 @@
+{
+  "name": "typo/flash",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A single soft white exposure settles into the chosen ink colour on native text.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "base",
+      "type": "color",
+      "default": "#ff8744",
+      "label": "Màu chữ cuối"
+    },
+    {
+      "name": "duration",
+      "type": "time",
+      "default": 1150,
+      "label": "Thời gian chạy (ms)",
+      "min": 500,
+      "max": 5000
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "flash",
+    "functions": [
+      "flash_add",
+      "flash_setup",
+      "flash_step"
+    ],
+    "step": "flash_step"
+  },
+  "requires": {}
+}

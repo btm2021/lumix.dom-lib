@@ -1,0 +1,71 @@
+{
+  "name": "bg/zigzag",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "An offset herringbone fabric with three coloured bands travelling sideways (opaque canvas, on-card script)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tone",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Bảng màu",
+      "options": [
+        "jade",
+        "tea",
+        "orchid"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 5600,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "zigzag",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "tone",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Bảng màu",
+        "options": [
+          "jade",
+          "tea",
+          "orchid"
+        ]
+      },
+      {
+        "name": "period",
+        "type": "int",
+        "default": 5600,
+        "min": 3600,
+        "max": 24000,
+        "label": "Chu kỳ (ms)"
+      }
+    ]
+  },
+  "requires": {},
+  "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 648,
+    "measured": "devkit 92cced0, bg-zigzag.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+  }
+}

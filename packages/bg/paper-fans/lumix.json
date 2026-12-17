@@ -1,0 +1,71 @@
+{
+  "name": "bg/paper-fans",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Folding paper fans opening from offset pivots along the bottom of the panel (opaque canvas, on-card script)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tone",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Bảng màu",
+      "options": [
+        "rose",
+        "jade",
+        "indigo"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 12000,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "paper-fans",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "tone",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Bảng màu",
+        "options": [
+          "rose",
+          "jade",
+          "indigo"
+        ]
+      },
+      {
+        "name": "period",
+        "type": "int",
+        "default": 12000,
+        "min": 3600,
+        "max": 24000,
+        "label": "Chu kỳ (ms)"
+      }
+    ]
+  },
+  "requires": {},
+  "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 980,
+    "measured": "devkit 92cced0, bg-paper-fans.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "name": "typo/reading-lens",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A passing reading lens opens the spacing on both sides of its focus and lifts the selected glyph.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "base",
+      "type": "color",
+      "default": "#77d0ff",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "accent",
+      "type": "color",
+      "default": "#ffdf6b",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 5500,
+      "label": "Chu kỳ (ms)",
+      "min": 2000,
+      "max": 16000
+    },
+    {
+      "name": "distance",
+      "type": "int",
+      "default": 5,
+      "label": "Độ giãn (px)",
+      "min": 2,
+      "max": 9
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "reading-lens",
+    "functions": [
+      "readinglens_add",
+      "readinglens_setup",
+      "readinglens_step"
+    ],
+    "step": "readinglens_step"
+  },
+  "requires": {}
+}

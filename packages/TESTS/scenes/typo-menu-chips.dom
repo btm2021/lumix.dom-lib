@@ -1,0 +1,34 @@
+<!-- dom 2.0 -->
+<!-- typo/menu-chips · marks: 16 230 467 -->
+<description>
+template: {id: test-typo-menu-chips, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="basebg" rect="0,0,192,64" style="background: #16161c"></div>
+<div id="rl" rect="7,52,24,1" style="background: #f7b671"></div>
+<div id="rr" rect="161,52,24,1" style="background: #f7b671"></div>
+<div rect="0,45,192,13"><text id="note" style="font-family: pixel8; text-align: center; color: #f7b671">Thực đơn hôm nay</text></div>
+<div id="b0" rect="8,9,56,32" style="background: #ff9660"></div>
+<div rect="8,11,56,26"><text id="t0" style="font-family: pixel16; text-align: center; color: #ff9660">CƠM</text></div>
+<div id="b1" rect="68,9,56,32" style="background: #69f1d5"></div>
+<div rect="68,11,56,26"><text id="t1" style="font-family: pixel16; text-align: center; color: #69f1d5">PHỞ</text></div>
+<div id="b2" rect="128,9,56,32" style="background: #d981ff"></div>
+<div rect="128,11,56,26"><text id="t2" style="font-family: pixel16; text-align: center; color: #d981ff">BÚN</text></div>
+</scene>
+<script seed="37">
+import { menuchips_add, menuchips_setup, menuchips_step } from "typo/menu-chips";
+function init() {
+  menuchips_add(#b0);
+  menuchips_add(#t0);
+  menuchips_add(#b1);
+  menuchips_add(#t1);
+  menuchips_add(#b2);
+  menuchips_add(#t2);
+  menuchips_setup(3000ms);
+}
+function update(dt: time) {
+  menuchips_step(dt);
+}
+</script>

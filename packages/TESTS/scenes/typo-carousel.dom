@@ -1,0 +1,25 @@
+<!-- dom 2.0 -->
+<!-- typo/carousel · marks: 15 135 290 -->
+<description>
+template: {id: test-typo-carousel, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="basebg" rect="0,0,192,64" style="background: #120b19"></div>
+<div rect="4,19,184,26"><text id="w0" style="font-family: pixel16; text-align: center; color: #54f9d0">TRÀ</text></div>
+<div rect="4,19,184,26"><text id="w1" style="font-family: pixel16; text-align: center; color: #ffdb64">SỮA</text></div>
+<div rect="4,19,184,26"><text id="w2" style="font-family: pixel16; text-align: center; color: #ff76b1">KEM</text></div>
+</scene>
+<script seed="37">
+import { carousel_add, carousel_setup, carousel_step } from "typo/carousel";
+function init() {
+  carousel_add(#w0);
+  carousel_add(#w1);
+  carousel_add(#w2);
+  carousel_setup(11500ms, 49);
+}
+function update(dt: time) {
+  carousel_step(dt);
+}
+</script>

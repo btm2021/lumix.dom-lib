@@ -1,0 +1,16 @@
+<!-- dom 2.0 -->
+<!-- Test of border/zipper-lock with its default parameters. -->
+<description>
+template: {id: test-border-zipper-lock, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="nen" rect="0,0,192,64"><canvas id="cv"></canvas></div>
+</scene>
+<script for="cv" seed="7">
+import { setup, step, paint } from "border/zipper-lock";
+function init() { setup(cv.w, cv.h, 3, 13700, 0); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>

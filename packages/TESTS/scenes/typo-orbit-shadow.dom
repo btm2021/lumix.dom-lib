@@ -1,0 +1,26 @@
+<!-- dom 2.0 -->
+<!-- typo/orbit-shadow · marks: 5 80 190 -->
+<description>
+template: {id: test-typo-orbit-shadow, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="basebg" rect="0,0,192,64" style="background: #190917"></div>
+<div id="rl" rect="7,52,20,1" style="background: #d493ad"></div>
+<div id="rr" rect="165,52,20,1" style="background: #d493ad"></div>
+<div rect="0,45,192,13"><text id="note" style="font-family: pixel8; text-align: center; color: #d493ad">Xưởng in thủ công</text></div>
+<div rect="4,13,184,26"><text id="w0" style="font-family: pixel16; text-align: center; color: #8c316f">IN NỔI</text></div>
+<div rect="4,13,184,26"><text id="w1" style="font-family: pixel16; text-align: center; color: #ffed9e">IN NỔI</text></div>
+</scene>
+<script seed="37">
+import { orbitshadow_add, orbitshadow_setup, orbitshadow_step } from "typo/orbit-shadow";
+function init() {
+  orbitshadow_add(#w0);
+  orbitshadow_add(#w1);
+  orbitshadow_setup(5400ms, 3);
+}
+function update(dt: time) {
+  orbitshadow_step(dt);
+}
+</script>

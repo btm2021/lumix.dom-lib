@@ -1,0 +1,71 @@
+{
+  "name": "bg/lighthouse",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A tapered coastal beacon casting a slowly tilting beam above the water (opaque canvas, on-card script)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tone",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Bảng màu",
+      "options": [
+        "marine",
+        "indigo",
+        "berry"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 11600,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "lighthouse",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "tone",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Bảng màu",
+        "options": [
+          "marine",
+          "indigo",
+          "berry"
+        ]
+      },
+      {
+        "name": "period",
+        "type": "int",
+        "default": 11600,
+        "min": 3600,
+        "max": 24000,
+        "label": "Chu kỳ (ms)"
+      }
+    ]
+  },
+  "requires": {},
+  "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 1236,
+    "measured": "devkit 92cced0, bg-lighthouse.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+  }
+}

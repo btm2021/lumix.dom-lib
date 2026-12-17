@@ -1,0 +1,29 @@
+{
+  "name": "typo/menu-chips",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A reverse-video plate hands the active menu selection from one label to the next.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 3000,
+      "label": "Thời gian mỗi mục (ms)",
+      "min": 1800,
+      "max": 8000
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "menu-chips",
+    "functions": [
+      "menuchips_add",
+      "menuchips_setup",
+      "menuchips_step"
+    ],
+    "step": "menuchips_step"
+  },
+  "requires": {}
+}

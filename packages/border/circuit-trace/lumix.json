@@ -1,0 +1,50 @@
+{
+  "name": "border/circuit-trace",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Right-angle circuit traces with alternating via lights and charging pads on an opaque card canvas.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "theme",
+      "type": "enum",
+      "default": 7,
+      "min": 0,
+      "max": 7,
+      "label": "Cặp màu",
+      "options": [
+        "gold-orange",
+        "jade-gold",
+        "cyan-blue",
+        "pink-cyan",
+        "red-gold",
+        "silver-blue",
+        "pink-gold",
+        "green-cyan"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 4400,
+      "min": 2800,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "circuit-trace",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {
+    "border/ring": "2.0.0"
+  }
+}

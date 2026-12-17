@@ -1,0 +1,37 @@
+{
+  "name": "typo/anaglyph",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Red and cyan text plates drift out of registration and reunite under a white face.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 5600,
+      "label": "Chu kỳ (ms)",
+      "min": 2000,
+      "max": 16000
+    },
+    {
+      "name": "distance",
+      "type": "int",
+      "default": 3,
+      "label": "Độ tách màu (px)",
+      "min": 1,
+      "max": 6
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "anaglyph",
+    "functions": [
+      "anaglyph_add",
+      "anaglyph_setup",
+      "anaglyph_step"
+    ],
+    "step": "anaglyph_step"
+  },
+  "requires": {}
+}

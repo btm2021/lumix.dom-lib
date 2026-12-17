@@ -1,0 +1,56 @@
+{
+  "name": "border/ratchet",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A pawl lifts while the teeth advance one pitch, then seats into the next notch on an opaque LED border.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "theme",
+      "type": "enum",
+      "default": 1,
+      "min": 0,
+      "max": 3,
+      "label": "Bộ màu",
+      "options": [
+        "ocean",
+        "amber",
+        "jade",
+        "orchid"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 7900,
+      "min": 3200,
+      "max": 18000,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "reverse",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "label": "Chiều diễn hoạt",
+      "options": [
+        "forward",
+        "reverse"
+      ]
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "ratchet",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

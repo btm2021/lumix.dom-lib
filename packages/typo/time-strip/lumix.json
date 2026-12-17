@@ -1,0 +1,41 @@
+{
+  "name": "typo/time-strip",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A segmented cue strip empties under a fixed title; the title warms as its display interval ends.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "base",
+      "type": "color",
+      "default": "#ffdf68",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "accent",
+      "type": "color",
+      "default": "#ff7048",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 9500,
+      "label": "Thời lượng hiển thị (ms)",
+      "min": 5000,
+      "max": 30000
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "time-strip",
+    "functions": [
+      "timestrip_add",
+      "timestrip_setup",
+      "timestrip_step"
+    ],
+    "step": "timestrip_step"
+  },
+  "requires": {}
+}

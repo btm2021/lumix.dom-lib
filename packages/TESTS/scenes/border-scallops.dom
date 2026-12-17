@@ -1,0 +1,17 @@
+<!-- dom 2.0 -->
+<!-- Test of border/scallops at its defaults; three phases of the first cycle. -->
+<!-- marks: 15 90 176 -->
+<description>
+template: {id: test-border-scallops, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64"><canvas id="cv"></canvas></div>
+<script for="cv">
+import { setup, step, paint } from "border/scallops";
+function init() { setup(cv.w, cv.h, 2, 6000); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>
+</scene>

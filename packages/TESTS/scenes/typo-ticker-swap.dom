@@ -1,0 +1,25 @@
+<!-- dom 2.0 -->
+<!-- typo/ticker-swap · marks: 20 185 284 -->
+<description>
+template: {id: test-typo-ticker-swap, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="basebg" rect="0,0,192,64" style="background: #0a111e"></div>
+<div rect="4,18,184,26"><text id="w0" style="font-family: pixel16; text-align: center; color: #ffda78">BÁNH MÌ</text></div>
+<div rect="4,18,184,26"><text id="w1" style="font-family: pixel16; text-align: center; color: #ff9971">CÀ PHÊ</text></div>
+<div rect="4,18,184,26"><text id="w2" style="font-family: pixel16; text-align: center; color: #edfff7">SỮA TƯƠI</text></div>
+</scene>
+<script seed="37">
+import { tickerswap_add, tickerswap_setup, tickerswap_step } from "typo/ticker-swap";
+function init() {
+  tickerswap_add(#w0);
+  tickerswap_add(#w1);
+  tickerswap_add(#w2);
+  tickerswap_setup(3500ms);
+}
+function update(dt: time) {
+  tickerswap_step(dt);
+}
+</script>

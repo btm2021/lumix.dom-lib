@@ -1,0 +1,36 @@
+<!-- dom 2.0 -->
+<!-- typo/rubber-band · marks: 20 70 91 -->
+<description>
+template: {id: test-typo-rubber-band, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="basebg" rect="0,0,192,64" style="background: #0a111e"></div>
+<div id="rl" rect="7,52,24,1" style="background: #79b6ff"></div>
+<div id="rr" rect="161,52,24,1" style="background: #79b6ff"></div>
+<div rect="0,45,192,13"><text id="note" style="font-family: pixel8; text-align: center; color: #79b6ff">Lớp thể thao nhí</text></div>
+<div rect="29,14,16,26"><text id="l0" style="font-family: pixel16; text-align: center; color: #a0f86b">B</text></div>
+<div rect="46,14,16,26"><text id="l1" style="font-family: pixel16; text-align: center; color: #a0f86b">Ậ</text></div>
+<div rect="63,14,16,26"><text id="l2" style="font-family: pixel16; text-align: center; color: #a0f86b">T</text></div>
+<div rect="95,14,16,26"><text id="l3" style="font-family: pixel16; text-align: center; color: #a0f86b">N</text></div>
+<div rect="112,14,16,26"><text id="l4" style="font-family: pixel16; text-align: center; color: #a0f86b">H</text></div>
+<div rect="129,14,16,26"><text id="l5" style="font-family: pixel16; text-align: center; color: #a0f86b">Ả</text></div>
+<div rect="146,14,16,26"><text id="l6" style="font-family: pixel16; text-align: center; color: #a0f86b">Y</text></div>
+</scene>
+<script seed="37">
+import { rubberband_add, rubberband_setup, rubberband_step } from "typo/rubber-band";
+function init() {
+  rubberband_add(#l0);
+  rubberband_add(#l1);
+  rubberband_add(#l2);
+  rubberband_add(#l3);
+  rubberband_add(#l4);
+  rubberband_add(#l5);
+  rubberband_add(#l6);
+  rubberband_setup(4600ms, 20);
+}
+function update(dt: time) {
+  rubberband_step(dt);
+}
+</script>

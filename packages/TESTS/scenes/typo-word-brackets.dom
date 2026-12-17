@@ -1,0 +1,28 @@
+<!-- dom 2.0 -->
+<!-- typo/word-brackets · marks: 16 67 135 -->
+<description>
+template: {id: test-typo-word-brackets, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="basebg" rect="0,0,192,64" style="background: #181619"></div>
+<div id="rl" rect="7,52,27,1" style="background: #7bd0cb"></div>
+<div id="rr" rect="158,52,27,1" style="background: #7bd0cb"></div>
+<div rect="0,45,192,13"><text id="note" style="font-family: pixel8; text-align: center; color: #7bd0cb">Áp dụng hôm nay</text></div>
+<div rect="22,13,148,26"><text id="tag" style="font-family: pixel16; text-align: center; color: #ffe464">ƯU ĐÃI</text></div>
+<div rect="20,13,16,26"><text id="leftmark" style="font-family: pixel16; text-align: center; color: #6bdac7">[</text></div>
+<div rect="156,13,16,26"><text id="rightmark" style="font-family: pixel16; text-align: center; color: #6bdac7">]</text></div>
+</scene>
+<script seed="37">
+import { wordbrackets_add, wordbrackets_setup, wordbrackets_step } from "typo/word-brackets";
+function init() {
+  wordbrackets_add(#tag);
+  wordbrackets_add(#leftmark);
+  wordbrackets_add(#rightmark);
+  wordbrackets_setup(4500ms, 20);
+}
+function update(dt: time) {
+  wordbrackets_step(dt);
+}
+</script>

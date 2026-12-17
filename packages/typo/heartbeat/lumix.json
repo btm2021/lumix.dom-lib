@@ -1,0 +1,41 @@
+{
+  "name": "typo/heartbeat",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Two rounded beats with a quiet interval tint text without turning the sign off.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "base",
+      "type": "color",
+      "default": "#ff5683",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "accent",
+      "type": "color",
+      "default": "#fff8c4",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 3200,
+      "label": "Chu kỳ (ms)",
+      "min": 2800,
+      "max": 16000
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "heartbeat",
+    "functions": [
+      "heartbeat_add",
+      "heartbeat_setup",
+      "heartbeat_step"
+    ],
+    "step": "heartbeat_step"
+  },
+  "requires": {}
+}

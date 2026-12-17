@@ -1,0 +1,29 @@
+{
+  "name": "typo/stamp",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A single offset press seats the text and dissipates a short two-pixel recoil.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "duration",
+      "type": "time",
+      "default": 1000,
+      "label": "Thời gian chạy (ms)",
+      "min": 800,
+      "max": 3000
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "stamp",
+    "functions": [
+      "stamp_add",
+      "stamp_setup",
+      "stamp_step"
+    ],
+    "step": "stamp_step"
+  },
+  "requires": {}
+}

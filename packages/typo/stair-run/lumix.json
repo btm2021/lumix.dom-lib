@@ -1,0 +1,37 @@
+{
+  "name": "typo/stair-run",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A stepped baseline builds one tread at a time and unwinds in reverse order.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 6400,
+      "label": "Chu kỳ (ms)",
+      "min": 2000,
+      "max": 16000
+    },
+    {
+      "name": "distance",
+      "type": "int",
+      "default": 12,
+      "label": "Tổng độ nâng (px)",
+      "min": 4,
+      "max": 16
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "stair-run",
+    "functions": [
+      "stairrun_add",
+      "stairrun_setup",
+      "stairrun_step"
+    ],
+    "step": "stairrun_step"
+  },
+  "requires": {}
+}

@@ -1,0 +1,38 @@
+<!-- dom 2.0 -->
+<!-- typo/rise-fade · marks: 8 70 153 -->
+<description>
+template: {id: test-typo-rise-fade, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="basebg" rect="0,0,192,64" style="background: #0a111e"></div>
+<div id="rl" rect="7,52,38,1" style="background: #77b5ff"></div>
+<div id="rr" rect="147,52,38,1" style="background: #77b5ff"></div>
+<div rect="0,45,192,13"><text id="note" style="font-family: pixel8; text-align: center; color: #77b5ff">Trà trái cây</text></div>
+<div rect="28,13,16,26"><text id="l0" style="font-family: pixel16; text-align: center; color: #80e1ff">M</text></div>
+<div rect="43,13,16,26"><text id="l1" style="font-family: pixel16; text-align: center; color: #80e1ff">Â</text></div>
+<div rect="58,13,16,26"><text id="l2" style="font-family: pixel16; text-align: center; color: #80e1ff">Y</text></div>
+<div rect="86,13,16,26"><text id="l3" style="font-family: pixel16; text-align: center; color: #80e1ff">T</text></div>
+<div rect="101,13,16,26"><text id="l4" style="font-family: pixel16; text-align: center; color: #80e1ff">R</text></div>
+<div rect="116,13,18,26"><text id="l5" style="font-family: pixel16; text-align: center; color: #80e1ff">Ắ</text></div>
+<div rect="133,13,16,26"><text id="l6" style="font-family: pixel16; text-align: center; color: #80e1ff">N</text></div>
+<div rect="148,13,16,26"><text id="l7" style="font-family: pixel16; text-align: center; color: #80e1ff">G</text></div>
+</scene>
+<script seed="37">
+import { risefade_add, risefade_setup, risefade_step } from "typo/rise-fade";
+function init() {
+  risefade_add(#l0);
+  risefade_add(#l1);
+  risefade_add(#l2);
+  risefade_add(#l3);
+  risefade_add(#l4);
+  risefade_add(#l5);
+  risefade_add(#l6);
+  risefade_add(#l7);
+  risefade_setup(6100ms, 10);
+}
+function update(dt: time) {
+  risefade_step(dt);
+}
+</script>

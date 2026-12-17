@@ -1,0 +1,36 @@
+<!-- dom 2.0 -->
+<!-- typo/karaoke · marks: 36 167 320 -->
+<description>
+template: {id: test-typo-karaoke, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="basebg" rect="0,0,192,64" style="background: #0f1120"></div>
+<div id="rl" rect="7,52,24,1" style="background: #ab97fc"></div>
+<div id="rr" rect="161,52,24,1" style="background: #ab97fc"></div>
+<div rect="0,45,192,13"><text id="note" style="font-family: pixel8; text-align: center; color: #ab97fc">Câu hát ven sông</text></div>
+<div rect="32,14,16,26"><text id="l0" style="font-family: pixel16; text-align: center; color: #8eacfd">N</text></div>
+<div rect="48,14,18,26"><text id="l1" style="font-family: pixel16; text-align: center; color: #8eacfd">Ắ</text></div>
+<div rect="66,14,16,26"><text id="l2" style="font-family: pixel16; text-align: center; color: #8eacfd">N</text></div>
+<div rect="82,14,16,26"><text id="l3" style="font-family: pixel16; text-align: center; color: #8eacfd">G</text></div>
+<div rect="112,14,16,26"><text id="l4" style="font-family: pixel16; text-align: center; color: #8eacfd">L</text></div>
+<div rect="128,14,16,26"><text id="l5" style="font-family: pixel16; text-align: center; color: #8eacfd">Ê</text></div>
+<div rect="144,14,16,26"><text id="l6" style="font-family: pixel16; text-align: center; color: #8eacfd">N</text></div>
+</scene>
+<script seed="37">
+import { karaoke_add, karaoke_setup, karaoke_step } from "typo/karaoke";
+function init() {
+  karaoke_add(#l0);
+  karaoke_add(#l1);
+  karaoke_add(#l2);
+  karaoke_add(#l3);
+  karaoke_add(#l4);
+  karaoke_add(#l5);
+  karaoke_add(#l6);
+  karaoke_setup(#8eacfd, #ffdf42, 6600ms);
+}
+function update(dt: time) {
+  karaoke_step(dt);
+}
+</script>

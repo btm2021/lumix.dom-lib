@@ -1,0 +1,30 @@
+<!-- dom 2.0 -->
+<!-- typo/motion-trail · marks: 10 80 155 -->
+<description>
+template: {id: test-typo-motion-trail, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="basebg" rect="0,0,192,64" style="background: #06162b"></div>
+<div id="rl" rect="7,52,13,1" style="background: #75cdff"></div>
+<div id="rr" rect="172,52,13,1" style="background: #75cdff"></div>
+<div rect="0,45,192,13"><text id="note" style="font-family: pixel8; text-align: center; color: #75cdff">Giao hàng nội thành</text></div>
+<div rect="4,13,184,26"><text id="w0" style="font-family: pixel16; text-align: center; color: #6ca9ff">TỐC ĐỘ</text></div>
+<div rect="4,13,184,26"><text id="w1" style="font-family: pixel16; text-align: center; color: #5cb5ff">TỐC ĐỘ</text></div>
+<div rect="4,13,184,26"><text id="w2" style="font-family: pixel16; text-align: center; color: #35d5ff">TỐC ĐỘ</text></div>
+<div rect="4,13,184,26"><text id="w3" style="font-family: pixel16; text-align: center; color: #fffcd4">TỐC ĐỘ</text></div>
+</scene>
+<script seed="37">
+import { motiontrail_add, motiontrail_setup, motiontrail_step } from "typo/motion-trail";
+function init() {
+  motiontrail_add(#w0);
+  motiontrail_add(#w1);
+  motiontrail_add(#w2);
+  motiontrail_add(#w3);
+  motiontrail_setup(4600ms, 25);
+}
+function update(dt: time) {
+  motiontrail_step(dt);
+}
+</script>

@@ -1,0 +1,49 @@
+{
+  "name": "typo/echo-pairs",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Two rings open from the central pair of letters; a smaller second jump follows each crest.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "base",
+      "type": "color",
+      "default": "#68dcca",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "accent",
+      "type": "color",
+      "default": "#fff1b4",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 4750,
+      "label": "Chu kỳ (ms)",
+      "min": 2000,
+      "max": 16000
+    },
+    {
+      "name": "distance",
+      "type": "int",
+      "default": 9,
+      "label": "Biên độ (px)",
+      "min": 2,
+      "max": 12
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "echo-pairs",
+    "functions": [
+      "echopairs_add",
+      "echopairs_setup",
+      "echopairs_step"
+    ],
+    "step": "echopairs_step"
+  },
+  "requires": {}
+}

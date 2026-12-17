@@ -1,0 +1,37 @@
+{
+  "name": "typo/pendulum",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A hanging word follows a constant-radius arc and pauses naturally at both turning points.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 6200,
+      "label": "Chu kỳ (ms)",
+      "min": 3500,
+      "max": 16000
+    },
+    {
+      "name": "distance",
+      "type": "int",
+      "default": 32,
+      "label": "Chiều dài dây ảo (px)",
+      "min": 10,
+      "max": 45
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "pendulum",
+    "functions": [
+      "pendulum_add",
+      "pendulum_setup",
+      "pendulum_step"
+    ],
+    "step": "pendulum_step"
+  },
+  "requires": {}
+}

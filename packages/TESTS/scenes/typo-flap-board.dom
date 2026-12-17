@@ -1,0 +1,58 @@
+<!-- dom 2.0 -->
+<!-- typo/flap-board · marks: 106 165 254 -->
+<description>
+template: {id: test-typo-flap-board, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="basebg" rect="0,0,192,64" style="background: #100d19"></div>
+<div id="rl" rect="7,53,31,1" style="background: #e3af89"></div>
+<div id="rr" rect="154,53,31,1" style="background: #e3af89"></div>
+<div rect="0,46,192,13"><text id="note" style="font-family: pixel8; text-align: center; color: #e3af89">Lịch khởi hành</text></div>
+<div id="ch0" rect="42,9,16,34" style="background: #282539"></div>
+<div id="hr0" rect="42,26,16,1" style="background: #0f0d1f"></div>
+<div rect="42,12,16,26"><text id="g00" style="font-family: pixel16; text-align: center; color: #ffe796">H</text></div>
+<div rect="42,12,16,26"><text id="g01" style="font-family: pixel16; text-align: center; color: #83eadb">Đ</text></div>
+<div id="ch1" rect="60,9,16,34" style="background: #282539"></div>
+<div id="hr1" rect="60,26,16,1" style="background: #0f0d1f"></div>
+<div rect="60,12,16,26"><text id="g10" style="font-family: pixel16; text-align: center; color: #ffe796">À</text></div>
+<div rect="60,12,16,26"><text id="g11" style="font-family: pixel16; text-align: center; color: #83eadb">À</text></div>
+<div id="ch2" rect="78,9,16,34" style="background: #282539"></div>
+<div id="hr2" rect="78,26,16,1" style="background: #0f0d1f"></div>
+<div rect="78,12,16,26"><text id="g20" style="font-family: pixel16; text-align: center; color: #ffe796"> </text></div>
+<div rect="78,12,16,26"><text id="g21" style="font-family: pixel16; text-align: center; color: #83eadb"> </text></div>
+<div id="ch3" rect="96,9,16,34" style="background: #282539"></div>
+<div id="hr3" rect="96,26,16,1" style="background: #0f0d1f"></div>
+<div rect="96,12,16,26"><text id="g30" style="font-family: pixel16; text-align: center; color: #ffe796">N</text></div>
+<div rect="96,12,16,26"><text id="g31" style="font-family: pixel16; text-align: center; color: #83eadb">L</text></div>
+<div id="ch4" rect="114,9,16,34" style="background: #282539"></div>
+<div id="hr4" rect="114,26,16,1" style="background: #0f0d1f"></div>
+<div rect="114,12,16,26"><text id="g40" style="font-family: pixel16; text-align: center; color: #ffe796">Ộ</text></div>
+<div rect="114,12,16,26"><text id="g41" style="font-family: pixel16; text-align: center; color: #83eadb">Ạ</text></div>
+<div id="ch5" rect="132,9,16,34" style="background: #282539"></div>
+<div id="hr5" rect="132,26,16,1" style="background: #0f0d1f"></div>
+<div rect="132,12,16,26"><text id="g50" style="font-family: pixel16; text-align: center; color: #ffe796">I</text></div>
+<div rect="132,12,16,26"><text id="g51" style="font-family: pixel16; text-align: center; color: #83eadb">T</text></div>
+</scene>
+<script seed="37">
+import { flapboard_add, flapboard_setup, flapboard_step } from "typo/flap-board";
+function init() {
+  flapboard_add(#g00);
+  flapboard_add(#g01);
+  flapboard_add(#g10);
+  flapboard_add(#g11);
+  flapboard_add(#g20);
+  flapboard_add(#g21);
+  flapboard_add(#g30);
+  flapboard_add(#g31);
+  flapboard_add(#g40);
+  flapboard_add(#g41);
+  flapboard_add(#g50);
+  flapboard_add(#g51);
+  flapboard_setup(8100ms);
+}
+function update(dt: time) {
+  flapboard_step(dt);
+}
+</script>

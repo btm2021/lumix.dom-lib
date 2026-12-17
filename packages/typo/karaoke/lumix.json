@@ -1,0 +1,41 @@
+{
+  "name": "typo/karaoke",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Progressive lyric coloring retains sung syllables, holds the last note and resets the entire line softly.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "base",
+      "type": "color",
+      "default": "#8eacfd",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "accent",
+      "type": "color",
+      "default": "#ffdf42",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 6600,
+      "label": "Chu kỳ (ms)",
+      "min": 3200,
+      "max": 16000
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "karaoke",
+    "functions": [
+      "karaoke_add",
+      "karaoke_setup",
+      "karaoke_step"
+    ],
+    "step": "karaoke_step"
+  },
+  "requires": {}
+}

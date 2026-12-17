@@ -1,0 +1,28 @@
+<!-- dom 2.0 -->
+<!-- typo/anaglyph · marks: 10 77 210 -->
+<description>
+template: {id: test-typo-anaglyph, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="basebg" rect="0,0,192,64" style="background: #130c20"></div>
+<div id="rl" rect="7,52,17,1" style="background: #ec83b8"></div>
+<div id="rr" rect="168,52,17,1" style="background: #ec83b8"></div>
+<div rect="0,45,192,13"><text id="note" style="font-family: pixel8; text-align: center; color: #ec83b8">Rạp phim cuối tuần</text></div>
+<div rect="4,13,184,26"><text id="w0" style="font-family: pixel16; text-align: center; color: #ff244e">ĐÊM PHIM</text></div>
+<div rect="4,13,184,26"><text id="w1" style="font-family: pixel16; text-align: center; color: #14c8e5">ĐÊM PHIM</text></div>
+<div rect="4,13,184,26"><text id="w2" style="font-family: pixel16; text-align: center; color: #fff4ff">ĐÊM PHIM</text></div>
+</scene>
+<script seed="37">
+import { anaglyph_add, anaglyph_setup, anaglyph_step } from "typo/anaglyph";
+function init() {
+  anaglyph_add(#w0);
+  anaglyph_add(#w1);
+  anaglyph_add(#w2);
+  anaglyph_setup(5600ms, 3);
+}
+function update(dt: time) {
+  anaglyph_step(dt);
+}
+</script>

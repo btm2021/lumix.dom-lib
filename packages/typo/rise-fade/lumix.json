@@ -1,0 +1,37 @@
+{
+  "name": "typo/rise-fade",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A staggered line of letters drifts upward and fades, then returns from below.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 6100,
+      "label": "Chu kỳ (ms)",
+      "min": 2000,
+      "max": 16000
+    },
+    {
+      "name": "distance",
+      "type": "int",
+      "default": 10,
+      "label": "Biên độ (px)",
+      "min": 2,
+      "max": 12
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "rise-fade",
+    "functions": [
+      "risefade_add",
+      "risefade_setup",
+      "risefade_step"
+    ],
+    "step": "risefade_step"
+  },
+  "requires": {}
+}

@@ -1,0 +1,56 @@
+{
+  "name": "border/wave-courier",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Envelopes move above an undulating ribbon on the edge of an opaque canvas.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "theme",
+      "type": "enum",
+      "default": 2,
+      "min": 0,
+      "max": 3,
+      "label": "Bộ màu",
+      "options": [
+        "ocean",
+        "amber",
+        "jade",
+        "orchid"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 10600,
+      "min": 3200,
+      "max": 18000,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "reverse",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "label": "Chiều diễn hoạt",
+      "options": [
+        "forward",
+        "reverse"
+      ]
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "wave-courier",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

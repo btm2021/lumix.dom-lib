@@ -1,0 +1,56 @@
+{
+  "name": "border/staccato",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Short and long notes pass a moving beat marker in a syncopated rhythm on the opaque LED rim.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "theme",
+      "type": "enum",
+      "default": 3,
+      "min": 0,
+      "max": 3,
+      "label": "Bộ màu",
+      "options": [
+        "ocean",
+        "amber",
+        "jade",
+        "orchid"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 7400,
+      "min": 3200,
+      "max": 18000,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "reverse",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "label": "Chiều diễn hoạt",
+      "options": [
+        "forward",
+        "reverse"
+      ]
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "staccato",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

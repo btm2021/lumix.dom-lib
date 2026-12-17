@@ -1,0 +1,37 @@
+{
+  "name": "typo/carousel",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Three short labels orbit on an ellipse; the nearest one brightens and the rear one recedes.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 11500,
+      "label": "Chu kỳ (ms)",
+      "min": 8000,
+      "max": 24000
+    },
+    {
+      "name": "distance",
+      "type": "int",
+      "default": 49,
+      "label": "Bán kính ngang (px)",
+      "min": 24,
+      "max": 65
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "carousel",
+    "functions": [
+      "carousel_add",
+      "carousel_setup",
+      "carousel_step"
+    ],
+    "step": "carousel_step"
+  },
+  "requires": {}
+}

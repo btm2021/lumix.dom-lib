@@ -1,0 +1,17 @@
+<!-- dom 2.0 -->
+<!-- Test of border/bow-tie at its defaults; three phases of the first cycle. -->
+<!-- marks: 13 82 161 -->
+<description>
+template: {id: test-border-bow-tie, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64"><canvas id="cv"></canvas></div>
+<script for="cv">
+import { setup, step, paint } from "border/bow-tie";
+function init() { setup(cv.w, cv.h, 6, 5500); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>
+</scene>

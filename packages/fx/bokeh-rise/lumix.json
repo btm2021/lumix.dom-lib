@@ -1,0 +1,68 @@
+{
+  "name": "fx/bokeh-rise",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Soft solid bokeh lights drifting up in staggered focal planes (opaque canvas, card VM).",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 9100,
+      "min": 2200,
+      "max": 14000,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "tint",
+      "type": "enum",
+      "default": 1,
+      "min": 0,
+      "max": 3,
+      "label": "Bảng màu",
+      "options": [
+        "lagoon",
+        "honey",
+        "orchid",
+        "spring"
+      ]
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "bokeh-rise",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "period",
+        "type": "int",
+        "default": 9100,
+        "min": 2200,
+        "max": 14000,
+        "label": "Chu kỳ (ms)"
+      },
+      {
+        "name": "tint",
+        "type": "enum",
+        "default": 1,
+        "min": 0,
+        "max": 3,
+        "label": "Bảng màu",
+        "options": [
+          "lagoon",
+          "honey",
+          "orchid",
+          "spring"
+        ]
+      }
+    ]
+  },
+  "requires": {}
+}

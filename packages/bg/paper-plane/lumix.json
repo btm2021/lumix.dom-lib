@@ -1,0 +1,71 @@
+{
+  "name": "bg/paper-plane",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A folded paper plane following a gentle arc with a dashed contrail (opaque canvas, on-card script)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tone",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Bảng màu",
+      "options": [
+        "marine",
+        "jade",
+        "citrine"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 16400,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "paper-plane",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "tone",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Bảng màu",
+        "options": [
+          "marine",
+          "jade",
+          "citrine"
+        ]
+      },
+      {
+        "name": "period",
+        "type": "int",
+        "default": 16400,
+        "min": 3600,
+        "max": 24000,
+        "label": "Chu kỳ (ms)"
+      }
+    ]
+  },
+  "requires": {},
+  "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 1140,
+    "measured": "devkit 92cced0, bg-paper-plane.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+  }
+}

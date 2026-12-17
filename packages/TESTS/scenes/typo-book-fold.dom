@@ -1,0 +1,36 @@
+<!-- dom 2.0 -->
+<!-- typo/book-fold · marks: 10 110 152 -->
+<description>
+template: {id: test-typo-book-fold, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="basebg" rect="0,0,192,64" style="background: #1d0c16"></div>
+<div id="rl" rect="7,52,20,1" style="background: #f5ab58"></div>
+<div id="rr" rect="165,52,20,1" style="background: #f5ab58"></div>
+<div rect="0,45,192,13"><text id="note" style="font-family: pixel8; text-align: center; color: #f5ab58">Góc đọc cuối tuần</text></div>
+<div rect="36,13,16,26"><text id="l0" style="font-family: pixel16; text-align: center; color: #ffb8aa">N</text></div>
+<div rect="51,13,16,26"><text id="l1" style="font-family: pixel16; text-align: center; color: #ffb8aa">H</text></div>
+<div rect="66,13,16,26"><text id="l2" style="font-family: pixel16; text-align: center; color: #ffb8aa">À</text></div>
+<div rect="94,13,16,26"><text id="l3" style="font-family: pixel16; text-align: center; color: #ffb8aa">S</text></div>
+<div rect="109,13,16,26"><text id="l4" style="font-family: pixel16; text-align: center; color: #ffb8aa">Á</text></div>
+<div rect="124,13,16,26"><text id="l5" style="font-family: pixel16; text-align: center; color: #ffb8aa">C</text></div>
+<div rect="139,13,16,26"><text id="l6" style="font-family: pixel16; text-align: center; color: #ffb8aa">H</text></div>
+</scene>
+<script seed="37">
+import { bookfold_add, bookfold_setup, bookfold_step } from "typo/book-fold";
+function init() {
+  bookfold_add(#l0);
+  bookfold_add(#l1);
+  bookfold_add(#l2);
+  bookfold_add(#l3);
+  bookfold_add(#l4);
+  bookfold_add(#l5);
+  bookfold_add(#l6);
+  bookfold_setup(6300ms, 9);
+}
+function update(dt: time) {
+  bookfold_step(dt);
+}
+</script>

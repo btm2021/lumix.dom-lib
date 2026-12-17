@@ -1,0 +1,37 @@
+{
+  "name": "typo/motion-trail",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A moving headline leaves three progressively dimmer delayed copies along an eased path.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 4600,
+      "label": "Chu kỳ (ms)",
+      "min": 2000,
+      "max": 16000
+    },
+    {
+      "name": "distance",
+      "type": "int",
+      "default": 25,
+      "label": "Quãng trượt mỗi bên (px)",
+      "min": 5,
+      "max": 42
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "motion-trail",
+    "functions": [
+      "motiontrail_add",
+      "motiontrail_setup",
+      "motiontrail_step"
+    ],
+    "step": "motiontrail_step"
+  },
+  "requires": {}
+}

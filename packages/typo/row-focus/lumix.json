@@ -1,0 +1,41 @@
+{
+  "name": "typo/row-focus",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A moving tab highlights matched item and price columns, preserving their alignment.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "base",
+      "type": "color",
+      "default": "#89a2bd",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "accent",
+      "type": "color",
+      "default": "#ffda77",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 2900,
+      "label": "Thời gian mỗi hàng (ms)",
+      "min": 2300,
+      "max": 8000
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "row-focus",
+    "functions": [
+      "rowfocus_add",
+      "rowfocus_setup",
+      "rowfocus_step"
+    ],
+    "step": "rowfocus_step"
+  },
+  "requires": {}
+}
