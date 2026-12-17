@@ -1,0 +1,39 @@
+<!-- dom 2.0 -->
+<!-- Dàn cảnh theo thời gian bằng gói lumix/timeline (kiểu GSAP): kênh số 0..15, scene đọc tl_val(kênh) gán
+     vào thuộc tính mỗi khung. Gói không giữ tay nắm phần tử: mọi gói chuyển động trên card theo kiểu "kéo" này. -->
+<description>
+template: {id: cookbook-timeline, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, example"
+</description>
+<style>
+.h { font-family: pixel16; color: #ffffff; }
+.p { font-family: pixel8; color: #ffd040; }
+</style>
+<scene size="192x64">
+<div id="d1" rect="8,4,184,26"><text id="tieu_de" class="h">GIẢM GIÁ</text></div>
+<div id="d2" rect="8,36,184,13"><text id="gia" class="p">Mọi món -20%</text></div>
+<div id="g2" rect="8,52,120,2" style="background: #ffd040"></div>
+</scene>
+<script>
+import { tl_new, tl_to, tl_offset, tl_wait, tl_repeat, tl_play, tl_step, tl_val } from "lumix/timeline";
+import { Ease } from "lumix/ease";
+let t = 0;
+function init() {
+  t = tl_new();
+  tl_to(t, 0, -30, 4, 600ms, Ease.out_back);   // kênh 0: y tiêu đề rơi xuống
+  tl_offset(t, -200ms);                        // chồng 200 ms
+  tl_to(t, 1, 0, 255, 400ms, Ease.linear);     // kênh 1: alpha dòng giá
+  tl_to(t, 2, -120, 0, 500ms, Ease.out_cubic); // kênh 2: thanh gạch chạy vào
+  tl_wait(t, 2500ms);
+  tl_to(t, 1, 255, 0, 300ms, Ease.linear);
+  tl_repeat(t, -1);                            // lặp mãi
+  tl_play(t);
+}
+function update(dt: time) {
+  tl_step(dt);
+  #tieu_de.y = tl_val(0);
+  #gia.alpha = tl_val(1);
+  g2.x = 8 + tl_val(2);
+}
+</script>

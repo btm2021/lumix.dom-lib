@@ -1,0 +1,28 @@
+<!-- dom 2.0 -->
+<!-- Giờ thật: import { clock, weekday, date } from "sys/clock". clock() = giây từ 00:00 giờ địa phương; trên máy
+     (dpv_play, Studio) là giờ giả cố định 08:00:00 ngày 2026-12-17 cộng thời gian khung. Chỉ ghi .text khi giá trị đổi. -->
+<description>
+template: {id: cookbook-clock, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, example"
+</description>
+<style>
+.h { font-family: pixel16; color: #ffffff; text-align: center; }
+.d { font-family: pixel8; color: #80c0ff; text-align: center; }
+</style>
+<scene size="192x64">
+<div id="d1" rect="0,6,192,26"><text id="gio" class="h" max="16">00:00:00</text></div>
+<div id="d2" rect="0,40,192,13"><text id="thu" class="d" max="24">-</text></div>
+</scene>
+<script>
+import { clock, weekday } from "sys/clock";
+let last = -1;
+function update(dt: time) {
+  let c = clock();
+  if (c == last) { return; }
+  last = c;
+  #gio.text = pad(c / 3600, 2) + ":" + pad(c / 60 % 60, 2) + ":" + pad(c % 60, 2);
+  let w = weekday();
+  #thu.text = w == 6 ? "Chủ nhật" : "Thứ " + str(w + 2);   // weekday(): 0 = thứ hai
+}
+</script>

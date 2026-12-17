@@ -1,0 +1,36 @@
+<!-- dom 2.0 -->
+<!-- Dùng gói dom-lib: import { ... } from "loại/tên" (bản đang có trên main); compiler chỉ gộp hàm được
+     dùng. Đây cũng là dạng cảnh test của một gói (packages/TESTS/scenes/loại-tên.dom): nền bg/aurora trên canvas, chữ
+     nảy vào từng ký tự bằng typo/bounce-in, hạt sparkles của runtime.
+     Cảnh có đúng một <script> ở mức ngoài; script của canvas (<script for="cv">) nằm TRONG <scene>. -->
+<description>
+template: {id: cookbook-use-packages, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, example"
+</description>
+<style>
+.c { font-family: pixel16; color: #ffffff; }
+</style>
+<scene size="192x64">
+<div id="nen" rect="0,0,192,64"><canvas id="cv"></canvas></div>
+<script for="cv" seed="7">
+import { setup, step, paint } from "bg/aurora";
+function init() { setup(cv.w, cv.h, 0, 64, 6, 12000); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>
+<particles id="sp" preset="sparkles" rect="0,0,192,64" count="12" seed="4"/>
+<div id="c0" rect="40,19,22,26"><text id="w0" class="c">L</text></div>
+<div id="c1" rect="62,19,22,26"><text id="w1" class="c">U</text></div>
+<div id="c2" rect="84,19,22,26"><text id="w2" class="c">M</text></div>
+<div id="c3" rect="106,19,22,26"><text id="w3" class="c">I</text></div>
+<div id="c4" rect="128,19,22,26"><text id="w4" class="c">X</text></div>
+</scene>
+<script>
+import { bouncein_add, bouncein_setup, bouncein_step } from "typo/bounce-in";
+function init() {
+  bouncein_add(#w0); bouncein_add(#w1); bouncein_add(#w2); bouncein_add(#w3); bouncein_add(#w4);
+  bouncein_setup(90ms, 600ms, 3s, 14);
+}
+function update(dt: time) { bouncein_step(dt); }
+</script>

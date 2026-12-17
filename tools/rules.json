@@ -1,0 +1,45 @@
+{
+  "_doc": "Submission rules shared by tools/review.py and devkit/lumix.mjs check. Change here, both follow.",
+  "kinds": [
+    "bg",
+    "fx",
+    "typo",
+    "border",
+    "clock"
+  ],
+  "publisher": "[a-z0-9][a-z0-9-]{1,31}",
+  "semver": "^(\\d+)\\.(\\d+)\\.(\\d+)(?:-([0-9A-Za-z.]+))?$",
+  "steps_max": 3000,
+  "frames": 1000,
+  "file_max": 65536,
+  "preview_max": 524288,
+  "preview_min_width": 192,
+  "package_files": [
+    "lumix.json",
+    "README.md",
+    "preview.png"
+  ],
+  "package_exts": [
+    ".djs",
+    ".dcss"
+  ],
+  "required_files": [
+    "README.md",
+    "preview.png",
+    "index.djs"
+  ],
+  "lang": "2.0",
+  "script": "index.djs",
+  "description_len": [
+    10,
+    200
+  ],
+  "param_types": [
+    "int",
+    "enum",
+    "bool",
+    "color",
+    "time",
+    "fix"
+  ]
+}

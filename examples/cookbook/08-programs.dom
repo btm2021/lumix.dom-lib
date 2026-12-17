@@ -1,0 +1,33 @@
+<!-- dom 2.0 -->
+<!-- program = trang của cảnh: dur (thời lượng), chạy lần lượt rồi lặp. Phần tử ngoài mọi program luôn hiện.
+     go(id) nhảy trang ở đầu khung sau. on("enter:id") chưa có trên card: đếm thời gian trong update() thay vào. -->
+<description>
+template: {id: cookbook-programs, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, example"
+</description>
+<style>
+.h { font-family: pixel16; color: #ffd040; text-align: center; }
+.p { font-family: pixel8; color: #ffffff; text-align: center; }
+@track hien { property: alpha; keys: 0% 0, 100% 255; }
+.in { tracks: hien 400ms enter; }
+</style>
+<scene size="192x64">
+<div id="khung" rect="0,62,192,2" style="background: #304060"></div>
+<program id="p1" dur="3s">
+  <div id="d1" rect="0,8,192,26"><text id="t1" class="h in">TRANG 1</text></div>
+  <div id="d2" rect="0,40,192,13"><text id="t2" class="p">Chào mừng</text></div>
+</program>
+<program id="p2" dur="3s">
+  <div id="d3" rect="0,8,192,26"><text id="t3" class="h in">TRANG 2</text></div>
+  <div id="d4" rect="0,40,192,13"><text id="t4" class="p">Thực đơn</text></div>
+</program>
+<program id="p3" dur="3s">
+  <div id="d5" rect="0,20,192,26"><text id="t5" class="h in">TRANG 3</text></div>
+</program>
+</scene>
+<script>
+let t = 0;
+// sau 20 s quay về trang 1 dù đang ở đâu (ví dụ go)
+function update(dt: time) { t += int(dt); if (t >= 20000) { t = 0; go(p1); } }
+</script>

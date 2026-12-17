@@ -1,0 +1,27 @@
+<!-- dom 2.0 -->
+<!-- Chuyển động không cần script: @track (bảng khoá của một thuộc tính) + tracks: trên phần tử.
+     Pha: enter (khi program hiện), loop (suốt lúc hiện), exit, once. mode: relative cộng vào vị trí tĩnh.
+     Card nhận track x, y, alpha; track color bị từ chối (đổi màu bằng script, xem 17-color). animation: pulse|blink|bounce|shake
+     (có sẵn) cũng được.
+     Bẫy kích thước: phần tử có track loop mà chính nó hoặc div cha có track enter/exit thì compiler trải vòng lặp suốt trang
+     (1 giờ): .pdp phình ~180 KB. Mỗi phần tử chỉ một loại: hoặc enter/exit, hoặc loop. -->
+<description>
+template: {id: cookbook-css-tracks, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, example"
+</description>
+<style>
+@track hien { property: alpha; keys: 0% 0, 100% 255; }
+@track nhun { property: y; keys: 0% 0, 50% -3, 100% 0; mode: relative; }
+@track troi { property: x; keys: 0% 0, 50% 12, 100% 0; mode: relative; }
+.a { font-family: pixel16; color: #ffffff; tracks: nhun 1000ms loop; }
+.b { font-family: pixel8; color: #ffd040; tracks: hien 800ms enter; }
+.c { font-family: pixel8; color: #ff4060; animation: pulse 1500ms infinite; }
+.d { background: #304060; tracks: troi 4000ms loop; }
+</style>
+<scene size="192x64">
+<div id="d1" rect="40,6,152,30"><text id="t1" class="a">SALE 50%</text></div>
+<div id="d2" rect="40,46,110,13"><text id="t2" class="b">Chỉ hôm nay</text></div>
+<div id="d3" rect="150,46,42,13"><text id="t3" class="c">HOT</text></div>
+<div id="vach" class="d" rect="40,40,100,2"></div>
+</scene>

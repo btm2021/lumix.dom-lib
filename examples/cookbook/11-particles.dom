@@ -1,0 +1,28 @@
+<!-- dom 2.0 -->
+<!-- Hạt: <particles preset="..."> do runtime vẽ (0 bước script). Preset: snow snow-heavy rain rain-heavy
+     confetti hearts petals mai leaves fireworks sparkles stars lanterns bubbles embers fireflies coins meteors lixi.
+     Thuộc tính đè preset: count emit angle spread speed speed-var gravity wind sway life fade colors alpha blend seed...
+     Script đổi được alpha (bật/tắt), x, y và e.restart(). seed cố định để ảnh xem trước ổn định. -->
+<description>
+template: {id: cookbook-particles, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, example"
+</description>
+<style>
+.t { font-family: pixel16; color: #ffffff; text-align: center; }
+</style>
+<scene size="192x64">
+<particles id="tuyet" preset="snow" rect="0,0,192,64" count="40" seed="3"/>
+<particles id="tia" rect="40,30,112,34" emit="bottom" angle="-90" spread="40" speed="18" speed-var="40" life="1800ms"
+  fade="out" colors="#ffb347,#ffe08a" count="24" blend="add" seed="9"/>
+<div id="d1" rect="0,18,192,26"><text id="t1" class="t">NOEL</text></div>
+</scene>
+<script>
+let t = 0;
+// 4 s tuyết, 4 s tia lửa
+function update(dt: time) {
+  t = (t + int(dt)) % 8000;
+  tuyet.alpha = t < 4000 ? 255 : 0;
+  tia.alpha = t < 4000 ? 0 : 255;
+}
+</script>

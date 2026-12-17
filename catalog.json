@@ -1,0 +1,5109 @@
+{
+ "schema": 1,
+ "packages": [
+  {
+   "name": "bg/aurora",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Slow vertical curtains of colour swaying like an aurora (paints every pixel; runs on the card) (imports bg/field)",
+   "register": "background",
+   "params": [
+    {
+     "name": "pal",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 5,
+     "label": "Bảng màu",
+     "options": [
+      "neon",
+      "ocean",
+      "fire",
+      "rainbow",
+      "gold",
+      "sunset"
+     ]
+    },
+    {
+     "name": "width",
+     "type": "int",
+     "default": 64,
+     "min": 24,
+     "max": 192,
+     "label": "Bề rộng màn (px)"
+    },
+    {
+     "name": "sway",
+     "type": "int",
+     "default": 6,
+     "min": 0,
+     "max": 20,
+     "label": "Độ nghiêng"
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 12000,
+     "min": 0,
+     "max": 60000,
+     "label": "Chu kỳ (ms, 0 = đứng)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, pal: int, width: int, sway: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 1536,
+    "us_avg": 45.3,
+    "measured": "bg-aurora.dom 2026-12-17: dpv_play (card dp + script VM on the host), 1000 frames of 16 ms"
+   },
+   "preview": "packages/bg/aurora/preview.png",
+   "tag": "bg/aurora@0.1.0"
+  },
+  {
+   "name": "bg/bokeh",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Soft glowing discs rising slowly and breathing on black; warm, cool or rose (runs on the card)",
+   "register": "background",
+   "params": [
+    {
+     "name": "count",
+     "type": "int",
+     "default": 10,
+     "min": 3,
+     "max": 16,
+     "label": "Số đĩa"
+    },
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Tông màu",
+     "options": [
+      "warm",
+      "cool",
+      "rose"
+     ]
+    },
+    {
+     "name": "speed",
+     "type": "int",
+     "default": 3,
+     "min": 1,
+     "max": 10,
+     "label": "Tốc độ trôi"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tone { warm, cool, rose }",
+    "function setup(w: int, h: int, count: int, tonev: int, speed: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 246,
+    "us_avg": 14.2,
+    "measured": "bg-bokeh.dom 2026-12-17: dpv_play (card dp + script VM on the host), 1000 frames of 16 ms"
+   },
+   "preview": "packages/bg/bokeh/preview.png",
+   "tag": "bg/bokeh@0.1.0"
+  },
+  {
+   "name": "bg/breathe",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Grid of dots breathing in a travelling wave; cyan, amber or violet (runs on the card)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Tông màu",
+     "options": [
+      "cyan",
+      "amber",
+      "violet"
+     ]
+    },
+    {
+     "name": "pitch",
+     "type": "int",
+     "default": 12,
+     "min": 8,
+     "max": 24,
+     "label": "Khoảng cách chấm (px)"
+    },
+    {
+     "name": "dot",
+     "type": "int",
+     "default": 3,
+     "min": 2,
+     "max": 6,
+     "label": "Cỡ chấm (px)"
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 4000,
+     "min": 1000,
+     "max": 10000,
+     "label": "Chu kỳ thở (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tone { cyan, amber, violet }",
+    "function setup(w: int, h: int, tonev: int, pitchv: int, dotv: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 156,
+    "us_avg": 7.9,
+    "measured": "bg-breathe.dom 2026-12-17: dpv_play (card dp + script VM on the host), 1000 frames of 16 ms"
+   },
+   "preview": "packages/bg/breathe/preview.png",
+   "tag": "bg/breathe@0.1.0"
+  },
+  {
+   "name": "bg/checker",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Checkerboard whose tiles turn through a palette with a diagonal wave (paints every pixel; runs on the card) (imports bg/field)",
+   "register": "background",
+   "params": [
+    {
+     "name": "pal",
+     "type": "enum",
+     "default": 4,
+     "min": 0,
+     "max": 5,
+     "label": "Bảng màu",
+     "options": [
+      "neon",
+      "ocean",
+      "fire",
+      "rainbow",
+      "gold",
+      "sunset"
+     ]
+    },
+    {
+     "name": "cell",
+     "type": "int",
+     "default": 12,
+     "min": 4,
+     "max": 32,
+     "label": "Cỡ ô (px)"
+    },
+    {
+     "name": "spread",
+     "type": "int",
+     "default": 8,
+     "min": 0,
+     "max": 32,
+     "label": "Độ lệch chéo"
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 6000,
+     "min": 0,
+     "max": 60000,
+     "label": "Chu kỳ (ms, 0 = đứng)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, pal: int, cell: int, spread: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 1056,
+    "us_avg": 9,
+    "measured": "bg-checker.dom 2026-12-17: dpv_play (card dp + script VM on the host), 1000 frames of 16 ms"
+   },
+   "preview": "packages/bg/checker/preview.png",
+   "tag": "bg/checker@0.1.0"
+  },
+  {
+   "name": "bg/chevron",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Chevrons (V shapes) sliding down in palette colours (paints every pixel; runs on the card) (imports bg/field)",
+   "register": "background",
+   "params": [
+    {
+     "name": "pal",
+     "type": "enum",
+     "default": 2,
+     "min": 0,
+     "max": 5,
+     "label": "Bảng màu",
+     "options": [
+      "neon",
+      "ocean",
+      "fire",
+      "rainbow",
+      "gold",
+      "sunset"
+     ]
+    },
+    {
+     "name": "turn",
+     "type": "int",
+     "default": 48,
+     "min": 16,
+     "max": 128,
+     "label": "Px mỗi vòng màu"
+    },
+    {
+     "name": "slope",
+     "type": "int",
+     "default": 2,
+     "min": 1,
+     "max": 4,
+     "label": "Độ dốc"
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 5000,
+     "min": 0,
+     "max": 60000,
+     "label": "Chu kỳ (ms, 0 = đứng)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, pal: int, turn: int, slope: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 1536,
+    "us_avg": 24.7,
+    "measured": "bg-chevron.dom 2026-12-17: dpv_play (card dp + script VM on the host), 1000 frames of 16 ms"
+   },
+   "preview": "packages/bg/chevron/preview.png",
+   "tag": "bg/chevron@0.1.0"
+  },
+  {
+   "name": "bg/clouds",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Clouds drifting over a banded night sky in two layers, far and near; dusk, dawn or storm (runs on the card)",
+   "register": "background",
+   "params": [
+    {
+     "name": "count",
+     "type": "int",
+     "default": 5,
+     "min": 2,
+     "max": 8,
+     "label": "Số đám mây"
+    },
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Tông màu",
+     "options": [
+      "dusk",
+      "dawn",
+      "storm"
+     ]
+    },
+    {
+     "name": "speed",
+     "type": "int",
+     "default": 2,
+     "min": 1,
+     "max": 6,
+     "label": "Tốc độ trôi"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tone { dusk, dawn, storm }",
+    "function setup(w: int, h: int, count: int, tonev: int, speed: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 843,
+    "us_avg": 1.9,
+    "measured": "bg-clouds.dom 2026-12-17: dpv_play (card dp + script VM on the host), 1000 frames of 16 ms"
+   },
+   "preview": "packages/bg/clouds/preview.png",
+   "tag": "bg/clouds@0.1.0"
+  },
+  {
+   "name": "bg/field",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Helper for cell-grid backgrounds: a value per cell made once, palette turned each frame, 6 constant palettes (no effect of its own)",
+   "register": null,
+   "params": [],
+   "requires": {},
+   "exports": [
+    "enum Pal { neon, ocean, fire, rainbow, gold, sunset }",
+    "function field_col(p: int, k: int): color",
+    "function field_grid(w: int, h: int, cw: int, ch: int): int",
+    "function field_cols(): int",
+    "function field_rows(): int",
+    "function field_cw(): int",
+    "function field_ch(): int",
+    "function field_cx(i: int): int",
+    "function field_cy(i: int): int",
+    "function field_px(i: int): int",
+    "function field_py(i: int): int",
+    "function field_set(i: int, val: int)",
+    "function field_speed(period: int)",
+    "function field_step(dt: time)",
+    "function field_paint(p: int)"
+   ],
+   "cost": null,
+   "preview": null,
+   "tag": "bg/field@0.1.0"
+  },
+  {
+   "name": "bg/fire",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Fire background: flame tongues made once at setup (sines + seeded noise), climbing by palette turn (paints every pixel) (imports bg/field)",
+   "register": "background",
+   "params": [
+    {
+     "name": "pal",
+     "type": "enum",
+     "default": 2,
+     "min": 0,
+     "max": 5,
+     "label": "Bảng màu",
+     "options": [
+      "neon",
+      "ocean",
+      "fire",
+      "rainbow",
+      "gold",
+      "sunset"
+     ]
+    },
+    {
+     "name": "cell",
+     "type": "int",
+     "default": 4,
+     "min": 2,
+     "max": 16,
+     "label": "Cỡ ô (px)"
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 1500,
+     "min": 500,
+     "max": 60000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "rough",
+     "type": "int",
+     "default": 24,
+     "min": 0,
+     "max": 64,
+     "label": "Độ nhiễu"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, pal: int, cell: int, period: int, rough: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_avg": 576.8,
+    "card_vm_steps_max": 1497,
+    "steps_per_frame_avg": 10324,
+    "steps_per_frame_max": 27040,
+    "scene_pdom_bytes": 11842,
+    "measured": "bg-fire.dom 2026-12-17: card = script VM (.dpv, dom2pdp + vmstat), steps_per_frame = rt2 host runtime (packages/TESTS/run.py), 1000 frames"
+   },
+   "preview": null,
+   "tag": "bg/fire@0.1.0"
+  },
+  {
+   "name": "bg/fireflies",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Fireflies wandering slowly and blinking on black; yellow-green, amber or cyan (runs on the card)",
+   "register": "background",
+   "params": [
+    {
+     "name": "count",
+     "type": "int",
+     "default": 12,
+     "min": 3,
+     "max": 16,
+     "label": "Số đom đóm"
+    },
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Tông màu",
+     "options": [
+      "lime",
+      "amber",
+      "cyan"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tone { lime, amber, cyan }",
+    "function setup(w: int, h: int, count: int, tonev: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 42,
+    "us_avg": 11,
+    "measured": "bg-fireflies.dom 2026-12-17: dpv_play (card dp + script VM on the host), 1000 frames of 16 ms"
+   },
+   "preview": "packages/bg/fireflies/preview.png",
+   "tag": "bg/fireflies@0.1.0"
+  },
+  {
+   "name": "bg/glow",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "A soft coloured glow in the middle of the canvas, breathing in and out; warm, pink or blue (runs on the card)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Tông màu",
+     "options": [
+      "warm",
+      "pink",
+      "blue"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 5000,
+     "min": 2000,
+     "max": 12000,
+     "label": "Chu kỳ thở (ms)"
+    },
+    {
+     "name": "size",
+     "type": "int",
+     "default": 60,
+     "min": 30,
+     "max": 100,
+     "label": "Cỡ tối đa (% khung)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tone { warm, pink, blue }",
+    "function setup(w: int, h: int, tonev: int, period: int, size: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 1256,
+    "us_avg": 3.3,
+    "measured": "bg-glow.dom 2026-12-17: dpv_play (card dp + script VM on the host), 1000 frames of 16 ms"
+   },
+   "preview": "packages/bg/glow/preview.png",
+   "tag": "bg/glow@0.1.0"
+  },
+  {
+   "name": "bg/gradient-shift",
+   "kind": "bg",
+   "version": "2.0.0",
+   "description": "Bands of a palette drifting across the canvas (paints every pixel; runs on the card) (imports bg/field)",
+   "register": "background",
+   "params": [
+    {
+     "name": "pal",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 5,
+     "label": "Bảng màu",
+     "options": [
+      "neon",
+      "ocean",
+      "fire",
+      "rainbow",
+      "gold",
+      "sunset"
+     ]
+    },
+    {
+     "name": "band",
+     "type": "int",
+     "default": 8,
+     "min": 2,
+     "max": 32,
+     "label": "Bề rộng dải (px)"
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 4000,
+     "min": 1000,
+     "max": 60000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "vertical",
+     "type": "bool",
+     "default": true,
+     "label": "Dải dọc"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, pal: int, band: int, period: int, vertical: bool)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_avg": 271.1,
+    "card_vm_steps_max": 809,
+    "steps_per_frame_avg": 706,
+    "steps_per_frame_max": 2069,
+    "scene_pdom_bytes": 10674,
+    "measured": "bg-gradient-shift.dom 2026-12-17: card = script VM (.dpv, dom2pdp + vmstat), steps_per_frame = rt2 host runtime (packages/TESTS/run.py), 1000 frames"
+   },
+   "preview": null,
+   "tag": "bg/gradient-shift@2.0.0"
+  },
+  {
+   "name": "bg/grid",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Thin grid of lines with bright crossings, drifting slowly; cyan, magenta or green (runs on the card)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Tông màu",
+     "options": [
+      "cyan",
+      "magenta",
+      "green"
+     ]
+    },
+    {
+     "name": "gap",
+     "type": "int",
+     "default": 16,
+     "min": 8,
+     "max": 32,
+     "label": "Ô lưới (px)"
+    },
+    {
+     "name": "speed",
+     "type": "int",
+     "default": 3,
+     "min": -10,
+     "max": 10,
+     "label": "Tốc độ trôi (âm = ngược)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tone { cyan, magenta, green }",
+    "function setup(w: int, h: int, tonev: int, gapv: int, speed: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 224,
+    "us_avg": 6.6,
+    "measured": "bg-grid.dom 2026-12-17: dpv_play (card dp + script VM on the host), 1000 frames of 16 ms"
+   },
+   "preview": "packages/bg/grid/preview.png",
+   "tag": "bg/grid@0.1.0"
+  },
+  {
+   "name": "bg/lava",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Lava-lamp blobs rising and sinking slowly with a bright core; lava, aqua or pink (runs on the card)",
+   "register": "background",
+   "params": [
+    {
+     "name": "count",
+     "type": "int",
+     "default": 4,
+     "min": 2,
+     "max": 6,
+     "label": "Số khối"
+    },
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Tông màu",
+     "options": [
+      "lava",
+      "aqua",
+      "pink"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 24000,
+     "min": 8000,
+     "max": 60000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "size",
+     "type": "int",
+     "default": 18,
+     "min": 8,
+     "max": 24,
+     "label": "Cỡ khối (px)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tone { lava, aqua, pink }",
+    "function setup(w: int, h: int, count: int, tonev: int, period: int, size: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 344,
+    "us_avg": 58.4,
+    "measured": "bg-lava.dom 2026-12-17: dpv_play (card dp + script VM on the host), 1000 frames of 16 ms"
+   },
+   "preview": "packages/bg/lava/preview.png",
+   "tag": "bg/lava@0.1.0"
+  },
+  {
+   "name": "bg/matrix",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Digital rain: lit glyphs running down columns with a fading trail; draws only the glyphs",
+   "register": "background",
+   "params": [
+    {
+     "name": "cols",
+     "type": "int",
+     "default": 16,
+     "min": 1,
+     "max": 16,
+     "label": "Số cột"
+    },
+    {
+     "name": "speed",
+     "type": "int",
+     "default": 4,
+     "min": 1,
+     "max": 10,
+     "label": "Tốc độ"
+    },
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Màu",
+     "options": [
+      "green",
+      "gold",
+      "blue"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, cols: int, speed: int, tonev: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_avg": 529,
+    "card_vm_steps_max": 791,
+    "steps_per_frame_avg": 4264,
+    "steps_per_frame_max": 5700,
+    "scene_pdom_bytes": 5043,
+    "measured": "bg-matrix.dom 2026-12-17: card = script VM (.dpv, dom2pdp + vmstat), steps_per_frame = rt2 host runtime (packages/TESTS/run.py), 1000 frames"
+   },
+   "preview": null,
+   "tag": "bg/matrix@0.1.0"
+  },
+  {
+   "name": "bg/meteor",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Shooting stars with fading tails across a faint starry sky, now and then; ice, gold or green (runs on the card)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Tông màu",
+     "options": [
+      "ice",
+      "gold",
+      "green"
+     ]
+    },
+    {
+     "name": "freq",
+     "type": "int",
+     "default": 4,
+     "min": 1,
+     "max": 10,
+     "label": "Tần suất sao băng"
+    },
+    {
+     "name": "stars",
+     "type": "int",
+     "default": 20,
+     "min": 0,
+     "max": 40,
+     "label": "Số sao nền"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tone { ice, gold, green }",
+    "function setup(w: int, h: int, tonev: int, freq: int, stars: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 78,
+    "us_avg": 16.7,
+    "measured": "bg-meteor.dom 2026-12-17: dpv_play (card dp + script VM on the host), 1000 frames of 16 ms"
+   },
+   "preview": "packages/bg/meteor/preview.png",
+   "tag": "bg/meteor@0.1.0"
+  },
+  {
+   "name": "bg/moon",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Moonlit night: a moon crossing the sky in a slow arc with a soft glow, a few twinkling stars (runs on the card)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Tông màu",
+     "options": [
+      "silver",
+      "gold",
+      "teal"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 90000,
+     "min": 20000,
+     "max": 300000,
+     "label": "Chu kỳ qua trời (ms)"
+    },
+    {
+     "name": "radius",
+     "type": "int",
+     "default": 8,
+     "min": 4,
+     "max": 12,
+     "label": "Bán kính trăng (px)"
+    },
+    {
+     "name": "stars",
+     "type": "int",
+     "default": 14,
+     "min": 0,
+     "max": 24,
+     "label": "Số sao"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tone { silver, gold, teal }",
+    "function setup(w: int, h: int, tonev: int, period: int, radius: int, stars: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 222,
+    "us_avg": 4.3,
+    "measured": "bg-moon.dom 2026-12-17: dpv_play (card dp + script VM on the host), 1000 frames of 16 ms"
+   },
+   "preview": "packages/bg/moon/preview.png",
+   "tag": "bg/moon@0.1.0"
+  },
+  {
+   "name": "bg/mosaic",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Mosaic of coloured tiles, a slow gradient with seeded noise, turning through a palette (paints every pixel; runs on the card) (imports bg/field)",
+   "register": "background",
+   "params": [
+    {
+     "name": "pal",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 5,
+     "label": "Bảng màu",
+     "options": [
+      "neon",
+      "ocean",
+      "fire",
+      "rainbow",
+      "gold",
+      "sunset"
+     ]
+    },
+    {
+     "name": "cell",
+     "type": "int",
+     "default": 8,
+     "min": 4,
+     "max": 32,
+     "label": "Cỡ ô (px)"
+    },
+    {
+     "name": "spread",
+     "type": "int",
+     "default": 64,
+     "min": 0,
+     "max": 255,
+     "label": "Độ nhiễu"
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8000,
+     "min": 0,
+     "max": 60000,
+     "label": "Chu kỳ (ms, 0 = đứng)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, pal: int, cell: int, spread: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 1121,
+    "us_avg": 51.9,
+    "measured": "bg-mosaic.dom 2026-12-17: dpv_play (card dp + script VM on the host), 1000 frames of 16 ms"
+   },
+   "preview": "packages/bg/mosaic/preview.png",
+   "tag": "bg/mosaic@0.1.0"
+  },
+  {
+   "name": "bg/plaid",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Woven plaid: crossing bands in palette colours, turning slowly (paints every pixel; runs on the card) (imports bg/field)",
+   "register": "background",
+   "params": [
+    {
+     "name": "pal",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 5,
+     "label": "Bảng màu",
+     "options": [
+      "neon",
+      "ocean",
+      "fire",
+      "rainbow",
+      "gold",
+      "sunset"
+     ]
+    },
+    {
+     "name": "turn",
+     "type": "int",
+     "default": 32,
+     "min": 8,
+     "max": 96,
+     "label": "Px mỗi ô dệt"
+    },
+    {
+     "name": "cell",
+     "type": "int",
+     "default": 6,
+     "min": 2,
+     "max": 8,
+     "label": "Cỡ ô trường (px)"
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7000,
+     "min": 0,
+     "max": 60000,
+     "label": "Chu kỳ (ms, 0 = đứng)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, pal: int, turn: int, cell: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 1375,
+    "us_avg": 50.1,
+    "measured": "bg-plaid.dom 2026-12-17: dpv_play (card dp + script VM on the host), 1000 frames of 16 ms"
+   },
+   "preview": "packages/bg/plaid/preview.png",
+   "tag": "bg/plaid@0.1.0"
+  },
+  {
+   "name": "bg/plasma",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Plasma background: a field of four sines made once at setup, palette turned each frame (paints every pixel) (imports bg/field)",
+   "register": "background",
+   "params": [
+    {
+     "name": "pal",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 5,
+     "label": "Bảng màu",
+     "options": [
+      "neon",
+      "ocean",
+      "fire",
+      "rainbow",
+      "gold",
+      "sunset"
+     ]
+    },
+    {
+     "name": "cell",
+     "type": "int",
+     "default": 8,
+     "min": 2,
+     "max": 32,
+     "label": "Cỡ ô (px)"
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 4000,
+     "min": 0,
+     "max": 60000,
+     "label": "Chu kỳ màu (ms, 0 = đứng)"
+    },
+    {
+     "name": "scale",
+     "type": "int",
+     "default": 3,
+     "min": 1,
+     "max": 8,
+     "label": "Cỡ vệt"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, pal: int, cell: int, period: int, scale: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_avg": 473.1,
+    "card_vm_steps_max": 1419,
+    "steps_per_frame_avg": 6808,
+    "steps_per_frame_max": 20614,
+    "scene_pdom_bytes": 12232,
+    "measured": "bg-plasma.dom 2026-12-17: card = script VM (.dpv, dom2pdp + vmstat), steps_per_frame = rt2 host runtime (packages/TESTS/run.py), 1000 frames"
+   },
+   "preview": null,
+   "tag": "bg/plasma@0.1.0"
+  },
+  {
+   "name": "bg/pond",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Raindrops on a pond: wide rounded rings spreading and fading on dark water; aqua, violet or green (runs on the card)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Tông màu",
+     "options": [
+      "aqua",
+      "violet",
+      "green"
+     ]
+    },
+    {
+     "name": "rain",
+     "type": "int",
+     "default": 3,
+     "min": 1,
+     "max": 10,
+     "label": "Mật độ giọt mưa"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tone { aqua, violet, green }",
+    "function setup(w: int, h: int, tonev: int, rain: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 845,
+    "us_avg": 5.9,
+    "measured": "bg-pond.dom 2026-12-17: dpv_play (card dp + script VM on the host), 1000 frames of 16 ms"
+   },
+   "preview": "packages/bg/pond/preview.png",
+   "tag": "bg/pond@0.1.0"
+  },
+  {
+   "name": "bg/ripple",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Rings spreading from the centre in palette colours, diamond or square (paints every pixel; runs on the card) (imports bg/field)",
+   "register": "background",
+   "params": [
+    {
+     "name": "pal",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 5,
+     "label": "Bảng màu",
+     "options": [
+      "neon",
+      "ocean",
+      "fire",
+      "rainbow",
+      "gold",
+      "sunset"
+     ]
+    },
+    {
+     "name": "gap",
+     "type": "int",
+     "default": 24,
+     "min": 8,
+     "max": 96,
+     "label": "Px mỗi vòng màu"
+    },
+    {
+     "name": "shape",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "label": "Dạng vòng",
+     "options": [
+      "diamond",
+      "square"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 5000,
+     "min": 0,
+     "max": 60000,
+     "label": "Chu kỳ (ms, 0 = đứng)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, pal: int, gap: int, shape: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 1536,
+    "us_avg": 33.8,
+    "measured": "bg-ripple.dom 2026-12-17: dpv_play (card dp + script VM on the host), 1000 frames of 16 ms"
+   },
+   "preview": "packages/bg/ripple/preview.png",
+   "tag": "bg/ripple@0.1.0"
+  },
+  {
+   "name": "bg/skyline",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Night city skyline: dark towers against a banded sky, windows lighting and going out, a red beacon (runs on the card)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Tông màu",
+     "options": [
+      "navy",
+      "dusk",
+      "teal"
+     ]
+    },
+    {
+     "name": "lit",
+     "type": "int",
+     "default": 40,
+     "min": 10,
+     "max": 70,
+     "label": "Tỉ lệ cửa sổ sáng (%)"
+    },
+    {
+     "name": "life",
+     "type": "int",
+     "default": 1000,
+     "min": 300,
+     "max": 5000,
+     "label": "Nhịp bật tắt (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tone { navy, dusk, teal }",
+    "function setup(w: int, h: int, tonev: int, lit: int, lifev: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 1470,
+    "us_avg": 2.8,
+    "measured": "bg-skyline.dom 2026-12-17: dpv_play (card dp + script VM on the host), 1000 frames of 16 ms"
+   },
+   "preview": "packages/bg/skyline/preview.png",
+   "tag": "bg/skyline@0.1.0"
+  },
+  {
+   "name": "bg/starfield",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Stars flying out of the centre (warp); draws only the stars",
+   "register": "background",
+   "params": [
+    {
+     "name": "count",
+     "type": "int",
+     "default": 48,
+     "min": 1,
+     "max": 64,
+     "label": "Số sao"
+    },
+    {
+     "name": "speed",
+     "type": "int",
+     "default": 6,
+     "min": 1,
+     "max": 20,
+     "label": "Tốc độ"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Màu sao",
+     "options": [
+      "white",
+      "warm",
+      "cold"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, count: int, speed: int, tintv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_avg": 240,
+    "card_vm_steps_max": 240,
+    "steps_per_frame_avg": 7236,
+    "steps_per_frame_max": 8369,
+    "scene_pdom_bytes": 4874,
+    "measured": "bg-starfield.dom 2026-12-17: card = script VM (.dpv, dom2pdp + vmstat), steps_per_frame = rt2 host runtime (packages/TESTS/run.py), 1000 frames"
+   },
+   "preview": null,
+   "tag": "bg/starfield@0.1.0"
+  },
+  {
+   "name": "bg/stars",
+   "kind": "bg",
+   "version": "2.0.0",
+   "description": "Parallax star field scrolling sideways, twinkling; black or preset sky (runs on the card)",
+   "register": "background",
+   "params": [
+    {
+     "name": "count",
+     "type": "int",
+     "default": 40,
+     "min": 1,
+     "max": 64,
+     "label": "Số sao"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Màu sao",
+     "options": [
+      "white",
+      "warm",
+      "cold"
+     ]
+    },
+    {
+     "name": "sky",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Nền trời",
+     "options": [
+      "black",
+      "night",
+      "navy"
+     ]
+    },
+    {
+     "name": "speedv",
+     "type": "int",
+     "default": -2,
+     "min": -10,
+     "max": 10,
+     "label": "Tốc độ trôi"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Sky { black, night, navy }",
+    "enum Tint { white, warm, cold }",
+    "function setup(w: int, h: int, count: int, tintv: int, skyv: int, speedv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_avg": 197.5,
+    "card_vm_steps_max": 200,
+    "steps_per_frame_avg": 3122,
+    "steps_per_frame_max": 3195,
+    "scene_pdom_bytes": 4420,
+    "measured": "bg-stars.dom 2026-12-17: card = script VM (.dpv, dom2pdp + vmstat), steps_per_frame = rt2 host runtime (packages/TESTS/run.py), 1000 frames"
+   },
+   "preview": null,
+   "tag": "bg/stars@2.0.0"
+  },
+  {
+   "name": "bg/stripes",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Diagonal stripes of a palette running across the canvas (paints every pixel; runs on the card) (imports bg/field)",
+   "register": "background",
+   "params": [
+    {
+     "name": "pal",
+     "type": "enum",
+     "default": 5,
+     "min": 0,
+     "max": 5,
+     "label": "Bảng màu",
+     "options": [
+      "neon",
+      "ocean",
+      "fire",
+      "rainbow",
+      "gold",
+      "sunset"
+     ]
+    },
+    {
+     "name": "turn",
+     "type": "int",
+     "default": 64,
+     "min": 16,
+     "max": 192,
+     "label": "Px mỗi vòng màu"
+    },
+    {
+     "name": "slant",
+     "type": "int",
+     "default": 6,
+     "min": -16,
+     "max": 16,
+     "label": "Độ nghiêng (px / 4 hàng)"
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 6000,
+     "min": 0,
+     "max": 60000,
+     "label": "Chu kỳ (ms, 0 = đứng)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, pal: int, turn: int, slant: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 1536,
+    "us_avg": 27,
+    "measured": "bg-stripes.dom 2026-12-17: dpv_play (card dp + script VM on the host), 1000 frames of 16 ms"
+   },
+   "preview": "packages/bg/stripes/preview.png",
+   "tag": "bg/stripes@0.1.0"
+  },
+  {
+   "name": "bg/sunset",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Sunset over the sea: banded sky, a sun sinking and rising slowly, a shimmering reflection (runs on the card)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Tông màu",
+     "options": [
+      "sunset",
+      "dusk",
+      "dawn"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 40000,
+     "min": 8000,
+     "max": 120000,
+     "label": "Chu kỳ lên xuống (ms)"
+    },
+    {
+     "name": "radius",
+     "type": "int",
+     "default": 8,
+     "min": 3,
+     "max": 12,
+     "label": "Bán kính mặt trời (px)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tone { sunset, dusk, dawn }",
+    "function setup(w: int, h: int, tonev: int, period: int, radius: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 839,
+    "us_avg": 10.9,
+    "measured": "bg-sunset.dom 2026-12-17: dpv_play (card dp + script VM on the host), 1000 frames of 16 ms"
+   },
+   "preview": "packages/bg/sunset/preview.png",
+   "tag": "bg/sunset@0.1.0"
+  },
+  {
+   "name": "bg/sweep",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "A soft band of light sweeping slowly across a dim tinted field, like a scanner; cyan, green or amber (runs on the card)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Tông màu",
+     "options": [
+      "cyan",
+      "green",
+      "amber"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 5000,
+     "min": 1500,
+     "max": 20000,
+     "label": "Chu kỳ quét (ms)"
+    },
+    {
+     "name": "width",
+     "type": "int",
+     "default": 16,
+     "min": 4,
+     "max": 32,
+     "label": "Độ dài đuôi (px)"
+    },
+    {
+     "name": "axis",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "label": "Hướng quét",
+     "options": [
+      "down",
+      "right"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tone { cyan, green, amber }",
+    "enum Axis { down, right }",
+    "function setup(w: int, h: int, tonev: int, period: int, width: int, axisv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 994,
+    "us_avg": 7.1,
+    "measured": "bg-sweep.dom 2026-12-17: dpv_play (card dp + script VM on the host), 1000 frames of 16 ms"
+   },
+   "preview": "packages/bg/sweep/preview.png",
+   "tag": "bg/sweep@0.1.0"
+  },
+  {
+   "name": "bg/waves",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Sea waves background: wavy bands made once at setup, rolling by palette turn (paints every pixel) (imports bg/field)",
+   "register": "background",
+   "params": [
+    {
+     "name": "pal",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 5,
+     "label": "Bảng màu",
+     "options": [
+      "neon",
+      "ocean",
+      "fire",
+      "rainbow",
+      "gold",
+      "sunset"
+     ]
+    },
+    {
+     "name": "cell",
+     "type": "int",
+     "default": 6,
+     "min": 2,
+     "max": 16,
+     "label": "Cỡ ô (px)"
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 3000,
+     "min": 0,
+     "max": 60000,
+     "label": "Chu kỳ (ms, 0 = đứng)"
+    },
+    {
+     "name": "amp",
+     "type": "int",
+     "default": 6,
+     "min": 0,
+     "max": 32,
+     "label": "Độ cao sóng (px)"
+    },
+    {
+     "name": "bands",
+     "type": "int",
+     "default": 2,
+     "min": 1,
+     "max": 8,
+     "label": "Số dải"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, pal: int, cell: int, period: int, amp: int, bands: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_avg": 430.8,
+    "card_vm_steps_max": 1332,
+    "steps_per_frame_avg": 6776,
+    "steps_per_frame_max": 21484,
+    "scene_pdom_bytes": 11927,
+    "measured": "bg-waves.dom 2026-12-17: card = script VM (.dpv, dom2pdp + vmstat), steps_per_frame = rt2 host runtime (packages/TESTS/run.py), 1000 frames"
+   },
+   "preview": null,
+   "tag": "bg/waves@0.1.0"
+  },
+  {
+   "name": "border/blink",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Canvas edge blinking, pulsing, or blinking top/bottom against left/right (imports border/ring)",
+   "register": "border",
+   "params": [
+    {
+     "name": "g",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 7,
+     "label": "Màu sáng",
+     "options": [
+      "gold",
+      "red",
+      "green",
+      "blue",
+      "white",
+      "pink",
+      "cyan",
+      "orange"
+     ]
+    },
+    {
+     "name": "thick",
+     "type": "int",
+     "default": 2,
+     "min": 1,
+     "max": 4,
+     "label": "Độ dày (px)"
+    },
+    {
+     "name": "mode",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Kiểu",
+     "options": [
+      "blink",
+      "pulse",
+      "alternate"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 1000,
+     "min": 100,
+     "max": 10000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "duty",
+     "type": "int",
+     "default": 50,
+     "min": 5,
+     "max": 95,
+     "label": "% thời gian sáng"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Blink { blink, pulse, alternate }",
+    "function setup(w: int, h: int, g: int, thick: int, modev: int, period: int, dutyv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_avg": 14.7,
+    "card_vm_steps_max": 66,
+    "steps_per_frame_avg": 82,
+    "steps_per_frame_max": 254,
+    "scene_pdom_bytes": 6897,
+    "measured": "border-blink.dom 2026-12-17: card = script VM (.dpv, dom2pdp + vmstat), steps_per_frame = rt2 host runtime (packages/TESTS/run.py), 1000 frames"
+   },
+   "preview": null,
+   "tag": "border/blink@0.1.0"
+  },
+  {
+   "name": "border/chase",
+   "kind": "border",
+   "version": "2.0.0",
+   "description": "Bright dashes running around the canvas edge over a dim frame (draws only frame pixels; runs on the card; imports border/ring)",
+   "register": "border",
+   "params": [
+    {
+     "name": "g",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 7,
+     "label": "Màu sáng",
+     "options": [
+      "gold",
+      "red",
+      "green",
+      "blue",
+      "white",
+      "pink",
+      "cyan",
+      "orange"
+     ]
+    },
+    {
+     "name": "thick",
+     "type": "int",
+     "default": 1,
+     "min": 1,
+     "max": 4,
+     "label": "Độ dày (px)"
+    },
+    {
+     "name": "dashv",
+     "type": "int",
+     "default": 6,
+     "min": 2,
+     "max": 32,
+     "label": "Độ dài vạch (px)"
+    },
+    {
+     "name": "speed",
+     "type": "int",
+     "default": 8,
+     "min": -20,
+     "max": 20,
+     "label": "Tốc độ"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, g: int, thick: int, dashv: int, speed: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_avg": 62.4,
+    "card_vm_steps_max": 126,
+    "steps_per_frame_avg": 1366,
+    "steps_per_frame_max": 2757,
+    "scene_pdom_bytes": 9306,
+    "measured": "border-chase.dom 2026-12-17: card = script VM (.dpv, dom2pdp + vmstat), steps_per_frame = rt2 host runtime (packages/TESTS/run.py), 1000 frames"
+   },
+   "preview": null,
+   "tag": "border/chase@2.0.0"
+  },
+  {
+   "name": "border/corners",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Glowing corner brackets, pulsing together or one after the other (imports border/ring)",
+   "register": "border",
+   "params": [
+    {
+     "name": "g",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 7,
+     "label": "Màu sáng",
+     "options": [
+      "gold",
+      "red",
+      "green",
+      "blue",
+      "white",
+      "pink",
+      "cyan",
+      "orange"
+     ]
+    },
+    {
+     "name": "thick",
+     "type": "int",
+     "default": 2,
+     "min": 1,
+     "max": 4,
+     "label": "Độ dày (px)"
+    },
+    {
+     "name": "arm",
+     "type": "int",
+     "default": 12,
+     "min": 3,
+     "max": 64,
+     "label": "Độ dài cạnh (px)"
+    },
+    {
+     "name": "mode",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "label": "Kiểu",
+     "options": [
+      "pulse",
+      "chase"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 1200,
+     "min": 200,
+     "max": 10000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Corners { pulse, chase }",
+    "function setup(w: int, h: int, g: int, thick: int, armv: int, modev: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_avg": 2.5,
+    "card_vm_steps_max": 16,
+    "steps_per_frame_avg": 190,
+    "steps_per_frame_max": 584,
+    "scene_pdom_bytes": 7938,
+    "measured": "border-corners.dom 2026-12-17: card = script VM (.dpv, dom2pdp + vmstat), steps_per_frame = rt2 host runtime (packages/TESTS/run.py), 1000 frames"
+   },
+   "preview": null,
+   "tag": "border/corners@0.1.0"
+  },
+  {
+   "name": "border/lights",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Chasing marquee bulbs around the canvas edge (imports border/ring)",
+   "register": "border",
+   "params": [
+    {
+     "name": "g",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 7,
+     "label": "Màu sáng",
+     "options": [
+      "gold",
+      "red",
+      "green",
+      "blue",
+      "white",
+      "pink",
+      "cyan",
+      "orange"
+     ]
+    },
+    {
+     "name": "size",
+     "type": "int",
+     "default": 2,
+     "min": 1,
+     "max": 4,
+     "label": "Cỡ bóng (px)"
+    },
+    {
+     "name": "gap",
+     "type": "int",
+     "default": 8,
+     "min": 4,
+     "max": 32,
+     "label": "Khoảng cách (px)"
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 150,
+     "min": 40,
+     "max": 2000,
+     "label": "Nhịp (ms)"
+    },
+    {
+     "name": "reverse",
+     "type": "bool",
+     "default": false,
+     "label": "Chạy ngược"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, g: int, size: int, gap: int, period: int, reverse: bool)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_avg": 13.7,
+    "card_vm_steps_max": 129,
+    "steps_per_frame_avg": 327,
+    "steps_per_frame_max": 2975,
+    "scene_pdom_bytes": 8285,
+    "measured": "border-lights.dom 2026-12-17: card = script VM (.dpv, dom2pdp + vmstat), steps_per_frame = rt2 host runtime (packages/TESTS/run.py), 1000 frames"
+   },
+   "preview": null,
+   "tag": "border/lights@0.1.0"
+  },
+  {
+   "name": "border/rainbow",
+   "kind": "border",
+   "version": "2.0.0",
+   "description": "A colour wheel (rainbow, gold, ice, fire) running around the canvas edge (draws only frame pixels; runs on the card; imports border/ring)",
+   "register": "border",
+   "params": [
+    {
+     "name": "thick",
+     "type": "int",
+     "default": 2,
+     "min": 1,
+     "max": 4,
+     "label": "Độ dày (px)"
+    },
+    {
+     "name": "segv",
+     "type": "int",
+     "default": 16,
+     "min": 4,
+     "max": 64,
+     "label": "Độ dài đoạn màu (px)"
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 3000,
+     "min": 500,
+     "max": 60000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "wheel",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Dải màu",
+     "options": [
+      "rainbow",
+      "gold",
+      "ice",
+      "fire"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Wheel { rainbow, gold, ice, fire }",
+    "function setup(w: int, h: int, thick: int, segv: int, period: int, wheelv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_avg": 15.9,
+    "card_vm_steps_max": 128,
+    "steps_per_frame_avg": 285,
+    "steps_per_frame_max": 2145,
+    "scene_pdom_bytes": 9811,
+    "measured": "border-rainbow.dom 2026-12-17: card = script VM (.dpv, dom2pdp + vmstat), steps_per_frame = rt2 host runtime (packages/TESTS/run.py), 1000 frames"
+   },
+   "preview": null,
+   "tag": "border/rainbow@2.0.0"
+  },
+  {
+   "name": "border/ring",
+   "kind": "border",
+   "version": "2.0.0",
+   "description": "Helper for border/* packages: perimeter coordinate, frame and dash drawers, 8 glow colours x 8 levels (constant colours for the card); no effect of its own",
+   "register": null,
+   "params": [],
+   "requires": {},
+   "exports": [
+    "enum Glow { gold, red, green, blue, white, pink, cyan, orange }",
+    "function glow(g: int, l: int): color",
+    "function ring_len(w: int, h: int): int",
+    "function ring_frame(w: int, h: int, t: int, g: int, l: int)",
+    "function ring_dashes(w: int, h: int, t: int, o: int, dash: int, period: int, g: int, l: int)",
+    "function ring_xy(w: int, h: int, s: int, p: int, y: bool): int"
+   ],
+   "cost": null,
+   "preview": null,
+   "tag": "border/ring@2.0.0"
+  },
+  {
+   "name": "clock/countdown",
+   "kind": "clock",
+   "version": "1.0.0",
+   "description": "Countdown to a time of day (daily or once) or to a date and time, from the card clock",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function countdown_setup(e: el, target: int, repeat: bool): int",
+    "function countdown_to_date(e: el, ymd: int, target: int): int",
+    "function countdown_left(s: int): int",
+    "function countdown_done(s: int): bool",
+    "function countdown_tick()"
+   ],
+   "cost": {
+    "steps_per_frame_avg": 16,
+    "steps_per_frame_max": 266,
+    "pdom_bytes_added": null,
+    "measured": "packages/TESTS/run.py 2026-12-12, host runtime, 1000 frames, clock-countdown.dom via .lsb, two slots (whole scene .pdom 4711 B)"
+   },
+   "preview": null,
+   "tag": "clock/countdown@1.0.0"
+  },
+  {
+   "name": "clock/digital",
+   "kind": "clock",
+   "version": "1.0.0",
+   "description": "Digital clock HH:MM[:SS] with blinking colon and optional date line from the card clock",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function clock_setup(e: el, seconds: bool, blinkv: bool)",
+    "function clock_date(d: el, withWeekday: bool)",
+    "function clock_tick()"
+   ],
+   "cost": {
+    "steps_per_frame_avg": 13,
+    "steps_per_frame_max": 70,
+    "pdom_bytes_added": null,
+    "measured": "packages/TESTS/run.py 2026-12-12, host runtime, 1000 frames, clock-digital.dom via .lsb, HH:MM:SS + date (whole scene .pdom 3164 B)"
+   },
+   "preview": null,
+   "tag": "clock/digital@1.0.0"
+  },
+  {
+   "name": "fx/bubbles",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Soap bubbles rising and wobbling, three sizes with a bright highlight (opaque canvas, runs on the card)",
+   "register": "effect",
+   "params": [
+    {
+     "name": "count",
+     "type": "int",
+     "default": 14,
+     "min": 1,
+     "max": 24,
+     "label": "Số bong bóng"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Màu",
+     "options": [
+      "cyan",
+      "pink",
+      "white"
+     ]
+    },
+    {
+     "name": "speedv",
+     "type": "int",
+     "default": 2,
+     "min": 1,
+     "max": 10,
+     "label": "Tốc độ nổi"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { cyan, pink, white }",
+    "function setup(w: int, h: int, count: int, tintv: int, speedv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/bubbles/preview.png",
+   "tag": "fx/bubbles@0.1.0"
+  },
+  {
+   "name": "fx/confetti",
+   "kind": "fx",
+   "version": "1.0.0",
+   "description": "Paper confetti falling and spinning in party, gold or pastel colours (opaque canvas, runs on the card)",
+   "register": "effect",
+   "params": [
+    {
+     "name": "count",
+     "type": "int",
+     "default": 32,
+     "min": 1,
+     "max": 40,
+     "label": "Số mảnh"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bộ màu",
+     "options": [
+      "party",
+      "gold",
+      "pastel"
+     ]
+    },
+    {
+     "name": "speedv",
+     "type": "int",
+     "default": 2,
+     "min": 1,
+     "max": 10,
+     "label": "Tốc độ rơi"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { party, gold, pastel }",
+    "function setup(w: int, h: int, count: int, tintv: int, speedv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": null,
+   "tag": "fx/confetti@1.0.0"
+  },
+  {
+   "name": "fx/dust",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Slow golden dust motes drifting upward with a faint sparkle (opaque canvas, runs on the card)",
+   "register": "effect",
+   "params": [
+    {
+     "name": "count",
+     "type": "int",
+     "default": 32,
+     "min": 1,
+     "max": 48,
+     "label": "Số hạt"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Màu",
+     "options": [
+      "gold",
+      "silver",
+      "rose"
+     ]
+    },
+    {
+     "name": "speedv",
+     "type": "int",
+     "default": 1,
+     "min": 1,
+     "max": 10,
+     "label": "Tốc độ trôi"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { gold, silver, rose }",
+    "function setup(w: int, h: int, count: int, tintv: int, speedv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/dust/preview.png",
+   "tag": "fx/dust@0.1.0"
+  },
+  {
+   "name": "fx/embers",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Glowing embers rising and cooling from hot yellow to dark red as they climb (opaque canvas, runs on the card)",
+   "register": "effect",
+   "params": [
+    {
+     "name": "count",
+     "type": "int",
+     "default": 36,
+     "min": 1,
+     "max": 40,
+     "label": "Số tàn lửa"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Màu",
+     "options": [
+      "fire",
+      "green",
+      "blue"
+     ]
+    },
+    {
+     "name": "speedv",
+     "type": "int",
+     "default": 2,
+     "min": 1,
+     "max": 10,
+     "label": "Tốc độ bay"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { fire, green, blue }",
+    "function setup(w: int, h: int, count: int, tintv: int, speedv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/embers/preview.png",
+   "tag": "fx/embers@0.1.0"
+  },
+  {
+   "name": "fx/fireflies",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Fireflies wandering on slow loops and pulsing softly (opaque canvas, runs on the card)",
+   "register": "effect",
+   "params": [
+    {
+     "name": "count",
+     "type": "int",
+     "default": 16,
+     "min": 1,
+     "max": 24,
+     "label": "Số đom đóm"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Màu",
+     "options": [
+      "lime",
+      "amber",
+      "blue"
+     ]
+    },
+    {
+     "name": "speedv",
+     "type": "int",
+     "default": 2,
+     "min": 1,
+     "max": 10,
+     "label": "Tốc độ"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { lime, amber, blue }",
+    "function setup(w: int, h: int, count: int, tintv: int, speedv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/fireflies/preview.png",
+   "tag": "fx/fireflies@0.1.0"
+  },
+  {
+   "name": "fx/fireworks",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Small fireworks: rings of sparks bursting, sagging and fading in turn at random spots (opaque canvas, runs on the card)",
+   "register": "effect",
+   "params": [
+    {
+     "name": "count",
+     "type": "int",
+     "default": 2,
+     "min": 1,
+     "max": 4,
+     "label": "Số quả cùng lúc"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bộ màu",
+     "options": [
+      "festive",
+      "warm",
+      "cool"
+     ]
+    },
+    {
+     "name": "size",
+     "type": "int",
+     "default": 18,
+     "min": 8,
+     "max": 28,
+     "label": "Bán kính (px)"
+    },
+    {
+     "name": "speedv",
+     "type": "int",
+     "default": 3,
+     "min": 1,
+     "max": 10,
+     "label": "Tốc độ"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { festive, warm, cool }",
+    "function setup(w: int, h: int, count: int, tintv: int, size: int, speedv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/fireworks/preview.png",
+   "tag": "fx/fireworks@0.1.0"
+  },
+  {
+   "name": "fx/hearts",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Small pixel hearts floating up with a soft sway, two sizes (opaque canvas, runs on the card)",
+   "register": "effect",
+   "params": [
+    {
+     "name": "count",
+     "type": "int",
+     "default": 12,
+     "min": 1,
+     "max": 24,
+     "label": "Số trái tim"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Màu",
+     "options": [
+      "pink",
+      "red",
+      "violet"
+     ]
+    },
+    {
+     "name": "speedv",
+     "type": "int",
+     "default": 2,
+     "min": 1,
+     "max": 10,
+     "label": "Tốc độ bay"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { pink, red, violet }",
+    "function setup(w: int, h: int, count: int, tintv: int, speedv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/hearts/preview.png",
+   "tag": "fx/hearts@0.1.0"
+  },
+  {
+   "name": "fx/leaves",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Autumn or green leaves tumbling down with a wide sway (opaque canvas, runs on the card)",
+   "register": "effect",
+   "params": [
+    {
+     "name": "count",
+     "type": "int",
+     "default": 14,
+     "min": 1,
+     "max": 24,
+     "label": "Số lá"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Màu lá",
+     "options": [
+      "autumn",
+      "green",
+      "mixed"
+     ]
+    },
+    {
+     "name": "speedv",
+     "type": "int",
+     "default": 2,
+     "min": 1,
+     "max": 10,
+     "label": "Tốc độ rơi"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { autumn, green, mixed }",
+    "function setup(w: int, h: int, count: int, tintv: int, speedv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/leaves/preview.png",
+   "tag": "fx/leaves@0.1.0"
+  },
+  {
+   "name": "fx/lightning",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Occasional thin lightning bolts that flash and fade, no full-screen flash (opaque canvas, runs on the card)",
+   "register": "effect",
+   "params": [
+    {
+     "name": "gap",
+     "type": "int",
+     "default": 4000,
+     "min": 1000,
+     "max": 15000,
+     "label": "Khoảng cách (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Màu",
+     "options": [
+      "white",
+      "violet",
+      "gold"
+     ]
+    },
+    {
+     "name": "rows",
+     "type": "int",
+     "default": 48,
+     "min": 16,
+     "max": 64,
+     "label": "Chiều dài (hàng)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { white, violet, gold }",
+    "function setup(w: int, h: int, gap: int, tintv: int, rows: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/lightning/preview.png",
+   "tag": "fx/lightning@0.1.0"
+  },
+  {
+   "name": "fx/meteor",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Shooting stars streaking diagonally with a fading tail, one after another (opaque canvas, runs on the card)",
+   "register": "effect",
+   "params": [
+    {
+     "name": "count",
+     "type": "int",
+     "default": 3,
+     "min": 1,
+     "max": 4,
+     "label": "Số sao"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Màu",
+     "options": [
+      "white",
+      "gold",
+      "cyan"
+     ]
+    },
+    {
+     "name": "tail",
+     "type": "int",
+     "default": 12,
+     "min": 4,
+     "max": 16,
+     "label": "Đuôi (px)"
+    },
+    {
+     "name": "speedv",
+     "type": "int",
+     "default": 3,
+     "min": 1,
+     "max": 10,
+     "label": "Tốc độ"
+    },
+    {
+     "name": "dirv",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "label": "Hướng",
+     "options": [
+      "right",
+      "left"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { white, gold, cyan }",
+    "function setup(w: int, h: int, count: int, tintv: int, tail: int, speedv: int, dirv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/meteor/preview.png",
+   "tag": "fx/meteor@0.1.0"
+  },
+  {
+   "name": "fx/petals",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Small flower petals drifting down and sideways with a soft flutter (opaque canvas, runs on the card)",
+   "register": "effect",
+   "params": [
+    {
+     "name": "count",
+     "type": "int",
+     "default": 24,
+     "min": 1,
+     "max": 32,
+     "label": "Số cánh"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Màu cánh",
+     "options": [
+      "pink",
+      "white",
+      "peach"
+     ]
+    },
+    {
+     "name": "windv",
+     "type": "int",
+     "default": 3,
+     "min": -10,
+     "max": 10,
+     "label": "Gió ngang"
+    },
+    {
+     "name": "speedv",
+     "type": "int",
+     "default": 2,
+     "min": 1,
+     "max": 10,
+     "label": "Tốc độ rơi"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { pink, white, peach }",
+    "function setup(w: int, h: int, count: int, tintv: int, windv: int, speedv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/petals/preview.png",
+   "tag": "fx/petals@0.1.0"
+  },
+  {
+   "name": "fx/rain",
+   "kind": "fx",
+   "version": "1.0.0",
+   "description": "Slanted rain streaks falling fast with a dim tail, three depth layers (opaque canvas, runs on the card)",
+   "register": "effect",
+   "params": [
+    {
+     "name": "count",
+     "type": "int",
+     "default": 40,
+     "min": 1,
+     "max": 48,
+     "label": "Số hạt mưa"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Màu mưa",
+     "options": [
+      "blue",
+      "white",
+      "teal"
+     ]
+    },
+    {
+     "name": "slant",
+     "type": "int",
+     "default": 1,
+     "min": -4,
+     "max": 4,
+     "label": "Độ nghiêng"
+    },
+    {
+     "name": "speedv",
+     "type": "int",
+     "default": 2,
+     "min": 1,
+     "max": 10,
+     "label": "Tốc độ rơi"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { blue, white, teal }",
+    "function setup(w: int, h: int, count: int, tintv: int, slant: int, speedv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": null,
+   "tag": "fx/rain@1.0.0"
+  },
+  {
+   "name": "fx/ripple",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Water ripples: flat elliptical rings spreading from random spots and fading out (opaque canvas, runs on the card)",
+   "register": "effect",
+   "params": [
+    {
+     "name": "count",
+     "type": "int",
+     "default": 2,
+     "min": 1,
+     "max": 4,
+     "label": "Số gợn sóng"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Màu",
+     "options": [
+      "aqua",
+      "white",
+      "gold"
+     ]
+    },
+    {
+     "name": "size",
+     "type": "int",
+     "default": 24,
+     "min": 8,
+     "max": 30,
+     "label": "Bán kính tối đa (px)"
+    },
+    {
+     "name": "speedv",
+     "type": "int",
+     "default": 3,
+     "min": 1,
+     "max": 10,
+     "label": "Tốc độ"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { aqua, white, gold }",
+    "function setup(w: int, h: int, count: int, tintv: int, size: int, speedv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/ripple/preview.png",
+   "tag": "fx/ripple@0.1.0"
+  },
+  {
+   "name": "fx/scanline",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "A bright scan line moving over the canvas with a fading trail, like a radar or CRT (opaque canvas, runs on the card)",
+   "register": "effect",
+   "params": [
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Màu",
+     "options": [
+      "green",
+      "cyan",
+      "amber"
+     ]
+    },
+    {
+     "name": "trail",
+     "type": "int",
+     "default": 6,
+     "min": 1,
+     "max": 12,
+     "label": "Đuôi (dòng)"
+    },
+    {
+     "name": "speedv",
+     "type": "int",
+     "default": 4,
+     "min": -10,
+     "max": 10,
+     "label": "Tốc độ"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { green, cyan, amber }",
+    "function setup(w: int, h: int, tintv: int, trail: int, speedv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/scanline/preview.png",
+   "tag": "fx/scanline@0.1.0"
+  },
+  {
+   "name": "fx/shine",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "A diagonal glass-like glint (wide soft stripe plus a thin bright one) gliding across, then a pause (opaque canvas, runs on the card)",
+   "register": "effect",
+   "params": [
+    {
+     "name": "widthv",
+     "type": "int",
+     "default": 6,
+     "min": 2,
+     "max": 14,
+     "label": "Bề rộng dải (px)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Màu",
+     "options": [
+      "white",
+      "gold",
+      "cyan"
+     ]
+    },
+    {
+     "name": "speedv",
+     "type": "int",
+     "default": 4,
+     "min": 1,
+     "max": 10,
+     "label": "Tốc độ"
+    },
+    {
+     "name": "pause",
+     "type": "int",
+     "default": 1500,
+     "min": 0,
+     "max": 10000,
+     "label": "Nghỉ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { white, gold, cyan }",
+    "function setup(w: int, h: int, widthv: int, tintv: int, speedv: int, pause: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/shine/preview.png",
+   "tag": "fx/shine@0.1.0"
+  },
+  {
+   "name": "fx/smoke",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Soft puffs of smoke rising from a chosen spot, growing and fading as they climb (opaque canvas, runs on the card)",
+   "register": "effect",
+   "params": [
+    {
+     "name": "count",
+     "type": "int",
+     "default": 14,
+     "min": 1,
+     "max": 24,
+     "label": "Số đụm"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Màu",
+     "options": [
+      "grey",
+      "warm",
+      "blue"
+     ]
+    },
+    {
+     "name": "src",
+     "type": "int",
+     "default": 50,
+     "min": 0,
+     "max": 100,
+     "label": "Vị trí nguồn (%)"
+    },
+    {
+     "name": "windv",
+     "type": "int",
+     "default": 2,
+     "min": -10,
+     "max": 10,
+     "label": "Gió ngang"
+    },
+    {
+     "name": "speedv",
+     "type": "int",
+     "default": 2,
+     "min": 1,
+     "max": 10,
+     "label": "Tốc độ bốc"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { grey, warm, blue }",
+    "function setup(w: int, h: int, count: int, tintv: int, src: int, windv: int, speedv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/smoke/preview.png",
+   "tag": "fx/smoke@0.1.0"
+  },
+  {
+   "name": "fx/snow",
+   "kind": "fx",
+   "version": "1.0.0",
+   "description": "Snowflakes drifting down with a gentle sine sway, three depth layers, optional wind (opaque canvas, runs on the card)",
+   "register": "effect",
+   "params": [
+    {
+     "name": "count",
+     "type": "int",
+     "default": 36,
+     "min": 1,
+     "max": 48,
+     "label": "Số bông"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Màu bông",
+     "options": [
+      "white",
+      "ice",
+      "warm"
+     ]
+    },
+    {
+     "name": "windv",
+     "type": "int",
+     "default": 0,
+     "min": -10,
+     "max": 10,
+     "label": "Gió ngang"
+    },
+    {
+     "name": "speedv",
+     "type": "int",
+     "default": 2,
+     "min": 1,
+     "max": 10,
+     "label": "Tốc độ rơi"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { white, ice, warm }",
+    "function setup(w: int, h: int, count: int, tintv: int, windv: int, speedv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": null,
+   "tag": "fx/snow@1.0.0"
+  },
+  {
+   "name": "fx/spotlight",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "A soft round spotlight gliding left and right with a slight bob (opaque canvas, runs on the card)",
+   "register": "effect",
+   "params": [
+    {
+     "name": "radius",
+     "type": "int",
+     "default": 14,
+     "min": 6,
+     "max": 30,
+     "label": "Bán kính (px)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Màu",
+     "options": [
+      "white",
+      "warm",
+      "cyan"
+     ]
+    },
+    {
+     "name": "speedv",
+     "type": "int",
+     "default": 3,
+     "min": 1,
+     "max": 10,
+     "label": "Tốc độ"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { white, warm, cyan }",
+    "function setup(w: int, h: int, radius: int, tintv: int, speedv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/spotlight/preview.png",
+   "tag": "fx/spotlight@0.1.0"
+  },
+  {
+   "name": "fx/sweep",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "A soft vertical bar of light sweeping across, then a pause (opaque canvas, runs on the card)",
+   "register": "effect",
+   "params": [
+    {
+     "name": "widthv",
+     "type": "int",
+     "default": 9,
+     "min": 3,
+     "max": 21,
+     "label": "Bề rộng (px)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Màu",
+     "options": [
+      "white",
+      "gold",
+      "cyan"
+     ]
+    },
+    {
+     "name": "speedv",
+     "type": "int",
+     "default": 4,
+     "min": 1,
+     "max": 10,
+     "label": "Tốc độ"
+    },
+    {
+     "name": "pause",
+     "type": "int",
+     "default": 1500,
+     "min": 0,
+     "max": 10000,
+     "label": "Nghỉ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { white, gold, cyan }",
+    "function setup(w: int, h: int, widthv: int, tintv: int, speedv: int, pause: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/sweep/preview.png",
+   "tag": "fx/sweep@0.1.0"
+  },
+  {
+   "name": "fx/twinkle",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Sparkles fading in and out at random spots, peaking as a small plus (opaque canvas, runs on the card)",
+   "register": "effect",
+   "params": [
+    {
+     "name": "count",
+     "type": "int",
+     "default": 24,
+     "min": 1,
+     "max": 32,
+     "label": "Số điểm"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Màu",
+     "options": [
+      "white",
+      "gold",
+      "cyan"
+     ]
+    },
+    {
+     "name": "speedv",
+     "type": "int",
+     "default": 3,
+     "min": 1,
+     "max": 10,
+     "label": "Nhịp"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { white, gold, cyan }",
+    "function setup(w: int, h: int, count: int, tintv: int, speedv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/twinkle/preview.png",
+   "tag": "fx/twinkle@0.1.0"
+  },
+  {
+   "name": "lumix/base",
+   "kind": "lumix",
+   "version": "0.1.0",
+   "description": "Layout, colour, opacity and text utilities and the shipped components (docs/08 4.1-4.4, 4.9; docs/09 7)",
+   "register": null,
+   "params": [],
+   "requires": {},
+   "exports": [],
+   "cost": null,
+   "preview": null,
+   "tag": "lumix/base@0.1.0"
+  },
+  {
+   "name": "lumix/calendar",
+   "kind": "lumix",
+   "version": "0.1.0",
+   "description": "Dates for signs: today (sys/clock date, weekday, lunar), civil-date arithmetic in integers, month grid and desk-calendar page with the lunar date",
+   "register": null,
+   "params": [],
+   "requires": {
+    "lumix/clock": "0.1.0"
+   },
+   "exports": [
+    "function cal_tick()",
+    "function cal_ok(): bool",
+    "function cal_changed(): bool",
+    "function cal_ymd(): int",
+    "function cal_y(): int",
+    "function cal_m(): int",
+    "function cal_d(): int",
+    "function cal_wd(): int",
+    "function cal_lm(): int",
+    "function cal_ld(): int",
+    "function cal_leap(): bool",
+    "function cal_days(y: int, m: int, d: int): int",
+    "function cal_civil(z0: int): int",
+    "function cal_add(ymd0: int, n: int): int",
+    "function cal_wd_of(y: int, m: int, d: int): int",
+    "function cal_dim(y: int, m: int): int",
+    "function cal_view(y: int, m: int)",
+    "function cal_view_shift(n: int)",
+    "function cal_view_y(): int",
+    "function cal_view_m(): int",
+    "function cal_month(x: int, y: int, cw: int, ch: int, ink: color, sun: color, hi_ink: color, hi_bg: color)",
+    "function cal_month_head(x: int, y: int, cw: int, ink: color, sun: color)",
+    "function cal_sheet(x: int, y: int, w: int, h: int, paper: color, ink: color, accent: color)"
+   ],
+   "cost": {
+    "steps_per_frame_avg": 32,
+    "steps_per_frame_max": 2964,
+    "pdom_bytes_added": 11355,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (one step per tree node), 1000 frames, 192x64, calendar-month.dom + calendar-sheet.dom; avg of calendar-month.dom, max over the scenes; bytes = calendar-month.pdom minus an empty canvas scene (548 B), test code included"
+   },
+   "preview": null,
+   "tag": "lumix/calendar@0.1.0"
+  },
+  {
+   "name": "lumix/chart",
+   "kind": "lumix",
+   "version": "0.1.0",
+   "description": "Mini charts on a canvas: bars coloured by rise/fall, a line, a trend arrow; up to 32 integer points, auto-scaled",
+   "register": null,
+   "params": [],
+   "requires": {
+    "lumix/shape": "0.1.0"
+   },
+   "exports": [
+    "function chart_setup(points: int)",
+    "function chart_push(v: int)",
+    "function chart_set(i: int, v: int)",
+    "function chart_len(): int",
+    "function chart_last(): int",
+    "function chart_delta(): int",
+    "function chart_min(): int",
+    "function chart_max(): int",
+    "function chart_bars(x: int, y: int, w: int, h: int, up: Ink, down: Ink)",
+    "function chart_line(x: int, y: int, w: int, h: int, k: Ink)",
+    "function chart_trend(x: int, y: int, s: int, up: Ink, down: Ink, flat: Ink)"
+   ],
+   "cost": {
+    "steps_per_frame_avg": 130,
+    "steps_per_frame_max": 7620,
+    "pdom_bytes_added": null,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime, 1000 frames, 192x64, chart-mini.dom: 16 points, bars + line + trend redrawn once a second, budget 12000; dpv 3960 B"
+   },
+   "preview": null,
+   "tag": "lumix/chart@0.1.0"
+  },
+  {
+   "name": "lumix/clock",
+   "kind": "lumix",
+   "version": "0.1.0",
+   "description": "Clock faces for a canvas: analog (hands, hour marks, sweeping seconds), 7-segment, retro dot-matrix (3x5), flip digits; time from sys/clock plus the frame clock",
+   "register": null,
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function clk_tick(dt: time)",
+    "function clk_ok(): bool",
+    "function clk_changed(): bool",
+    "function clk_sec(): int",
+    "function clk_prev(): int",
+    "function clk_h(): int",
+    "function clk_m(): int",
+    "function clk_s(): int",
+    "function clk_ms(): int",
+    "function clk_h12(): int",
+    "function clk_pm(): bool",
+    "function clk_blink(): bool",
+    "function clk_flip_p(dur: int): int",
+    "function clk_digit(v: int, k: int): int",
+    "function clk_seg(x: int, y: int, d: int, w: int, h: int, t: int, c: color)",
+    "function clk_seg2(x: int, y: int, v: int, w: int, h: int, t: int, gap: int, c: color)",
+    "function clk_flip_v(x: int, y: int, w: int, h: int, pair: int, p: int, c: color, card: color)",
+    "function clk_flip(x: int, y: int, w: int, h: int, k: int, dur: int, c: color, card: color)",
+    "function clk_dot(x: int, y: int, d: int, s: int, g: int, c: color)",
+    "function clk_dot2(x: int, y: int, v: int, s: int, g: int, c: color)",
+    "function clk_colon(x: int, y: int, s: int, h: int, c: color)",
+    "function clk_line(x0: int, y0: int, x1: int, y1: int, c: color)",
+    "function clk_analog(cx: int, cy: int, r: int, secs: bool, mark: color, hand: color, sc: color)"
+   ],
+   "cost": {
+    "steps_per_frame_avg": 2221,
+    "steps_per_frame_max": 2673,
+    "pdom_bytes_added": 8443,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (one step per tree node), 1000 frames, 192x64, clock-analog.dom + clock-digits.dom + clock-retro.dom + clock-flip.dom; avg of clock-analog.dom, max over the scenes; bytes = clock-analog.pdom minus an empty canvas scene (548 B), test code included"
+   },
+   "preview": null,
+   "tag": "lumix/clock@0.1.0"
+  },
+  {
+   "name": "lumix/color",
+   "kind": "lumix",
+   "version": "0.1.0",
+   "description": "Colour math on the color type: channels, blend, multi-stop gradients, HSV, eight theme palettes, brightness, additive mix, cut to the panel bit depth (6 bit)",
+   "register": null,
+   "params": [],
+   "requires": {},
+   "exports": [
+    "enum Pal { tet, noel, ocean, sunset, neon, gold, forest, mono }",
+    "function col_r(c: color): int",
+    "function col_g(c: color): int",
+    "function col_b(c: color): int",
+    "function col_hex(v: int): color",
+    "function col_pal(p: Pal, i: int): color",
+    "function col_lerp(a: color, b: color, t: int): color",
+    "function col_grad_new(): int",
+    "function col_grad_add(g: int, c: color)",
+    "function col_grad(g: int, t: int): color",
+    "function col_grad_loop(g: int, t: int): color",
+    "function col_hsv(h: int, s: int, v: int): color",
+    "function col_hue(c: color): int",
+    "function col_sat(c: color): int",
+    "function col_val(c: color): int",
+    "function col_scale(c: color, k: int): color",
+    "function col_add(a: color, b: color): color",
+    "function col_bits(c: color, n: int): color",
+    "function col_6bit(c: color): color"
+   ],
+   "cost": {
+    "steps_per_frame_avg": 1438,
+    "steps_per_frame_max": 1447,
+    "pdom_bytes_added": 3033,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (rt_script, one step per tree node), 1000 frames, 192x64, color-grad.dom (10 colour writes per frame); a call: col_pal 38, col_6bit 44, col_hsv 86, col_lerp 102, col_grad 151"
+   },
+   "preview": null,
+   "tag": "lumix/color@0.1.0"
+  },
+  {
+   "name": "lumix/countdown",
+   "kind": "lumix",
+   "version": "0.1.1",
+   "description": "Up to 4 countdowns: to a date and time, to a time of day (daily) or for a duration; days/hours/minutes/seconds, done edge, progress bar",
+   "register": null,
+   "params": [
+    {
+     "name": "ymd",
+     "type": "int",
+     "default": 20270206,
+     "min": 19700101,
+     "max": 21001231,
+     "label": "Ngày đích (yyyymmdd)"
+    },
+    {
+     "name": "hhmm",
+     "type": "int",
+     "default": 0,
+     "min": 0,
+     "max": 2359,
+     "label": "Giờ đích (hhmm)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function cd_set(s: int, ymd: int, hhmm: int)",
+    "function cd_date(ymd: int, hhmm: int): int",
+    "function cd_daily(sec: int): int",
+    "function cd_in(ms: int): int",
+    "function cd_restart(s: int, ms: int)",
+    "function cd_tick(dt: time)",
+    "function cd_left(s: int): int",
+    "function cd_left_ms(s: int): int",
+    "function cd_days(s: int): int",
+    "function cd_hours(s: int): int",
+    "function cd_mins(s: int): int",
+    "function cd_secs(s: int): int",
+    "function cd_done(s: int): bool",
+    "function cd_just_done(s: int): bool",
+    "function cd_changed(s: int): bool",
+    "function cd_progress(s: int): int",
+    "function cd_bar(x: int, y: int, w: int, h: int, s: int, on: color, off: color)"
+   ],
+   "cost": {
+    "steps_per_frame_avg": 426,
+    "steps_per_frame_max": 749,
+    "pdom_bytes_added": 10934,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (one step per tree node), 1000 frames, 192x64, countdown-basic.dom; avg of countdown-basic.dom, max over the scenes; bytes = countdown-basic.pdom minus an empty canvas scene (548 B), test code included"
+   },
+   "preview": null,
+   "tag": "lumix/countdown@0.1.1"
+  },
+  {
+   "name": "lumix/data",
+   "kind": "lumix",
+   "version": "0.1.0",
+   "description": "User data into a scene: HTTP/HTTPS fetch jobs over sys/net (schedule, one request at a time, card rate limit kept, capped retry with growing wait, status, age), typed values with NaN and defaults (ADR-0156)",
+   "register": null,
+   "params": [],
+   "requires": {},
+   "exports": [
+    "const DT_NAN",
+    "const DT_E_NA",
+    "const DT_E_ARG",
+    "const DT_E_RATE",
+    "const DT_E_BUSY",
+    "const DT_E_NONET",
+    "const DT_E_BIG",
+    "const DT_E_TIMEOUT",
+    "const DT_E_TLS",
+    "const DT_E_IO",
+    "const DT_E_PATH",
+    "function dt_job(period: time, tries: int, backoff: time): int",
+    "function dt_step()",
+    "function dt_due(j: int): bool",
+    "function dt_sent(j: int, rc: int)",
+    "function dt_done(j: int): bool",
+    "function dt_ok(j: int): bool",
+    "function dt_status(j: int): int",
+    "function dt_fails(j: int): int",
+    "function dt_age(j: int): time",
+    "function dt_fresh(j: int, max_age: time): bool",
+    "function dt_busy(): bool",
+    "function dt_running(j: int): bool",
+    "function dt_kick(j: int)",
+    "function dt_pause(j: int, on: bool)",
+    "function dt_isnan(v: int): bool",
+    "function dt_or(v: int, def: int): int",
+    "function dt_check(v: int, lo: int, hi: int): int"
+   ],
+   "cost": {
+    "steps_per_frame_avg": 342,
+    "steps_per_frame_max": 601,
+    "pdom_bytes_added": null,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (rt_script, one step per tree node), 1000 frames, 192x64, data-fetch.dom (3 jobs, 5 texts per frame) via .lsb with fake sys/net; dt_step+dt_due+dt_sent 1 job 36 avg / 122 max, 8 jobs 72 avg / ~500 max; .dpv of the test scene 3980 B"
+   },
+   "preview": null,
+   "tag": "lumix/data@0.1.0"
+  },
+  {
+   "name": "lumix/debug",
+   "kind": "lumix",
+   "version": "0.1.0",
+   "description": "Preview overlay: fps and worst frame time, pixel grid, box outlines, cross; behind const DEBUG (dropped from the card program when false)",
+   "register": null,
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function dbg_step(dt: time)",
+    "function dbg_fps(): int",
+    "function dbg_worst(): int",
+    "function dbg_grid(w: int, h: int, step: int)",
+    "function dbg_box(x: int, y: int, w: int, h: int)",
+    "function dbg_cross(x: int, y: int)",
+    "function dbg_hud(x: int, y: int)"
+   ],
+   "cost": {
+    "steps_per_frame_avg": 249,
+    "steps_per_frame_max": 1400,
+    "pdom_bytes_added": null,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime, 1000 frames, 192x64, debug-overlay.dom: grid + box + cross + hud over a bar; DEBUG=false: dpv 808 -> 404 B"
+   },
+   "preview": null,
+   "tag": "lumix/debug@0.1.0"
+  },
+  {
+   "name": "lumix/device",
+   "kind": "lumix",
+   "version": "0.1.0",
+   "description": "Board readings (temp, uptime, RSSI, fps, RAM, fw, panel size, colour bits), control (brightness cap, screen, next/prev/hold, emit), brightness schedule by time of day, card clock (time, date, weekday, lunar, has-time) through sys/ (ADR-0156)",
+   "register": null,
+   "params": [],
+   "requires": {},
+   "exports": [
+    "const DEV_NA",
+    "function dev_ok(v: int): bool",
+    "function dev_temp(): int",
+    "function dev_uptime(): int",
+    "function dev_rssi(): int",
+    "function dev_fps(): int",
+    "function dev_ram(): int",
+    "function dev_psram(): int",
+    "function dev_level(): int",
+    "function dev_fw(): int",
+    "function dev_panel_w(): int",
+    "function dev_panel_h(): int",
+    "function dev_bits(): int",
+    "function dev_hz(): int",
+    "function dev_slot(): int",
+    "function dev_net(): int",
+    "function dev_vin(): int",
+    "function dev_scene_ms(): int",
+    "function dev_fw_at_least(major: int, minor: int, patch: int): bool",
+    "function dev_rssi_bars(): int",
+    "function dev_light(pct: int): bool",
+    "function dev_screen(on: bool): bool",
+    "function dev_hold(on: bool): bool",
+    "function dev_next(): bool",
+    "function dev_prev(): bool",
+    "function dev_emit(code: int, v: int)",
+    "function dev_hm(h: int, m: int): int",
+    "function dev_sched_clear()",
+    "function dev_sched_at(at: int, pct: int): bool",
+    "function dev_sched_step(): int",
+    "function dev_sched_level(): int",
+    "function dev_synced(): int",
+    "function dev_has_time(): bool",
+    "function dev_clock(): int",
+    "function dev_hour(): int",
+    "function dev_minute(): int",
+    "function dev_second(): int",
+    "function dev_date(): int",
+    "function dev_year(): int",
+    "function dev_month(): int",
+    "function dev_day(): int",
+    "function dev_weekday(): int",
+    "function dev_lunar(): int",
+    "function dev_lunar_day(): int",
+    "function dev_lunar_month(): int",
+    "function dev_lunar_leap(): bool",
+    "function dev_epoch(): int",
+    "function dev_tz(): int",
+    "function dev_until(at: int): int"
+   ],
+   "cost": {
+    "steps_per_frame_avg": 121,
+    "steps_per_frame_max": 292,
+    "pdom_bytes_added": null,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (rt_script, one step per tree node), 1000 frames, 192x64, device-info.dom via .lsb with fake sys/ natives; per call: board read 4, dev_hour 11, dev_light unchanged 15, dev_sched_step (3 points) 16 avg / 177 max; .dpv of the test scene 2976 B"
+   },
+   "preview": null,
+   "tag": "lumix/device@0.1.0"
+  },
+  {
+   "name": "lumix/ease",
+   "kind": "lumix",
+   "version": "0.1.0",
+   "description": "Easing curves on Q16 integers (power, sine, expo, back, elastic, bounce, steps; in, out, in-out); one fixed-point table, card-safe",
+   "register": null,
+   "params": [],
+   "requires": {},
+   "exports": [
+    "const EQ",
+    "enum Ease { linear, in_quad, out_quad, inout_quad, in_cubic, out_cubic, inout_cubic, in_quart, out_quart, inout_quart, in_quint, out_quint, inout_quint, in_sine, out_sine, inout_sine, in_expo, out_expo, inout_expo, in_back, out_back, inout_back, in_elastic, out_elastic, inout_elastic, in_bounce, out_bounce, inout_bounce }",
+    "function ease_code(k: int, t: int): int",
+    "function ease(k: Ease, t: int): int",
+    "function ease_steps(n: int, t: int): int",
+    "function ease_t(ms: int, dur: int): int",
+    "function ease_lerp(a: int, b: int, k: Ease, t: int): int"
+   ],
+   "cost": {
+    "steps_per_frame_avg": 618,
+    "steps_per_frame_max": 635,
+    "pdom_bytes_added": 6128,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (rt_script, one step per tree node), 1000 frames, 192x64, ease-curves.dom (5 ease_lerp per frame); one call 28 (linear) to 168 (out_elastic) steps"
+   },
+   "preview": null,
+   "tag": "lumix/ease@0.1.0"
+  },
+  {
+   "name": "lumix/feeds",
+   "kind": "lumix",
+   "version": "0.1.0",
+   "description": "Standard live-data fields (gold, FX, weather, lottery): value, previous, trend, age, staleness, change flash; weather icons and trend arrows",
+   "register": null,
+   "params": [],
+   "requires": {},
+   "exports": [
+    "enum Feed { gold_buy, gold_sell, usd_buy, usd_sell, eur_buy, eur_sell, temp, humid, wcode, rain, lotto, custom1, custom2, custom3, custom4 }",
+    "enum Sky { clear, partly, cloudy, fog, drizzle, rain, snow, storm }",
+    "function fd_set(f: int, x: int)",
+    "function fd_reset()",
+    "function fd_tick(dt: time)",
+    "function fd_get(f: int): int",
+    "function fd_prev(f: int): int",
+    "function fd_trend(f: int): int",
+    "function fd_delta(f: int): int",
+    "function fd_has(f: int): bool",
+    "function fd_age(f: int): int",
+    "function fd_stale(f: int, max_ms: int): bool",
+    "function fd_flash(f: int): bool",
+    "function fd_flash_ms(f: int): int",
+    "function fd_pct10(f: int): int",
+    "function fd_sky(c: int): Sky",
+    "function fd_icon(x: int, y: int, s: int, ph: int, sun: color, cloud: color, drop: color)",
+    "function fd_arrow(x: int, y: int, trend: int, up: color, down: color, flat: color)"
+   ],
+   "cost": {
+    "steps_per_frame_avg": 1668,
+    "steps_per_frame_max": 1938,
+    "pdom_bytes_added": 15992,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (one step per tree node), 1000 frames, 192x64, feeds-board.dom; avg of feeds-board.dom, max over the scenes; bytes = feeds-board.pdom minus an empty canvas scene (548 B), test code included"
+   },
+   "preview": null,
+   "tag": "lumix/feeds@0.1.0"
+  },
+  {
+   "name": "lumix/format",
+   "kind": "lumix",
+   "version": "0.1.0",
+   "description": "Numbers for signs, as integer parts the scene joins into text: short numbers (1,2K), countdown parts, 12-hour clock, civil dates (days since 1970, weekday, days in month), rounding, percent",
+   "register": null,
+   "params": [],
+   "requires": {},
+   "exports": [
+    "enum Unit { plain, k, m, b }",
+    "function fmt_short_unit(n: int): Unit",
+    "function fmt_short_whole(n: int): int",
+    "function fmt_short_frac(n: int): int",
+    "function fmt_cd_days(ms: int): int",
+    "function fmt_cd_hours(ms: int): int",
+    "function fmt_cd_total_hours(ms: int): int",
+    "function fmt_cd_mins(ms: int): int",
+    "function fmt_cd_secs(ms: int): int",
+    "function fmt_cd_tenths(ms: int): int",
+    "function fmt_cd_ceil_secs(ms: int): int",
+    "function fmt_hour12(h: int): int",
+    "function fmt_pm(h: int): bool",
+    "function fmt_days(y: int, m: int, d: int): int",
+    "function fmt_year(days: int): int",
+    "function fmt_month(days: int): int",
+    "function fmt_day(days: int): int",
+    "function fmt_weekday(days: int): int",
+    "function fmt_dim(y: int, m: int): int",
+    "function fmt_round(n: int, step: int): int",
+    "function fmt_pct10(part: int, whole: int): int",
+    "function fmt_digits(n: int): int"
+   ],
+   "cost": {
+    "steps_per_frame_avg": 202,
+    "steps_per_frame_max": 209,
+    "pdom_bytes_added": 3396,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (rt_script, one step per tree node), 1000 frames, 192x64, format-count.dom (countdown + short number text per frame); short form (3 calls) 113, countdown 4 parts 50, year+month+day 291"
+   },
+   "preview": null,
+   "tag": "lumix/format@0.1.0"
+  },
+  {
+   "name": "lumix/game2d",
+   "kind": "lumix",
+   "version": "0.1.0",
+   "description": "Small sign-game engine: 24 AABB boxes with velocity, gravity, walls; tile map with collision; camera; score, lives, mode; fill-drawn",
+   "register": null,
+   "params": [],
+   "requires": {},
+   "exports": [
+    "const G_GRAV",
+    "const G_TILES",
+    "const G_BOUNCE",
+    "const G_CULL",
+    "function g2_world(w: int, h: int, gravity: int)",
+    "function g2_spawn(k: int, x: int, y: int, w: int, h: int, f: int): int",
+    "function g2_kill(i: int)",
+    "function g2_alive(i: int): bool",
+    "function g2_kind(i: int): int",
+    "function g2_vel(i: int, vx: int, vy: int)",
+    "function g2_pos(i: int, x: int, y: int)",
+    "function g2_x(i: int): int",
+    "function g2_y(i: int): int",
+    "function g2_vx(i: int): int",
+    "function g2_vy(i: int): int",
+    "function g2_ground(i: int): bool",
+    "function g2_map(cols: int, rows: int, tile: int)",
+    "function g2_tile(c: int, r: int, v: int)",
+    "function g2_tiles_rect(c0: int, r0: int, c1: int, r1: int, v: int)",
+    "function g2_tile_at(x: int, y: int): int",
+    "function g2_step(dt: time)",
+    "function g2_hit(a: int, b: int): bool",
+    "function g2_first(i: int, k: int): int",
+    "function g2_count(k: int): int",
+    "function g2_cam(x: int)",
+    "function g2_follow(i: int, vw: int, margin: int)",
+    "function g2_cam_x(): int",
+    "function g2_score_add(n: int)",
+    "function g2_score_set(n: int)",
+    "function g2_score(): int",
+    "function g2_best(): int",
+    "function g2_lives_set(n: int)",
+    "function g2_lives_add(n: int)",
+    "function g2_lives(): int",
+    "function g2_mode_set(m: int)",
+    "function g2_mode(): int",
+    "function g2_mode_ms(): int",
+    "function g2_paint(k: int, c: color)",
+    "function g2_paint_tiles(vw: int, c1: color, c2: color, c3: color)"
+   ],
+   "cost": {
+    "steps_per_frame_avg": 4294,
+    "steps_per_frame_max": 4840,
+    "pdom_bytes_added": 21609,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (one step per tree node), 1000 frames, 192x64, game2d-runner.dom; avg of game2d-runner.dom, max over the scenes; bytes = game2d-runner.pdom minus an empty canvas scene (548 B), test code included"
+   },
+   "preview": null,
+   "tag": "lumix/game2d@0.1.0"
+  },
+  {
+   "name": "lumix/i18n",
+   "kind": "lumix",
+   "version": "0.1.0",
+   "description": "Language rotation for signs (Việt / English ...): each language held for a time, optional fade; the scene holds the texts",
+   "register": null,
+   "params": [
+    {
+     "name": "hold",
+     "type": "time",
+     "min": 500,
+     "max": 600000,
+     "default": 4000,
+     "label": "Giữ mỗi ngôn ngữ (ms)"
+    },
+    {
+     "name": "fade",
+     "type": "time",
+     "min": 0,
+     "max": 5000,
+     "default": 300,
+     "label": "Mờ chuyển (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Lang { vi, en, zh, ko, ja }",
+    "function i18n_setup(holdms: time, fadems: time)",
+    "function i18n_add(l: Lang)",
+    "function i18n_step(dt: time)",
+    "function i18n_lang(): Lang",
+    "function i18n_is(l: Lang): bool",
+    "function i18n_alpha(): int",
+    "function i18n_set(l: Lang)",
+    "function i18n_pause(p: bool)"
+   ],
+   "cost": {
+    "steps_per_frame_avg": 68,
+    "steps_per_frame_max": 475,
+    "pdom_bytes_added": null,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime, 1000 frames, 192x64, i18n-swap.dom: vi/en every 3 s, 400 ms fade; dpv 1052 B"
+   },
+   "preview": null,
+   "tag": "lumix/i18n@0.1.0"
+  },
+  {
+   "name": "lumix/icon",
+   "kind": "lumix",
+   "version": "0.1.0",
+   "description": "Pixel icons 8/12/16 px for canvases: sun, cloud, rain, four arrows, cart, phone, clock; two colours",
+   "register": null,
+   "params": [],
+   "requires": {
+    "lumix/shape": "0.1.0"
+   },
+   "exports": [
+    "enum Icon { sun, cloud, rain, up, down, left, right, cart, phone, clock }",
+    "function icon8(x: int, y: int, i: Icon, a: Ink, b: Ink)",
+    "function icon12(x: int, y: int, i: Icon, a: Ink, b: Ink)",
+    "function icon16(x: int, y: int, i: Icon, a: Ink, b: Ink)"
+   ],
+   "cost": {
+    "steps_per_frame_avg": 86,
+    "steps_per_frame_max": 5424,
+    "pdom_bytes_added": null,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime, 1000 frames, 192x64, icon-weather.dom: 7 icons redrawn once a second, budget 8000; per icon 8/12/16 px ~530/820/1010; .dpv blocked by dpvm array-initialiser bug"
+   },
+   "preview": null,
+   "tag": "lumix/icon@0.1.0"
+  },
+  {
+   "name": "lumix/interact",
+   "kind": "lumix",
+   "version": "0.1.0",
+   "description": "Audience interaction: vote (8 options, percent, leader, eased bars) and lucky draw (seeded, no repeats, reel with ease-out landing on the winner)",
+   "register": null,
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function iv_setup(n: int)",
+    "function iv_vote(i: int)",
+    "function iv_set(i: int, n: int)",
+    "function iv_count(i: int): int",
+    "function iv_total(): int",
+    "function iv_n(): int",
+    "function iv_pct10(i: int): int",
+    "function iv_lead(): int",
+    "function iv_tick(dt: time)",
+    "function iv_bar(i: int, w: int): int",
+    "function iv_bars(x: int, y: int, w: int, h: int, gap: int, c: color, lc: color)",
+    "function sp_seed(s: int)",
+    "function sp_pick(n: int): int",
+    "function sp_start(n: int, winner: int, ms: int, turns: int)",
+    "function sp_tick(dt: time)",
+    "function sp_pos(): int",
+    "function sp_frac(): int",
+    "function sp_spinning(): bool",
+    "function sp_just_done(): bool",
+    "function sp_done(): bool",
+    "function sp_reel(x: int, y: int, w: int, h: int, c: color, hi: color)"
+   ],
+   "cost": {
+    "steps_per_frame_avg": 1826,
+    "steps_per_frame_max": 2537,
+    "pdom_bytes_added": 11838,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (one step per tree node), 1000 frames, 192x64, interact-vote.dom; avg of interact-vote.dom, max over the scenes; bytes = interact-vote.pdom minus an empty canvas scene (548 B), test code included"
+   },
+   "preview": null,
+   "tag": "lumix/interact@0.1.0"
+  },
+  {
+   "name": "lumix/layout",
+   "kind": "lumix",
+   "version": "0.1.0",
+   "description": "Frame-aware boxes: K1..K7 frame of a panel, golden-ratio splits, main/side/head/body slots, equal columns with gaps; pure integer functions (folded at compile time on the card)",
+   "register": null,
+   "params": [],
+   "requires": {},
+   "exports": [
+    "enum Slot { full, main, side, head, body }",
+    "function frame_of(w: int, h: int): int",
+    "function phi(n: int): int",
+    "function phi_minor(n: int): int",
+    "function slot_x(s: Slot, w: int, h: int, g: int): int",
+    "function slot_y(s: Slot, w: int, h: int, g: int): int",
+    "function slot_w(s: Slot, w: int, h: int, g: int): int",
+    "function slot_h(s: Slot, w: int, h: int, g: int): int",
+    "function col_w(n: int, w: int, g: int): int",
+    "function col_x(i: int, n: int, w: int, g: int): int",
+    "function col_last_w(n: int, w: int, g: int): int"
+   ],
+   "cost": {
+    "steps_per_frame_avg": 30,
+    "steps_per_frame_max": 1661,
+    "pdom_bytes_added": null,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime, 1000 frames, 192x64, layout-k3.dom: boxes computed in init(); 0 on the card with constant arguments; dpv 2028 B"
+   },
+   "preview": null,
+   "tag": "lumix/layout@0.1.0"
+  },
+  {
+   "name": "lumix/lifecycle",
+   "kind": "lumix",
+   "version": "0.1.0",
+   "description": "Component life: idle, enter, run, exit, done with timings, start/stop, loop, phase progress and alpha; the contract component packages follow",
+   "register": null,
+   "params": [],
+   "requires": {},
+   "exports": [
+    "enum Phase { idle, enter, run, exit, done }",
+    "function lc_new(enter: time, hold: time, exit: time): int",
+    "function lc_start(c: int)",
+    "function lc_stop(c: int)",
+    "function lc_loop(c: int, on: bool)",
+    "function lc_step(dt: time)",
+    "function lc_phase(c: int): Phase",
+    "function lc_changed(c: int): bool",
+    "function lc_ms(c: int): int",
+    "function lc_t(c: int): int",
+    "function lc_alpha(c: int): int",
+    "function lc_duration(c: int): int"
+   ],
+   "cost": {
+    "steps_per_frame_avg": 387,
+    "steps_per_frame_max": 529,
+    "pdom_bytes_added": 3237,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (rt_script, one step per tree node), 1000 frames, 192x64, lifecycle-banner.dom (2 looping components); lc_step with 4 components 330 avg, 628 max"
+   },
+   "preview": null,
+   "tag": "lumix/lifecycle@0.1.0"
+  },
+  {
+   "name": "lumix/list",
+   "kind": "lumix",
+   "version": "0.1.0",
+   "description": "Long lists on small panels: pages or a smooth line-by-line scroll that loops; keeps the position, the scene draws the rows",
+   "register": null,
+   "params": [
+    {
+     "name": "rows",
+     "type": "int",
+     "min": 1,
+     "max": 32,
+     "default": 4,
+     "label": "Số dòng hiện"
+    },
+    {
+     "name": "row_h",
+     "type": "int",
+     "min": 1,
+     "max": 64,
+     "default": 10,
+     "label": "Cao mỗi dòng (px)"
+    },
+    {
+     "name": "mode",
+     "type": "enum",
+     "values": [
+      "page",
+      "scroll"
+     ],
+     "default": "scroll",
+     "label": "Kiểu"
+    },
+    {
+     "name": "hold",
+     "type": "time",
+     "min": 500,
+     "max": 60000,
+     "default": 2000,
+     "label": "Giữ mỗi trang/dòng (ms)"
+    },
+    {
+     "name": "move",
+     "type": "time",
+     "min": 0,
+     "max": 5000,
+     "default": 300,
+     "label": "Thời gian cuộn (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Mode { page, scroll }",
+    "function list_setup(items: int, nrows: int, row_h: int, m: Mode, holdms: time, movems: time)",
+    "function list_next()",
+    "function list_pause(p: bool)",
+    "function list_step(dt: time)",
+    "function list_item(r: int): int",
+    "function list_y(r: int): int",
+    "function list_on(i: int): bool",
+    "function list_row(i: int): int",
+    "function list_page(): int",
+    "function list_pages(): int"
+   ],
+   "cost": {
+    "steps_per_frame_avg": 172,
+    "steps_per_frame_max": 1420,
+    "pdom_bytes_added": null,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime, 1000 frames, 192x64, list-scroll.dom: 8 items, 5 rows, canvas; list-pages.dom (elements) avg 29 max 281; dpv 1360 / 1128 B"
+   },
+   "preview": null,
+   "tag": "lumix/list@0.1.0"
+  },
+  {
+   "name": "lumix/mock",
+   "kind": "lumix",
+   "version": "0.1.0",
+   "description": "Fake live data for previews and tests: gold, USD rate, temperature, visitors, percent as seeded random walks; own LCG",
+   "register": null,
+   "params": [
+    {
+     "name": "seed",
+     "type": "int",
+     "default": 1,
+     "label": "Hạt ngẫu nhiên"
+    },
+    {
+     "name": "period",
+     "type": "time",
+     "default": 1000,
+     "min": 100,
+     "max": 60000,
+     "label": "Chu kỳ đổi (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Feed { gold, usd, temp, visitors, pct }",
+    "function mock_rand(n: int): int",
+    "function mock_setup(sd: int, periodms: time)",
+    "function mock_tick()",
+    "function mock_step(dt: time)",
+    "function mock_val(f: Feed): int",
+    "function mock_prev(f: Feed): int",
+    "function mock_ticks(): int"
+   ],
+   "cost": {
+    "steps_per_frame_avg": 51,
+    "steps_per_frame_max": 1184,
+    "pdom_bytes_added": null,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime, 1000 frames, 192x64, mock-feed.dom: 5 feeds, a step every 500 ms; dpv 1200 B"
+   },
+   "preview": null,
+   "tag": "lumix/mock@0.1.0"
+  },
+  {
+   "name": "lumix/motion",
+   "kind": "lumix",
+   "version": "0.1.0",
+   "description": "Motions on element handles built on tween (lumix.DOMScript docs/11 section 4); test package of DOM Script 2 modules",
+   "register": null,
+   "params": [],
+   "requires": {},
+   "exports": [
+    "const NHANH",
+    "enum Huong { trai, phai }",
+    "function shake(e: el, ms: time)",
+    "function pop(e: el): int",
+    "function lech(h: Huong): int"
+   ],
+   "cost": null,
+   "preview": null,
+   "tag": "lumix/motion@0.1.0"
+  },
+  {
+   "name": "lumix/motion-css",
+   "kind": "lumix",
+   "version": "0.1.0",
+   "description": "Enter/exit effects, loops, timing and stagger of docs/08 4.5-4.6 as @utility + @track (docs/09 9)",
+   "register": null,
+   "params": [],
+   "requires": {
+    "lumix/base": "0.1.0"
+   },
+   "exports": [],
+   "cost": null,
+   "preview": null,
+   "tag": "lumix/motion-css@0.1.0"
+  },
+  {
+   "name": "lumix/pray",
+   "kind": "lumix",
+   "version": "0.1.0",
+   "description": "Islamic prayer times computed on the card (fixed point, 6 methods) or set from a timetable; next prayer, time left, adhan edge, names in en/ms/vi/tr",
+   "register": null,
+   "params": [
+    {
+     "name": "lat_e4",
+     "type": "int",
+     "default": 31390,
+     "min": -900000,
+     "max": 900000,
+     "label": "Vĩ độ x 10000"
+    },
+    {
+     "name": "lon_e4",
+     "type": "int",
+     "default": 1016869,
+     "min": -1800000,
+     "max": 1800000,
+     "label": "Kinh độ x 10000"
+    },
+    {
+     "name": "tz",
+     "type": "int",
+     "default": 480,
+     "min": -720,
+     "max": 840,
+     "label": "Múi giờ (phút)"
+    },
+    {
+     "name": "method",
+     "type": "enum",
+     "values": [
+      "mwl",
+      "isna",
+      "egypt",
+      "makkah",
+      "karachi",
+      "jakim"
+     ],
+     "default": "jakim",
+     "label": "Cách tính"
+    },
+    {
+     "name": "asr_factor",
+     "type": "int",
+     "default": 1,
+     "min": 1,
+     "max": 2,
+     "label": "Asr (1 Shafi, 2 Hanafi)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Pr { fajr, sunrise, dhuhr, asr, maghrib, isha }",
+    "enum Method { mwl, isna, egypt, makkah, karachi, jakim }",
+    "enum Lang { en, ms, vi, tr }",
+    "function pr_setup(lat_e4: int, lon_e4: int, tz: int, method: Method, asr_factor: int)",
+    "function pr_calc_day(ymd: int)",
+    "function pr_set(i: int, minutes: int)",
+    "function pr_adjust(i: int, minutes: int)",
+    "function pr_tick()",
+    "function pr_ready(): bool",
+    "function pr_time(i: int): int",
+    "function pr_h(i: int): int",
+    "function pr_m(i: int): int",
+    "function pr_next(): int",
+    "function pr_left(): int",
+    "function pr_current(): int",
+    "function pr_just(): bool",
+    "function pr_name(x: int, y: int, i: int, lang: Lang, c: color)"
+   ],
+   "cost": {
+    "steps_per_frame_avg": 69,
+    "steps_per_frame_max": 2136,
+    "pdom_bytes_added": 20138,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (one step per tree node), 1000 frames, 192x64, pray-times.dom; avg of pray-times.dom, max over the scenes; bytes = pray-times.pdom minus an empty canvas scene (548 B), test code included"
+   },
+   "preview": null,
+   "tag": "lumix/pray@0.1.0"
+  },
+  {
+   "name": "lumix/qr",
+   "kind": "lumix",
+   "version": "0.1.0",
+   "description": "Life around a static QR code: breathing corner brackets, chasing lights, scan burst, scan-line and label numbers; states idle/scanned",
+   "register": null,
+   "params": [],
+   "requires": {},
+   "exports": [
+    "enum Qs { idle, scanned }",
+    "function qr_hold(ms: int)",
+    "function qr_scanned()",
+    "function qr_reset()",
+    "function qr_tick(dt: time)",
+    "function qr_state(): int",
+    "function qr_count(): int",
+    "function qr_ms(): int",
+    "function qr_just(): bool",
+    "function qr_alpha(): int",
+    "function qr_scan_y(h: int): int",
+    "function qr_frame(x: int, y: int, s: int, gap: int, c: color, c2: color)",
+    "function qr_chase(x: int, y: int, s: int, gap: int, n: int, c: color)",
+    "function qr_burst(x: int, y: int, s: int, c: color)"
+   ],
+   "cost": {
+    "steps_per_frame_avg": 916,
+    "steps_per_frame_max": 1217,
+    "pdom_bytes_added": 15066,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (one step per tree node), 1000 frames, 192x64, qr-styled.dom; avg of qr-styled.dom, max over the scenes; bytes = qr-styled.pdom minus an empty canvas scene (548 B), test code included"
+   },
+   "preview": null,
+   "tag": "lumix/qr@0.1.0"
+  },
+  {
+   "name": "lumix/random",
+   "kind": "lumix",
+   "version": "0.1.0",
+   "description": "Seeded randomness on integers: stateless hash, 8 xorshift32 streams, value noise 1D/2D (Q8 coordinates); same seed, same numbers on host and card",
+   "register": null,
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function rnd_hash(x: int, sd: int): int",
+    "function rnd_seed(st: int, sd: int)",
+    "function rnd_next(st: int): int",
+    "function rnd_int(st: int, n: int): int",
+    "function rnd_range(st: int, a: int, b: int): int",
+    "function rnd_chance(st: int, pct: int): bool",
+    "function rnd_noise1(x: int, sd: int): int",
+    "function rnd_noise2(x: int, y: int, sd: int): int"
+   ],
+   "cost": {
+    "steps_per_frame_avg": 1922,
+    "steps_per_frame_max": 1922,
+    "pdom_bytes_added": 2706,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (rt_script, one step per tree node), 1000 frames, 192x64, random-noise.dom (6 noise values per frame); a call: rnd_int 49, rnd_hash 83, rnd_noise1 233, rnd_noise2 293"
+   },
+   "preview": null,
+   "tag": "lumix/random@0.1.0"
+  },
+  {
+   "name": "lumix/shape",
+   "kind": "lumix",
+   "version": "0.1.0",
+   "description": "Canvas shapes: progress bars, rings, discs, pointer arrows, MỚI/NEW/SALE/HOT and discount badges; the LED palette (Ink) of the content packages",
+   "register": null,
+   "params": [],
+   "requires": {},
+   "exports": [
+    "enum Ink { black, white, red, green, blue, yellow, amber, orange, gold, lime, cyan, magenta, pink, gray, dim, navy }",
+    "enum Dir { up, down, left, right }",
+    "enum Badge { moi, neww, sale, hot, pct }",
+    "function ink(k: Ink): color",
+    "function frame(x: int, y: int, w: int, h: int, k: Ink)",
+    "function bar(x: int, y: int, w: int, h: int, pct: int, fg: Ink, bg: Ink)",
+    "function vbar(x: int, y: int, w: int, h: int, pct: int, fg: Ink, bg: Ink)",
+    "function disc(cx: int, cy: int, r: int, k: Ink)",
+    "function ring(cx: int, cy: int, r: int, k: Ink)",
+    "function ring_pct(cx: int, cy: int, r: int, pct: int, fg: Ink, bg: Ink)",
+    "function arrow(x: int, y: int, s: int, d: Dir, k: Ink)",
+    "function badge_w(b: Badge, n: int): int",
+    "function badge_box(x: int, y: int, b: Badge, n: int, bg: Ink, fg: Ink)",
+    "function badge_text(x: int, y: int, b: Badge, n: int, fg: Ink)",
+    "function badge(x: int, y: int, b: Badge, n: int, bg: Ink, fg: Ink)"
+   ],
+   "cost": {
+    "steps_per_frame_avg": 820,
+    "steps_per_frame_max": 6051,
+    "pdom_bytes_added": null,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime, 1000 frames, 192x64, shape-basic.dom: budget 8000, everything redrawn every 100 ms; dpv 2612 B"
+   },
+   "preview": null,
+   "tag": "lumix/shape@0.1.0"
+  },
+  {
+   "name": "lumix/slide",
+   "kind": "lumix",
+   "version": "2.0.0",
+   "description": "Slide shows for the card: numbers per slide (travel in 4 directions, crossfade, dots, parallax, drift, carousel, Ken Burns pan, beat) that the scene writes into its rect / img / text elements",
+   "register": "helper",
+   "params": [
+    {
+     "name": "n",
+     "type": "int",
+     "default": 3,
+     "min": 1,
+     "max": 8,
+     "label": "Số slide"
+    },
+    {
+     "name": "dir",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Hướng",
+     "options": [
+      "left",
+      "right",
+      "up",
+      "down"
+     ]
+    },
+    {
+     "name": "hold",
+     "type": "int",
+     "default": 2000,
+     "min": 100,
+     "max": 600000,
+     "label": "Giữ mỗi slide (ms)"
+    },
+    {
+     "name": "move",
+     "type": "int",
+     "default": 400,
+     "min": 100,
+     "max": 5000,
+     "label": "Thời gian chuyển (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Dir { left, right, up, down }",
+    "function slide_setup(n: int, w: int, h: int, d: Dir, holdms: time, movems: time)",
+    "function slide_hold(k: int, ms: time)",
+    "function slide_bpm(bpm: int, beats: int)",
+    "function slide_next()",
+    "function slide_prev()",
+    "function slide_goto(k: int)",
+    "function slide_pause(p: bool)",
+    "function slide_current(): int",
+    "function slide_step(dt: time)",
+    "function slide_x(k: int): int",
+    "function slide_y(k: int): int",
+    "function slide_a(k: int): int",
+    "function slide_par(k: int, pct: int): int",
+    "function slide_drift(pct: int, wrap: int): int",
+    "function slide_car(k: int): int",
+    "function slide_kb(k: int, range: int): int",
+    "function slide_dot_a(k: int): int",
+    "function slide_beat(): int"
+   ],
+   "cost": {
+    "card_vm_steps_avg": 3,
+    "card_vm_steps_max": 11,
+    "steps_per_frame_avg": 864,
+    "steps_per_frame_max": 1294,
+    "scene_pdom_bytes": 10523,
+    "measured": "slide.dom 2026-12-17: card = script VM (.dpv, dom2pdp + vmstat), steps_per_frame = rt2 host runtime (packages/TESTS/run.py), 1000 frames"
+   },
+   "preview": null,
+   "tag": "lumix/slide@2.0.0"
+  },
+  {
+   "name": "lumix/stagger",
+   "kind": "lumix",
+   "version": "0.1.0",
+   "description": "Delays by index for a row or grid of items: from start, end, center, edges or a seeded shuffle, or spread along an ease",
+   "register": null,
+   "params": [],
+   "requires": {
+    "lumix/ease": "0.1.0",
+    "lumix/random": "0.1.0"
+   },
+   "exports": [
+    "enum From { start, end, center, edges, random }",
+    "function stg_rank(i: int, n: int, f: From, sd: int): int",
+    "function stg_delay(i: int, n: int, each: time, f: From, sd: int): time",
+    "function stg_grid(col: int, row: int, cols: int, rows: int, each: time, f: From, sd: int): time",
+    "function stg_ease(i: int, n: int, total: time, k: Ease): time"
+   ],
+   "cost": {
+    "steps_per_frame_avg": 943,
+    "steps_per_frame_max": 2410,
+    "pdom_bytes_added": 3344,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (rt_script, one step per tree node), 1000 frames, 192x64, stagger-row.dom (with lumix/tween, 8 slots); stg_rank start/end/center/edges 44 steps a call, random 242"
+   },
+   "preview": null,
+   "tag": "lumix/stagger@0.1.0"
+  },
+  {
+   "name": "lumix/state",
+   "kind": "lumix",
+   "version": "0.1.0",
+   "description": "Small state machines: states as ints (int(MyEnum.x)), go, timed transitions (after ms go to), time in state, entered flag; up to 4 machines",
+   "register": null,
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function sm_new(s0: int): int",
+    "function sm_go(m: int, s: int)",
+    "function sm_after(m: int, ms: time, s: int)",
+    "function sm_step(dt: time)",
+    "function sm_state(m: int): int",
+    "function sm_prev(m: int): int",
+    "function sm_is(m: int, s: int): bool",
+    "function sm_entered(m: int): bool",
+    "function sm_ms(m: int): int",
+    "function sm_count(m: int): int"
+   ],
+   "cost": {
+    "steps_per_frame_avg": 266,
+    "steps_per_frame_max": 445,
+    "pdom_bytes_added": 1863,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (rt_script, one step per tree node), 1000 frames, 192x64, state-light.dom (2 machines); sm_step with 2 machines 123 avg, 195 max"
+   },
+   "preview": null,
+   "tag": "lumix/state@0.1.0"
+  },
+  {
+   "name": "lumix/sync",
+   "kind": "lumix",
+   "version": "0.1.0",
+   "description": "Same animation phase on every card at the same moment, from real time: phase, index and Q16 progress of any period, without 64-bit math",
+   "register": null,
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function sy_phase_of(days: int, ms: int, period: int): int",
+    "function sy_tick(dt: time)",
+    "function sy_ok(): bool",
+    "function sy_locked(): bool",
+    "function sy_offset(ms: int)",
+    "function sy_ms(): int",
+    "function sy_phase(period: int): int",
+    "function sy_index(period: int, n: int): int",
+    "function sy_t(period: int): int"
+   ],
+   "cost": {
+    "steps_per_frame_avg": 477,
+    "steps_per_frame_max": 504,
+    "pdom_bytes_added": 7001,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (one step per tree node), 1000 frames, 192x64, sync-phase.dom; avg of sync-phase.dom, max over the scenes; bytes = sync-phase.pdom minus an empty canvas scene (548 B), test code included"
+   },
+   "preview": null,
+   "tag": "lumix/sync@0.1.0"
+  },
+  {
+   "name": "lumix/text",
+   "kind": "lumix",
+   "version": "0.1.1",
+   "description": "Text effects for the card: per-letter in / loop / out on a canvas (drop, rise, slide, fade, bounce, typewriter; wave, jump, rainbow, breathe, running gradient; fall, up, fade, untype), whole-element alpha / colour for live data text, number count with ease",
+   "register": "helper",
+   "params": [
+    {
+     "name": "in",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 6,
+     "label": "Hiệu ứng vào",
+     "options": [
+      "none",
+      "drop",
+      "rise",
+      "slide",
+      "fade",
+      "bounce",
+      "type"
+     ]
+    },
+    {
+     "name": "loop",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 5,
+     "label": "Hiệu ứng lặp",
+     "options": [
+      "none",
+      "wave",
+      "jump",
+      "rainbow",
+      "breathe",
+      "gradient"
+     ]
+    },
+    {
+     "name": "stagger",
+     "type": "int",
+     "default": 60,
+     "min": 0,
+     "max": 1000,
+     "label": "Lệch giữa hai chữ (ms)"
+    },
+    {
+     "name": "ms",
+     "type": "int",
+     "default": 400,
+     "min": 50,
+     "max": 5000,
+     "label": "Thời gian vào một chữ (ms)"
+    },
+    {
+     "name": "dist",
+     "type": "int",
+     "default": 12,
+     "min": 1,
+     "max": 64,
+     "label": "Quãng bay (px)"
+    },
+    {
+     "name": "amp",
+     "type": "int",
+     "default": 2,
+     "min": 1,
+     "max": 16,
+     "label": "Biên độ sóng / nảy (px)"
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 1200,
+     "min": 200,
+     "max": 20000,
+     "label": "Chu kỳ lặp (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "const TX_NONE",
+    "const TX_DROP",
+    "const TX_RISE",
+    "const TX_SLIDE",
+    "const TX_FADE",
+    "const TX_BOUNCE",
+    "const TX_TYPE",
+    "const TX_WAVE",
+    "const TX_JUMP",
+    "const TX_RAINBOW",
+    "const TX_BREATHE",
+    "const TX_GRADIENT",
+    "const TX_FALL",
+    "const TX_UP",
+    "const TX_FADEOUT",
+    "const TX_UNTYPE",
+    "function tx_start(nl: int, inv: int, loopv: int, stagger: time, ms: time)",
+    "function tx_shape(d: int, a: int, period: time)",
+    "function tx_out(outv: int, ms: time)",
+    "function tx_gone(): bool",
+    "function tx_step(dt: time)",
+    "function tx_on(i: int): bool",
+    "function tx_dx(i: int): int",
+    "function tx_dy(i: int): int",
+    "function tx_col(i: int, ca: color, cb: color): color",
+    "function tx_cursor(): int",
+    "function tx_cursor_on(): bool",
+    "function tx_breathe_a(lo: int): int",
+    "function tx_hue(): color",
+    "function tx_blend(ca: color, cb: color): color",
+    "function tx_count_start(a: int, b: int, ms: time)",
+    "function tx_count(): int",
+    "function tx_count_done(): bool",
+    "function tx_count_dy(): int"
+   ],
+   "cost": {
+    "card_vm_steps_avg": 812,
+    "card_vm_steps_max": 826,
+    "steps_per_frame_avg": 8056,
+    "steps_per_frame_max": 9011,
+    "scene_pdom_bytes": 26241,
+    "measured": "lumix-text.dom 2026-12-17: card = script VM (.dpv, dom2pdp + vmstat), steps_per_frame = rt2 host runtime (packages/TESTS/run.py), 1000 frames"
+   },
+   "preview": null,
+   "tag": "lumix/text@0.1.1"
+  },
+  {
+   "name": "lumix/timeline",
+   "kind": "lumix",
+   "version": "0.1.0",
+   "description": "Sequence tweens on numbered channels: append, overlap (\"-=200\"), with previous, labels, waits, cues (call), seek, pause, repeat, yoyo, nested timelines; pull model",
+   "register": null,
+   "params": [],
+   "requires": {
+    "lumix/ease": "0.1.0"
+   },
+   "exports": [
+    "function tl_new(): int",
+    "function tl_to(t: int, ch: int, a: int, b: int, ms: time, k: Ease): int",
+    "function tl_set(t: int, ch: int, v: int): int",
+    "function tl_at(t: int, ms: time)",
+    "function tl_offset(t: int, ms: time)",
+    "function tl_with(t: int, ms: time)",
+    "function tl_label(t: int, id: int)",
+    "function tl_at_label(t: int, id: int, ms: time)",
+    "function tl_wait(t: int, ms: time)",
+    "function tl_cue(t: int, id: int): int",
+    "function tl_len(t: int): int",
+    "function tl_total(t: int): int",
+    "function tl_nest(parent: int, child: int)",
+    "function tl_repeat(t: int, n: int)",
+    "function tl_yoyo(t: int, on: bool)",
+    "function tl_play(t: int)",
+    "function tl_pause(t: int)",
+    "function tl_seek(t: int, ms: time)",
+    "function tl_restart(t: int)",
+    "function tl_time(t: int): int",
+    "function tl_done(t: int): bool",
+    "function tl_val(ch: int): int",
+    "function tl_poll(): int",
+    "function tl_step(dt: time)"
+   ],
+   "cost": {
+    "steps_per_frame_avg": 932,
+    "steps_per_frame_max": 1009,
+    "pdom_bytes_added": 10832,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (rt_script, one step per tree node), 1000 frames, 192x64, timeline-seq.dom (8 tweens, 1 cue, 1 nested timeline); 4 tweens running together 876, 16 in a row 1238; bytes include lumix/ease"
+   },
+   "preview": null,
+   "tag": "lumix/timeline@0.1.0"
+  },
+  {
+   "name": "lumix/track",
+   "kind": "lumix",
+   "version": "0.1.0",
+   "description": "Proof-of-play and interaction events (play, view, scan, touch) counted per content id and sent through emit at a rate the card accepts",
+   "register": null,
+   "params": [
+    {
+     "name": "interval",
+     "type": "int",
+     "default": 2000,
+     "min": 250,
+     "max": 60000,
+     "label": "Khoảng gửi (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Ev { play, view, scan, touch }",
+    "function trk_interval(ms: int)",
+    "function trk_play(id: int)",
+    "function trk_scan(id: int)",
+    "function trk_touch(id: int)",
+    "function trk_view_begin(id: int)",
+    "function trk_view_end()",
+    "function trk_tick(dt: time)",
+    "function trk_count(k: int): int",
+    "function trk_sent(): int",
+    "function trk_pending(): int",
+    "function trk_view_ms(): int"
+   ],
+   "cost": {
+    "steps_per_frame_avg": 74,
+    "steps_per_frame_max": 498,
+    "pdom_bytes_added": 7782,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (one step per tree node), 1000 frames, 192x64, track-ads.dom; avg of track-ads.dom, max over the scenes; bytes = track-ads.pdom minus an empty canvas scene (548 B), test code included"
+   },
+   "preview": null,
+   "tag": "lumix/track@0.1.0"
+  },
+  {
+   "name": "lumix/transition",
+   "kind": "lumix",
+   "version": "0.1.0",
+   "description": "In-scene transitions for the card: wipe, fade, curtain, box iris, blinds, dissolve, pixel mosaic, flip (squash), push; computes the cover rects the scene owns",
+   "register": "helper",
+   "params": [
+    {
+     "name": "kind",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 12,
+     "label": "Kiểu",
+     "options": [
+      "fade",
+      "wipe_left",
+      "wipe_right",
+      "wipe_up",
+      "wipe_down",
+      "curtain",
+      "iris",
+      "blinds",
+      "dissolve",
+      "pixels",
+      "flip",
+      "push_left",
+      "push_right"
+     ]
+    },
+    {
+     "name": "ms",
+     "type": "int",
+     "default": 400,
+     "min": 50,
+     "max": 5000,
+     "label": "Thời gian mỗi nửa (ms)"
+    },
+    {
+     "name": "cols",
+     "type": "int",
+     "default": 8,
+     "min": 1,
+     "max": 64,
+     "label": "Số cột ô"
+    },
+    {
+     "name": "rows",
+     "type": "int",
+     "default": 4,
+     "min": 1,
+     "max": 64,
+     "label": "Số hàng ô / dải"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "const TR_FADE",
+    "const TR_WIPE_LEFT",
+    "const TR_WIPE_RIGHT",
+    "const TR_WIPE_UP",
+    "const TR_WIPE_DOWN",
+    "const TR_CURTAIN",
+    "const TR_IRIS",
+    "const TR_BLINDS",
+    "const TR_DISSOLVE",
+    "const TR_PIXELS",
+    "const TR_FLIP",
+    "const TR_PUSH_LEFT",
+    "const TR_PUSH_RIGHT",
+    "function tr_setup(w: int, h: int, c: int, r: int)",
+    "function tr_start(k: int, ms: time)",
+    "function tr_step(dt: time)",
+    "function tr_busy(): bool",
+    "function tr_mid(): bool",
+    "function tr_x(s: int): int",
+    "function tr_y(s: int): int",
+    "function tr_a(s: int): int",
+    "function tr_strip_x(r: int): int",
+    "function tr_cell_a(i: int): int",
+    "function tr_push(layer: int): int"
+   ],
+   "cost": {
+    "card_vm_steps_avg": 50,
+    "card_vm_steps_max": 50,
+    "steps_per_frame_avg": 1738,
+    "steps_per_frame_max": 2952,
+    "scene_pdom_bytes": 14854,
+    "measured": "lumix-transition.dom 2026-12-17: card = script VM (.dpv, dom2pdp + vmstat), steps_per_frame = rt2 host runtime (packages/TESTS/run.py), 1000 frames"
+   },
+   "preview": null,
+   "tag": "lumix/transition@0.1.0"
+  },
+  {
+   "name": "lumix/tween",
+   "kind": "lumix",
+   "version": "0.1.0",
+   "description": "Values that go A -> B over time: ease, delay, repeat (count or forever), yoyo, pause, seek, retarget; 16 slots, pull model (read tw_val each frame)",
+   "register": null,
+   "params": [],
+   "requires": {
+    "lumix/ease": "0.1.0"
+   },
+   "exports": [
+    "function tw_at(a: int, b: int, dur: int, delay: int, k: int, rep: int, yoyo: bool, ms: int): int",
+    "function tw_total(dur: int, delay: int, rep: int): int",
+    "function tw_new(a: int, b: int, ms: time, k: Ease): int",
+    "function tw_delay(s: int, ms: time): int",
+    "function tw_repeat(s: int, n: int): int",
+    "function tw_yoyo(s: int, on: bool): int",
+    "function tw_step(dt: time)",
+    "function tw_val(s: int): int",
+    "function tw_done(s: int): bool",
+    "function tw_pause(s: int, on: bool)",
+    "function tw_seek(s: int, ms: time)",
+    "function tw_restart(s: int)",
+    "function tw_to(s: int, b: int, ms: time)",
+    "function tw_free(s: int)"
+   ],
+   "cost": {
+    "steps_per_frame_avg": 771,
+    "steps_per_frame_max": 1190,
+    "pdom_bytes_added": 6658,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (rt_script, one step per tree node), 1000 frames, 192x64, tween-basic.dom (4 slots); tw_step about 250 steps per running slot, 40 per finished slot; bytes include lumix/ease"
+   },
+   "preview": null,
+   "tag": "lumix/tween@0.1.0"
+  },
+  {
+   "name": "typo/blink",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Soft blink: on for a while, fade down, dim for a while, fade up (no hard flash); fits live text too",
+   "register": "text-effect",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function blink_add(e: el)",
+    "function blink_setup(onms: time, offms: time, lov: int)",
+    "function blink_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 5,
+    "scene_pdp_bytes": 1568,
+    "scene_dpv_bytes": 1080,
+    "measured": "packages/TESTS/run.py 2026-12-17, dpv_play (card dp + script VM on the host), 1000 frames, typo-blink.dom"
+   },
+   "preview": "packages/typo/blink/preview.png",
+   "tag": "typo/blink@0.1.0"
+  },
+  {
+   "name": "typo/bounce-in",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Letters drop in from above with a small bounce on landing, hold, fade out, loop",
+   "register": "text-effect",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function bouncein_add(e: el)",
+    "function bouncein_setup(stagger: time, ms: time, holdms: time, d: int)",
+    "function bouncein_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 11,
+    "scene_pdp_bytes": 2816,
+    "scene_dpv_bytes": 1880,
+    "measured": "packages/TESTS/run.py 2026-12-17, dpv_play (card dp + script VM on the host), 1000 frames, typo-bounce-in.dom"
+   },
+   "preview": "packages/typo/bounce-in/preview.png",
+   "tag": "typo/bounce-in@0.1.0"
+  },
+  {
+   "name": "typo/breathe",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Letters breathe: smooth brightness up and down, optional phase lag between letters; also fits one live text element",
+   "register": "text-effect",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function breathe_add(e: el)",
+    "function breathe_setup(lov: int, period: time, lagv: int)",
+    "function breathe_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 14,
+    "scene_pdp_bytes": 1952,
+    "scene_dpv_bytes": 1080,
+    "measured": "packages/TESTS/run.py 2026-12-17, dpv_play (card dp + script VM on the host), 1000 frames, typo-breathe.dom"
+   },
+   "preview": "packages/typo/breathe/preview.png",
+   "tag": "typo/breathe@0.1.0"
+  },
+  {
+   "name": "typo/caret",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A blinking text caret (a bar element) with soft ramps; caret_move(x) repositions it",
+   "register": "text-effect",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function caret_setup(e: el, onms: time, offms: time)",
+    "function caret_move(x: int)",
+    "function caret_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 0,
+    "scene_pdp_bytes": 1088,
+    "scene_dpv_bytes": 492,
+    "measured": "packages/TESTS/run.py 2026-12-17, dpv_play (card dp + script VM on the host), 1000 frames, typo-caret.dom"
+   },
+   "preview": "packages/typo/caret/preview.png",
+   "tag": "typo/caret@0.1.0"
+  },
+  {
+   "name": "typo/count-up",
+   "kind": "typo",
+   "version": "1.0.0",
+   "description": "Counts a number up or down in a text element with an ease-out, plain or with thousands dots; up to 4 at once",
+   "register": "text-effect",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "enum Fmt { plain, vnd }",
+    "function countup_start(e: el, from: int, to: int, ms: time, f: Fmt): int",
+    "function countup_restart(s: int)",
+    "function countup_value(s: int): int",
+    "function countup_done(s: int): bool",
+    "function countup_step(dt: time)"
+   ],
+   "cost": {
+    "steps_per_frame_avg": 127,
+    "steps_per_frame_max": 183,
+    "pdom_bytes_added": null,
+    "measured": "packages/TESTS/run.py 2026-12-12, host runtime, 1000 frames, typo-count-up.dom, two counters (whole scene .pdom 3341 B)"
+   },
+   "preview": null,
+   "tag": "typo/count-up@1.0.0"
+  },
+  {
+   "name": "typo/fade-in",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Letters fade in one after another, hold, fade out and loop",
+   "register": "text-effect",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function fadein_add(e: el)",
+    "function fadein_setup(stagger: time, ms: time, holdms: time)",
+    "function fadein_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 10,
+    "scene_pdp_bytes": 2336,
+    "scene_dpv_bytes": 1444,
+    "measured": "packages/TESTS/run.py 2026-12-17, dpv_play (card dp + script VM on the host), 1000 frames, typo-fade-in.dom"
+   },
+   "preview": "packages/typo/fade-in/preview.png",
+   "tag": "typo/fade-in@0.1.0"
+  },
+  {
+   "name": "typo/fall-out",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Letters hold, then fall away one by one fading out, then reappear all at once, loop",
+   "register": "text-effect",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function fallout_add(e: el)",
+    "function fallout_setup(holdms: time, stagger: time, d: int)",
+    "function fallout_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 8,
+    "scene_pdp_bytes": 2096,
+    "scene_dpv_bytes": 1624,
+    "measured": "packages/TESTS/run.py 2026-12-17, dpv_play (card dp + script VM on the host), 1000 frames, typo-fall-out.dom"
+   },
+   "preview": "packages/typo/fall-out/preview.png",
+   "tag": "typo/fall-out@0.1.0"
+  },
+  {
+   "name": "typo/glitch",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Rare, gentle glitch: now and then a letter jitters a few pixels and flashes cyan or magenta for a moment",
+   "register": "text-effect",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function glitch_add(e: el)",
+    "function glitch_setup(base: color, gapms: time, a: int)",
+    "function glitch_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 8,
+    "scene_pdp_bytes": 2480,
+    "scene_dpv_bytes": 1896,
+    "measured": "packages/TESTS/run.py 2026-12-17, dpv_play (card dp + script VM on the host), 1000 frames, typo-glitch.dom"
+   },
+   "preview": "packages/typo/glitch/preview.png",
+   "tag": "typo/glitch@0.1.0"
+  },
+  {
+   "name": "typo/gradient-flow",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A two-colour gradient flowing slowly along the letters; fits live text too (colour only)",
+   "register": "text-effect",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function gflow_add(e: el)",
+    "function gflow_setup(c1: color, c2: color, period: time, spreadv: int)",
+    "function gflow_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 20,
+    "scene_pdp_bytes": 2656,
+    "scene_dpv_bytes": 1328,
+    "measured": "packages/TESTS/run.py 2026-12-17, dpv_play (card dp + script VM on the host), 1000 frames, typo-gradient-flow.dom"
+   },
+   "preview": "packages/typo/gradient-flow/preview.png",
+   "tag": "typo/gradient-flow@0.1.0"
+  },
+  {
+   "name": "typo/hop-color",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Letters take an accent colour one at a time along the line, the one just passed fading back",
+   "register": "text-effect",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function hopcolor_add(e: el)",
+    "function hopcolor_setup(base: color, hi: color, stepv: time)",
+    "function hopcolor_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 8,
+    "scene_pdp_bytes": 1968,
+    "scene_dpv_bytes": 1276,
+    "measured": "packages/TESTS/run.py 2026-12-17, dpv_play (card dp + script VM on the host), 1000 frames, typo-hop-color.dom"
+   },
+   "preview": "packages/typo/hop-color/preview.png",
+   "tag": "typo/hop-color@0.1.0"
+  },
+  {
+   "name": "typo/rainbow",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A rainbow of moderate colours running through the letters; fits live text too (colour only)",
+   "register": "text-effect",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function rainbow_add(e: el)",
+    "function rainbow_setup(period: time, spreadv: int)",
+    "function rainbow_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 14,
+    "scene_pdp_bytes": 1968,
+    "scene_dpv_bytes": 1192,
+    "measured": "packages/TESTS/run.py 2026-12-17, dpv_play (card dp + script VM on the host), 1000 frames, typo-rainbow.dom"
+   },
+   "preview": "packages/typo/rainbow/preview.png",
+   "tag": "typo/rainbow@0.1.0"
+  },
+  {
+   "name": "typo/scan-bar",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A soft highlight bar sweeps across behind the text, fading in and out at the ends, then rests, loop",
+   "register": "text-effect",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function scanbar_setup(e: el, span: int, ms: time, pausems: time, peak: int)",
+    "function scanbar_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 0,
+    "scene_pdp_bytes": 1248,
+    "scene_dpv_bytes": 520,
+    "measured": "packages/TESTS/run.py 2026-12-17, dpv_play (card dp + script VM on the host), 1000 frames, typo-scan-bar.dom"
+   },
+   "preview": "packages/typo/scan-bar/preview.png",
+   "tag": "typo/scan-bar@0.1.0"
+  },
+  {
+   "name": "typo/shimmer",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A band of light sweeps across letters (base colour to highlight colour), then rests, loop",
+   "register": "text-effect",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function shimmer_add(e: el)",
+    "function shimmer_setup(base: color, hi: color, period: time, width: int)",
+    "function shimmer_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 16,
+    "scene_pdp_bytes": 1888,
+    "scene_dpv_bytes": 1236,
+    "measured": "packages/TESTS/run.py 2026-12-17, dpv_play (card dp + script VM on the host), 1000 frames, typo-shimmer.dom"
+   },
+   "preview": "packages/typo/shimmer/preview.png",
+   "tag": "typo/shimmer@0.1.0"
+  },
+  {
+   "name": "typo/slide-in",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Letters slide in from left, right, top or bottom while fading in, hold, fade out, loop",
+   "register": "text-effect",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function slidein_add(e: el)",
+    "function slidein_setup(stagger: time, ms: time, holdms: time, d: int, px: int)",
+    "function slidein_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 12,
+    "scene_pdp_bytes": 3264,
+    "scene_dpv_bytes": 2492,
+    "measured": "packages/TESTS/run.py 2026-12-17, dpv_play (card dp + script VM on the host), 1000 frames, typo-slide-in.dom"
+   },
+   "preview": "packages/typo/slide-in/preview.png",
+   "tag": "typo/slide-in@0.1.0"
+  },
+  {
+   "name": "typo/slot-digits",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A number spins like a slot machine and settles digit by digit from the left, holds, spins again",
+   "register": "text-effect",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function slot_setup(te: el, value: int, ms: time, holdms: time)",
+    "function slot_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 16,
+    "scene_pdp_bytes": 3616,
+    "scene_dpv_bytes": 692,
+    "measured": "packages/TESTS/run.py 2026-12-17, dpv_play (card dp + script VM on the host), 1000 frames, typo-slot-digits.dom"
+   },
+   "preview": "packages/typo/slot-digits/preview.png",
+   "tag": "typo/slot-digits@0.1.0"
+  },
+  {
+   "name": "typo/spread",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "The whole line opens up from its centre (letters spread to their places while fading in), hold, fade out, loop",
+   "register": "text-effect",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function spread_add(e: el)",
+    "function spread_setup(stagger: time, ms: time, holdms: time)",
+    "function spread_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 11,
+    "scene_pdp_bytes": 2640,
+    "scene_dpv_bytes": 1820,
+    "measured": "packages/TESTS/run.py 2026-12-17, dpv_play (card dp + script VM on the host), 1000 frames, typo-spread.dom"
+   },
+   "preview": "packages/typo/spread/preview.png",
+   "tag": "typo/spread@0.1.0"
+  },
+  {
+   "name": "typo/sway",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Letters sway sideways in a travelling sine wave (horizontal counterpart of typo/wave)",
+   "register": "text-effect",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function sway_add(e: el)",
+    "function sway_setup(a: int, period: time, lagv: int)",
+    "function sway_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 10,
+    "scene_pdp_bytes": 1520,
+    "scene_dpv_bytes": 904,
+    "measured": "packages/TESTS/run.py 2026-12-17, dpv_play (card dp + script VM on the host), 1000 frames, typo-sway.dom"
+   },
+   "preview": "packages/typo/sway/preview.png",
+   "tag": "typo/sway@0.1.0"
+  },
+  {
+   "name": "typo/twinkle",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Letters twinkle, each at its own pace (deterministic, no rand)",
+   "register": "text-effect",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function twinkle_add(e: el)",
+    "function twinkle_setup(lov: int, period: time)",
+    "function twinkle_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 14,
+    "scene_pdp_bytes": 1888,
+    "scene_dpv_bytes": 1072,
+    "measured": "packages/TESTS/run.py 2026-12-17, dpv_play (card dp + script VM on the host), 1000 frames, typo-twinkle.dom"
+   },
+   "preview": "packages/typo/twinkle/preview.png",
+   "tag": "typo/twinkle@0.1.0"
+  },
+  {
+   "name": "typo/typing",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Typewriter: letters appear one by one, hold, clear and type again",
+   "register": "text-effect",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function typing_add(e: el)",
+    "function typing_setup(stagger: time, holdms: time)",
+    "function typing_step(dt: time)",
+    "function typing_count(): int"
+   ],
+   "cost": {
+    "card_vm_steps_max": 12,
+    "scene_pdp_bytes": 2688,
+    "scene_dpv_bytes": 1652,
+    "measured": "packages/TESTS/run.py 2026-12-17, dpv_play (card dp + script VM on the host), 1000 frames, typo-typing.dom"
+   },
+   "preview": "packages/typo/typing/preview.png",
+   "tag": "typo/typing@0.1.0"
+  },
+  {
+   "name": "typo/underline",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "An underline made of small segments draws left to right, holds, then wipes out left to right, loop",
+   "register": "text-effect",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function underline_add(e: el)",
+    "function underline_setup(ms: time, holdms: time)",
+    "function underline_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 17,
+    "scene_pdp_bytes": 3392,
+    "scene_dpv_bytes": 1560,
+    "measured": "packages/TESTS/run.py 2026-12-17, dpv_play (card dp + script VM on the host), 1000 frames, typo-underline.dom"
+   },
+   "preview": "packages/typo/underline/preview.png",
+   "tag": "typo/underline@0.1.0"
+  },
+  {
+   "name": "typo/wave",
+   "kind": "typo",
+   "version": "1.0.0",
+   "description": "Letters (one text element each) bobbing in a travelling sine wave",
+   "register": "text-effect",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function wave_add(e: el)",
+    "function wave_setup(a: int, period: int, spreadv: int)",
+    "function wave_pause(p: bool)",
+    "function wave_step(dt: time)"
+   ],
+   "cost": {
+    "steps_per_frame_avg": 236,
+    "steps_per_frame_max": 239,
+    "pdom_bytes_added": null,
+    "measured": "packages/TESTS/run.py 2026-12-12, host runtime, 1000 frames, typo-wave.dom, 10 letters (whole scene .pdom 3784 B)"
+   },
+   "preview": null,
+   "tag": "typo/wave@1.0.0"
+  },
+  {
+   "name": "typo/zipper",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Letters slide in alternately from above and below like a zipper, hold, fade out, loop",
+   "register": "text-effect",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function zipper_add(e: el)",
+    "function zipper_setup(stagger: time, ms: time, holdms: time, px: int)",
+    "function zipper_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 8,
+    "scene_pdp_bytes": 2112,
+    "scene_dpv_bytes": 1528,
+    "measured": "packages/TESTS/run.py 2026-12-17, dpv_play (card dp + script VM on the host), 1000 frames, typo-zipper.dom"
+   },
+   "preview": "packages/typo/zipper/preview.png",
+   "tag": "typo/zipper@0.1.0"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+<!-- dom 2.0 -->
+<!-- tween(e.prop, từ, đến, thời_gian, cờ) của lõi: chạy giá trị thuộc tính, 0 bước script mỗi khung
+     (card tự nội suy); done(e.prop) báo xong để nối tiếp. Thuộc tính chạy được: x, y, alpha (rect, img, text, particles), color. -->
+<description>
+template: {id: cookbook-tween, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, example"
+</description>
+<style>
+.t { font-family: pixel16; color: #40e0ff; }
+</style>
+<scene size="192x64">
+<div id="hop" rect="0,50,24,8" style="background: #ff4060"></div>
+<div id="d1" rect="0,10,192,26"><text id="chu" class="t">TWEEN</text></div>
+</scene>
+<script>
+let di = true;
+function init() {
+  tween(#chu.x, -80, 60, 1200ms, 0);
+  tween(#chu.alpha, 0, 255, 800ms, 0);
+  tween(hop.x, 0, 168, 1500ms, 0);
+}
+function update(dt: time) {
+  // qua lại: hết lượt thì chạy ngược
+  if (done(hop.x)) {
+    di = !di;
+    if (di) { tween(hop.x, 0, 168, 1500ms, 0); } else { tween(hop.x, 168, 0, 1500ms, 0); }
+  }
+}
+</script>

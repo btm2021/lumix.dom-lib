@@ -1,0 +1,32 @@
+<!-- dom 2.0 -->
+<!-- Chữ động: script ghi e.text; chuỗi ghép bằng + (tối đa 16 phần); hàm chuỗi str, pad, vnd, upper.
+     Chữ động trên card chỉ đổi được nội dung, x, y, alpha, color (không chạy, không xuống dòng, không co chữ).
+     max="N" = số byte UTF-8 tối đa (chữ Việt 2-3 byte mỗi ký tự). -->
+<description>
+template: {id: cookbook-live-text, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, example"
+</description>
+<style>
+.lbl { font-family: pixel8; color: #8090a0; }
+.val { font-family: pixel16; color: #ffffff; }
+</style>
+<scene size="192x64">
+<div id="d1" rect="4,0,188,13"><text id="t1" class="lbl">Khách hôm nay</text></div>
+<div id="d2" rect="4,16,188,26"><text id="dem" class="val" max="16">0</text></div>
+<div id="d3" rect="4,46,188,13"><text id="gio" class="lbl" max="24">00:00</text></div>
+</scene>
+<script>
+let n = 0;
+let ms = 0;
+// every() chỉ viết ở mức ngoài cùng của script (không trong hàm)
+every(250ms, tang);
+function tang() { n = n + 1 + rand(3); #dem.text = vnd(n) + " khách"; }
+function update(dt: time) {
+  ms = (ms + int(dt)) % 3600000;
+  let s = ms / 1000;
+  #gio.text = pad(s / 60, 2) + ":" + pad(s % 60, 2);
+  // màu đổi theo ngưỡng: ?: trả color
+  #dem.color = n > 500 ? #ffd040 : #ffffff;
+}
+</script>
