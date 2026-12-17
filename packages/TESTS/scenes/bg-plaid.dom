@@ -1,0 +1,17 @@
+<!-- dom 2.0 -->
+<!-- Test of bg/plaid at its default parameters on a full 192x64 canvas. -->
+<!-- marks: 70 230 610 -->
+<description>
+template: {id: test-bg-plaid, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="nen" rect="0,0,192,64"><canvas id="cv"></canvas></div>
+</scene>
+<script for="cv" seed="7">
+import { setup, step, paint } from "bg/plaid";
+function init() { setup(cv.w, cv.h, 0, 32, 6, 7000); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>

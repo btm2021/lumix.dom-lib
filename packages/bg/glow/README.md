@@ -1,0 +1,37 @@
+# bg/glow 0.1.0
+
+Quầng sáng mềm ở giữa nền, thở vào ra chậm; tông ấm, hồng hoặc xanh dương.
+
+## API
+
+- `Tone`
+- `setup(w: int, h: int, tonev: int, period: int, size: int)`
+- `step(dt: time)`
+- `paint()`
+
+Tham số (lumix.json): `tone` warm|pink|blue (0) tông màu, `period` 2000..12000 (5000) chu kỳ thở (ms), `size` 30..100 (60) cỡ tối đa (% khung).
+
+## Ví dụ
+
+```
+<div rect="0,0,192,64"><canvas id="cv"></canvas></div>
+<script for="cv">
+import { setup, step, paint } from "bg/glow";
+function init() { setup(cv.w, cv.h, 0, 5000, 60); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>
+```
+
+## Chi phí (192x64)
+
+Cảnh `packages/TESTS/scenes/bg-glow.dom`, 1000 khung 16 ms, đo bằng `packages/TESTS/run.py` / `dpv_play` (runtime dp của card trên máy, 2026-12-17):
+
+| | giá trị |
+|---|---|
+| bước VM tối đa mỗi khung | 1256 |
+| thời gian mỗi khung tb (VM + dp_render, máy dev) | 3.3 µs |
+
+## Card
+
+Chạy trên card (script VM .dpv): màu chỉ là hằng (chọn bằng enum), `draw()` bắt đầu từ canvas đen và chỉ chạy lại khi trạng thái nó đọc đổi.

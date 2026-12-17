@@ -1,0 +1,86 @@
+{
+  "name": "bg/clouds",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Clouds drifting over a banded night sky in two layers, far and near; dusk, dawn or storm (runs on the card)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "count",
+      "type": "int",
+      "default": 5,
+      "min": 2,
+      "max": 8,
+      "label": "Số đám mây"
+    },
+    {
+      "name": "tone",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Tông màu",
+      "options": [
+        "dusk",
+        "dawn",
+        "storm"
+      ]
+    },
+    {
+      "name": "speed",
+      "type": "int",
+      "default": 2,
+      "min": 1,
+      "max": 6,
+      "label": "Tốc độ trôi"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "clouds",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "count",
+        "type": "int",
+        "default": 5,
+        "min": 2,
+        "max": 8,
+        "label": "Số đám mây"
+      },
+      {
+        "name": "tone",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Tông màu",
+        "options": [
+          "dusk",
+          "dawn",
+          "storm"
+        ]
+      },
+      {
+        "name": "speed",
+        "type": "int",
+        "default": 2,
+        "min": 1,
+        "max": 6,
+        "label": "Tốc độ trôi"
+      }
+    ]
+  },
+  "cost": {
+    "card_vm_steps_max": 843,
+    "us_avg": 1.9,
+    "measured": "bg-clouds.dom 2026-12-17: dpv_play (card dp + script VM on the host), 1000 frames of 16 ms"
+  }
+}

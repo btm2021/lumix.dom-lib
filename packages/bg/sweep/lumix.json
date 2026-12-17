@@ -1,0 +1,110 @@
+{
+  "name": "bg/sweep",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A soft band of light sweeping slowly across a dim tinted field, like a scanner; cyan, green or amber (runs on the card)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tone",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Tông màu",
+      "options": [
+        "cyan",
+        "green",
+        "amber"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 5000,
+      "min": 1500,
+      "max": 20000,
+      "label": "Chu kỳ quét (ms)"
+    },
+    {
+      "name": "width",
+      "type": "int",
+      "default": 16,
+      "min": 4,
+      "max": 32,
+      "label": "Độ dài đuôi (px)"
+    },
+    {
+      "name": "axis",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "label": "Hướng quét",
+      "options": [
+        "down",
+        "right"
+      ]
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "sweep",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "tone",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Tông màu",
+        "options": [
+          "cyan",
+          "green",
+          "amber"
+        ]
+      },
+      {
+        "name": "period",
+        "type": "int",
+        "default": 5000,
+        "min": 1500,
+        "max": 20000,
+        "label": "Chu kỳ quét (ms)"
+      },
+      {
+        "name": "width",
+        "type": "int",
+        "default": 16,
+        "min": 4,
+        "max": 32,
+        "label": "Độ dài đuôi (px)"
+      },
+      {
+        "name": "axis",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 1,
+        "label": "Hướng quét",
+        "options": [
+          "down",
+          "right"
+        ]
+      }
+    ]
+  },
+  "cost": {
+    "card_vm_steps_max": 994,
+    "us_avg": 7.1,
+    "measured": "bg-sweep.dom 2026-12-17: dpv_play (card dp + script VM on the host), 1000 frames of 16 ms"
+  }
+}

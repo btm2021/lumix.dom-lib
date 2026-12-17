@@ -1,0 +1,70 @@
+{
+  "name": "bg/fireflies",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Fireflies wandering slowly and blinking on black; yellow-green, amber or cyan (runs on the card)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "count",
+      "type": "int",
+      "default": 12,
+      "min": 3,
+      "max": 16,
+      "label": "Số đom đóm"
+    },
+    {
+      "name": "tone",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Tông màu",
+      "options": [
+        "lime",
+        "amber",
+        "cyan"
+      ]
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "fireflies",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "count",
+        "type": "int",
+        "default": 12,
+        "min": 3,
+        "max": 16,
+        "label": "Số đom đóm"
+      },
+      {
+        "name": "tone",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Tông màu",
+        "options": [
+          "lime",
+          "amber",
+          "cyan"
+        ]
+      }
+    ]
+  },
+  "cost": {
+    "card_vm_steps_max": 42,
+    "us_avg": 11,
+    "measured": "bg-fireflies.dom 2026-12-17: dpv_play (card dp + script VM on the host), 1000 frames of 16 ms"
+  }
+}

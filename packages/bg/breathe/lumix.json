@@ -1,0 +1,102 @@
+{
+  "name": "bg/breathe",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Grid of dots breathing in a travelling wave; cyan, amber or violet (runs on the card)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tone",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Tông màu",
+      "options": [
+        "cyan",
+        "amber",
+        "violet"
+      ]
+    },
+    {
+      "name": "pitch",
+      "type": "int",
+      "default": 12,
+      "min": 8,
+      "max": 24,
+      "label": "Khoảng cách chấm (px)"
+    },
+    {
+      "name": "dot",
+      "type": "int",
+      "default": 3,
+      "min": 2,
+      "max": 6,
+      "label": "Cỡ chấm (px)"
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 4000,
+      "min": 1000,
+      "max": 10000,
+      "label": "Chu kỳ thở (ms)"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "breathe",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "tone",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Tông màu",
+        "options": [
+          "cyan",
+          "amber",
+          "violet"
+        ]
+      },
+      {
+        "name": "pitch",
+        "type": "int",
+        "default": 12,
+        "min": 8,
+        "max": 24,
+        "label": "Khoảng cách chấm (px)"
+      },
+      {
+        "name": "dot",
+        "type": "int",
+        "default": 3,
+        "min": 2,
+        "max": 6,
+        "label": "Cỡ chấm (px)"
+      },
+      {
+        "name": "period",
+        "type": "int",
+        "default": 4000,
+        "min": 1000,
+        "max": 10000,
+        "label": "Chu kỳ thở (ms)"
+      }
+    ]
+  },
+  "cost": {
+    "card_vm_steps_max": 156,
+    "us_avg": 7.9,
+    "measured": "bg-breathe.dom 2026-12-17: dpv_play (card dp + script VM on the host), 1000 frames of 16 ms"
+  }
+}
