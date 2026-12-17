@@ -1,0 +1,29 @@
+{
+  "name": "clock/s3d-meridian-offset",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A dual reference dial compares onboard local time against a fixed minute offset",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "shiftMin",
+      "type": "int",
+      "default": 90,
+      "min": -720,
+      "max": 840,
+      "label": "Lệch phút"
+    }
+  ],
+  "register": {
+    "kind": "clock",
+    "name": "s3d-meridian-offset",
+    "functions": [
+      "s3d_meridian_offset_setup",
+      "s3d_meridian_offset_tick"
+    ],
+    "setup": "s3d_meridian_offset_setup",
+    "tick": "s3d_meridian_offset_tick"
+  },
+  "requires": {}
+}

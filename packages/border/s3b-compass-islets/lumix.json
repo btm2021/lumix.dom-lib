@@ -1,0 +1,30 @@
+{
+  "name": "border/s3b-compass-islets",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Compass islets switch their illuminated shore according to a rotating current on an opaque LED rim.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 11900,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "s3b-compass-islets",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

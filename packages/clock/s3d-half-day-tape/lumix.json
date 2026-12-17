@@ -1,0 +1,20 @@
+{
+  "name": "clock/s3d-half-day-tape",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A 12-hour face pairs the seconds display with AM/PM and a half-day marker",
+  "script": "index.djs",
+  "native": [],
+  "params": [],
+  "register": {
+    "kind": "clock",
+    "name": "s3d-half-day-tape",
+    "functions": [
+      "s3d_half_day_tape_setup",
+      "s3d_half_day_tape_tick"
+    ],
+    "setup": "s3d_half_day_tape_setup",
+    "tick": "s3d_half_day_tape_tick"
+  },
+  "requires": {}
+}

@@ -1,0 +1,43 @@
+{
+  "name": "fx/s3a-ticket-feed",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A perforated ticket feeds through fixed rollers and clears the gate at the end of the loop.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tint",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Tông đèn",
+      "options": [
+        "metro",
+        "amber",
+        "ultraviolet"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 9500,
+      "min": 3600,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "s3a-ticket-feed",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

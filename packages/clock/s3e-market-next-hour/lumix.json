@@ -1,0 +1,19 @@
+{
+  "name": "clock/s3e-market-next-hour",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "A six-character schedule pane counts until the next complete local hour.",
+  "native": [],
+  "params": [],
+  "register": {
+    "name": "s3e-market-next-hour",
+    "kind": "clock",
+    "functions": [
+      "s3e_market_next_hour_setup",
+      "s3e_market_next_hour_tick"
+    ],
+    "step": "s3e_market_next_hour_tick"
+  },
+  "requires": {}
+}

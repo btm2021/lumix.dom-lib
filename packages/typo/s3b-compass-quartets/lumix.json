@@ -1,0 +1,31 @@
+{
+  "name": "typo/s3b-compass-quartets",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Quartered groups of letters cycle through cardinal shifts over the unchanged reading baseline.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 9800,
+      "min": 2200,
+      "max": 14000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s3b-compass-quartets",
+    "add": "s3b_compass_quartets_add",
+    "setup": "s3b_compass_quartets_setup",
+    "step": "s3b_compass_quartets_step",
+    "functions": [
+      "s3b_compass_quartets_add",
+      "s3b_compass_quartets_setup",
+      "s3b_compass_quartets_step"
+    ]
+  },
+  "requires": {}
+}

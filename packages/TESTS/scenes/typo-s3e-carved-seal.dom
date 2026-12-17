@@ -1,0 +1,34 @@
+<!-- dom 2.0 -->
+<!-- marks: 47 163 359 -->
+<description>
+template: {id: test-typo-s3e-carved-seal, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #342426"></div>
+<div rect="7,7,178,1" style="background: #c5796a"></div>
+<div rect="7,56,178,1" style="background: #c5796a"></div>
+<div rect="0,44,192,13"><text id="caption" style="font-family: pixel8; text-align: center; color: #ffe1a2">QUÀ THỦ CÔNG</text></div>
+<div rect="24,16,18,26"><text id="glyph0" style="font-family: pixel16; text-align: center; color: #c5796a">K</text></div>
+<div rect="42,16,18,26"><text id="glyph1" style="font-family: pixel16; text-align: center; color: #c5796a">H</text></div>
+<div rect="60,16,18,26"><text id="glyph2" style="font-family: pixel16; text-align: center; color: #c5796a">Ắ</text></div>
+<div rect="78,16,18,26"><text id="glyph3" style="font-family: pixel16; text-align: center; color: #c5796a">C</text></div>
+<div rect="114,16,18,26"><text id="glyph5" style="font-family: pixel16; text-align: center; color: #c5796a">T</text></div>
+<div rect="132,16,18,26"><text id="glyph6" style="font-family: pixel16; text-align: center; color: #c5796a">Ê</text></div>
+<div rect="150,16,18,26"><text id="glyph7" style="font-family: pixel16; text-align: center; color: #c5796a">N</text></div>
+</scene>
+<script>
+import { s3e_carved_seal_add, s3e_carved_seal_setup, s3e_carved_seal_step } from "typo/s3e-carved-seal";
+function init() {
+  s3e_carved_seal_add(#glyph0);
+  s3e_carved_seal_add(#glyph1);
+  s3e_carved_seal_add(#glyph2);
+  s3e_carved_seal_add(#glyph3);
+  s3e_carved_seal_add(#glyph5);
+  s3e_carved_seal_add(#glyph6);
+  s3e_carved_seal_add(#glyph7);
+  s3e_carved_seal_setup(#c5796a, #ffe1a2, 3890ms);
+}
+function update(dt: time) { s3e_carved_seal_step(dt); }
+</script>

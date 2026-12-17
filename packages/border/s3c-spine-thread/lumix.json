@@ -1,0 +1,44 @@
+{
+  "name": "border/s3c-spine-thread",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Diagonal thread marks progress through staggered stitches while a fixed backstrip stays protected.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "palette",
+      "type": "enum",
+      "default": 3,
+      "label": "Bộ màu",
+      "min": 0,
+      "max": 3,
+      "options": [
+        "linen-ink",
+        "copper-patina",
+        "midnight-blue",
+        "plum-gallery"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 8600,
+      "label": "Chu kỳ (ms)",
+      "min": 4000,
+      "max": 15000
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "s3c-spine-thread",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

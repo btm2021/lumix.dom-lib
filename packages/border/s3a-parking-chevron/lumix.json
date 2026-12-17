@@ -1,0 +1,43 @@
+{
+  "name": "border/s3a-parking-chevron",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Small hard-edged arrival arrows change direction along the horizontal bezel; opaque canvas.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tint",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Tông đèn",
+      "options": [
+        "metro",
+        "amber",
+        "ultraviolet"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 8500,
+      "min": 3600,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "s3a-parking-chevron",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

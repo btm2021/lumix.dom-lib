@@ -1,0 +1,28 @@
+{
+  "name": "typo/s3f-wave-rollcall",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Wave Rollcall animates independent LED glyphs with broadcast timing and a readable resting phase.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 4200,
+      "label": "Chu kỳ (mili giây)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s3f-wave-rollcall",
+    "setup": "s3f_wave_rollcall_setup",
+    "step": "s3f_wave_rollcall_step",
+    "functions": [
+      "s3f_wave_rollcall_add",
+      "s3f_wave_rollcall_setup",
+      "s3f_wave_rollcall_step"
+    ]
+  },
+  "requires": {}
+}

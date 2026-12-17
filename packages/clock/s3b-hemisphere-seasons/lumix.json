@@ -1,0 +1,30 @@
+{
+  "name": "clock/s3b-hemisphere-seasons",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Calendar-month seasons for either hemisphere alongside the changing native clock.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "south",
+      "type": "int",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "label": "Nam bán cầu"
+    }
+  ],
+  "register": {
+    "kind": "clock",
+    "name": "s3b-hemisphere-seasons",
+    "setup": "s3b_hemisphere_seasons_setup",
+    "step": "s3b_hemisphere_seasons_tick",
+    "functions": [
+      "s3b_hemisphere_seasons_setup",
+      "s3b_hemisphere_seasons_bind",
+      "s3b_hemisphere_seasons_tick"
+    ]
+  },
+  "requires": {}
+}

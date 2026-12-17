@@ -1,0 +1,41 @@
+{
+  "name": "typo/s3e-festival-rollcall",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "A conveyor-like highlight moves by digit groups while spacing alternates by seat.",
+  "native": [],
+  "params": [
+    {
+      "name": "baseIn",
+      "type": "color",
+      "default": "#df9ea2",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "highlight",
+      "type": "color",
+      "default": "#ffe1ac",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "cycle",
+      "type": "time",
+      "default": 4230,
+      "label": "Chu kỳ (ms)",
+      "min": 1800,
+      "max": 10000
+    }
+  ],
+  "register": {
+    "name": "s3e-festival-rollcall",
+    "kind": "text-effect",
+    "functions": [
+      "s3e_festival_rollcall_add",
+      "s3e_festival_rollcall_setup",
+      "s3e_festival_rollcall_step"
+    ],
+    "step": "s3e_festival_rollcall_step"
+  },
+  "requires": {}
+}

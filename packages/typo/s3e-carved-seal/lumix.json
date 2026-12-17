@@ -1,0 +1,41 @@
+{
+  "name": "typo/s3e-carved-seal",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "Each glyph presses down at an offset and settles as if stamped onto dark paper.",
+  "native": [],
+  "params": [
+    {
+      "name": "baseIn",
+      "type": "color",
+      "default": "#c5796a",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "highlight",
+      "type": "color",
+      "default": "#ffe1a2",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "cycle",
+      "type": "time",
+      "default": 3890,
+      "label": "Chu kỳ (ms)",
+      "min": 1800,
+      "max": 10000
+    }
+  ],
+  "register": {
+    "name": "s3e-carved-seal",
+    "kind": "text-effect",
+    "functions": [
+      "s3e_carved_seal_add",
+      "s3e_carved_seal_setup",
+      "s3e_carved_seal_step"
+    ],
+    "step": "s3e_carved_seal_step"
+  },
+  "requires": {}
+}

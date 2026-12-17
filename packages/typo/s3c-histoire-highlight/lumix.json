@@ -1,0 +1,30 @@
+{
+  "name": "typo/s3c-histoire-highlight",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Blocks of glyphs change weight by section, simulating a three-column contents highlight.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tempo",
+      "type": "int",
+      "default": 5100,
+      "label": "Chu kỳ (ms)",
+      "min": 3000,
+      "max": 12000
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s3c-histoire-highlight",
+    "functions": [
+      "s3c_histoire_highlight_add",
+      "s3c_histoire_highlight_setup",
+      "s3c_histoire_highlight_step"
+    ],
+    "setup": "s3c_histoire_highlight_setup",
+    "step": "s3c_histoire_highlight_step"
+  },
+  "requires": {}
+}

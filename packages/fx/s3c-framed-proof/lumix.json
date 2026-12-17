@@ -1,0 +1,44 @@
+{
+  "name": "fx/s3c-framed-proof",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Opposed proof blocks adjust their opening widths while the inner alignment guides remain steady.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "palette",
+      "type": "enum",
+      "default": 3,
+      "label": "Bộ màu",
+      "min": 0,
+      "max": 3,
+      "options": [
+        "linen-ink",
+        "copper-patina",
+        "midnight-blue",
+        "plum-gallery"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 10000,
+      "label": "Chu kỳ (ms)",
+      "min": 4000,
+      "max": 15000
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "s3c-framed-proof",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

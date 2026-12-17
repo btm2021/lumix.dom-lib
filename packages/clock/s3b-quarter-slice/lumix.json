@@ -1,0 +1,21 @@
+{
+  "name": "clock/s3b-quarter-slice",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Native current clock with quarter number and elapsed calendar months in the quarter.",
+  "script": "index.djs",
+  "native": [],
+  "params": [],
+  "register": {
+    "kind": "clock",
+    "name": "s3b-quarter-slice",
+    "setup": "s3b_quarter_slice_setup",
+    "step": "s3b_quarter_slice_tick",
+    "functions": [
+      "s3b_quarter_slice_setup",
+      "s3b_quarter_slice_bind",
+      "s3b_quarter_slice_tick"
+    ]
+  },
+  "requires": {}
+}

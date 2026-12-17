@@ -1,0 +1,30 @@
+{
+  "name": "bg/s3b-estuary-route",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A dark estuary splits into two flowing side arms crossed by slow narrow streammarks behind the title.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 11800,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "s3b-estuary-route",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

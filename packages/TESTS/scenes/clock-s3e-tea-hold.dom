@@ -1,0 +1,20 @@
+<!-- dom 2.0 -->
+<!-- marks: 47 163 359 -->
+<description>
+template: {id: test-clock-s3e-tea-hold, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #203744"></div>
+<div rect="17,6,158,1" style="background: #b4d3c7"></div>
+<div rect="17,56,39,2" style="background: #d1aa75"></div>
+<div rect="136,56,39,2" style="background: #b4d3c7"></div>
+<div rect="0,15,192,26"><text id="digital" max="18" style="font-family: pixel16; text-align: center; color: #b4d3c7">00:00:00</text></div>
+<div rect="0,43,192,13"><text id="caption" style="font-family: pixel8; text-align: center; color: #d1aa75">MẺ TRÀ · CHU KỲ 10 PHÚT</text></div>
+</scene>
+<script>
+import { s3e_tea_hold_setup, s3e_tea_hold_tick } from "clock/s3e-tea-hold";
+function init() { s3e_tea_hold_setup(#digital); }
+function update(dt: time) { s3e_tea_hold_tick(); }
+</script>

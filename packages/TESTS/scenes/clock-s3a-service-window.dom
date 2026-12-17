@@ -1,0 +1,22 @@
+<!-- dom 2.0 -->
+<!-- marks: 75 225 625 -->
+<description>
+template: {id: test-clock-s3a-service-window, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #151008"></div>
+<div rect="7,5,178,54" style="background: #103e3b"></div>
+<div rect="10,8,29,2" style="background: #7fc9ba"></div>
+<div rect="153,53,29,2" style="background: #7fc9ba"></div>
+<div rect="12,44,168,14" style="background: #151008"></div>
+<div rect="6,5,180,13"><text style="font-family: pixel8; text-align: center; color: #7fc9ba">CỬA PHỤC VỤ</text></div>
+<div rect="12,17,168,26"><text id="readout" style="font-family: pixel16; text-align: center; color: #ccfff1">00:00:00</text></div>
+<div rect="10,45,172,13"><text id="aux" style="font-family: pixel8; text-align: center; color: #7fc9ba">CON 00:00</text></div>
+</scene>
+<script>
+import { s3a_service_window_setup, s3a_service_window_tick } from "clock/s3a-service-window";
+function init() { s3a_service_window_setup(#readout, #aux, 5); }
+function update(dt: time) { s3a_service_window_tick(); }
+</script>

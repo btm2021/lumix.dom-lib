@@ -1,0 +1,38 @@
+{
+  "name": "typo/s3c-gutter-transfer",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "The left and right word groups slide apart from a simulated gutter, then settle into editorial alignment.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tempo",
+      "type": "int",
+      "default": 8100,
+      "label": "Chu kỳ (ms)",
+      "min": 3000,
+      "max": 12000
+    },
+    {
+      "name": "depth",
+      "type": "int",
+      "default": 5,
+      "label": "Biên độ (px hoặc mức nhấn)",
+      "min": 2,
+      "max": 9
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s3c-gutter-transfer",
+    "functions": [
+      "s3c_gutter_transfer_add",
+      "s3c_gutter_transfer_setup",
+      "s3c_gutter_transfer_step"
+    ],
+    "setup": "s3c_gutter_transfer_setup",
+    "step": "s3c_gutter_transfer_step"
+  },
+  "requires": {}
+}

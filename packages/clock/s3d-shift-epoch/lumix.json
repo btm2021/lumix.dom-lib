@@ -1,0 +1,29 @@
+{
+  "name": "clock/s3d-shift-epoch",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A shift clock measures elapsed time since a configurable local start hour",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "startHour",
+      "type": "int",
+      "default": 6,
+      "min": 0,
+      "max": 23,
+      "label": "Giờ vào ca"
+    }
+  ],
+  "register": {
+    "kind": "clock",
+    "name": "s3d-shift-epoch",
+    "functions": [
+      "s3d_shift_epoch_setup",
+      "s3d_shift_epoch_tick"
+    ],
+    "setup": "s3d_shift_epoch_setup",
+    "tick": "s3d_shift_epoch_tick"
+  },
+  "requires": {}
+}

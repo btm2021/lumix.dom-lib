@@ -1,0 +1,28 @@
+<!-- dom 2.0 -->
+<!-- marks: 97 313 647 -->
+<description>
+template: {id: test-typo-s3a-platform-switch, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #130d1d"></div>
+<div rect="14,48,15,2" style="background: #a78ecd"></div>
+<div rect="163,48,15,2" style="background: #a78ecd"></div>
+<div rect="4,45,184,13"><text style="font-family: pixel8; text-align: center; color: #a78ecd">ĐỔI TUYẾN</text></div>
+<div rect="48,15,19,26"><text id="g0" style="font-family: pixel16; color: #a78ecd; text-align: center">A</text></div>
+<div rect="67,15,19,26"><text id="g1" style="font-family: pixel16; color: #a78ecd; text-align: center">1</text></div>
+<div rect="105,15,19,26"><text id="g2" style="font-family: pixel16; color: #a78ecd; text-align: center">B</text></div>
+<div rect="124,15,19,26"><text id="g3" style="font-family: pixel16; color: #a78ecd; text-align: center">4</text></div>
+</scene>
+<script>
+import { s3a_platform_switch_add, s3a_platform_switch_setup, s3a_platform_switch_step } from "typo/s3a-platform-switch";
+function init() {
+  s3a_platform_switch_add(#g0);
+  s3a_platform_switch_add(#g1);
+  s3a_platform_switch_add(#g2);
+  s3a_platform_switch_add(#g3);
+  s3a_platform_switch_setup(#a78ecd, #dfceff, 8500ms);
+}
+function update(dt: time) { s3a_platform_switch_step(dt); }
+</script>

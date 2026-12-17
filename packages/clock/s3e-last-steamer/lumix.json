@@ -1,0 +1,19 @@
+{
+  "name": "clock/s3e-last-steamer",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "A numeric countdown crosses a warm color threshold near the next quarter-hour.",
+  "native": [],
+  "params": [],
+  "register": {
+    "name": "s3e-last-steamer",
+    "kind": "clock",
+    "functions": [
+      "s3e_last_steamer_setup",
+      "s3e_last_steamer_tick"
+    ],
+    "step": "s3e_last_steamer_tick"
+  },
+  "requires": {}
+}

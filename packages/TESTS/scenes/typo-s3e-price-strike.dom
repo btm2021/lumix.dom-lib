@@ -1,0 +1,34 @@
+<!-- dom 2.0 -->
+<!-- marks: 47 163 359 -->
+<description>
+template: {id: test-typo-s3e-price-strike, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #2c2421"></div>
+<div rect="7,7,178,1" style="background: #e7b884"></div>
+<div rect="7,56,178,1" style="background: #e7b884"></div>
+<div rect="0,44,192,13"><text id="caption" style="font-family: pixel8; text-align: center; color: #fff3c7">GIÁ BÁNH SÁNG</text></div>
+<div rect="33,16,18,26"><text id="glyph0" style="font-family: pixel16; text-align: center; color: #e7b884">2</text></div>
+<div rect="51,16,18,26"><text id="glyph1" style="font-family: pixel16; text-align: center; color: #e7b884">9</text></div>
+<div rect="69,16,18,26"><text id="glyph2" style="font-family: pixel16; text-align: center; color: #e7b884">.</text></div>
+<div rect="87,16,18,26"><text id="glyph3" style="font-family: pixel16; text-align: center; color: #e7b884">0</text></div>
+<div rect="105,16,18,26"><text id="glyph4" style="font-family: pixel16; text-align: center; color: #e7b884">0</text></div>
+<div rect="123,16,18,26"><text id="glyph5" style="font-family: pixel16; text-align: center; color: #e7b884">0</text></div>
+<div rect="141,16,18,26"><text id="glyph6" style="font-family: pixel16; text-align: center; color: #e7b884">Đ</text></div>
+</scene>
+<script>
+import { s3e_price_strike_add, s3e_price_strike_setup, s3e_price_strike_step } from "typo/s3e-price-strike";
+function init() {
+  s3e_price_strike_add(#glyph0);
+  s3e_price_strike_add(#glyph1);
+  s3e_price_strike_add(#glyph2);
+  s3e_price_strike_add(#glyph3);
+  s3e_price_strike_add(#glyph4);
+  s3e_price_strike_add(#glyph5);
+  s3e_price_strike_add(#glyph6);
+  s3e_price_strike_setup(#e7b884, #fff3c7, 3160ms);
+}
+function update(dt: time) { s3e_price_strike_step(dt); }
+</script>

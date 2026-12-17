@@ -1,0 +1,20 @@
+<!-- dom 2.0 -->
+<!-- marks: 47 163 359 -->
+<description>
+template: {id: test-clock-s3e-sushi-second-rail, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #223738"></div>
+<div rect="13,9,166,1" style="background: #bbdfd2"></div>
+<div rect="13,55,166,1" style="background: #d6a77e"></div>
+<div rect="92,58,8,2" style="background: #bbdfd2"></div>
+<div rect="0,15,192,26"><text id="digital" max="18" style="font-family: pixel16; text-align: center; color: #bbdfd2">00:00:00</text></div>
+<div rect="0,43,192,13"><text id="caption" style="font-family: pixel8; text-align: center; color: #d6a77e">NHỊP GIÂY · QUẦY SUSHI</text></div>
+</scene>
+<script>
+import { s3e_sushi_second_rail_setup, s3e_sushi_second_rail_tick } from "clock/s3e-sushi-second-rail";
+function init() { s3e_sushi_second_rail_setup(#digital); }
+function update(dt: time) { s3e_sushi_second_rail_tick(); }
+</script>

@@ -1,0 +1,32 @@
+<!-- dom 2.0 -->
+<!-- marks: 47 163 359 -->
+<description>
+template: {id: test-typo-s3e-market-barker, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #253039"></div>
+<div rect="7,7,178,1" style="background: #9ed0c8"></div>
+<div rect="7,56,178,1" style="background: #9ed0c8"></div>
+<div rect="0,44,192,13"><text id="caption" style="font-family: pixel8; text-align: center; color: #f9bd72">MÓN NÓNG MỖI NGÀY</text></div>
+<div rect="33,16,18,26"><text id="glyph0" style="font-family: pixel16; text-align: center; color: #9ed0c8">M</text></div>
+<div rect="51,16,18,26"><text id="glyph1" style="font-family: pixel16; text-align: center; color: #9ed0c8">Ờ</text></div>
+<div rect="69,16,18,26"><text id="glyph2" style="font-family: pixel16; text-align: center; color: #9ed0c8">I</text></div>
+<div rect="105,16,18,26"><text id="glyph4" style="font-family: pixel16; text-align: center; color: #9ed0c8">G</text></div>
+<div rect="123,16,18,26"><text id="glyph5" style="font-family: pixel16; text-align: center; color: #9ed0c8">H</text></div>
+<div rect="141,16,18,26"><text id="glyph6" style="font-family: pixel16; text-align: center; color: #9ed0c8">É</text></div>
+</scene>
+<script>
+import { s3e_market_barker_add, s3e_market_barker_setup, s3e_market_barker_step } from "typo/s3e-market-barker";
+function init() {
+  s3e_market_barker_add(#glyph0);
+  s3e_market_barker_add(#glyph1);
+  s3e_market_barker_add(#glyph2);
+  s3e_market_barker_add(#glyph4);
+  s3e_market_barker_add(#glyph5);
+  s3e_market_barker_add(#glyph6);
+  s3e_market_barker_setup(#9ed0c8, #f9bd72, 3290ms);
+}
+function update(dt: time) { s3e_market_barker_step(dt); }
+</script>

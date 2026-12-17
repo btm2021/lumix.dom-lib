@@ -1,0 +1,19 @@
+<!-- dom 2.0 -->
+<!-- marks: 97 313 647 -->
+<description>
+template: {id: test-border-s3a-night-kiosk, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64"><canvas id="cv"></canvas></div>
+
+<div rect="4,17,184,26"><text style="font-family: pixel16; text-align: center; color: #defaff">BẾN TRUNG TÂM</text></div>
+<div rect="4,41,184,13"><text style="font-family: pixel8; text-align: center; color: #75bcb9">ĐÈN TÍN HIỆU  ·  08</text></div>
+<script for="cv">
+import { setup, step, paint } from "border/s3a-night-kiosk";
+function init() { setup(cv.w, cv.h, 0, 9200ms); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>
+</scene>

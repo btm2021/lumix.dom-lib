@@ -1,0 +1,41 @@
+{
+  "name": "typo/s3e-jade-rhythm",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "A returning three-letter trail carries a jade highlight without hiding the word.",
+  "native": [],
+  "params": [
+    {
+      "name": "baseIn",
+      "type": "color",
+      "default": "#8bb697",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "highlight",
+      "type": "color",
+      "default": "#e3dea0",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "cycle",
+      "type": "time",
+      "default": 4710,
+      "label": "Chu kỳ (ms)",
+      "min": 1800,
+      "max": 10000
+    }
+  ],
+  "register": {
+    "name": "s3e-jade-rhythm",
+    "kind": "text-effect",
+    "functions": [
+      "s3e_jade_rhythm_add",
+      "s3e_jade_rhythm_setup",
+      "s3e_jade_rhythm_step"
+    ],
+    "step": "s3e_jade_rhythm_step"
+  },
+  "requires": {}
+}

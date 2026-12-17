@@ -1,0 +1,44 @@
+{
+  "name": "fx/s3c-lettertray",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A set of type trays slide tiny blocks between marked chambers without introducing particle noise.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "palette",
+      "type": "enum",
+      "default": 1,
+      "label": "Bộ màu",
+      "min": 0,
+      "max": 3,
+      "options": [
+        "linen-ink",
+        "copper-patina",
+        "midnight-blue",
+        "plum-gallery"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 9500,
+      "label": "Chu kỳ (ms)",
+      "min": 4000,
+      "max": 15000
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "s3c-lettertray",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

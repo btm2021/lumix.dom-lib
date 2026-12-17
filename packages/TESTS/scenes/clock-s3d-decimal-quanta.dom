@@ -1,0 +1,23 @@
+<!-- dom 2.0 -->
+<!-- clock/s3d-decimal-quanta | marks: 66 205 661 -->
+<description>
+template: {id: test-clock-s3d-decimal-quanta, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #0b1520"></div>
+<div rect="10,3,172,12" style="background: #28485e"></div>
+<div rect="16,50,11,2" style="background: #28485e"></div>
+<div rect="165,50,11,2" style="background: #28485e"></div>
+<div rect="16,51,6,4" style="background: #92c9d9"></div>
+<div rect="170,51,6,4" style="background: #92c9d9"></div>
+<div rect="13,2,166,13"><text id="badge" style="font-family: pixel8; text-align: center; color: #92c9d9">C09  DECIMAL QUANTA</text></div>
+<div rect="11,17,170,26"><text id="readout" max="24" style="font-family: pixel16; text-align: center; color: #e5faee">--:--:--</text></div>
+<div rect="16,46,160,13"><text id="subline" max="30" style="font-family: pixel8; text-align: center; color: #e5faee">DAY FRACTION</text></div>
+</scene>
+<script>
+import { s3d_decimal_quanta_setup, s3d_decimal_quanta_tick } from "clock/s3d-decimal-quanta";
+function init() { s3d_decimal_quanta_setup(#readout, #subline); }
+function update(dt: time) { s3d_decimal_quanta_tick(); }
+</script>

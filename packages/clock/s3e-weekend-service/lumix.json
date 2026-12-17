@@ -1,0 +1,19 @@
+{
+  "name": "clock/s3e-weekend-service",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "Weekday translation combines with a local service clock and a weekend tint.",
+  "native": [],
+  "params": [],
+  "register": {
+    "name": "s3e-weekend-service",
+    "kind": "clock",
+    "functions": [
+      "s3e_weekend_service_setup",
+      "s3e_weekend_service_tick"
+    ],
+    "step": "s3e_weekend_service_tick"
+  },
+  "requires": {}
+}

@@ -1,0 +1,19 @@
+{
+  "name": "clock/s3e-tea-hold",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "Countdown to the next ten-minute tea slot aligns to the supplied local time.",
+  "native": [],
+  "params": [],
+  "register": {
+    "name": "s3e-tea-hold",
+    "kind": "clock",
+    "functions": [
+      "s3e_tea_hold_setup",
+      "s3e_tea_hold_tick"
+    ],
+    "step": "s3e_tea_hold_tick"
+  },
+  "requires": {}
+}

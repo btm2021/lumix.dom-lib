@@ -1,0 +1,31 @@
+<!-- dom 2.0 -->
+<!-- typo/s3d-phase-inverter | marks: 74 213 458 -->
+<description>
+template: {id: test-typo-s3d-phase-inverter, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #080e15"></div>
+<div rect="10,5,19,2" style="background: #d58eb8"></div>
+<div rect="164,57,18,2" style="background: #d58eb8"></div>
+<div rect="35,3,150,13"><text id="tagline" style="font-family: pixel8; text-align: left; color: #d58eb8">T07  INVERTED PAIRS</text></div>
+<div rect="12,51,149,13"><text id="tagfoot" style="font-family: pixel8; text-align: left; color: #d58eb8">LUMIX • TYPE LAB</text></div>
+<div rect="56,21,16,27"><text id="l0" style="font-family: pixel16; text-align: center; color: #eadff3">P</text></div>
+<div rect="72,21,16,27"><text id="l1" style="font-family: pixel16; text-align: center; color: #eadff3">H</text></div>
+<div rect="88,21,16,27"><text id="l2" style="font-family: pixel16; text-align: center; color: #eadff3">A</text></div>
+<div rect="104,21,16,27"><text id="l3" style="font-family: pixel16; text-align: center; color: #eadff3">S</text></div>
+<div rect="120,21,16,27"><text id="l4" style="font-family: pixel16; text-align: center; color: #eadff3">E</text></div>
+</scene>
+<script>
+import { s3d_phase_inverter_add, s3d_phase_inverter_setup, s3d_phase_inverter_step } from "typo/s3d-phase-inverter";
+function init() {
+  s3d_phase_inverter_add(#l0);
+  s3d_phase_inverter_add(#l1);
+  s3d_phase_inverter_add(#l2);
+  s3d_phase_inverter_add(#l3);
+  s3d_phase_inverter_add(#l4);
+  s3d_phase_inverter_setup(6600ms, 7);
+}
+function update(dt: time) { s3d_phase_inverter_step(dt); }
+</script>

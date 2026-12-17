@@ -1,0 +1,30 @@
+<!-- dom 2.0 -->
+<!-- marks: 47 163 359 -->
+<description>
+template: {id: test-typo-s3e-jade-rhythm, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #1e3532"></div>
+<div rect="7,7,178,1" style="background: #8bb697"></div>
+<div rect="7,56,178,1" style="background: #8bb697"></div>
+<div rect="0,44,192,13"><text id="caption" style="font-family: pixel8; text-align: center; color: #e3dea0">TRÀ XANH MÙA MỚI</text></div>
+<div rect="42,16,18,26"><text id="glyph0" style="font-family: pixel16; text-align: center; color: #8bb697">M</text></div>
+<div rect="60,16,18,26"><text id="glyph1" style="font-family: pixel16; text-align: center; color: #8bb697">Ù</text></div>
+<div rect="78,16,18,26"><text id="glyph2" style="font-family: pixel16; text-align: center; color: #8bb697">A</text></div>
+<div rect="114,16,18,26"><text id="glyph4" style="font-family: pixel16; text-align: center; color: #8bb697">L</text></div>
+<div rect="132,16,18,26"><text id="glyph5" style="font-family: pixel16; text-align: center; color: #8bb697">Á</text></div>
+</scene>
+<script>
+import { s3e_jade_rhythm_add, s3e_jade_rhythm_setup, s3e_jade_rhythm_step } from "typo/s3e-jade-rhythm";
+function init() {
+  s3e_jade_rhythm_add(#glyph0);
+  s3e_jade_rhythm_add(#glyph1);
+  s3e_jade_rhythm_add(#glyph2);
+  s3e_jade_rhythm_add(#glyph4);
+  s3e_jade_rhythm_add(#glyph5);
+  s3e_jade_rhythm_setup(#8bb697, #e3dea0, 4710ms);
+}
+function update(dt: time) { s3e_jade_rhythm_step(dt); }
+</script>

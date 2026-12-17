@@ -1,0 +1,41 @@
+{
+  "name": "typo/s3e-stitch-reveal",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "One offset stitch lifts each letter and leaves the adjacent letters half-lit.",
+  "native": [],
+  "params": [
+    {
+      "name": "baseIn",
+      "type": "color",
+      "default": "#ab9bd4",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "highlight",
+      "type": "color",
+      "default": "#f2bb9e",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "cycle",
+      "type": "time",
+      "default": 3650,
+      "label": "Chu kỳ (ms)",
+      "min": 1800,
+      "max": 10000
+    }
+  ],
+  "register": {
+    "name": "s3e-stitch-reveal",
+    "kind": "text-effect",
+    "functions": [
+      "s3e_stitch_reveal_add",
+      "s3e_stitch_reveal_setup",
+      "s3e_stitch_reveal_step"
+    ],
+    "step": "s3e_stitch_reveal_step"
+  },
+  "requires": {}
+}

@@ -1,0 +1,30 @@
+{
+  "name": "border/s3b-glazed-runoff",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Rivulets on ceramic channels release one bright droplet at a time on an opaque LED frame.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 8900,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "s3b-glazed-runoff",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

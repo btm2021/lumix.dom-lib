@@ -1,0 +1,41 @@
+{
+  "name": "typo/s3e-paper-hinge",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "Alternating hinges pull edge glyphs down and back before the paper rests.",
+  "native": [],
+  "params": [
+    {
+      "name": "baseIn",
+      "type": "color",
+      "default": "#dc9eaf",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "highlight",
+      "type": "color",
+      "default": "#ffe3bc",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "cycle",
+      "type": "time",
+      "default": 4420,
+      "label": "Chu kỳ (ms)",
+      "min": 1800,
+      "max": 10000
+    }
+  ],
+  "register": {
+    "name": "s3e-paper-hinge",
+    "kind": "text-effect",
+    "functions": [
+      "s3e_paper_hinge_add",
+      "s3e_paper_hinge_setup",
+      "s3e_paper_hinge_step"
+    ],
+    "step": "s3e_paper_hinge_step"
+  },
+  "requires": {}
+}

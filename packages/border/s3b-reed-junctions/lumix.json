@@ -1,0 +1,30 @@
+{
+  "name": "border/s3b-reed-junctions",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Jointed reeds catch low ripples and bow towards neighbouring stems around an opaque LED canvas.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 9800,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "s3b-reed-junctions",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

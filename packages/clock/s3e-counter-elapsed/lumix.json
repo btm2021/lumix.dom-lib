@@ -1,0 +1,19 @@
+{
+  "name": "clock/s3e-counter-elapsed",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "Shows elapsed service time after a hard opening hour without wrapping past midnight.",
+  "native": [],
+  "params": [],
+  "register": {
+    "name": "s3e-counter-elapsed",
+    "kind": "clock",
+    "functions": [
+      "s3e_counter_elapsed_setup",
+      "s3e_counter_elapsed_tick"
+    ],
+    "step": "s3e_counter_elapsed_tick"
+  },
+  "requires": {}
+}

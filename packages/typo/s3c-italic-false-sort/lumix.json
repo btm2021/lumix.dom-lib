@@ -1,0 +1,38 @@
+{
+  "name": "typo/s3c-italic-false-sort",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A stepped baseline shifts the letter row into a type-foundry staircase without tilting glyphs.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tempo",
+      "type": "int",
+      "default": 6000,
+      "label": "Chu kỳ (ms)",
+      "min": 3000,
+      "max": 12000
+    },
+    {
+      "name": "depth",
+      "type": "int",
+      "default": 3,
+      "label": "Biên độ (px hoặc mức nhấn)",
+      "min": 2,
+      "max": 9
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s3c-italic-false-sort",
+    "functions": [
+      "s3c_italic_false_sort_add",
+      "s3c_italic_false_sort_setup",
+      "s3c_italic_false_sort_step"
+    ],
+    "setup": "s3c_italic_false_sort_setup",
+    "step": "s3c_italic_false_sort_step"
+  },
+  "requires": {}
+}

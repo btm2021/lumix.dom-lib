@@ -1,0 +1,30 @@
+{
+  "name": "fx/s3b-migration-vs",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Geometric birds exchange their leader in a smooth travelling V flock drawn on an opaque canvas.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 10800,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "s3b-migration-vs",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

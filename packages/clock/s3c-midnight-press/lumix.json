@@ -1,0 +1,21 @@
+{
+  "name": "clock/s3c-midnight-press",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A full-day clock adds the minutes and seconds remaining until the next local midnight.",
+  "script": "index.djs",
+  "native": [],
+  "params": [],
+  "register": {
+    "kind": "clock",
+    "name": "s3c-midnight-press",
+    "functions": [
+      "s3c_midnight_press_setup",
+      "s3c_midnight_press_tick",
+      "s3c_midnight_press_set_sample"
+    ],
+    "setup": "s3c_midnight_press_setup",
+    "step": "s3c_midnight_press_tick"
+  },
+  "requires": {}
+}

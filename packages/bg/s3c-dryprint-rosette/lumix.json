@@ -1,0 +1,44 @@
+{
+  "name": "bg/s3c-dryprint-rosette",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A subdued offset-print rosette opens in stepped geometry; a dark text zone stays stable.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "palette",
+      "type": "enum",
+      "default": 0,
+      "label": "Bộ màu",
+      "min": 0,
+      "max": 3,
+      "options": [
+        "linen-ink",
+        "copper-patina",
+        "midnight-blue",
+        "plum-gallery"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 9700,
+      "label": "Chu kỳ (ms)",
+      "min": 4000,
+      "max": 15000
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "s3c-dryprint-rosette",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

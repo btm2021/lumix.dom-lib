@@ -1,0 +1,44 @@
+{
+  "name": "bg/s3c-court-marquetry",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Two rows of parquet tiles assemble with offset joints and a subtle alternating grain.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "palette",
+      "type": "enum",
+      "default": 1,
+      "label": "Bộ màu",
+      "min": 0,
+      "max": 3,
+      "options": [
+        "linen-ink",
+        "copper-patina",
+        "midnight-blue",
+        "plum-gallery"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 11800,
+      "label": "Chu kỳ (ms)",
+      "min": 4000,
+      "max": 15000
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "s3c-court-marquetry",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

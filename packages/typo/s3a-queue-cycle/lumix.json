@@ -1,0 +1,38 @@
+{
+  "name": "typo/s3a-queue-cycle",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Letters take short turns moving onto a queue line while neighbors stay readable.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "base",
+      "type": "color",
+      "default": "#74bcc5",
+      "label": "Màu nền chữ"
+    },
+    {
+      "name": "accent",
+      "type": "color",
+      "default": "#d2ffff",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 9300,
+      "min": 3600,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s3a-queue-cycle",
+    "add": "s3a_queue_cycle_add",
+    "setup": "s3a_queue_cycle_setup",
+    "step": "s3a_queue_cycle_step"
+  },
+  "requires": {}
+}

@@ -1,0 +1,15 @@
+<!-- dom 2.0 -->
+<!-- marks: 22 67 326 -->
+<description>
+template: {id: test-typo-s3f-route-run, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #202136"></div><div rect="12,12,168,2" style="background: #adbcff"></div><div rect="12,52,168,2" style="background: #adbcff"></div><div rect="18,1,100,13"><text style="color: #adbcff; font-family: pixel8; text-align: left">SIGNAL</text></div><div rect="146,1,34,13"><text style="color: #adbcff; font-family: pixel8; text-align: left">LIVE</text></div><div rect="58,19,19,26"><text id="w0" max="30" style="color: #ffffff; font-family: pixel16; text-align: center">R</text></div><div rect="77,19,19,26"><text id="w1" max="30" style="color: #ffffff; font-family: pixel16; text-align: center">A</text></div><div rect="96,19,19,26"><text id="w2" max="30" style="color: #ffffff; font-family: pixel16; text-align: center">C</text></div><div rect="115,19,19,26"><text id="w3" max="30" style="color: #ffffff; font-family: pixel16; text-align: center">E</text></div>
+</scene>
+<script>
+import { s3f_route_run_add, s3f_route_run_setup, s3f_route_run_step } from "typo/s3f-route-run";
+function init() { s3f_route_run_add(#w0); s3f_route_run_add(#w1); s3f_route_run_add(#w2); s3f_route_run_add(#w3); s3f_route_run_setup(4200ms); }
+function update(dt: time) { s3f_route_run_step(dt); }
+</script>

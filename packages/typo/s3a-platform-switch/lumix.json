@@ -1,0 +1,38 @@
+{
+  "name": "typo/s3a-platform-switch",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Alternating sign banks switch emphasis from the first route to the second route.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "base",
+      "type": "color",
+      "default": "#a78ecd",
+      "label": "Màu nền chữ"
+    },
+    {
+      "name": "accent",
+      "type": "color",
+      "default": "#dfceff",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 8500,
+      "min": 3600,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s3a-platform-switch",
+    "add": "s3a_platform_switch_add",
+    "setup": "s3a_platform_switch_setup",
+    "step": "s3a_platform_switch_step"
+  },
+  "requires": {}
+}

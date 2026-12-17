@@ -1,0 +1,19 @@
+{
+  "name": "clock/s3e-festival-date",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "A clean numerical festival day line includes date and local time with seconds and a blinking separator.",
+  "native": [],
+  "params": [],
+  "register": {
+    "name": "s3e-festival-date",
+    "kind": "clock",
+    "functions": [
+      "s3e_festival_date_setup",
+      "s3e_festival_date_tick"
+    ],
+    "step": "s3e_festival_date_tick"
+  },
+  "requires": {}
+}

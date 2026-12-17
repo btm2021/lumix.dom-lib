@@ -1,0 +1,30 @@
+{
+  "name": "fx/s3b-lake-stone-echo",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Three concentric wakes stretch asymmetrically after a stone crosses a narrow lake band.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 9700,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "s3b-lake-stone-echo",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

@@ -1,0 +1,24 @@
+<!-- dom 2.0 -->
+<!-- clock/s3d-half-day-tape | marks: 66 205 661 -->
+<description>
+template: {id: test-clock-s3d-half-day-tape, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #131314"></div>
+<div rect="5,14,182,2" style="background: #3a3737"></div>
+<div rect="5,45,182,2" style="background: #3a3737"></div>
+<div rect="9,19,2,23" style="background: #c7ceaa"></div>
+<div rect="181,19,2,23" style="background: #c7ceaa"></div>
+<div rect="7,49,13,5" style="background: #3a3737"></div>
+<div rect="23,49,7,5" style="background: #c7ceaa"></div>
+<div rect="11,2,172,13"><text id="badge" style="font-family: pixel8; text-align: center; color: #c7ceaa">C08  HALF-DAY TAPE</text></div>
+<div rect="14,18,164,26"><text id="readout" max="24" style="font-family: pixel16; text-align: center; color: #f4f5dc">--:--:--</text></div>
+<div rect="34,47,152,13"><text id="subline" max="30" style="font-family: pixel8; text-align: left; color: #c7ceaa">MERIDIEM</text></div>
+</scene>
+<script>
+import { s3d_half_day_tape_setup, s3d_half_day_tape_tick } from "clock/s3d-half-day-tape";
+function init() { s3d_half_day_tape_setup(#readout, #subline); }
+function update(dt: time) { s3d_half_day_tape_tick(); }
+</script>

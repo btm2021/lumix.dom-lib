@@ -1,0 +1,38 @@
+{
+  "name": "typo/s3a-ink-sweep",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A scanner highlight travels along lettering and leaves newly lit characters behind it.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "base",
+      "type": "color",
+      "default": "#d9874e",
+      "label": "Màu nền chữ"
+    },
+    {
+      "name": "accent",
+      "type": "color",
+      "default": "#ffd59a",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 6800,
+      "min": 3600,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s3a-ink-sweep",
+    "add": "s3a_ink_sweep_add",
+    "setup": "s3a_ink_sweep_setup",
+    "step": "s3a_ink_sweep_step"
+  },
+  "requires": {}
+}

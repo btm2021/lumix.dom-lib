@@ -1,0 +1,22 @@
+<!-- dom 2.0 -->
+<!-- marks: 75 225 625 -->
+<description>
+template: {id: test-clock-s3a-quarter-bell, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #08151a"></div>
+<div rect="7,5,178,54" style="background: #3b1e2c"></div>
+<div rect="10,8,29,2" style="background: #dc9aa2"></div>
+<div rect="153,53,29,2" style="background: #dc9aa2"></div>
+<div rect="26,44,140,14" style="background: #08151a"></div>
+<div rect="4,6,184,13"><text style="font-family: pixel8; text-align: center; color: #dc9aa2">MỐC 15 PHÚT</text></div>
+<div rect="3,21,186,26"><text id="readout" style="font-family: pixel16; text-align: center; color: #ffcfcb">00:00</text></div>
+<div rect="14,45,164,13"><text id="aux" style="font-family: pixel8; text-align: center; color: #dc9aa2">CON 00:00</text></div>
+</scene>
+<script>
+import { s3a_quarter_bell_setup, s3a_quarter_bell_tick } from "clock/s3a-quarter-bell";
+function init() { s3a_quarter_bell_setup(#readout, #aux); }
+function update(dt: time) { s3a_quarter_bell_tick(); }
+</script>

@@ -1,0 +1,16 @@
+<!-- dom 2.0 -->
+<!-- marks: 61 361 953 -->
+<description>
+template: {id: test-fx-s3b-lake-stone-echo, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64"><canvas id="cv"></canvas></div>
+</scene>
+<script for="cv">
+import { setup, step, paint } from "fx/s3b-lake-stone-echo";
+function init() { setup(cv.w, cv.h, 9700); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>

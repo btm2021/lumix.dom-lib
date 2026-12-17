@@ -1,0 +1,41 @@
+{
+  "name": "typo/s3e-rice-sign",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "Individual letters settle into a shallower second baseline, then rise together.",
+  "native": [],
+  "params": [
+    {
+      "name": "baseIn",
+      "type": "color",
+      "default": "#b6c1a0",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "highlight",
+      "type": "color",
+      "default": "#f2d3a3",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "cycle",
+      "type": "time",
+      "default": 5680,
+      "label": "Chu kỳ (ms)",
+      "min": 1800,
+      "max": 10000
+    }
+  ],
+  "register": {
+    "name": "s3e-rice-sign",
+    "kind": "text-effect",
+    "functions": [
+      "s3e_rice_sign_add",
+      "s3e_rice_sign_setup",
+      "s3e_rice_sign_step"
+    ],
+    "step": "s3e_rice_sign_step"
+  },
+  "requires": {}
+}

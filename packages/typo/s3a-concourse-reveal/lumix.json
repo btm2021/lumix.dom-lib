@@ -1,0 +1,38 @@
+{
+  "name": "typo/s3a-concourse-reveal",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Two independent banks of station letters rise into view in a staggered order.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "base",
+      "type": "color",
+      "default": "#74bcc5",
+      "label": "Màu nền chữ"
+    },
+    {
+      "name": "accent",
+      "type": "color",
+      "default": "#d2ffff",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 7200,
+      "min": 3600,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s3a-concourse-reveal",
+    "add": "s3a_concourse_reveal_add",
+    "setup": "s3a_concourse_reveal_setup",
+    "step": "s3a_concourse_reveal_step"
+  },
+  "requires": {}
+}

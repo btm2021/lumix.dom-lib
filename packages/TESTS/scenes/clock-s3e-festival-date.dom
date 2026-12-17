@@ -1,0 +1,20 @@
+<!-- dom 2.0 -->
+<!-- marks: 47 163 359 -->
+<description>
+template: {id: test-clock-s3e-festival-date, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #2b293b"></div>
+<div rect="30,8,132,1" style="background: #ead6ac"></div>
+<div rect="9,51,32,1" style="background: #b3b6da"></div>
+<div rect="151,51,32,1" style="background: #ead6ac"></div>
+<div rect="0,15,192,26"><text id="digital" max="18" style="font-family: pixel16; text-align: center; color: #ead6ac">00:00:00</text></div>
+<div rect="0,38,192,13"><text id="caption" style="font-family: pixel8; text-align: center; color: #b3b6da">LỊCH HỘI CHỢ · NGÀY / THÁNG</text></div>
+</scene>
+<script>
+import { s3e_festival_date_setup, s3e_festival_date_tick } from "clock/s3e-festival-date";
+function init() { s3e_festival_date_setup(#digital); }
+function update(dt: time) { s3e_festival_date_tick(); }
+</script>

@@ -1,0 +1,28 @@
+{
+  "name": "typo/s3f-podium-type",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Podium Type animates independent LED glyphs with broadcast timing and a readable resting phase.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 4200,
+      "label": "Chu kỳ (mili giây)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s3f-podium-type",
+    "setup": "s3f_podium_type_setup",
+    "step": "s3f_podium_type_step",
+    "functions": [
+      "s3f_podium_type_add",
+      "s3f_podium_type_setup",
+      "s3f_podium_type_step"
+    ]
+  },
+  "requires": {}
+}

@@ -1,0 +1,30 @@
+{
+  "name": "bg/s3b-rice-terrace-bands",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Contour-like terrace bands curve across a quiet rice landscape with highlights advancing through selected fields.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 17000,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "s3b-rice-terrace-bands",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

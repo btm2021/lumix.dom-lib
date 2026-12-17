@@ -1,0 +1,23 @@
+<!-- dom 2.0 -->
+<!-- clock/s3d-minute-remainder | marks: 66 205 661 -->
+<description>
+template: {id: test-clock-s3d-minute-remainder, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #14110d"></div>
+<div rect="5,6,6,52" style="background: #413325"></div>
+<div rect="181,6,6,52" style="background: #413325"></div>
+<div rect="6,8,4,10" style="background: #e6b99a"></div>
+<div rect="182,47,4,8" style="background: #e6b99a"></div>
+<div rect="17,43,158,2" style="background: #413325"></div>
+<div rect="13,4,166,13"><text id="badge" style="font-family: pixel8; text-align: center; color: #e6b99a">C05  MINUTE REMAINDER</text></div>
+<div rect="12,17,168,26"><text id="readout" max="24" style="font-family: pixel16; text-align: center; color: #ffdbad">--:--:--</text></div>
+<div rect="12,46,168,13"><text id="subline" max="30" style="font-family: pixel8; text-align: center; color: #e6b99a">LOCAL TIME</text></div>
+</scene>
+<script>
+import { s3d_minute_remainder_setup, s3d_minute_remainder_tick } from "clock/s3d-minute-remainder";
+function init() { s3d_minute_remainder_setup(#readout, #subline); }
+function update(dt: time) { s3d_minute_remainder_tick(); }
+</script>

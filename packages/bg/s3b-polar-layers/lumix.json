@@ -1,0 +1,30 @@
+{
+  "name": "bg/s3b-polar-layers",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Broad polar cloud layers cross a softly lit blue landscape above a faint reflected low sky.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 15000,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "s3b-polar-layers",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

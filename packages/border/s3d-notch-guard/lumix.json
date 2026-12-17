@@ -1,0 +1,35 @@
+{
+  "name": "border/s3d-notch-guard",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Angular retainers crawl in and out of a measured frame along four sides; keeps the opaque center clear for content above.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 7400,
+      "min": 2400,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "s3d-notch-guard",
+    "functions": [
+      "setup",
+      "step",
+      "paint"
+    ],
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

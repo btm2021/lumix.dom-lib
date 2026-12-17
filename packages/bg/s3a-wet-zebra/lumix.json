@@ -1,0 +1,43 @@
+{
+  "name": "bg/s3a-wet-zebra",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Oblique road crosswalk stripes with restrained moving reflections; opaque canvas.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tint",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Tông đèn",
+      "options": [
+        "metro",
+        "amber",
+        "ultraviolet"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 8000,
+      "min": 3600,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "s3a-wet-zebra",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

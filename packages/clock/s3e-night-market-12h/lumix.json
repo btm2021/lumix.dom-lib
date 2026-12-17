@@ -1,0 +1,19 @@
+{
+  "name": "clock/s3e-night-market-12h",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "The night-market label uses a 12-hour display and a separate AM-PM state.",
+  "native": [],
+  "params": [],
+  "register": {
+    "name": "s3e-night-market-12h",
+    "kind": "clock",
+    "functions": [
+      "s3e_night_market_12h_setup",
+      "s3e_night_market_12h_tick"
+    ],
+    "step": "s3e_night_market_12h_tick"
+  },
+  "requires": {}
+}

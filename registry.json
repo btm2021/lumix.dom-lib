@@ -685,6 +685,906 @@
         }
       }
     },
+    "bg/s3a-aerial-blocks": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "d46c53f16dc4307e45a268ce18426791f5348d97e39fd820c1fdd074b39f1a2f",
+            "lumix.json": "44148c156ea0ddd60b46aaedacafd10ffc059d26dd2306018addc4c815eae5ba",
+            "preview.png": "4c90260418495c309b01972f4d75d78236c89f2cb96c0fa3f204b494c4332862"
+          },
+          "path": "packages/bg/s3a-aerial-blocks",
+          "sha256": "c168d637cfbcd47be1758fcf7e5b522d685a15df9e0aaf22db74f28c0e952397",
+          "tag": "bg/s3a-aerial-blocks@0.1.0"
+        }
+      }
+    },
+    "bg/s3a-canal-reflections": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "a650160cab6c4cd81a8c69eed631042c045d16a1f9ffc9c4b080b6d496246955",
+            "lumix.json": "39383563b530f39d3e69905354830940146ba6f71266d564a645f34fb33031be",
+            "preview.png": "c1beb22bd7a166239f6bf1c2dd54fbccc5153b533af56ca1144f6a2576b10ea1"
+          },
+          "path": "packages/bg/s3a-canal-reflections",
+          "sha256": "76b618be254721f9739e595c8f08b28d097fe30f67dcfb0b66eca4910dd6f76b",
+          "tag": "bg/s3a-canal-reflections@0.1.0"
+        }
+      }
+    },
+    "bg/s3a-market-awnings": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "7e245225d86e57a805d009612321e0c87beb402d4683db7ccbed8234f40393da",
+            "lumix.json": "b101fa33636e0866d29076b5275ee430c4c0a9ecd16601f427dd09a644436da6",
+            "preview.png": "088fbacdfbfff2ccb920950496cc428ce974cd1f5dc1aaee804c2e47403bfa46"
+          },
+          "path": "packages/bg/s3a-market-awnings",
+          "sha256": "d99b2bccbc9efd1700c57aaeda3a89e81c502412969e9c05d2e8f3558909f697",
+          "tag": "bg/s3a-market-awnings@0.1.0"
+        }
+      }
+    },
+    "bg/s3a-rain-window": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "3a6094aa17181e5d34bc93ed6d0fc6bdd77bb43676673345c6bf41a03d8f645c",
+            "lumix.json": "8a751cde4e5fbfb21614726a529bcebb755a2ae941744276efe613bf897f05f1",
+            "preview.png": "66f624a240ed1bd1ccb5f2e86bf7b0fabc3054572290ba271a094959f5d4fa4f"
+          },
+          "path": "packages/bg/s3a-rain-window",
+          "sha256": "e8616d843aebc8d63e85be178aafeb0ed9ff397453d7f72113cbae8a2f362d58",
+          "tag": "bg/s3a-rain-window@0.1.0"
+        }
+      }
+    },
+    "bg/s3a-rooftop-tanks": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "3ba11e367e8dffd716d858d9c56547681d6389a7c0d27ca3f574cd46f434caf4",
+            "lumix.json": "cf6df7113927fb23cfea66a5ebb8c4204779cb323239285b40a8976ccbdf1d9f",
+            "preview.png": "ee70027ed6bda33327c53def88fa0a14037918268d5b403cd19e673ef7ad51ff"
+          },
+          "path": "packages/bg/s3a-rooftop-tanks",
+          "sha256": "ac9e91b07a781c071638855bfa6cc652e1b6c352702ffba92efdea9b1381d908",
+          "tag": "bg/s3a-rooftop-tanks@0.1.0"
+        }
+      }
+    },
+    "bg/s3a-station-turnstiles": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "2f3f1f7c9b27c1e2db2596231ff8f9a05f994fbb32bb8257706956487956bfc6",
+            "lumix.json": "e355d09a2c3088e514f45cfc3f4837102b3b85db6c309ad0f9a1232d5f008dd1",
+            "preview.png": "38156f545a88401f1653fffcc8116e6c034f6fd8754a44fcf34bb0b744dc1038"
+          },
+          "path": "packages/bg/s3a-station-turnstiles",
+          "sha256": "44ab31fba2c63e3754ea31d0ca4503b9b68964a38b81385c61475802da0a914c",
+          "tag": "bg/s3a-station-turnstiles@0.1.0"
+        }
+      }
+    },
+    "bg/s3a-tram-platform": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "03b1c0a7d3bbad1abcfad057ba16fab3da9a9343c0d699f6d37d31f331bb5023",
+            "lumix.json": "8666deb28cad515833dc26476f3f2336e5219adb7e283ff7b325ec2e4aea672f",
+            "preview.png": "3a5d35c39e4578a72c2889e12adcd676feb1aea5abbfd601f7c6cb73f2b5db54"
+          },
+          "path": "packages/bg/s3a-tram-platform",
+          "sha256": "ecf9d4031fa274ae0dd412d2127d905c7f57041a2b14c38dd2d787fe99903848",
+          "tag": "bg/s3a-tram-platform@0.1.0"
+        }
+      }
+    },
+    "bg/s3a-underpass-vault": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "da120114596ae66ffeb469d9fb0ada0c3df47d416780190a6a96f51347e0bd09",
+            "lumix.json": "02dc474c7af9ef49bc3227fc521182f748f5a2d46cc170486759fe8441a74a30",
+            "preview.png": "5867385eff7fca398847da5c12e6f5ab2b6f39ee5c87b985fcfdcdd1640312e5"
+          },
+          "path": "packages/bg/s3a-underpass-vault",
+          "sha256": "58b2f3fc421072a0fccafea0eae3397867630aff84c77d1086cb5abc40ff14f2",
+          "tag": "bg/s3a-underpass-vault@0.1.0"
+        }
+      }
+    },
+    "bg/s3a-utility-conduits": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "2b57631fcfeaa938d62ec0c52c8d307e7d7ee55cbe731f0acf3b861e3abe2782",
+            "lumix.json": "6389ad91a15dce7b3ce4705906667cfbcca693c76990f6a389eb83238b1c68a7",
+            "preview.png": "d503feddb4710c3a013508de87bf0d576d9ba54338ac44eb112056c7a2fac2e2"
+          },
+          "path": "packages/bg/s3a-utility-conduits",
+          "sha256": "6bbd4689be4b1cddf7a2dbfe6439c7bffc130ecd2830fd8ac0e805a21fc7ed2f",
+          "tag": "bg/s3a-utility-conduits@0.1.0"
+        }
+      }
+    },
+    "bg/s3a-wet-zebra": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "1442418a8dc053e7d994797be0ba1f937ea7e9a4dc2dfe777fc54bcdffc677b3",
+            "lumix.json": "00b1a68f805ad9cbc141dbf9269e2325eb9b31776df040bb5569f0d242512476",
+            "preview.png": "5310348fd8c9597f4a092cfd6a0cd8f1b41e35620f8e4964f0447ba8a612ccb2"
+          },
+          "path": "packages/bg/s3a-wet-zebra",
+          "sha256": "0f7391a082effeb679382e736dd661ed0b58d5dd76514d73e90be593e9cff32f",
+          "tag": "bg/s3a-wet-zebra@0.1.0"
+        }
+      }
+    },
+    "bg/s3b-deep-delta-grid": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "602ce80de2845f6cf6a9f50eb300c758d0cc69846855638e9e73e1f79c6347cd",
+            "lumix.json": "5b8babeea1ff5b24aed614a3dca9a8c26d7c699198a27a7f343a4d3143b43f74",
+            "preview.png": "63056c4749290f595e96795dd9a244a287c2a192d033690410f516a4cf9f8e04"
+          },
+          "path": "packages/bg/s3b-deep-delta-grid",
+          "sha256": "bad8d1d908b0702fa5420374f9dce9f970cf0a619d56164b4f303202d8f3f438",
+          "tag": "bg/s3b-deep-delta-grid@0.1.0"
+        }
+      }
+    },
+    "bg/s3b-estuary-route": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "94c6993bdf1643528c98ea596e07ae3cc50c9eecaa622bf20669e6b3918fa5f6",
+            "lumix.json": "4fc74822c8f9a81c698594c520dabee717aad0afb1549621daa465de24d061b6",
+            "preview.png": "d09d4d859a6632ef93289ae909c85e80565ccbaf7332660d7a7a2dc335f15724"
+          },
+          "path": "packages/bg/s3b-estuary-route",
+          "sha256": "71174b3079dfb89bd1ae3098a1ba26568b39191b2643d475c06d29e96b67445c",
+          "tag": "bg/s3b-estuary-route@0.1.0"
+        }
+      }
+    },
+    "bg/s3b-karst-channel": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "7b8b96b7e0069334c686c056398d8fad9526b49418cd0e0f1cdde853128e72a3",
+            "lumix.json": "32f868a1d0f75a0d66fd31344df59fe4bc6eb7f647d2eed67e65d86d67ec3c99",
+            "preview.png": "643df07bef3a8e3b1cd7180888e569572ce7d1f2283b32cef609bb1b332ae2e7"
+          },
+          "path": "packages/bg/s3b-karst-channel",
+          "sha256": "9277c4ccecdd4e1d6ac7716760981f6a2c96edbf4b0a5fa2b629a4ac1af39e15",
+          "tag": "bg/s3b-karst-channel@0.1.0"
+        }
+      }
+    },
+    "bg/s3b-moraine-ridges": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "f2c254b635ad180a5e25e9558d2bc2f405cb7aeccbaae4a6f2f12229c5efa72c",
+            "lumix.json": "47073e2f6a509a3c8ef61ada11b2fd851baf40c65c1ad33b97c402eec11d5523",
+            "preview.png": "8c57c9f64a37cb208516df208065975d1b68b22da45c24be8b1c1d9334768bd3"
+          },
+          "path": "packages/bg/s3b-moraine-ridges",
+          "sha256": "764cf4ded62896a904bfed1604f51bc94d2df7b05347e41ddc6638d5bca18656",
+          "tag": "bg/s3b-moraine-ridges@0.1.0"
+        }
+      }
+    },
+    "bg/s3b-noctilucent-shoals": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "f116f16f25114fbb604086316df276036af6463279e0abd8e03cc79e73e1840e",
+            "lumix.json": "7b366615ce2893f76704be5e5134c42cc3930a61176c715b8c2a3cd638c6884e",
+            "preview.png": "41175a355e8684a76744ff6922b22ae18a19adf0a4b7eeff2dd1952325e5245b"
+          },
+          "path": "packages/bg/s3b-noctilucent-shoals",
+          "sha256": "100485a763e5cae288e494cf8a8da24195ccb556cd722d337f5bb64a0c806673",
+          "tag": "bg/s3b-noctilucent-shoals@0.1.0"
+        }
+      }
+    },
+    "bg/s3b-polar-layers": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "9d878f69a1faef1365d93411a3e4b001e7637d323c44ea54d76e741b4d430a7d",
+            "lumix.json": "5a9a2d6d2d20f03a7d113bbfdf99b79198207e4c27a9859b1085512dbbbc26ba",
+            "preview.png": "e3750602cce339824798bc12e5e94cd4d84baf481bf6ef344e75aef41a3c1d75"
+          },
+          "path": "packages/bg/s3b-polar-layers",
+          "sha256": "4676f8ea81c1454741d73cdf2512d215714110ba23e73e252569a3f0fac731d3",
+          "tag": "bg/s3b-polar-layers@0.1.0"
+        }
+      }
+    },
+    "bg/s3b-rice-terrace-bands": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "89e4b81acc4e951b3869821b8ed538fa1cdacc52b5af94fbf85afc9b216480b9",
+            "lumix.json": "d2d4e3333a675f9a424c0dddfde9db5b0a7c67e49db2ac8add4b438a786dfa8d",
+            "preview.png": "56750ca1a91b54f66282c1593219a84437850964b86fd1554cc2fcf45db690de"
+          },
+          "path": "packages/bg/s3b-rice-terrace-bands",
+          "sha256": "7fb721d7b7c38a4b7a0808abdb789a8ac2a74630b40f3723c6b46886e394d479",
+          "tag": "bg/s3b-rice-terrace-bands@0.1.0"
+        }
+      }
+    },
+    "bg/s3b-salt-flat-reflection": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "9669d70003804f5d7a6b8239b841c3530da42f42caae48711f1e4180b4aae08f",
+            "lumix.json": "de7fb2005a7bcd0db448a914d16bf479015f3578a8f293fdfbb1b9741b6186cc",
+            "preview.png": "2e2f5ba46e38e79101e5ea3858f13f4b55f60df128e35b50bed042af256c3f0f"
+          },
+          "path": "packages/bg/s3b-salt-flat-reflection",
+          "sha256": "1beda67fedc44e1182347daac877e05a478a1ab82ab8251b9fee4e74b88616f3",
+          "tag": "bg/s3b-salt-flat-reflection@0.1.0"
+        }
+      }
+    },
+    "bg/s3b-shoal-caustics": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "3aad590d1895e1d9b7f028837aff526ea4054320d8ea12aba8c15f9e0633a2f3",
+            "lumix.json": "f29e0a0e8aa568a055b4947a7d4f645c18f86f2d2ea0f280373fcfd870cf86a9",
+            "preview.png": "04c4623a5eac8ac70d801e4a7f7a20a3126149e4adefb23681f8e0d95a389979"
+          },
+          "path": "packages/bg/s3b-shoal-caustics",
+          "sha256": "fdc38d79e53d1c7dc62d9470a3bcf4ad2c6b5fd8304cfd09437eb40119409d6c",
+          "tag": "bg/s3b-shoal-caustics@0.1.0"
+        }
+      }
+    },
+    "bg/s3b-sunset-arcade": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "95be30907b8a6cfd5f008315c863414b110ae069ad3aae58b42761faa3074177",
+            "lumix.json": "6434d69eee8620e93e78ecacdbf8f43d7e60458ab380406db95a0463745bd449",
+            "preview.png": "88833632da8f5a577427af7a783d7a6372c083b0b119ca7090a0080aef5320c7"
+          },
+          "path": "packages/bg/s3b-sunset-arcade",
+          "sha256": "2de06c7ccbfda4525e54b4dd3cf0dac61c61cea5495be98390d6b6e59feb4b23",
+          "tag": "bg/s3b-sunset-arcade@0.1.0"
+        }
+      }
+    },
+    "bg/s3c-blotter-astral": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "8de73c0d8ec687954a5c62348c523d4a7247f3d9703f8ade165395c5a24a1223",
+            "lumix.json": "123d4d8ffe8a3f107cfea6c545d01e0bc6986c352022565192bd6c0a9ce87080",
+            "preview.png": "d7cf19f49ae49b70519303cb272dba122b3a224503f01461184d3f3961d2d9d0"
+          },
+          "path": "packages/bg/s3c-blotter-astral",
+          "sha256": "a31bfebbfc570e9d52ce8536bc8f92c3ae65e7fc94f1bd6a6b3793bd183414cf",
+          "tag": "bg/s3c-blotter-astral@0.1.0"
+        }
+      }
+    },
+    "bg/s3c-blueprint-bay": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "89fbb862547c246117919e15c1192841cc362c22f677e81b8d27b746f614680c",
+            "lumix.json": "be2f1c291531873fed5ca7a56bc46f0d3e487eb56c2899f54616cdd4ea00ead3",
+            "preview.png": "1c9111c03d151a36a599f7a24f760b8ef6a7fd957e2c3a78d32789c61b2a041b"
+          },
+          "path": "packages/bg/s3c-blueprint-bay",
+          "sha256": "a9c90a6f3c532cccbb85443b2f39752fb32d3e815b8d38f2a22e59fbc5ccf3ac",
+          "tag": "bg/s3c-blueprint-bay@0.1.0"
+        }
+      }
+    },
+    "bg/s3c-court-marquetry": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "b30a29eabbbd6d144a0b664b87e3220a37b0804afe72c740dae68ddae6df1619",
+            "lumix.json": "9d8c0f74c37a2ad91e85aff9f5ec3943268d61139b0732fd078b9fac9121b21c",
+            "preview.png": "9ab8bdbb782aad461e85dc341b9e8d35bf7526a0d2d45786f1ad9981005531c0"
+          },
+          "path": "packages/bg/s3c-court-marquetry",
+          "sha256": "ee8003ea34252fb025415f5858f900accbb12e6c8994331487704a8147fc5355",
+          "tag": "bg/s3c-court-marquetry@0.1.0"
+        }
+      }
+    },
+    "bg/s3c-deckled-paper": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "e9039bc05b733598c299c686a3fc2d0771febd67ac4213de9ee32c1dafcd3946",
+            "lumix.json": "b91dd0190d6da74b90095937d6bfd66b8d5cc14b81e6cbd347697a14667e11aa",
+            "preview.png": "5501c4197f9890028bd44d37b92cbd6761a6b656c29b644f25f785b3be00b552"
+          },
+          "path": "packages/bg/s3c-deckled-paper",
+          "sha256": "597913be88cfdf63010d82b861f38b04ad0764b7c8a35bce115ec0bb255e019f",
+          "tag": "bg/s3c-deckled-paper@0.1.0"
+        }
+      }
+    },
+    "bg/s3c-dryprint-rosette": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "60b667365997ef136b9b5dfd67a37ab895994b031a85b48ac70f33b5eb85bf9e",
+            "lumix.json": "01677b807a64cbb687367c28238944b3c886d37a022a66de8798767c1503cd90",
+            "preview.png": "d03027e30fccd8471bab463e800d9aa4c05fe630d5eab4b1227d3c64f69d6b91"
+          },
+          "path": "packages/bg/s3c-dryprint-rosette",
+          "sha256": "d2b549c8e1ad82c3608b48a316785674fe2e098368cf93b3fe2478f6df42b649",
+          "tag": "bg/s3c-dryprint-rosette@0.1.0"
+        }
+      }
+    },
+    "bg/s3c-folded-linen": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "1f7aec95abe17441bac304d435db642dbf1f9d92b74126358bb339f14026d3b0",
+            "lumix.json": "5d984b90e6b2eaecfc59f10f0445699ae138a8bbb5c28f9e7d16d433640829d7",
+            "preview.png": "7d687df4c3bc399a10f95d26f422ae2f508b3f396196be2705727bfa151c5087"
+          },
+          "path": "packages/bg/s3c-folded-linen",
+          "sha256": "f97443e3faa9c91f5610a17605eddd2bf845779269c259702f30cbbc571cf066",
+          "tag": "bg/s3c-folded-linen@0.1.0"
+        }
+      }
+    },
+    "bg/s3c-indigo-skyline": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "09165dac34d95037720c16692891c1663ab5701c5c01ab6f5ad5881ba36f64df",
+            "lumix.json": "3cc76a00ef96107ae975858a15a225d531d8c1f661dea353af06a2c6e103c784",
+            "preview.png": "a9dcd6867c1e6659b401b4aa5705eb50cdb9087f055f85845fae546f289d75d2"
+          },
+          "path": "packages/bg/s3c-indigo-skyline",
+          "sha256": "4cce29b80d17d8d7fc2d0b768c0cb0ad6e17bf94d459bed84d4b4ac0d6330db0",
+          "tag": "bg/s3c-indigo-skyline@0.1.0"
+        }
+      }
+    },
+    "bg/s3c-quiet-cistern": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "ceff2f95a628f2f058a0dc21dd455b0e32d843e01f944ae5445babadb7390625",
+            "lumix.json": "2f60dca3634495de6663c770c46e4703a8142c9d8440501d8bcbf6fd26035f8d",
+            "preview.png": "cf3c90bbabdcf4fd792868115daed75838875a22fe347bef9004558dd2cea3e6"
+          },
+          "path": "packages/bg/s3c-quiet-cistern",
+          "sha256": "cba6c48999a20c173305c1253a9cf58945d0d8c18d7e341ee0b762a93e3ebc19",
+          "tag": "bg/s3c-quiet-cistern@0.1.0"
+        }
+      }
+    },
+    "bg/s3c-stage-arch-pressure": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "939a4c98e445f4898861edd24be6ade8802169768dd61989b159235eedb8d41a",
+            "lumix.json": "729896f37c5050d372cf6df78de750568c257cec1ab3adde2171751b4e54f2c9",
+            "preview.png": "76bc1efa54f1bfb6e60f853d54e04260eaed59f05544bf7824678e8af702b5c5"
+          },
+          "path": "packages/bg/s3c-stage-arch-pressure",
+          "sha256": "44718af2720190f4df8571871649d1f17a17529c8ef0e0bb1feb8b63cdfa93db",
+          "tag": "bg/s3c-stage-arch-pressure@0.1.0"
+        }
+      }
+    },
+    "bg/s3c-window-patina": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "cff0a2ace795f0ff01a1f7ebacc5017bdfbfc90f7583669df5dc0711a767134c",
+            "lumix.json": "dbc9686489c7a807b39b734ad297de19f4fdad4af44c0c0cb465ce356cfebb31",
+            "preview.png": "37d78298e8f19c07536d6acc6e94df7725ed7551383f06237a644587fea33cea"
+          },
+          "path": "packages/bg/s3c-window-patina",
+          "sha256": "197fe7d3173e06e0657cd3359e6bd7449fb3fc4f63f2d6a10e3454e63d21fd1f",
+          "tag": "bg/s3c-window-patina@0.1.0"
+        }
+      }
+    },
+    "bg/s3d-bus-grid": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "31de41c8e15488c2a32f27703087d66240500b26e58247fab804b0e1092153e3",
+            "lumix.json": "b9f3b5872e599794df0a8dd1449d8f97c1a2887e5919a212e4815141c63830a5",
+            "preview.png": "2876f8eb9f8b8b27a0abcf4c80da9ddd15bfca8587bf28ffb051303d760e249a"
+          },
+          "path": "packages/bg/s3d-bus-grid",
+          "sha256": "46e8e842d8de0babfbf8ef39d1cf02739864acb01c6867c938b20f5b85dc7afc",
+          "tag": "bg/s3d-bus-grid@0.1.0"
+        }
+      }
+    },
+    "bg/s3d-etched-isobars": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "06cd8ce26ada1423723171b12bd80e6cced8f8ad964608d678fa40a4484084ca",
+            "lumix.json": "66ccb7bad9d76986a1c83d954cfed6eb3d543b2dabb2ccdbd37649b25dde386b",
+            "preview.png": "d7a6328b5fca5fdaaa2b6e91d705f8c4403a08ed41dbd955bd487b3cd4afa5a9"
+          },
+          "path": "packages/bg/s3d-etched-isobars",
+          "sha256": "5879f4e5523335a19ff7f1539c923c10e3d20b0d56249d0ec10aff211f686c60",
+          "tag": "bg/s3d-etched-isobars@0.1.0"
+        }
+      }
+    },
+    "bg/s3d-iris-map": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "2135a7a553673f1dbb76466ebbf75795434f8675834a79640562847a00a63507",
+            "lumix.json": "2b1352edbedb56e57dfd16c307e305df89d2b5839776a5adf0a476cca1c93594",
+            "preview.png": "688c41d18e0076d9519ddb9e0a971f9fc743f0abda9504837393f67ec4c6a7d9"
+          },
+          "path": "packages/bg/s3d-iris-map",
+          "sha256": "c8048aa4fa87d8d33a56d634292e75f87b9f36fbf23124770023bccc1334af17",
+          "tag": "bg/s3d-iris-map@0.1.0"
+        }
+      }
+    },
+    "bg/s3d-plan-fold": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "67eaa27be8350df09f441922ba159200c5171ca01e6ccc8a98b17741f1b4e9a1",
+            "lumix.json": "6108e7b63a6f1fbf664481ab7b80ee2e1d45b79ee452f7ed012ade408fa92b0d",
+            "preview.png": "d0fb384634aab2ebdb67377fb80f9344e45d97710ee1121cb2e23eaf78f95048"
+          },
+          "path": "packages/bg/s3d-plan-fold",
+          "sha256": "9503d1895f9bcdeb03342784690cd2003835fe356be1b2a4088072359f1c1281",
+          "tag": "bg/s3d-plan-fold@0.1.0"
+        }
+      }
+    },
+    "bg/s3d-radar-schematic": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "cb08b92eb7226b6654264ba91732e3fd9ed04841d67a7ee6f61ee8f832c641b3",
+            "lumix.json": "2624a0b727826f895d0c67bd6ce315be0e8803f046ccf9f973e00498e6f85f0f",
+            "preview.png": "2f2fd179bfc90e9582a99760501bde8975dd5fd34435c7e5376e1079929ce139"
+          },
+          "path": "packages/bg/s3d-radar-schematic",
+          "sha256": "22ab754cad922f43c9d66439792b831839d1ce38e35c2585339510c07d2ebcac",
+          "tag": "bg/s3d-radar-schematic@0.1.0"
+        }
+      }
+    },
+    "bg/s3d-shift-register": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "619bb6b7c5c3466ca68decd707963a386bd5a98ac18b2f1984a496aae041353a",
+            "lumix.json": "5d7c981748bd5ad9211958a16dc8717555511b806ae8febb9b7f6f5c1a67044e",
+            "preview.png": "acabab1f0b8f3f5b97e1b43d80d4cab81915efd66c7de8a4dae13902f54921a9"
+          },
+          "path": "packages/bg/s3d-shift-register",
+          "sha256": "7283bf96b848507270eb304c70be2ba62ef4f4336b9ffe92b9c6050f2edfc337",
+          "tag": "bg/s3d-shift-register@0.1.0"
+        }
+      }
+    },
+    "bg/s3d-slat-screen": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "59e46dc92091dc4e630d150e6f2947609233d9e098452dce19749f45efffd5be",
+            "lumix.json": "ef64c390247e29bee68fccda3afa6ca7d0e36537785bc2c23145a5bcfa204c44",
+            "preview.png": "131e91c4d43b944a4037b2a94e75e6b0c603da0c0a544aa4b117c41dc25c76a5"
+          },
+          "path": "packages/bg/s3d-slat-screen",
+          "sha256": "124e4d7f827acc283c67fd4164abfe2181f6a213b8084fe544f61a0c7dbb7953",
+          "tag": "bg/s3d-slat-screen@0.1.0"
+        }
+      }
+    },
+    "bg/s3d-transport-bed": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "e89b2ae44bf068856bc2686dbf11fc2c7fea45e379e4efa94f3b5c5ea071fbbf",
+            "lumix.json": "cd78f7d45dccc1a63643ed1f683455c854a7b478f9f99ba4575bf7495f87edef",
+            "preview.png": "876ec8c2e97e24ec065cd28e37d9f334a006b9e003fca620bf8dacbf0063d44c"
+          },
+          "path": "packages/bg/s3d-transport-bed",
+          "sha256": "969bada8be48aebb7924d17908d33d6d500a91e1dfa6d1cc89059c9a3cd284c8",
+          "tag": "bg/s3d-transport-bed@0.1.0"
+        }
+      }
+    },
+    "bg/s3d-waveguide-bed": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "2930b0b825c6caf595cdc84e5801c6f35de926a818330be05e0a4dfbc204d1fa",
+            "lumix.json": "abb87773390fd72cf204d53e3682437de6c50fe7731194953c275dc80feb5441",
+            "preview.png": "0ed0a035cf63a30d755e02ce28ce8e35dbc2f01c72b69942d26877cbf631b148"
+          },
+          "path": "packages/bg/s3d-waveguide-bed",
+          "sha256": "b019fcd1392d778da2b5ea73e39892e780a29fd64a96ade2ffa4c0b0643546ef",
+          "tag": "bg/s3d-waveguide-bed@0.1.0"
+        }
+      }
+    },
+    "bg/s3d-wayfinding-tiles": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "8e0b6b268351a4e5dddf61936916582f9450645b8c9528c393b4b8dffef6dfb6",
+            "lumix.json": "5d6c5af14b6e2088ed23e4d006cb77ce7a963a5a8c8b45776e66b6ac82ebc0ac",
+            "preview.png": "a9b3af5e5bbfa87516765b1fb1f441f4e9aa8cb9d1e9c0d263168264df356b35"
+          },
+          "path": "packages/bg/s3d-wayfinding-tiles",
+          "sha256": "46dd3d98969e69f73277b8d57f2280fa2252930e091b40555c9facde4342210e",
+          "tag": "bg/s3d-wayfinding-tiles@0.1.0"
+        }
+      }
+    },
+    "bg/s3e-batik-diamonds": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "41397ad00aa705290195dca2d8cfb53e2f87c74ba47f9d92f59924881fef61a9",
+            "lumix.json": "96b96fa0f3bc6d35afc6cdb597b25f5ad097f38c6813b14188d8fad70dbd2793",
+            "preview.png": "2db50d793989af70340b7117546a99b58a6765ae33b3bc7a1e17f65a0d20d8d9"
+          },
+          "path": "packages/bg/s3e-batik-diamonds",
+          "sha256": "1eeca5fa441d8f3bc1be46c25551ff9859548027b135f964e9f05485c97ddf34",
+          "tag": "bg/s3e-batik-diamonds@0.1.0"
+        }
+      }
+    },
+    "bg/s3e-bento-stripes": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "787eb5512e4af42416885dea08405e037cca4746046fdad7bb115a1294ab36bc",
+            "lumix.json": "c0143318b7c4b094e0823a43e8f464fb7014e94768c0b5ebe1c524c214caf01c",
+            "preview.png": "02ccda35c3fc24dd2d811dd72b668932e045da8c1365a35bc9263ec8bd7f980a"
+          },
+          "path": "packages/bg/s3e-bento-stripes",
+          "sha256": "7df29fa25bb332a8895431b7b39d476ed5891bfefe6151d6e6e738e844e4b8df",
+          "tag": "bg/s3e-bento-stripes@0.1.0"
+        }
+      }
+    },
+    "bg/s3e-jade-terraces": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "4967f835a96750ac21f398d637c9d7b1f47ca34fa8e194b5d5400089c44f2e41",
+            "lumix.json": "fd50dd1dc31cd4efa24f1b41006eef4c0311ff7ddcea4064d30592c0de1c5ed5",
+            "preview.png": "746cfabb57d1e9a9903d7717099b0fd75c78b1067f39bd9f3dbdb928b087c1c0"
+          },
+          "path": "packages/bg/s3e-jade-terraces",
+          "sha256": "a43e859400b7e8abfa5dff88ff99f17c478ce41ff69e81690ddaa8c8e40f5da6",
+          "tag": "bg/s3e-jade-terraces@0.1.0"
+        }
+      }
+    },
+    "bg/s3e-kiln-tiles": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "86203b61755c97e8abcb127d07bd9dc9983fd48345aaa3a74adb56722e21b479",
+            "lumix.json": "efe95954e0d8986fceda83406a7609fd928f984dd02ff373cfd65aca8ab8dee2",
+            "preview.png": "a0d516bab42f78dce089704b0fe7c200b0f5c1c1960a390cff2ef60d0f3a9fd8"
+          },
+          "path": "packages/bg/s3e-kiln-tiles",
+          "sha256": "7904ea47616ff36c9e0da54beac06085982a964708f1dca4dc986e7b4834aea8",
+          "tag": "bg/s3e-kiln-tiles@0.1.0"
+        }
+      }
+    },
+    "bg/s3e-lacquer-inlay": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "55fc02f2e505913b400e52c9865eb00ff84213617917ad259aa360cc2a87a797",
+            "lumix.json": "e730cb132fccc110908dafa6fe966620eaefe0b9a7a7ce74d82015a7caae8f51",
+            "preview.png": "05dddf7d71ce7ba15a3fbc8efbbb7e83ce044e6da83e823f8739ed0c481b0b4c"
+          },
+          "path": "packages/bg/s3e-lacquer-inlay",
+          "sha256": "bd29c31cbe121a39624b69cdb699b7abd2c1f4c63aee0948c7501c05b5f35c68",
+          "tag": "bg/s3e-lacquer-inlay@0.1.0"
+        }
+      }
+    },
+    "bg/s3e-night-arcade": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "39ced39f00b5d60283dc99f1a50001e16b90eb5351f0a0d3a3c1e21830983478",
+            "lumix.json": "fe8359b0aaee4d6e98eaccdb65dd7e00444b4bb10df1b6039de69961160cbe58",
+            "preview.png": "757e3d1241ac6f618c6cd3a40ee077bbe9a8491ba20d280d6c5d5c83a6c8656b"
+          },
+          "path": "packages/bg/s3e-night-arcade",
+          "sha256": "6b2bd1995ebd723db1732ba2ee5eb3ca20c617d7b7417426f8fdd49ded91505a",
+          "tag": "bg/s3e-night-arcade@0.1.0"
+        }
+      }
+    },
+    "bg/s3e-porcelain-wave": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "1e7460bae84788d2e53850a19b96e6fb4dac990a5c6ff4cfb0400df8546edc7f",
+            "lumix.json": "c11e68f215f059a7631d2da75289e929b1d29eefc590a6bc94c3991b9750e61f",
+            "preview.png": "20199521673864e9fc1561aa0259e3a517baedbf85989b603d71dd8893dc0db2"
+          },
+          "path": "packages/bg/s3e-porcelain-wave",
+          "sha256": "934e1bbef38bf36e1af31089a94eaf07f2e6dad37287aa9c26e33798d33e5d25",
+          "tag": "bg/s3e-porcelain-wave@0.1.0"
+        }
+      }
+    },
+    "bg/s3e-rattan-grid": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "ed1dad50af2506ae00f93b5fddada6cd5708f6ac9b0afe5aa2609c7629c8508f",
+            "lumix.json": "64832cc5ee192c977e832bc2dfb95be7ae7a4862361ec4c80bcfdbec7f38c906",
+            "preview.png": "7f74c18eacf7b1acacf96ecf718f34215c2c5bb3c41716a77190003a5efb4aa8"
+          },
+          "path": "packages/bg/s3e-rattan-grid",
+          "sha256": "9f38f163ef48a2e9b9e6cd810d765cd7fb83e746df3c3b5c2b34ca0d9efd29b4",
+          "tag": "bg/s3e-rattan-grid@0.1.0"
+        }
+      }
+    },
+    "bg/s3e-rice-paper-screen": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "de97a328fb7b56b3797f269c3cb6b82e1c3033c1049d3922bea063e2af59c457",
+            "lumix.json": "4eee9362bd28d93408498004657cb8be09d411e28c954e5c65090d4210220ea9",
+            "preview.png": "f2f7d3254274fb245c60ec7b6a31cd3fd5bc4af811e6bbc922426214a157adbf"
+          },
+          "path": "packages/bg/s3e-rice-paper-screen",
+          "sha256": "062d36671523a6a58dbe3df20454a8c8747cc0acd3f38c0e2078f78530d0b395",
+          "tag": "bg/s3e-rice-paper-screen@0.1.0"
+        }
+      }
+    },
+    "bg/s3e-washi-splices": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "d89913e90626aee29fc1cab9fa7723e7ffceea5f5c42158b5686312d2d526487",
+            "lumix.json": "20470bfef64ad19a5ddb6c6165015712dab61a2fca964bd1e9e5f88d7e34436a",
+            "preview.png": "df281bcb8875b62a535064ed7965dab839d38f462945c4a221812d3a91e65bd5"
+          },
+          "path": "packages/bg/s3e-washi-splices",
+          "sha256": "bfc22ee252c98a35cab158ea37d5e19758178be7216d5bf3eca36117746d49ee",
+          "tag": "bg/s3e-washi-splices@0.1.0"
+        }
+      }
+    },
+    "bg/s3f-bowling-lanes": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "dacdcb0e9679d792b4f2f4b4613eaadf22081dc55145520c203e609d91d5d3e2",
+            "lumix.json": "14115c2f3fd1bdec80b1e2a821c0109f959783e7fee30b75cafc2040b42c8890",
+            "preview.png": "7ba9c1c3c9ad0793a83e827959edf0e1e13579b49feaab20b408724923442d09"
+          },
+          "path": "packages/bg/s3f-bowling-lanes",
+          "sha256": "eb52bf356c096bf066571f878726cbff2b88fc526770d2964b3e8b2862437a3a",
+          "tag": "bg/s3f-bowling-lanes@0.1.0"
+        }
+      }
+    },
+    "bg/s3f-center-court": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "6d18a973c3fe9e390e0c817968b25df7580b05b34b6a76b5b591cb0d2678e7fb",
+            "lumix.json": "8cb6603921faf9bba647f8758b1eec5e9e220294e7737e696f8a3e8fe7135ccb",
+            "preview.png": "8294025fa8cdb048a8b08d38145f8e9ddaefa2cdbc1b2563975134e01bc37405"
+          },
+          "path": "packages/bg/s3f-center-court",
+          "sha256": "c9c83cef9188c1eda891d891a75d71fae6b1ac61015936a5e102335cffc682ec",
+          "tag": "bg/s3f-center-court@0.1.0"
+        }
+      }
+    },
+    "bg/s3f-fan-endzone": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "ed7f66492c00249e963481cfe6bb70e22c40a19f8e8e48232b36d3de91f383a1",
+            "lumix.json": "78873408937ff547ffd6c90170e8b00d4df335621c93cce0cd131e19b40b6e30",
+            "preview.png": "16bbcf11f639495aae576a778907b33490a368829a80dcdd844c33030fa09b9c"
+          },
+          "path": "packages/bg/s3f-fan-endzone",
+          "sha256": "1ac7d6f71700260fc94e177750ba114859ef70d1efefebe6e8bb1cce67b03f7b",
+          "tag": "bg/s3f-fan-endzone@0.1.0"
+        }
+      }
+    },
+    "bg/s3f-grandstand": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "5d767d78a31d80b2c10f936ff24fe8ae53043ac6c1b8bf8671c35d9712264829",
+            "lumix.json": "32849f1b4bb5e091466b8cfb8335f8e2ed6f7cfff7cfae2c6485c16ab59d72dd",
+            "preview.png": "e12d097673cd5f79aa97e327426e4646f45aab6a7512e748438178cf80bb2cb1"
+          },
+          "path": "packages/bg/s3f-grandstand",
+          "sha256": "b5c7f8af5475c88a61cce83fb3e89d704a71a18645d25b28a7ca6f7a9e1dc207",
+          "tag": "bg/s3f-grandstand@0.1.0"
+        }
+      }
+    },
+    "bg/s3f-press-wall": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "1b090e56aa78038c71ea7d60fe8c6b1acd16fedefd0c7d1a4a638745ba9edd8a",
+            "lumix.json": "d8f9b527a5a76bacf2d69dd92ad6bac8a82312b5e07e33c261721bfd07cc08f3",
+            "preview.png": "e6db28d479367b52afca3c1fc3630a84ad1d50907c3569635afd34c64804891e"
+          },
+          "path": "packages/bg/s3f-press-wall",
+          "sha256": "f271668ad2e6c09f89f565ca6408c0d2b55c075f70c495b0ca3b3abf5760e8d0",
+          "tag": "bg/s3f-press-wall@0.1.0"
+        }
+      }
+    },
+    "bg/s3f-rugby-lines": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "bdd6445f3ba4c8228ee5dcd48cf993e7fac4089027dd851ae91546c80e182f6b",
+            "lumix.json": "9ca50230e2fd8404a85399144a66fcf897fd86ed74ade28595c231a00b33e202",
+            "preview.png": "95ad3337e88b0a3c89fe400f1ac0b1d399a9c3232730f25f37c0aa3f8d30583c"
+          },
+          "path": "packages/bg/s3f-rugby-lines",
+          "sha256": "29fdc1ffe03cbfe89ba2f47a681ae85620eca1dce13aaad488b697e77100372b",
+          "tag": "bg/s3f-rugby-lines@0.1.0"
+        }
+      }
+    },
+    "bg/s3f-speed-oval": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "50db1ae029b1cd6f28641591ce8746616f5d40ec1592aadee9d48f8d5d3ee5fc",
+            "lumix.json": "76b328d8a735aef1bc7230a547be5864055462a57e4df85e342b79594b0dca11",
+            "preview.png": "3f8e9c54382360dbf9beced4701b9f46ea957cc45eb0cba49e14bd7dff1210d6"
+          },
+          "path": "packages/bg/s3f-speed-oval",
+          "sha256": "af861b452ae7b645ddeddb1dfeca0f080a3a6f0682fb92538709f5aab7120ad5",
+          "tag": "bg/s3f-speed-oval@0.1.0"
+        }
+      }
+    },
+    "bg/s3f-swimmer-lanes": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "fc00f39bbae76033e2ccef079074e0b0b3b93e3f1a6343ce4fc5600d3402d622",
+            "lumix.json": "11ff620beaaca194d0c31a943aa3456bf64d3279ac2c61f6e816cb632fd5485e",
+            "preview.png": "4486b5a4e8ede40e0dda00aac55f4712d8ece7390da7af85096878aee1e41c4c"
+          },
+          "path": "packages/bg/s3f-swimmer-lanes",
+          "sha256": "8561b8b736b47255153768a3b15b4493b3e0de350771dc946cfae0b2445b11a6",
+          "tag": "bg/s3f-swimmer-lanes@0.1.0"
+        }
+      }
+    },
+    "bg/s3f-tournament-tree": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "d2e6dbc5b0348ed4631b784fa86d48a6dd0939dff3c709799c6c857a04fb3024",
+            "lumix.json": "71b9c6ab8be913fe6f75bbef7bb1ee49f6be9908c8f4db37cdb423b4cd2c858c",
+            "preview.png": "443a041fd1082e35bf5e6ffd65b64f2665cef6af916782aa400c2385b29c8e13"
+          },
+          "path": "packages/bg/s3f-tournament-tree",
+          "sha256": "2adfc1ca1f72f856df8ca977f7b8a86c78ff48cb4924ed2200d88af56b618471",
+          "tag": "bg/s3f-tournament-tree@0.1.0"
+        }
+      }
+    },
+    "bg/s3f-velodrome": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "c27c6697b96d1dc7e6daa0dac1dd0a2f0b427c0b74d9f9c3a609632e0d8fe432",
+            "lumix.json": "fe76378de39c97fb5414ac21bcf2aef6da935486dc89406fa7fe3d435a3828ef",
+            "preview.png": "95ae565f5a3e58d9bdf3afff41087a2e42d19fb66fc5f96fd455d47cb72730a7"
+          },
+          "path": "packages/bg/s3f-velodrome",
+          "sha256": "59d91191e41b9772ed356af70c2aa5ca773016579312479838643f041fb1c419",
+          "tag": "bg/s3f-velodrome@0.1.0"
+        }
+      }
+    },
     "bg/skyline": {
       "latest": "0.1.0",
       "versions": {
@@ -3256,6 +4156,906 @@
         }
       }
     },
+    "border/s3a-bay-markers": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "795edb323fdc668ccf34c626f5497737b2b5d0de2352de1c04548857d73eb13c",
+            "lumix.json": "ac268a522f8e1df3bda9fe05039fcbeea4d2cecce9014a7f468c9f54968830b1",
+            "preview.png": "afc51a9076f6a0cfb09a4403465dd7ac4162578acd397de81e5ef9dc8b8bc9d0"
+          },
+          "path": "packages/border/s3a-bay-markers",
+          "sha256": "fea836103e1c570c2901c0ef8f12c3510dcd73494276b2d32448c2437e1caf4c",
+          "tag": "border/s3a-bay-markers@0.1.0"
+        }
+      }
+    },
+    "border/s3a-conduit-corners": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "765c6701f3d9421d1586462b0cb92711b8e7fe518778e4e6555ce3d49bf35668",
+            "lumix.json": "b5af8f5a8c6556d56b1eeec3074fad416598f69a69c60b492585a6ab1ca955a1",
+            "preview.png": "a5ea5c4b047eb35a009ae3481d690fab08a62d45961dab0786f28d2d66183b55"
+          },
+          "path": "packages/border/s3a-conduit-corners",
+          "sha256": "c464831e6eb4c80e1b893d3d549435ba48838d84dc45f10409ca808f381bce58",
+          "tag": "border/s3a-conduit-corners@0.1.0"
+        }
+      }
+    },
+    "border/s3a-curb-stones": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "c0bcab4cbb26b4f5c3712641b6361547bc624b82a603473e35c6de035edbbab8",
+            "lumix.json": "2dc392d80242a9618fb18d6b22e8682f3b908108b92778767c07d2c0aa4876c0",
+            "preview.png": "11534dfd69b8c31bd082e49fdcdd589380b94a9bc9a6f3d2736faffbf991be13"
+          },
+          "path": "packages/border/s3a-curb-stones",
+          "sha256": "bf622dc2223b36817a14a68032e95bb6f8cb1b2b2f122a5d4d88d2c51f934ea5",
+          "tag": "border/s3a-curb-stones@0.1.0"
+        }
+      }
+    },
+    "border/s3a-depot-gates": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "d3c92556a5e44f577ca83a325b4d9f2b246ee0ef072d6c468a74a6877dc8ffb1",
+            "lumix.json": "4bb82814089101a8311fb3497f6f5a69ed87a9e931914f37e398db99b01d41e9",
+            "preview.png": "0ab2d5d4c6a27b7a2dc5346c6375434fc1eaad2886f6351eb3b1d59612cf5802"
+          },
+          "path": "packages/border/s3a-depot-gates",
+          "sha256": "e140b24a29a9c3c607f272e502162b9dbdeac98d073c8d000ae9dfd506e668d4",
+          "tag": "border/s3a-depot-gates@0.1.0"
+        }
+      }
+    },
+    "border/s3a-exit-corner-tabs": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "e876ad8428749d2370e41343290716b1c68cd8d8ed5966925545c946e2dde16e",
+            "lumix.json": "75baa0831c6dbac1736d136fcc7a1cb70fd99a9ca5aac4871fcb5f8d3cf9a0d6",
+            "preview.png": "fae319f431424c5453bfc965178e2a72af19f57cf04424f50846dda50d8a1089"
+          },
+          "path": "packages/border/s3a-exit-corner-tabs",
+          "sha256": "7171923b0acacff7f3ba8777c87a1e2ce2a3a2c3e1a5247bcdf8cd180c44d59a",
+          "tag": "border/s3a-exit-corner-tabs@0.1.0"
+        }
+      }
+    },
+    "border/s3a-interchange-nodes": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "93c01d15575c8cb86ca80c6965e47cf42045ef755662d9289f4f2370da1c18d8",
+            "lumix.json": "b0d28373d5cac4374e8b81d03a7be58a7c6a33d161e286e3ae187ef5b8c36730",
+            "preview.png": "69b09dd3c9e0c039962d79c1175a804f46679e258c4621f35e516d110f773a37"
+          },
+          "path": "packages/border/s3a-interchange-nodes",
+          "sha256": "ba27b5924a86c29e0f60a729a81708551e00be5f233236abff6fd382907aa14a",
+          "tag": "border/s3a-interchange-nodes@0.1.0"
+        }
+      }
+    },
+    "border/s3a-night-kiosk": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "cde59b66d7ff9caa12eaaad621cb963f9951ad2ead7d7377f51db5d9b5d6e67e",
+            "lumix.json": "33398d9465ec7cdbb16e23f7ece70d6ba1eaf923746af53a0eca0e44ff6cad08",
+            "preview.png": "2e3ab092e29863f37b5d99d51c92478b9aec34af4ccbcc51ab24d2df0d663de4"
+          },
+          "path": "packages/border/s3a-night-kiosk",
+          "sha256": "20ac2e65a7f07a9898ffbebe62e1247491ebb5d99bd4d0046917f0e69b440240",
+          "tag": "border/s3a-night-kiosk@0.1.0"
+        }
+      }
+    },
+    "border/s3a-parking-chevron": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "5fef4430b3eac2b246285e6571948047fcabe0fecb66eb16d3777f979066395a",
+            "lumix.json": "265677b4ec7c1a0d8ca6856917aea700e0173426d8ac5d49c5d5111612474ca2",
+            "preview.png": "f9edbcee3a01450d46918285b4a1db12b09bfa4db29a07f2796556038538580c"
+          },
+          "path": "packages/border/s3a-parking-chevron",
+          "sha256": "95852ff74a8d1c5b60f84caecbf65709b51532bcd165b42bc924b9645a5b2c43",
+          "tag": "border/s3a-parking-chevron@0.1.0"
+        }
+      }
+    },
+    "border/s3a-road-joints": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "5ebc7422101fec64721ad61153a513ba76715788fa413ef6f152b556a448257b",
+            "lumix.json": "630ec1977618ce8c35a549d21a2ebdd7ed4a0baea6665b04ec63b21f2c671b07",
+            "preview.png": "dbe13f85cbbd590baaf88044f3519ca1f6a91df9b5d32712dec34c945877f71e"
+          },
+          "path": "packages/border/s3a-road-joints",
+          "sha256": "2f7178834c3c9ecc33fa995adfb53744bdd97eaa02233a1c2e0a2d96c771d0b3",
+          "tag": "border/s3a-road-joints@0.1.0"
+        }
+      }
+    },
+    "border/s3a-route-label-rails": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "ff084925a59f6159813f00b13eda9aca230e0174f30b513194badd01ba9db091",
+            "lumix.json": "f12bf7ba29d9afaa4eaf2ccf9aa2778320d82d96399b51c2b0a5227a0c118456",
+            "preview.png": "68281bc3bddbb9752f3ae171c090817b1cb7471cbbe68c448f625b3287273cf9"
+          },
+          "path": "packages/border/s3a-route-label-rails",
+          "sha256": "4806d6a71718073f8183cc40c6d0dc4c18e20c1bbfbb733e13083023abd25edb",
+          "tag": "border/s3a-route-label-rails@0.1.0"
+        }
+      }
+    },
+    "border/s3b-canyon-shadow": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "c296514cf31059b8b8fc3746dde4bd38791d23c8f4f6d0286dc4c3820f9909c6",
+            "lumix.json": "b314b39a10e0d185519038bddcbc131d209109a6ca4c8cbfb9ddf62dd3daaea4",
+            "preview.png": "316acba3546284bfda02f7abfec98b0b4b80f13be8472654daa47f810c867090"
+          },
+          "path": "packages/border/s3b-canyon-shadow",
+          "sha256": "bc4cbed63639d17b4d534a5fa599fdbb8a7849d6718b66a9c663d0b5e88ba4e1",
+          "tag": "border/s3b-canyon-shadow@0.1.0"
+        }
+      }
+    },
+    "border/s3b-compass-islets": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "8a84a9d0916735a6d62fd9eb069ebb8829e3aa73fac6311e1c5b166915d7dadf",
+            "lumix.json": "7dde179d59c57d73dbea14849e64d9c439b878f2b54f0be2658e1d71bbd380eb",
+            "preview.png": "6c8f7eebd378206ff0e712a5702cf8492d72a436b041a09362de7c482ebddb08"
+          },
+          "path": "packages/border/s3b-compass-islets",
+          "sha256": "62d8eb9ae26944c2996ca1ca52273a7c359517dc83a033fa78ecbfac1f9a023f",
+          "tag": "border/s3b-compass-islets@0.1.0"
+        }
+      }
+    },
+    "border/s3b-glazed-runoff": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "e6d4e416025b7fd22949b0079ee8d909f112f5c41aae66b85b455566e25add27",
+            "lumix.json": "150f7cf9880a01362436ff9c6a1f1cc5d7d398082e541c1961456b92a245fab8",
+            "preview.png": "99396e31e3ff01f55b5809f0c1c5ed7d18d5f05ea14f233114b1bfcd720d410a"
+          },
+          "path": "packages/border/s3b-glazed-runoff",
+          "sha256": "6b80b634ba9174c733097b7acf4a7a9949d6ef9e9b329571709c32e8930e594d",
+          "tag": "border/s3b-glazed-runoff@0.1.0"
+        }
+      }
+    },
+    "border/s3b-gull-jetties": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "88710c72505ba47a378c2508795d416c785bb8f6729f61aac3ce139a40b32e0b",
+            "lumix.json": "51c1521d1c0ce6268ea49f2f4f1b588e9ebec9f2dc8e73d564434d8bfd3cf0be",
+            "preview.png": "dab704be74ca8290d918c7909d5536dd1c4de958eb67745c0f6f9b32c079e6a3"
+          },
+          "path": "packages/border/s3b-gull-jetties",
+          "sha256": "0a73260d9a5c0be1c0bbff8118899eece2ac9110b00a5a06fd470ce26b4b4823",
+          "tag": "border/s3b-gull-jetties@0.1.0"
+        }
+      }
+    },
+    "border/s3b-opal-fracture": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "93945c36f8cd41ba094e61ceec9a5844b8afd829e3a36ace670f8ed30aecffb7",
+            "lumix.json": "a0b06231324ca928e2544183dbb886ddee4aec4889ffd23143e4b05dd13664a6",
+            "preview.png": "2c84a073dc2f0af373b0763627486a8ab0edfc8146baa786f2ecf9f421bdff65"
+          },
+          "path": "packages/border/s3b-opal-fracture",
+          "sha256": "6e6db8d0b4a13ae1e76ea4bdbf99511899f42af0df5f5f0b76dc4bc020b4b9ff",
+          "tag": "border/s3b-opal-fracture@0.1.0"
+        }
+      }
+    },
+    "border/s3b-pollen-catchers": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "a023dd608921ed2b074b2d7e777d6757a353dc6b4a2c0c47d6b9702e3c059f16",
+            "lumix.json": "31b20af464f006b98a7be4bb26bac729ad9a9ca13d6cef5f7ffa251a0615b6b8",
+            "preview.png": "8060b3eacce685250ec17885395db2ddc852d3e5fb0ae161e0f8965fb9326aa3"
+          },
+          "path": "packages/border/s3b-pollen-catchers",
+          "sha256": "573a64bac5d433a600b23bc236b2611cb34e547681e7b59ef8ff6c8c706ecbe1",
+          "tag": "border/s3b-pollen-catchers@0.1.0"
+        }
+      }
+    },
+    "border/s3b-reed-junctions": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "0c339cd6466915cbba96736b5caa073e572372e32d29714ad25a2f379d6e3fda",
+            "lumix.json": "42f2dd28f7d3592f17d156db3d38eb4d855ecb427aca3bc7f807cea5db1c184c",
+            "preview.png": "7e7317dfa918ec7ad55d845cf55779c2adcfa3c283369fb0d2fe54ab40c1f5e5"
+          },
+          "path": "packages/border/s3b-reed-junctions",
+          "sha256": "b661c054fb6c443ccd9062cf16923845e88eb717ce0ced3e898538e977b6dccc",
+          "tag": "border/s3b-reed-junctions@0.1.0"
+        }
+      }
+    },
+    "border/s3b-root-fan": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "40c4ce5d8eb0939b8a4e8d74e72f58d0ef8c3ad7c922a83f26fff34b25a5dd31",
+            "lumix.json": "47f85e78a77a98159360e615dfcd9e90263e888403e2620514c628bb334f0ab0",
+            "preview.png": "61ac256601a0417bae414cb63bb4ae2bbb2bcef35cb2dda89b8ee1059ed6be14"
+          },
+          "path": "packages/border/s3b-root-fan",
+          "sha256": "97ac8792f1de4ea2dd262a1d20febae0f1caea7baa44af6a8cae7a88ff388847",
+          "tag": "border/s3b-root-fan@0.1.0"
+        }
+      }
+    },
+    "border/s3b-snow-cornices": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "75689453f09e417eb07dd973ba8c03c87dd89056c136d5ecf0a04f2861f2103d",
+            "lumix.json": "164f666b5d43fa9e0c7efb4edace464ccefc7d9a53201236e3b4a798016a1b25",
+            "preview.png": "adc7356294351cc9bfba967c7de60048a595397c2ce421d51fcbe9cdcfb86838"
+          },
+          "path": "packages/border/s3b-snow-cornices",
+          "sha256": "ed32b7fb46e3a883abdb49983e8d9abea6e2ec47dae2abde7d6c07f224ce319f",
+          "tag": "border/s3b-snow-cornices@0.1.0"
+        }
+      }
+    },
+    "border/s3b-tide-lines": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "9c899e8f5e8381624cc0b99000910c8096f812db25c681890e35488ef5aed250",
+            "lumix.json": "af7c885a0f6bec92fa4ee7589e10b63bd032095f8fc0e9ba54ae598b07634f09",
+            "preview.png": "cecd5d5ac2cdc10ab4a9f9deb9412926c8d1cccfcbf50ba1c63f4092b7a87250"
+          },
+          "path": "packages/border/s3b-tide-lines",
+          "sha256": "75c46f51b0e2d086d697f9a702169bc99dde50d5085fbaefe16c7cb469f1dd5b",
+          "tag": "border/s3b-tide-lines@0.1.0"
+        }
+      }
+    },
+    "border/s3c-bracket-echo": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "519f236579e02da221a03e2c7014501a18d223f1fdc409a470625398c275c944",
+            "lumix.json": "3bc2d9dc95db58c10657edeedc1aa14ac86672073e5c2af68dcca09c82ccb5d4",
+            "preview.png": "fa3464a9d5da757eb9e641b7ab88d084f123a21e9e2578fa0d2516753ad4e4e0"
+          },
+          "path": "packages/border/s3c-bracket-echo",
+          "sha256": "9c0df30a543c4ec6bc92509d89386685ac912a232476b58fdafb763fec2227fe",
+          "tag": "border/s3c-bracket-echo@0.1.0"
+        }
+      }
+    },
+    "border/s3c-editor-crop-marks": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "5f565032b9ef227f3e76b4dcd9f2b831c9c5e63e46309663048047a8961668c2",
+            "lumix.json": "165503af3a3f9ae3d243cba5b2f1611f80382999ee9f8e152bf0ac59801aa9ff",
+            "preview.png": "aea0062a8363bca9935de285a5ba6a3b6458e3ab16155e6aa46c272ed1c9fdb6"
+          },
+          "path": "packages/border/s3c-editor-crop-marks",
+          "sha256": "6671a4a43a69e44777f4f15e4316c68d368b5f4b15c0abb8da371e743c6347a1",
+          "tag": "border/s3c-editor-crop-marks@0.1.0"
+        }
+      }
+    },
+    "border/s3c-glass-edge": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "0aaf7d0bdb6830f757427f9b571c7a794746b4517422027a31d8a7b45cb96d2d",
+            "lumix.json": "5e4afda8744f39a43dd29be5f6014006bebf0a2b2131a67b31bab2ad06c21b43",
+            "preview.png": "bc5a8558d510c8dde0d52207a135f7caa72b659a60565a630f27b680f0862b80"
+          },
+          "path": "packages/border/s3c-glass-edge",
+          "sha256": "e101a64d7b73826743eace5c72e95a7b521c52230d32b985d88b6f19f552c051",
+          "tag": "border/s3c-glass-edge@0.1.0"
+        }
+      }
+    },
+    "border/s3c-inlaid-chevron": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "4b52e990acb6ecae9240811a850b4094aee80854b68cfb9929e2954bd174c6c9",
+            "lumix.json": "4bfd49a1afe1b80717045035bafd40f74573f8d3c73a72ab945b2b144712bb3d",
+            "preview.png": "da362ed9948292388d96aaa34f440ee7914e413cf525e67f603f5cc04286452f"
+          },
+          "path": "packages/border/s3c-inlaid-chevron",
+          "sha256": "ea7736f02ce192fd0a1390f1657a22fde1d8864d27b8fda2a5e769f7f111bdf4",
+          "tag": "border/s3c-inlaid-chevron@0.1.0"
+        }
+      }
+    },
+    "border/s3c-lintel-endcaps": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "df940997dcef1e0ac1f2763f5e7d26ad257ec873e74addd844d9198232fac277",
+            "lumix.json": "1b531740ff5f33cb280e42ef08df01ea160a1970f0576108381ed13374bae9ad",
+            "preview.png": "51f1f330c75a45daec9e45c62def0097279b2849ae5487e2acaed86d2a8e86c8"
+          },
+          "path": "packages/border/s3c-lintel-endcaps",
+          "sha256": "1d6b3302950bf88ba7563a10f7991631d2a6a45668989e82d8e742f9a2ae9466",
+          "tag": "border/s3c-lintel-endcaps@0.1.0"
+        }
+      }
+    },
+    "border/s3c-marble-capitals": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "c806a193bfb3957ebc2ab449dfd458145301d8ed4f28fe018289bfc99cd41677",
+            "lumix.json": "b4b95a144979ddc589f3c644a8e118471c9752566c4b979bf456d278607d64d7",
+            "preview.png": "0b1732d243c526abd972de45429fd1bc3a8eec1d3052cbd127afbf83f57bdb97"
+          },
+          "path": "packages/border/s3c-marble-capitals",
+          "sha256": "85738c5318a2076b166b9614dc74d328b3fd6a7ff080f18092689df48ae77c3c",
+          "tag": "border/s3c-marble-capitals@0.1.0"
+        }
+      }
+    },
+    "border/s3c-pediment-meters": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "8c55d8d1ff45b167a2f51f66414ff2632d3bb15d664abb01f76c641046f5512f",
+            "lumix.json": "db771b381a5f20ffcaed2f33565dad46b13cefbfda451fbe99d1f0a87e8cf1d2",
+            "preview.png": "0300301537babda0c74030cda95baaa63aa75d1a39c655ee2caf2aace9e6fb37"
+          },
+          "path": "packages/border/s3c-pediment-meters",
+          "sha256": "288fd6f2a2e75bc0c1c2768d38ed6f4796c551417d79da036127c950f59cc79b",
+          "tag": "border/s3c-pediment-meters@0.1.0"
+        }
+      }
+    },
+    "border/s3c-scalloped-enamel": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "194c4386c959dc2f29b2c6c0de786d444c5930dcc52be3ab9a08b151bd4471e9",
+            "lumix.json": "72d964199f54fc17e1ba412980d9ed94d7dc45681a1a548d942a267f1da7529d",
+            "preview.png": "fa691ff53c02f53063addd4371f1421437172e91c4693b0ea8f549e3143fc131"
+          },
+          "path": "packages/border/s3c-scalloped-enamel",
+          "sha256": "e554e6ecc0918c7e4c74e205721d3be21a444b90f199bfff9b9bc4549338a767",
+          "tag": "border/s3c-scalloped-enamel@0.1.0"
+        }
+      }
+    },
+    "border/s3c-spine-thread": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "ef688456f9829f32ce0473426dd4196d9abdb4e68aff90bdfe211d63067547a1",
+            "lumix.json": "58676abbf0b62db649c734037bfcb359d7acc1adc730b5f3a16fc5212ea4c925",
+            "preview.png": "0c9e2090d8d49e64765c36365875f5e1fa0811aa3a69ba5b3df14ff6d17276ba"
+          },
+          "path": "packages/border/s3c-spine-thread",
+          "sha256": "e5862d7c6e72a75c4aef644618e69d3075007dcba481d31aa074542a18d8ecb2",
+          "tag": "border/s3c-spine-thread@0.1.0"
+        }
+      }
+    },
+    "border/s3c-wax-seal-corners": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "eea506b82b3e2373f9569d7ea0714fc13d4506c819763cb353241ebb348932d0",
+            "lumix.json": "bcad696bad5881c6cd52fdbc669ef3f5ac314b220e0d22ebeb4bde3ea51942eb",
+            "preview.png": "8c178eec9142c7c11172bf4c6420806d1397cdea4788d0f3ec04e68993aeb0cb"
+          },
+          "path": "packages/border/s3c-wax-seal-corners",
+          "sha256": "79b2c9f8bc735ca29697301cf03ec29e7459516bd8368bf41ec47b03810f2b52",
+          "tag": "border/s3c-wax-seal-corners@0.1.0"
+        }
+      }
+    },
+    "border/s3d-gate-lock": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "a720e0b077092370f0f171edc8527d602dede0015e4f75ac0a76cf2cb06c6af1",
+            "lumix.json": "fa6a52d5823d62562bb9641007c1d02e218b3b72e59db589d961cf73e4bb2a81",
+            "preview.png": "23c029094d58de83e3dfbaa53344c799ab8ac3c1235bbc14417e4c824efd1fbf"
+          },
+          "path": "packages/border/s3d-gate-lock",
+          "sha256": "24e4b291f976cc43f11915e96d770676f5aa5bd922539f67757131a4187f85d6",
+          "tag": "border/s3d-gate-lock@0.1.0"
+        }
+      }
+    },
+    "border/s3d-horizon-marker": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "30bd6708cb767c7e3b8daba2473137dc89d84b56d57e36ecff773c0a03d68eb9",
+            "lumix.json": "fe13422cfd37592f5a82796ba975f01a279368450dc9fcbbe3ad9b214c60c117",
+            "preview.png": "61511e5af943b6c71d642b477ddb2ad5389dfca84657a393323680327248dea3"
+          },
+          "path": "packages/border/s3d-horizon-marker",
+          "sha256": "f5ed837e916951184d6787dd509338b244bb8faf8211ea719dd2af5bf2bc291d",
+          "tag": "border/s3d-horizon-marker@0.1.0"
+        }
+      }
+    },
+    "border/s3d-notch-guard": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "efc436b6855212416b62ef797d508d38c4b107baf4b549e61bced441085c9ab2",
+            "lumix.json": "f3fcb944ad905e2da7ec0bf27668de48db5fb81561a6d881b58f1c0dcf85cff7",
+            "preview.png": "e234ddd9c07cb4009a7b2cfdaae79ffd863c483d602dc8fd5947557a8e1bc53a"
+          },
+          "path": "packages/border/s3d-notch-guard",
+          "sha256": "7bc736678a0612cd1a39d3c5dcc2bcbc6432cfa38d75c5831ff78f1f82bf6e79",
+          "tag": "border/s3d-notch-guard@0.1.0"
+        }
+      }
+    },
+    "border/s3d-plated-corners": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "53f302886b5b85cadaee2209ec008430b740a4aa00f1ff7eb726d31b2dfe42ea",
+            "lumix.json": "8e243ee72b4a964303979fc9f5167f84ed9a37244c0bbefd1d40afb9c79ba2c7",
+            "preview.png": "9c46afead4ce9e1cec0d8e461c341ecd50cb5a43a20a788e088736e2f7987ea1"
+          },
+          "path": "packages/border/s3d-plated-corners",
+          "sha256": "ddb7e27cc730195fa4151dcd6e4743356a0ed61b0c6349edd043811446c56b23",
+          "tag": "border/s3d-plated-corners@0.1.0"
+        }
+      }
+    },
+    "border/s3d-rafter-count": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "59edf971e34b3dd3d6c502a51c062790897c40ae7ba4eac26ca6434514ae53ff",
+            "lumix.json": "2bebb3ccb4ea9196803dcbb83acb7f1e9121af7419bd43e3cefba4fc0ee84bc1",
+            "preview.png": "29a35f447dd7ce8fbf54f68e485276d82e70e2996c7643a27e5b4c4e63837982"
+          },
+          "path": "packages/border/s3d-rafter-count",
+          "sha256": "d845c1c84ad3f7301ba7dadfae05c781ae1401a6a0e39701e9d665e8402f70f3",
+          "tag": "border/s3d-rafter-count@0.1.0"
+        }
+      }
+    },
+    "border/s3d-scale-spine": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "a2c44c45be4e96b6d86cfd4c045d5ac8fd4f1f41ecff9785c331d48cb643be7d",
+            "lumix.json": "8b8f69307bb1db083a36a67e3e68c532b13b6f0bc24a73772c9fa72ec4d8fabb",
+            "preview.png": "d27d01ad8d9a258981ac0409bd02e858d2dc70327e6163bcf101ef68045ad55d"
+          },
+          "path": "packages/border/s3d-scale-spine",
+          "sha256": "551fb15fb9e3eddc4d70740743e83d0f0a1b7c7f2c39c991a9808e70ec61b1c9",
+          "tag": "border/s3d-scale-spine@0.1.0"
+        }
+      }
+    },
+    "border/s3d-short-strut": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "243f57f095126db82782443fc73aeb679313fe394f1d8ed2a27c7aa749ac6e29",
+            "lumix.json": "8344a08538fec3acbcd27a4cb56a36a9c4c941b9ff413ea471b781e2817fbbfd",
+            "preview.png": "3c8ac51787d7c045359930d084af9972a950945bfb219b99e21dbd431ca393d9"
+          },
+          "path": "packages/border/s3d-short-strut",
+          "sha256": "32d904dfeee33aacdfd2656b1eea9f83e1c09a4dd014a7eafc3c0adb672b59c9",
+          "tag": "border/s3d-short-strut@0.1.0"
+        }
+      }
+    },
+    "border/s3d-spring-frame": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "d44d8f31cad88d3e6a6c20d36affbeffccfafb3be00c648a592cf80451165d24",
+            "lumix.json": "2b55604b7140cd79e71de4d8b8805895e127c5baf7ae0eb271bdd4cd32aef05c",
+            "preview.png": "3d0f89557bc4beac56705b7bb35f2f86f3a1733dda8df1c6d650b947e8f00c63"
+          },
+          "path": "packages/border/s3d-spring-frame",
+          "sha256": "96ee37cc7b6e335a32165dd86e939ce96c2fbf9ea72d135b0d2fbafaeaa32b8d",
+          "tag": "border/s3d-spring-frame@0.1.0"
+        }
+      }
+    },
+    "border/s3d-terminal-cut": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "93c72c106bfe8459a05a845c821e7a7cc7c19f33efedb751c12b1497bdb60736",
+            "lumix.json": "395a07fc8f6bc8f409e995aa1b39bb383ade3980be1f31c4598ee565f7fd91b2",
+            "preview.png": "399fb78729cadb990ed9feb5109b8eb018506d57100a29e74f1894361a53416b"
+          },
+          "path": "packages/border/s3d-terminal-cut",
+          "sha256": "3209e1427d8577394dac6bf4741b8cd5dcedcab6337cc5bd6307624a09b620d9",
+          "tag": "border/s3d-terminal-cut@0.1.0"
+        }
+      }
+    },
+    "border/s3d-vane-switch": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "b2a0a1cd4629d5276943332a5d75d13dbf7bd6d1e98036f936702b3c47624289",
+            "lumix.json": "ad0edad516117367959f810c232b996400c988534c5826a51aab77a25313d48e",
+            "preview.png": "aaa554562575cdd55ebd8d600447fdc3c4677a792704a999373f9f5475545d25"
+          },
+          "path": "packages/border/s3d-vane-switch",
+          "sha256": "2e3419ac8fea9517fd559ae6a3ae194e2c3720c70c8ca3063a86c94ef9d230ce",
+          "tag": "border/s3d-vane-switch@0.1.0"
+        }
+      }
+    },
+    "border/s3e-bamboo-join": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "ab30cd6ce856c27f072beab005fe4d5221b762ec1ab89b32a953e48d73f36bdf",
+            "lumix.json": "c5de3cdacc4364beee616a7bc85ef554858df33fb72d1f4804dc0ccae807d287",
+            "preview.png": "f61b403c209690f0a123ff41d371e6506f467a0e304f72a0ac63100d732747a5"
+          },
+          "path": "packages/border/s3e-bamboo-join",
+          "sha256": "2cac999f84f64165e20aba1d55563dc7130f3c1fe767cb8a8ed4ce119759bfc5",
+          "tag": "border/s3e-bamboo-join@0.1.0"
+        }
+      }
+    },
+    "border/s3e-ceramic-key": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "a95c4719e267d27be5463c4732534e8f5529b2d06a2ef8028096a9a693e65ccb",
+            "lumix.json": "63523d6d003c641ce58902799b15c219325a83ec93b675d342d308bf41100cce",
+            "preview.png": "d7646fdacf03a81d34f18745881b2627e5f0304be7eacb0f8d3f27fb453615b2"
+          },
+          "path": "packages/border/s3e-ceramic-key",
+          "sha256": "e53c5f551deffd8048ef5b938291cc9d1b58eaab6d123b70a65e39a1b3960458",
+          "tag": "border/s3e-ceramic-key@0.1.0"
+        }
+      }
+    },
+    "border/s3e-coin-knot": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "eef5454e5fa29a605a105c930248eaaa05d370d96bee2aa6aeaabf4716b1b4a6",
+            "lumix.json": "c703268b2c75915b503e8e8b4e52dfdd13a6518e6cc885100a943ca267d7face",
+            "preview.png": "22421ffc1f79a7afaab570ffdba272941145417af2d66e86b81fb10a302bce17"
+          },
+          "path": "packages/border/s3e-coin-knot",
+          "sha256": "4d2645f97a840fdaeb0c0ea2937f0848e609f0a483ee7ce45ba8289c83cc9449",
+          "tag": "border/s3e-coin-knot@0.1.0"
+        }
+      }
+    },
+    "border/s3e-indigo-stitch": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "e415ecc94a584253ffcca11cf91bb296f65b6bcccdff025e9664df9313bdb7f2",
+            "lumix.json": "91544b1ff48ab876abe8d5cb36ee79a8f5a5609ef4df7f2993f2783c3eb0ca4a",
+            "preview.png": "4138567302328b324e9258b979e326955438fa3ccb71c24aee7b0462615bc59f"
+          },
+          "path": "packages/border/s3e-indigo-stitch",
+          "sha256": "a697e71ea14024e772e5b4d54187c75bbaa285dcdfd1b9540c57bad7876d9bc7",
+          "tag": "border/s3e-indigo-stitch@0.1.0"
+        }
+      }
+    },
+    "border/s3e-lacquer-corner": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "979e80ef7216e4b4a10a12d9843dd617ccacbbb52667f77c02145a55c79d803f",
+            "lumix.json": "15052ca434ba8924888ef39d11bae965fadc6bb7e0c73859d7102918a3e6d944",
+            "preview.png": "edbb4f378df9c293c15d8668c7f1348395b0c35206eeec2131fdb9e257a23835"
+          },
+          "path": "packages/border/s3e-lacquer-corner",
+          "sha256": "10a7141eebd3c3328f10c28a75ab92b54a428c183997f5b4ac6c1e2c37c2c852",
+          "tag": "border/s3e-lacquer-corner@0.1.0"
+        }
+      }
+    },
+    "border/s3e-market-awning": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "f4e1ea61778a3987cf09077cb1a00a8ab58b00a3533be7ec48a71387889ead39",
+            "lumix.json": "90fb538f03faff8bfd6997ad2508fbb60e8af35ec90355a42b38e4bd603d049d",
+            "preview.png": "e449de60f74e4c1d0ad3cb65f6f4620ee73f31815327222688fb019426843710"
+          },
+          "path": "packages/border/s3e-market-awning",
+          "sha256": "e47e19be83c7d5175268da7db3cbbb5eb4e9665b107ef91f90982b869595f0e9",
+          "tag": "border/s3e-market-awning@0.1.0"
+        }
+      }
+    },
+    "border/s3e-paper-tab": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "ea3ae1e09415b73a3198fa49ae54399fa221c55b7f82f9913a0dfef11dab15dc",
+            "lumix.json": "29083828e2338c3f063353a5373ecda07b086ceea2077ad51b842417e35080ce",
+            "preview.png": "e266880eee5802577bb30aa3e9b04b85250681e560e520a849bfd960c1582886"
+          },
+          "path": "packages/border/s3e-paper-tab",
+          "sha256": "c102f5fb7b589bd34459d49a6c8b9c330ebb0286df365fcb4e7d2759b3b0bff8",
+          "tag": "border/s3e-paper-tab@0.1.0"
+        }
+      }
+    },
+    "border/s3e-seigai-wave": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "e869e5ef723bfd46a0773ba3c5acd65c81441fad0ea0722479a6026f52732456",
+            "lumix.json": "889d4600a0f75043fdfc0e2c8b2e7556d6b8450d2392ab4a588eebd99160f4d9",
+            "preview.png": "3542985faedb719c09b97d20f71e814d53cb1f082e96569de2ede2dafa153f89"
+          },
+          "path": "packages/border/s3e-seigai-wave",
+          "sha256": "39407e42672c54f755caa14cd69fd9ea0d44c7a5cbfa00c70e0c863b4afc7e7c",
+          "tag": "border/s3e-seigai-wave@0.1.0"
+        }
+      }
+    },
+    "border/s3e-shoji-lattice": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "aaaac4fcae46fd07e939ec41173f0bd12c38f4854a8c377a0b03a0d515815688",
+            "lumix.json": "4254da5dffaef901e473057fb557b0020ecc241a7fff8edd04fe14403542b00b",
+            "preview.png": "3ac0e35f38f2b53c8992f4a30f960dc20ad3b8d8d96aea4a25f2713237761ff1"
+          },
+          "path": "packages/border/s3e-shoji-lattice",
+          "sha256": "46acd87177886530f19dc7b465551d302eac7bf8490a6762165e2099568e5603",
+          "tag": "border/s3e-shoji-lattice@0.1.0"
+        }
+      }
+    },
+    "border/s3e-woven-rim": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "e242a71773256c2e1635062a16ceff3d26763dc4657a07302d473893dd2ff6c8",
+            "lumix.json": "b6585cf6c063eaa76b1f1706aaa6342fed34cb2ff79c866906dc0f5dd9eda7f1",
+            "preview.png": "28b34bdab3ef17ef39c4433568736129936c9986abe67ed424c525048905cb22"
+          },
+          "path": "packages/border/s3e-woven-rim",
+          "sha256": "e9bf6708db65e2fb52eb7609f1c241a10e29cba4e73ad2ef6dcc3fe3b38cd0b5",
+          "tag": "border/s3e-woven-rim@0.1.0"
+        }
+      }
+    },
+    "border/s3f-broadcast-sprocket": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "a934390c7832ab01f5330b77754aeb709ffb1a4012e23a3686e309400473c4ac",
+            "lumix.json": "6b7bcfbf99ca1463501231bfac849d6850e9f598628b38c0d799d9981b70d5a3",
+            "preview.png": "fff8d54fd66f30fd3dd473e88b00bfc573e426ae63f25a0c8091d010aff85475"
+          },
+          "path": "packages/border/s3f-broadcast-sprocket",
+          "sha256": "a5523da00d653012bacbe0acc6eb19c050e5910aa9852837790169dd0f0696e6",
+          "tag": "border/s3f-broadcast-sprocket@0.1.0"
+        }
+      }
+    },
+    "border/s3f-finish-chicane": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "25497b934236bafb215cc0af48308741c906084ee4699e806bc4b8268d41efc6",
+            "lumix.json": "770ae453c8b66258d32cb20af646f4bff21177a2456606c6a61c250fe6582346",
+            "preview.png": "aa6cbbb436b7a57c061a65880882335914efa6dbd80ae2fbb678867c6fa4f4a4"
+          },
+          "path": "packages/border/s3f-finish-chicane",
+          "sha256": "be3f548c7c62f997f7e374dafae659b2414b4f9d39856a49ed3f303b85a539e0",
+          "tag": "border/s3f-finish-chicane@0.1.0"
+        }
+      }
+    },
+    "border/s3f-lane-ticks": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "72bcd400f8e5f67edc1f2b8ce6e36365bdd5221d44c5dfdc6223821c203e9272",
+            "lumix.json": "5b8432ebfee68ef955bdcb17c9c8135b4332067d31977af55fec08d07c6abc01",
+            "preview.png": "ce34a7acbb1c4b7c390bcba374e029a06584b74f7c482aa4f81503fcd8c9fc56"
+          },
+          "path": "packages/border/s3f-lane-ticks",
+          "sha256": "113a803a4efe4937d2957a17a167758c79166730d4ceabb0bd815e96ddae6050",
+          "tag": "border/s3f-lane-ticks@0.1.0"
+        }
+      }
+    },
+    "border/s3f-playoff-bracket": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "bd4e5c3ec0033aeb7df3e80bab173ab702804b2f74d5465c2459fecaeebba70b",
+            "lumix.json": "5f9fcdd9011b6811edee66bafe70fe81bcfe1eee01d7b8d118ba2bd49a15590b",
+            "preview.png": "b7be192e1e83669f075a9762043c5cc46c4ae7e34f3dfe90d02db96dc7fadddf"
+          },
+          "path": "packages/border/s3f-playoff-bracket",
+          "sha256": "968607cb7e65c02e1e8c02360b91baddaafaa0a62e00b447e8805398d4a60302",
+          "tag": "border/s3f-playoff-bracket@0.1.0"
+        }
+      }
+    },
+    "border/s3f-relay-edges": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "ce6979885900547b4b0d317cbdac4259b83a29bd85e34750ff87df7f463d235a",
+            "lumix.json": "95b9139c726e93f11c5edb2226056bc63baedc65b5baf1e77893d71acbe2ce28",
+            "preview.png": "26f5c734060e450361ddd90995e0059fe6bdae5b1ed8f99d8b9c059a556a1375"
+          },
+          "path": "packages/border/s3f-relay-edges",
+          "sha256": "eb7323803f388c26c6e06bc91f5f23fadc6807be45186b7b6dea89e429b00426",
+          "tag": "border/s3f-relay-edges@0.1.0"
+        }
+      }
+    },
+    "border/s3f-ring-ropes": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "675e84218b1a53b59b56435fede5f9996b44ebb2739beee490598bf7de45ecae",
+            "lumix.json": "6049ceaff51534502fade82a0360084b25e50edef02cb6223ed8ba494791c1c7",
+            "preview.png": "ea42d4fcea4ee2cb42fac6072176801e307f645aa0364f65d101484fc8f57364"
+          },
+          "path": "packages/border/s3f-ring-ropes",
+          "sha256": "a0e4407155fd76637c538cdaede88bc1470ca13a0ed5ee59d46b245578f19496",
+          "tag": "border/s3f-ring-ropes@0.1.0"
+        }
+      }
+    },
+    "border/s3f-scoreboard-lugs": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "2a08f07f661eba99350a337a394b5a02a9b2bfdc098f225b1a60b04a331561cd",
+            "lumix.json": "075f5edb369cde886883bccba52699eda01400bbecfef225277a2db0131105ef",
+            "preview.png": "ee4abc06ed15285e5ad0d8f7412cbb3a4a9d9da454344abadb1f5805b8f306a5"
+          },
+          "path": "packages/border/s3f-scoreboard-lugs",
+          "sha256": "72dad6eb3e73a4ff4aee74be61b2286bb5c6f65d84534f242de265018f66fb09",
+          "tag": "border/s3f-scoreboard-lugs@0.1.0"
+        }
+      }
+    },
+    "border/s3f-starting-grid": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "c85d3ae58bcdcf9472a8d293a5372d85678d43e6f4ac3882700f8601ec4e8179",
+            "lumix.json": "cf73ea2a4a1fff7972076dd09a985748085d2509732d8506e91c986b11f9861a",
+            "preview.png": "4455aa54ce1275e11322dc7581b549ff51427cf405d54eac9f1ebe2f091c6f23"
+          },
+          "path": "packages/border/s3f-starting-grid",
+          "sha256": "69df8dd03a917ecccd84f2244a5e3d8f771c6aa921937d2fcc48b22b47796d87",
+          "tag": "border/s3f-starting-grid@0.1.0"
+        }
+      }
+    },
+    "border/s3f-timer-strip": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "5a96646d5bc4b272c52d3a824e330ca05e73c67b5330be7e4e2fd724ec143f48",
+            "lumix.json": "89244397c2dde4e6e86d08d221c4f6d8d05d4804468d443e7caf2f65d9822b01",
+            "preview.png": "1d56c9870ed3127d7d9b0bac66f7146102234d532c8fb3b59bb6c1f466f82db3"
+          },
+          "path": "packages/border/s3f-timer-strip",
+          "sha256": "13189d11f7a9a8e1e67a5eb3c0db53235adcf22199136518c51273f923fe6bc5",
+          "tag": "border/s3f-timer-strip@0.1.0"
+        }
+      }
+    },
+    "border/s3f-yellow-card": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "857d395f39706bb1472c1b50b53706eba87eb792052b11d29838f8eda836479e",
+            "lumix.json": "21590bf38ae13e05d8bc0ccb8f9de35b96d1e1468e900b0b1236abb132a033cc",
+            "preview.png": "89dcc88568991c2ba86339dc84bef5f69185d946826d78dfaa29f787b4293d8e"
+          },
+          "path": "packages/border/s3f-yellow-card",
+          "sha256": "336ce9f0a8e49c9f49e8714949eae24917ae4e0f6701032893f66b137bb7e7ca",
+          "tag": "border/s3f-yellow-card@0.1.0"
+        }
+      }
+    },
     "border/scallops": {
       "latest": "0.1.0",
       "versions": {
@@ -3566,6 +5366,906 @@
           "path": "packages/clock/digital",
           "sha256": "9aa5f6a5389db8d032edf40c9147f1b4e1ec57b5238cfa3541d668a6c5af3ff2",
           "tag": "clock/digital@1.0.0"
+        }
+      }
+    },
+    "clock/s3a-day-turn": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "6af7b6760f6607b780cc619a199643d8bf873cde5956ef4384dbc831a9eca384",
+            "lumix.json": "4e5f6bbf17543838f5f0749572c6f964bd0d7f09e02c75e2a1c06bb49e3b13d0",
+            "preview.png": "8953417519f6b9f4e5c565f4cc115cdf97553b57a3119266c50dc85986e1a0af"
+          },
+          "path": "packages/clock/s3a-day-turn",
+          "sha256": "e4b3995023b2ebb47318b380162e977878506e6bb22f4a6bccf885bdda69267b",
+          "tag": "clock/s3a-day-turn@0.1.0"
+        }
+      }
+    },
+    "clock/s3a-dual-window": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "ea7263a1f44d649a87f70b85eccfaaf56698d2e2c684727131c64f9a4d19e376",
+            "lumix.json": "679fc34b57346a2b34b8fc6a76a3529261c16f8b96295e2ff00262ab6e554fb0",
+            "preview.png": "369fb44abe894084a9303fd2754b9c684b62c0e09abdef47a57799bac8c71052"
+          },
+          "path": "packages/clock/s3a-dual-window",
+          "sha256": "2e7905d4d75e11957887d800682deb5c179cf003b3939fa1e81f7c2c52a888f1",
+          "tag": "clock/s3a-dual-window@0.1.0"
+        }
+      }
+    },
+    "clock/s3a-lane-clock": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "b50d5fece19bc069378371510daf129050ac61fef55d44f89a1245d547fb6144",
+            "lumix.json": "d05959022228d0fefb0389bc98aad2526ba3b34a233d660f3eb866fbf464b194",
+            "preview.png": "76d2544f2abc6f6aa04b55cffaa85bc8b04cfa97291c61bd190971e822a99449"
+          },
+          "path": "packages/clock/s3a-lane-clock",
+          "sha256": "122777b2bcd4f232493a792ad56b9b8b86e6b971ac1a59f9130766aaef8f79ec",
+          "tag": "clock/s3a-lane-clock@0.1.0"
+        }
+      }
+    },
+    "clock/s3a-midnight-remaining": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "ecc0835f5a902796663cb5b41e40587f9f13979f59cc36b30388614c87fe9846",
+            "lumix.json": "e8711223d2d7a09f866a4fc205450505486231fd9bd1e8398a1092cf309b5218",
+            "preview.png": "510800c1774b5b4b26e180b7cc21847db8dd24a3f4d6f25ccc07a30173d67ffb"
+          },
+          "path": "packages/clock/s3a-midnight-remaining",
+          "sha256": "fcb385a7705edf5b3b17b1ab0fbd7123e65478abaed8f7cbfa96639a3be633b2",
+          "tag": "clock/s3a-midnight-remaining@0.1.0"
+        }
+      }
+    },
+    "clock/s3a-minute-depth": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "2424a33b0a33f5b8c9e44e18ddc92bc2e1526ca0c99cd519dd58f42dc09a5c2e",
+            "lumix.json": "2b86e7a296517a63b8c3c7bdecdecf688afdff384c5be5a5c88956dae0604949",
+            "preview.png": "75c2ab19c1ae41f753100cfdcbcda4a920a5061e073f96852ff883b9393764a0"
+          },
+          "path": "packages/clock/s3a-minute-depth",
+          "sha256": "07910bdb8c56831331cc9937e70d191881cf4383be635915ad98928a45e8bc8d",
+          "tag": "clock/s3a-minute-depth@0.1.0"
+        }
+      }
+    },
+    "clock/s3a-pocket-clock": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "edc548851ce5afc90af04e2aceb39a5c47cd87aaffd8b21ea3845e500e7f3cf0",
+            "lumix.json": "588b989891781a89f4083427fc2914cf79edcc237f34f1635ecbaf5308648c1b",
+            "preview.png": "72fbe4999d68257065d7aefda4e36e7f5530eee2bac43607aa41281abd30f538"
+          },
+          "path": "packages/clock/s3a-pocket-clock",
+          "sha256": "84478d8d947469fa7e7f4f9fa5ec3f32ba8a4293b20adac7b2970b75016113a0",
+          "tag": "clock/s3a-pocket-clock@0.1.0"
+        }
+      }
+    },
+    "clock/s3a-quarter-bell": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "b08578f56370714913ad69c27baa286528c89b43c01cf62ba1ca909be76e75c8",
+            "lumix.json": "34b03fea7453c57811a48b64e69e5c9970c79fd6a968592743521f954886563b",
+            "preview.png": "b0ffce4c228d4ae097b4651a33ba7db4331fd43e6fa1fa1f58e3c4579ced9983"
+          },
+          "path": "packages/clock/s3a-quarter-bell",
+          "sha256": "4cfd266fab2905eaa7f73f3b65d80b1b525d1025cf9afae4c4a8c4b771395b53",
+          "tag": "clock/s3a-quarter-bell@0.1.0"
+        }
+      }
+    },
+    "clock/s3a-service-window": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "2a6ff618ce37ea108aefe76d70905f4001fdc2373dd9337e42e016d4f530e351",
+            "lumix.json": "a58da263ab762ccd175a209803323edb3d2a17663ff74e5cc918a8c67fa2356b",
+            "preview.png": "a834d42064054376ad7999aef78f8e521cdc171fff18b5791f54498127838625"
+          },
+          "path": "packages/clock/s3a-service-window",
+          "sha256": "987fce8eb4e29ffd11bdcd38ff28391ead65d25e82f0413de9776ca8c2e4fa9d",
+          "tag": "clock/s3a-service-window@0.1.0"
+        }
+      }
+    },
+    "clock/s3a-station-seconds": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "bb4a0ab486cf712949522e197aa46d0319a3846146eb1e45424b71b3cdabcc63",
+            "lumix.json": "1c5bfa0b419a93759fd42b7e918672edb23acf90125899d937a4d5eccd66ab6d",
+            "preview.png": "8828c83390c218d64221ca91d96776cd3f025903d02656ad0107601bc276e102"
+          },
+          "path": "packages/clock/s3a-station-seconds",
+          "sha256": "4e8bd51e9963d9aa402e54b795d4feb3363b8a8a46f1c069d2de7acc82668bb8",
+          "tag": "clock/s3a-station-seconds@0.1.0"
+        }
+      }
+    },
+    "clock/s3a-terminal-offset": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "a100ac171051722960499724ad5f4add6fb31792fad5e78e0ee7cb9091f92535",
+            "lumix.json": "1378b19f55351701ba3bec5fceb0d0fbd76fd8f4eceee012db427a281ae54a9c",
+            "preview.png": "505d1be96a84f3d4be34ce21545ac13e87eae142e062ca57cb9733721c0d5f74"
+          },
+          "path": "packages/clock/s3a-terminal-offset",
+          "sha256": "81332363747ac1a233f2744d6cde36ba77deb89b5aee7d9a5028f8dc148ec26a",
+          "tag": "clock/s3a-terminal-offset@0.1.0"
+        }
+      }
+    },
+    "clock/s3b-boundary-midnight": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "b0df17afa4ee23ff3e3d1ba94970088f34e308a84e020892dbda55445bd0b0c8",
+            "lumix.json": "a74a4cc2a837d4c4ee4565f460a03b2a4f1c981006d5c74eea636757991ec327",
+            "preview.png": "25b0cd01b1a7ec76ae1a4a8a5954b68b1a9b4e8cf5e90517927404341fe2b9f4"
+          },
+          "path": "packages/clock/s3b-boundary-midnight",
+          "sha256": "44927266ad3170be4e7dcfdda183b704ffdc222eb98b66a06ad77ce3f7a0e883",
+          "tag": "clock/s3b-boundary-midnight@0.1.0"
+        }
+      }
+    },
+    "clock/s3b-city-shift": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "695351dab8566143c4b6389ee1a0f4b778b462b60e062c51093574dd46b29e85",
+            "lumix.json": "7608c40275b241c04b1ddd1a2f11494b4f37e93d224baf730e23bd43457c9dae",
+            "preview.png": "cd19f7ab6d8151de3d12ac6dbd04f5459679274cecc522b35087cb53522d162e"
+          },
+          "path": "packages/clock/s3b-city-shift",
+          "sha256": "723cd22171b667609a2c69ea9e5050c6e78ea825da0f97deddb8763eaaa81d28",
+          "tag": "clock/s3b-city-shift@0.1.0"
+        }
+      }
+    },
+    "clock/s3b-civil-day-elapsed": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "fd42b3a5a94c6df33446b22c9d1146e3cb762d9939045c71de8a264d34b0b48c",
+            "lumix.json": "2efcceab95c3195a628d934b176981c392b4aa73b16d194e53b1384f802e1cbc",
+            "preview.png": "29717a3df488db65b45d86d41e719021ebf24221d0db4ade55f47c693c6d563a"
+          },
+          "path": "packages/clock/s3b-civil-day-elapsed",
+          "sha256": "3089c0bbdac5224bb71dcf41f1730e56661ece558187859987fd9c209d000ef6",
+          "tag": "clock/s3b-civil-day-elapsed@0.1.0"
+        }
+      }
+    },
+    "clock/s3b-daylight-window": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "62c31b173cc1bbc9c4d9d3d96005ea48509bce7acc734e877617b3c0399cf547",
+            "lumix.json": "834c01c772bd5086729b6657a667d9f7217c584daa7c75363adceddebab8cc14",
+            "preview.png": "2b92a5d352b6d492c3046a9ead4b94d60a3211996c54495107f18581af7d0e6b"
+          },
+          "path": "packages/clock/s3b-daylight-window",
+          "sha256": "ac41503282c7e4e226fec373d173af7c799035d22d6dda5e9c14af7c3c770fbe",
+          "tag": "clock/s3b-daylight-window@0.1.0"
+        }
+      }
+    },
+    "clock/s3b-five-minute-table": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "2cc5c252cf7ac19586551382e407a550f381e9fe78f37ed318c7e0ee336c5387",
+            "lumix.json": "245499616e01580404125d8f63f4d609f55e0a8b54f3cb7f0d8adfcb0061dd61",
+            "preview.png": "83b8e4afe123e68b40cf6f9f663332dcdea9ce2524a41fd66e5d6f48307984c7"
+          },
+          "path": "packages/clock/s3b-five-minute-table",
+          "sha256": "6d6ae7d648a1dc79622b51c968cbd4062ad077b0a5f214d95125c8ec95a347d4",
+          "tag": "clock/s3b-five-minute-table@0.1.0"
+        }
+      }
+    },
+    "clock/s3b-hemisphere-seasons": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "79d3466780647b41371d7eb3f00675e9cf84b7b291cbbfe8b7391987735dd633",
+            "lumix.json": "537b8e075c0c26061acab0b3894ff0eaa28f736da092ee984ee247727001c2ba",
+            "preview.png": "38368005dcf88c5cb22c39614e786b3e663e3d0f78a5a506c63c4050be67b4e2"
+          },
+          "path": "packages/clock/s3b-hemisphere-seasons",
+          "sha256": "fd0b367de8b10ec28ba41124143fd8c043444a8cb8fa72521210450a7be4bb70",
+          "tag": "clock/s3b-hemisphere-seasons@0.1.0"
+        }
+      }
+    },
+    "clock/s3b-hour-angle": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "48f83ec6333b32c2882f20007e280709a8fcfcc2bb2e9f1632d3e485840753d5",
+            "lumix.json": "f25f788d17afafd337735558c834a10c912ca88a7558998d2e186e3ba68d127e",
+            "preview.png": "6fd4fcbfffd01d47393a713ffca936c42bd1c360b7198b4a6ab739619a52bc9b"
+          },
+          "path": "packages/clock/s3b-hour-angle",
+          "sha256": "7f7f096753b42e504b1c4f8fc0ac700a14bae784b1e928c70b00437e4bfa663c",
+          "tag": "clock/s3b-hour-angle@0.1.0"
+        }
+      }
+    },
+    "clock/s3b-month-day-budget": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "643adf3b000fc88868320b8c87065f759b93dd8bc8dbbcdadc5271826309acf5",
+            "lumix.json": "fa55d1975de049aead1cce8ee9a528e332a043d97e13ef7538b32efa61faa26d",
+            "preview.png": "62a2085e2591f95d341b1ea9993edc6143e733bdc72a7528aa4881916eb1ef8f"
+          },
+          "path": "packages/clock/s3b-month-day-budget",
+          "sha256": "ac39a17aac3095285c689a65ef79bde0fbcb4f633bca90640c9dc42e62284fbf",
+          "tag": "clock/s3b-month-day-budget@0.1.0"
+        }
+      }
+    },
+    "clock/s3b-nautical-watches": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "fc62ea471a661dfbde0af47212ba9373f99665522028bd4f9af50b6d48a3cd6f",
+            "lumix.json": "423a0b94f6473003c043f184cefe4aec7c4083f211bae5d0897284af026d04f3",
+            "preview.png": "38f28e5d4440e72f2cd90f8dfb305ea064fd30a2b832a367c8048cf7e357e0cd"
+          },
+          "path": "packages/clock/s3b-nautical-watches",
+          "sha256": "cf56a7e10caeca3d291bc638a92df1eeb327b9584b409ff4e753c2dc3965776b",
+          "tag": "clock/s3b-nautical-watches@0.1.0"
+        }
+      }
+    },
+    "clock/s3b-quarter-slice": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "05455861ad8f5d607661d6909ad302ea3d7b0e5f22c1f7d7e09100e29e334a00",
+            "lumix.json": "a6d01c174c6802f369e66cdd9f93cf9de720a2ad6a3446eadb49d83f5b008b83",
+            "preview.png": "32039e00e6bf3e730224f00a00dba65f2eb837bf2fa938b225442814689dd0b9"
+          },
+          "path": "packages/clock/s3b-quarter-slice",
+          "sha256": "4fa213ac97a41e9cbb4dc6472a3bf74e464f5d3af629b001f11785837dbae945",
+          "tag": "clock/s3b-quarter-slice@0.1.0"
+        }
+      }
+    },
+    "clock/s3c-atelier-dual": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "66e790e7a420eac9198aa836136980897a5edef25692fbfaecdde0f6c7da74a1",
+            "lumix.json": "bf3e96deab5a8d9df83e09196176a75180d474f11ea64ec0cab2ee073c94533d",
+            "preview.png": "a2c1d2f70147ecef9f08aa7a26a92932b47c67d4cd694c276294268d41509a9b"
+          },
+          "path": "packages/clock/s3c-atelier-dual",
+          "sha256": "3cb31b3b0713109f4bd69ce5b25c6eeda1cd3760f7074dd9dfcecc4912584ac8",
+          "tag": "clock/s3c-atelier-dual@0.1.0"
+        }
+      }
+    },
+    "clock/s3c-brass-12h": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "098e7bffbcbea4adac01dc76c20ea7cbfc1f05625747dae5c1843214063d9834",
+            "lumix.json": "1a05260944356c579b24c98dd7df33df6e2047f07a3f225cac4c13667cfad942",
+            "preview.png": "f146d4a3a64742fff1ab326c23756c978b8f4b851759c638bd2c4a11a8282289"
+          },
+          "path": "packages/clock/s3c-brass-12h",
+          "sha256": "fad616127cc763a57abdb22647a508c35fdc4ab690b700e8f0ecdb07c0fc7c7d",
+          "tag": "clock/s3c-brass-12h@0.1.0"
+        }
+      }
+    },
+    "clock/s3c-fifth-leaf": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "141cc010d064e0bd76139b1b32261c1e25432499cb31953d9a1e7330a0bd5065",
+            "lumix.json": "a26cd7d58f061ab213db04ae06bc72a2969ea0ec78fddecc83a5133f0f23b229",
+            "preview.png": "9c7cdb59af6c29ea4fec360f27d94a8d6b2a4b7bfbba7a675d1bdfd2d9db658e"
+          },
+          "path": "packages/clock/s3c-fifth-leaf",
+          "sha256": "33f94bf92cb7432878858622a0e24d42f6cc3d765e0b16f27f3dd52778acda86",
+          "tag": "clock/s3c-fifth-leaf@0.1.0"
+        }
+      }
+    },
+    "clock/s3c-folio": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "c29a4319768e8156446cfc1d5be304ac4fa422016faf15ab20ff40466d1d9f45",
+            "lumix.json": "ea4c69b8f4a22a8982a4a370ea747203898b6b71c0f95f06552cc3a81e52d1ca",
+            "preview.png": "2540870f6fa777c4f3374cf55ab76d0c99ad839b76e521f5b9ee9101e4c60ba9"
+          },
+          "path": "packages/clock/s3c-folio",
+          "sha256": "049688dd633080ba022edd4d85e6b20ba02f2fc5b5230b098d40da3f35b669f4",
+          "tag": "clock/s3c-folio@0.1.0"
+        }
+      }
+    },
+    "clock/s3c-midnight-press": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "6c9d18bf89eed562c2bad98a44dbd358b0bcfba718426fb95ac40dee05f7e98a",
+            "lumix.json": "8650b154d0235f848ad4b2bba459207638f9d272e3c3dde66bad095dcbac2d5a",
+            "preview.png": "82c53edb275247c568c47c182e0757084b8a045dbccb18c18246e0559fb1dcd4"
+          },
+          "path": "packages/clock/s3c-midnight-press",
+          "sha256": "e4855da634ec53ed5dea31fb9a4abc08208267f0d5490832a5ac9b90ebb95112",
+          "tag": "clock/s3c-midnight-press@0.1.0"
+        }
+      }
+    },
+    "clock/s3c-minute-countdown": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "498c613fb9baeee9da8bc522b484dafae1dcf4879721cf4bb605b89fa2da7e1b",
+            "lumix.json": "7f06440db94d0f752e3e7cf37a81662862947635740ed052dad0a1bb28d5eb9c",
+            "preview.png": "b68da695cad1ed9d7b140172d5e06bc3385ee562122edffe17c76fd158cb9112"
+          },
+          "path": "packages/clock/s3c-minute-countdown",
+          "sha256": "8dfc864f6be52e2d7640ed3ad62bbb73ebcdbd772844ea47a98ff02a55949a81",
+          "tag": "clock/s3c-minute-countdown@0.1.0"
+        }
+      }
+    },
+    "clock/s3c-minute-rail": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "38bc3718edb1c954c748afaad04ed14066bd4ba9bfc6648314b23c5e3a5f3887",
+            "lumix.json": "fe6bcd77cb29979431bfea2fc8aa375c23f23272f7b61505536fad6a61258617",
+            "preview.png": "ad3c15c64f98d78c5caa09f99b3d06800e12646bd41df728e5c53dd2b2d4c889"
+          },
+          "path": "packages/clock/s3c-minute-rail",
+          "sha256": "df4e3f42e62de221feb0f5512201c018b008ad34206272e765d36bd45d315370",
+          "tag": "clock/s3c-minute-rail@0.1.0"
+        }
+      }
+    },
+    "clock/s3c-quarter-index": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "d71a0036816a56b1b43e20da324d4649546a6f32eaf1504acfdb3cc93203ded7",
+            "lumix.json": "2260f721d4db2c507bc2a94647530f8c877b95904f1d365f9c09d9a9adb81c66",
+            "preview.png": "85e458afc9acd103e2a7cebcf95681cfe85c78d90e65cca4aa49987b7d68f8b3"
+          },
+          "path": "packages/clock/s3c-quarter-index",
+          "sha256": "e53de44b5781ae67c38ba04245a0c24ef479b76ba6793babf405204e2567e6bc",
+          "tag": "clock/s3c-quarter-index@0.1.0"
+        }
+      }
+    },
+    "clock/s3c-rule-compact": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "05a8f3d97563adfa765dbcacc6f39c165aa69277c2cc7e3b41e767821f0571ea",
+            "lumix.json": "10a3220cd85f039a893b22a9711aead3af42ee26da90b383033626eb8fc7d16a",
+            "preview.png": "d36d68b3d2a594b3d467e72dd6e411443400675bae1c31328f0390862927822d"
+          },
+          "path": "packages/clock/s3c-rule-compact",
+          "sha256": "3c996eb0dd285d5bbcf342c47db3c4154b6250b32a059e7db954ea05706165be",
+          "tag": "clock/s3c-rule-compact@0.1.0"
+        }
+      }
+    },
+    "clock/s3c-workday-window": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "38c732284b4a3b65d1e9c260ad011cbd6f25ba27b9fafd0817c09ffedce274d2",
+            "lumix.json": "ce283308bc371bc0155cd5b25f601c86dc339ba503e88c6e06d2e4425557cbf3",
+            "preview.png": "c20570b057baf718ddf6c0ca9804f00ae1e9df4aed86a80cb0a77f007b850e82"
+          },
+          "path": "packages/clock/s3c-workday-window",
+          "sha256": "f69edd1acc9123fa4e5c0740c2aebac798fbad7cd887da0640335a353f9bb1af",
+          "tag": "clock/s3c-workday-window@0.1.0"
+        }
+      }
+    },
+    "clock/s3d-decimal-quanta": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "33a2188ee77de9388f0e424142c42933c0a74645485f9353694b64d10239456d",
+            "lumix.json": "5a63967befc847d95b626e854b423c1b8aa03703a85741db0b31db7a85da44a3",
+            "preview.png": "fbba96fb05f541244a84cb89205e347c0009cf109a90b70b9c4a088dc466674e"
+          },
+          "path": "packages/clock/s3d-decimal-quanta",
+          "sha256": "002a6254ce0fb0d63e20a6625be699a3a82e2e5942096e7cd58df33665348f4c",
+          "tag": "clock/s3d-decimal-quanta@0.1.0"
+        }
+      }
+    },
+    "clock/s3d-half-day-tape": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "21b8c665904dfd9863625b36f26a7d710950bbd7cb04434920f3b3610537f16e",
+            "lumix.json": "e1bc090adc5d4d07e0b387d7403764d2a6537b85269d24103fb618b4202c690d",
+            "preview.png": "3d60c459043d565925c08d44fcd020a63a4abb71af88b3176a532753c83ef444"
+          },
+          "path": "packages/clock/s3d-half-day-tape",
+          "sha256": "c2780a2b49c62adf890ef9a3928a7250544352b584edf07d44fed2046185df4a",
+          "tag": "clock/s3d-half-day-tape@0.1.0"
+        }
+      }
+    },
+    "clock/s3d-meridian-offset": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "159a746aea8137413edb603f2fb6d92d3de82f014209134b8ac9385f11e2bb4b",
+            "lumix.json": "c8218b71f629a4e0758d82e7ceff9163bbcf0798655b84a1bdffb9bbc974f112",
+            "preview.png": "54d2fe9e7048386191094c9c1a110df319c1b0f616467d69c96960337996a2bd"
+          },
+          "path": "packages/clock/s3d-meridian-offset",
+          "sha256": "7580b22b1ee742fda43ca7045f21bbc417bc21b27f67e6bc187a269242fd2eae",
+          "tag": "clock/s3d-meridian-offset@0.1.0"
+        }
+      }
+    },
+    "clock/s3d-minute-remainder": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "264d39fb9955e70f91491465f7d058887e66585915432dff88a5cd4f9cbdfbd7",
+            "lumix.json": "9096d7aa4fba2cd017470f0ec80cdc6c9a52696f048442985069e928e1275261",
+            "preview.png": "7a145e3cb5cad56f99e750ebc8911349e02e15e9b030bfea2acf2c7879683d3f"
+          },
+          "path": "packages/clock/s3d-minute-remainder",
+          "sha256": "f64be2a8b745bba977f9a25b79baa7d2704a0b87dc73377a8e3cd843b0f2d940",
+          "tag": "clock/s3d-minute-remainder@0.1.0"
+        }
+      }
+    },
+    "clock/s3d-octal-register": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "e890b06a07358515a5de411dc1f709f4b7f93c0a6ef13d2d0a89008716a13a67",
+            "lumix.json": "d20c9356a8298dc69e290b2c785e231cf937b83abe5e1d59e30a018b8972b7ea",
+            "preview.png": "414761584333fbf7c0ed0ce4d4b4038f9f725d6bd4d342bae78a08fca57809a2"
+          },
+          "path": "packages/clock/s3d-octal-register",
+          "sha256": "2db459bb95d406ebb659080e8ad8f5831012133de7afd6fef1959d4568a74e93",
+          "tag": "clock/s3d-octal-register@0.1.0"
+        }
+      }
+    },
+    "clock/s3d-punchcard-bits": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "0219f3e0d6cac167dbc701db41ddb4cf32f7e45567e28a0a0d9ea0f12f74a3dc",
+            "lumix.json": "c0dc1394a5f84a1cadd5a31da9c8dcf8530e5ea62d90f2bb3ae6932d2845e673",
+            "preview.png": "a3e67160fcfa1fe7e2928408add8af037c1918de0521bfed4b6d5dba80c5e798"
+          },
+          "path": "packages/clock/s3d-punchcard-bits",
+          "sha256": "1a5f58542a3d74e5a67c6561c15d84ac5bb303dc319a4afc6f8ce1acd56dc4f5",
+          "tag": "clock/s3d-punchcard-bits@0.1.0"
+        }
+      }
+    },
+    "clock/s3d-quarter-tape": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "a5ba12c61b418899f31303a1e582d3f0bde5443d071b34c74a22cdb352934ea4",
+            "lumix.json": "ae666210b51f2833f66a99beb5d394449f7db995b1108ee5ef42ced54bf57663",
+            "preview.png": "54d504208a65ca2aab18a0d1427d48cb83d8f6e3665b3105b1d902f517ddb5ad"
+          },
+          "path": "packages/clock/s3d-quarter-tape",
+          "sha256": "6a83baee9ea27ecf4959ee327a0dd89053fe5928cd9a6d5ddcb650997ede0097",
+          "tag": "clock/s3d-quarter-tape@0.1.0"
+        }
+      }
+    },
+    "clock/s3d-relay-panel": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "bf4e3d418c39f96346f53461ed6cd5d55b284c410600e5e97f00dca416a47989",
+            "lumix.json": "4824ba801bd756e0116680427947b72455890e59f0fb8d65c021e30be6651ca0",
+            "preview.png": "7b8260e2b12392089220e02c0634f2bcbe0396819882a93a6cb2ba083e4b3231"
+          },
+          "path": "packages/clock/s3d-relay-panel",
+          "sha256": "48b9a780bb613ae3fd841f76cfe41c120a1a94ec9f13082b8930ebdee680c951",
+          "tag": "clock/s3d-relay-panel@0.1.0"
+        }
+      }
+    },
+    "clock/s3d-shift-epoch": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "fdf2d0560b8a45ab5e6228086153f59f5a92f96f76c7d4385fd6c2d0e5c7f3b0",
+            "lumix.json": "e741b5c121897b3c2976c93dbb86fd6023821b3c1fa161b7cbef97ccf7bb9010",
+            "preview.png": "91c6b52cc3027de4e9c8749e7028096a0afef53731d795033347be618cb3482a"
+          },
+          "path": "packages/clock/s3d-shift-epoch",
+          "sha256": "a1eb3b4575d060ae40054dd2309e4801e8f1268af58fdd160c1edd06ad105224",
+          "tag": "clock/s3d-shift-epoch@0.1.0"
+        }
+      }
+    },
+    "clock/s3d-ten-minute-cage": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "e4ef662cf86d8be0cc2cf3bf39fde0b05f2884725b64d9fbef84399cf416874f",
+            "lumix.json": "fa1587a83b6bd5fec1d4e9a10b0d2f3aa9835c920e1b3336c07cba521255ec9b",
+            "preview.png": "a10fc2a6c28ac85f5f1a1469d0616253b00135f2b1368d892794d67a84ac140e"
+          },
+          "path": "packages/clock/s3d-ten-minute-cage",
+          "sha256": "91396fead0664c08060191daa24d8bb8dad09e2c99beaa23e6de80df8fef0601",
+          "tag": "clock/s3d-ten-minute-cage@0.1.0"
+        }
+      }
+    },
+    "clock/s3e-counter-elapsed": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "4d4ad6b0081a606edba7af5b4516fca13a90ec8b89d9595c6abc05f59b60524e",
+            "lumix.json": "70d733fd208ed83a42af3f1d91bffc95131b9749ffcf071413aed3fd3c75bcc7",
+            "preview.png": "412a05850ce9f1cfd518cc173fd9fae6b631b622a29c72884fe8520b3a0f7fa8"
+          },
+          "path": "packages/clock/s3e-counter-elapsed",
+          "sha256": "c01b7546e8d67373a84906344d6d4567865b31a4863e4e557ed9f638f0aa7649",
+          "tag": "clock/s3e-counter-elapsed@0.1.0"
+        }
+      }
+    },
+    "clock/s3e-festival-date": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "bb0dd8e862a72bd1515a9145d9c2f934e4a29085e52d5571ec3da8afb60fa6ba",
+            "lumix.json": "680841397ef48a52c55d013df497d64d0d76f888c5f341614afedefee387d2e6",
+            "preview.png": "ec10a7f05430b0c76e33d7c038bb8bf16c8fb12a71f7067bcdfd72cca6b52bec"
+          },
+          "path": "packages/clock/s3e-festival-date",
+          "sha256": "78382c43ad30d84bf0552b8589ac094c47effd89c5c0f0a4758b47da93643bfe",
+          "tag": "clock/s3e-festival-date@0.1.0"
+        }
+      }
+    },
+    "clock/s3e-last-steamer": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "f90627634c3c93e4e84e8c917650256cfb4468e89fb2dfaeb8fc43a1f04ed67b",
+            "lumix.json": "e44a5116ab15bfc917b176f94d4eba5bf65636d19d7abac8b1910337159846c6",
+            "preview.png": "53c2c7c30d839111bd0704507a153d6081e20128c02c387e17a7fc24c063fe7d"
+          },
+          "path": "packages/clock/s3e-last-steamer",
+          "sha256": "1d1de23f6c444e4455f183dfddc3bd6efce289e29240f4293ab2a23f6a5c2edd",
+          "tag": "clock/s3e-last-steamer@0.1.0"
+        }
+      }
+    },
+    "clock/s3e-market-next-hour": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "2ccfcf403162d5eeb4f6d9d0865e0d99e7b410886a1ccf179305fb0b8927633b",
+            "lumix.json": "03408ad9194cccfaa40fa21bb71b47bd3ded6e0df96abc09e72d1751cca6d8b0",
+            "preview.png": "486849aa31b0ca216b06152b213f3f58ef888d8d13cc3ab8850aeb2ee4eff89c"
+          },
+          "path": "packages/clock/s3e-market-next-hour",
+          "sha256": "bb402f649c98a1789de293de75e0ef53f00040b8108737472629945ff0ee1264",
+          "tag": "clock/s3e-market-next-hour@0.1.0"
+        }
+      }
+    },
+    "clock/s3e-morning-stall": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "59be768377f5731418ebca2ca97b5647c0b133797eb002974ae0ecd351615ce4",
+            "lumix.json": "65de7adb89232baceb7e9ced0b98085ef8151e77391d661c352b60f329f24b40",
+            "preview.png": "a307f576c3a6fd3dfc02a889b2f7147f10314b0a49eec3e878b931df7f9ec263"
+          },
+          "path": "packages/clock/s3e-morning-stall",
+          "sha256": "9c4371430ecc93ad22179ec4f0f7cb688437f3c3cc82d0baaae2c09f8f324a02",
+          "tag": "clock/s3e-morning-stall@0.1.0"
+        }
+      }
+    },
+    "clock/s3e-night-market-12h": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "735d24dd9a30e7b2e9edcd3506240c9b66419064020a005a4193b138c3d14be6",
+            "lumix.json": "9c1deb9289e93c0a1efb91fc78d83dd817a09b779fb9576181207d0efcc42a53",
+            "preview.png": "a276468f1ac53c48b59682f4d05dc3e8f861863a905c3f0e2e9e2fb5af808bcb"
+          },
+          "path": "packages/clock/s3e-night-market-12h",
+          "sha256": "ef8842d0e6f97c335b3b5079e6904e25574135e99f41c10e8b1d495aa98347a6",
+          "tag": "clock/s3e-night-market-12h@0.1.0"
+        }
+      }
+    },
+    "clock/s3e-rice-lunch-window": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "9e0f567bdf67f473e0acda49c48c33ab6bb9fb7fcf634b7a691ef97ae5b298ca",
+            "lumix.json": "e158f57fb53d7184ccf03734c6a261b91f2ac457bf59f5532f5909b47b891636",
+            "preview.png": "f16e4368933ea104cab98dd33b3ef910ffa8e0a8a7dfc6f5fcb9fc95a6778a0b"
+          },
+          "path": "packages/clock/s3e-rice-lunch-window",
+          "sha256": "95a3ff93d17dd7ebc84ba063489d7ba618c084ae36b69c734f8145d569ce3f44",
+          "tag": "clock/s3e-rice-lunch-window@0.1.0"
+        }
+      }
+    },
+    "clock/s3e-sushi-second-rail": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "060272a6b174cdefe6a46dae0a33a7afee8139a010bda440729a1e70d967b277",
+            "lumix.json": "70440c953dd72ca07fc5ab6d67770299f5548ed0df7403ab5206a9c590713345",
+            "preview.png": "cb3ac35ee8492c61139f915d3f86e37660c5a5d4dcaef6d3445d12ce491096ab"
+          },
+          "path": "packages/clock/s3e-sushi-second-rail",
+          "sha256": "f994d144885fa9b60c89d4309ca8a81da04e1f1859f8e5f64041f95ae03cb084",
+          "tag": "clock/s3e-sushi-second-rail@0.1.0"
+        }
+      }
+    },
+    "clock/s3e-tea-hold": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "55bfb0749cfa6feadce1867f4073131179520e94938022e3a019e4bd8f19d50d",
+            "lumix.json": "14e28f7c10355c5c29b5bebc0b928452a1cc861da9f102d3c27629f8a5586f3e",
+            "preview.png": "1e49407aa0c880ec0cabc9f07d7eb10c4a45085d0db657b2ea9ede303dad590a"
+          },
+          "path": "packages/clock/s3e-tea-hold",
+          "sha256": "b5eb08d54a5dfe4fbb13a5fe76df2827e4090352eb653cab29dae72cf3597213",
+          "tag": "clock/s3e-tea-hold@0.1.0"
+        }
+      }
+    },
+    "clock/s3e-weekend-service": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "05ee4bae4a720c3ee269df710aa07626a0ecf28e63dbdee4962c0e142b48afb7",
+            "lumix.json": "b646aa19069d9f639b07b0be41b368189a94393f3e9e8fef7bb6518594c6fb25",
+            "preview.png": "244d3f2567b9c85e96e64eb1f77e5372512ec50a9dfeb952641faec00cea7ec9"
+          },
+          "path": "packages/clock/s3e-weekend-service",
+          "sha256": "2a040b4907fb6f3ab44bebbc0216d8cd907ef7d1886de19f4cddb7693734a9f4",
+          "tag": "clock/s3e-weekend-service@0.1.0"
+        }
+      }
+    },
+    "clock/s3f-arena-seconds-id": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "52b9a8699035a135d6dc1dc94218c97e2875965e2de6b871c056d59736d417f3",
+            "lumix.json": "e7eb6d6efb5af438babb3f4806c2f9f9b40c4b5febdc91b4802c06a52d0dd107",
+            "preview.png": "f52793557377681ec11c7ec1129591a6b74a91d17d6e2dacbd52a3b771308e0c"
+          },
+          "path": "packages/clock/s3f-arena-seconds-id",
+          "sha256": "24f48a9871ebb3451b64de8d62de786194a900b9ccb958d0e3a4ead62fc50a0b",
+          "tag": "clock/s3f-arena-seconds-id@0.1.0"
+        }
+      }
+    },
+    "clock/s3f-broadcast-civil": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "526886e156f55675fd712e92cfca332466138ad779546c2a1cef1a4f8fa3031c",
+            "lumix.json": "244a7f62f2f09f65874a6347f1cf2040a6ef774b7f3003738f6971c3a31a8576",
+            "preview.png": "00a971eebe6ae376e5c0929cd4da3c0d94e1fa2546e6b49e65261c0a6d996495"
+          },
+          "path": "packages/clock/s3f-broadcast-civil",
+          "sha256": "3d96529433fd157c8ece6840e3f995bda10bfaad60f70466be4edc7220f19aa3",
+          "tag": "clock/s3f-broadcast-civil@0.1.0"
+        }
+      }
+    },
+    "clock/s3f-event-minute-id": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "c5fbb6b3159496907fb41c3511db864c64b5943bc314045c2a45a9f10a50a523",
+            "lumix.json": "d9c6b12aed0357f4f80d89c09d919ccade748fc88bb79c68f3f6fa9adcaf6520",
+            "preview.png": "0b9852a61c9c69087b8adbf7397df3a77989f884dcf468f039718092500afa02"
+          },
+          "path": "packages/clock/s3f-event-minute-id",
+          "sha256": "fa78b60c348d535ec6d8bee7613b6985ff26db5867d3d932963ed7c3cf431a49",
+          "tag": "clock/s3f-event-minute-id@0.1.0"
+        }
+      }
+    },
+    "clock/s3f-finish-seconds": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "d75a97b31efaf7d1d74f6c98b9b374bca829010348a68789aea97c05728cb3c6",
+            "lumix.json": "cfdaf2957a94d5dd1d2f054e4e497561d5b4b8d00dfc70efb8b42d5e9db7ea92",
+            "preview.png": "b7e11ff589e44ffe93d89aa442d7ccd350d7f0e551f13619fe150491b0d4a0f9"
+          },
+          "path": "packages/clock/s3f-finish-seconds",
+          "sha256": "cb1e2eb1030c6c6d3e0c01fea573abd100dc42d5b702a1a808fa0b51ad6d3d4e",
+          "tag": "clock/s3f-finish-seconds@0.1.0"
+        }
+      }
+    },
+    "clock/s3f-match-wallclock": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "fec7eadcd90005694b5f3fd3c7fd253dfc42792cd22fc243f7b12880e4004d3d",
+            "lumix.json": "a1ac789a4b226170f4d3ecac0e9306fa1237b14c325b08300dacbb9d453d89c7",
+            "preview.png": "75e11d6c1fe13e168ba1345added71e356593a58827b9f83575e944e7c07c982"
+          },
+          "path": "packages/clock/s3f-match-wallclock",
+          "sha256": "2d598eca6e032a822d69e8c0abf929f39156275504eeeb9b126de28a69927e4a",
+          "tag": "clock/s3f-match-wallclock@0.1.0"
+        }
+      }
+    },
+    "clock/s3f-official-am-pm": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "1c7e7638322a317c18428e8aad71e8f73878b1019d7f77edc26a95132dbb2e59",
+            "lumix.json": "944dff0a045ab25a01f88d7af3244121397f72525c22dfba50a8a257104c3e56",
+            "preview.png": "b7f29276fe4c5f715723ad29fd45a2d62b9e1b100dd21f1fb6a0add2bdd33304"
+          },
+          "path": "packages/clock/s3f-official-am-pm",
+          "sha256": "62e6891b720d9b35c9b11cd6523cf3f1c2ec3b1913de8ea82eb3a277f22724c7",
+          "tag": "clock/s3f-official-am-pm@0.1.0"
+        }
+      }
+    },
+    "clock/s3f-pool-session-clock": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "90363e2689e5bbc05c75befee1c43854313cb0377412e2b5d33dbc9013a7d1d4",
+            "lumix.json": "1a43165d8efedea42985aab591b2d018cbef9f9bcd3bc99cd784dee6277123e9",
+            "preview.png": "544dd16ad404cf55812b624571679bed0dff0cfe059fbea7711426a5c4c069d7"
+          },
+          "path": "packages/clock/s3f-pool-session-clock",
+          "sha256": "e0724a7e38a9bca3236d1133f3ebc736a1bb3981a271d4078154001001dadc0e",
+          "tag": "clock/s3f-pool-session-clock@0.1.0"
+        }
+      }
+    },
+    "clock/s3f-split-venue-clock": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "c84a4aaa766523679bf71dae68844f1efdadea6b2f1775cecb2460ebfd9596f5",
+            "lumix.json": "2d6b0cade791d7482e25aee3902c48e2110e190ba91dc3daf9df73e42e1c8fc5",
+            "preview.png": "cc632d62dac8986a464952b2f7842e6a6da0a0495af14b4618c5cca1596920d3"
+          },
+          "path": "packages/clock/s3f-split-venue-clock",
+          "sha256": "8805f064f69b3ca20563b23034b56b880a934864c2e426ec7cdb25e4947dbe34",
+          "tag": "clock/s3f-split-venue-clock@0.1.0"
+        }
+      }
+    },
+    "clock/s3f-studio-timecode": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "e084daaab3b0ffedf666e2cb6a1ee7a8ef68f6f98d6671ba46139569e43d2dc0",
+            "lumix.json": "5d9ee705abcac92364d8bc2bcc45b28c3f3da1933aa1b9f3717adc24ff9fd0d5",
+            "preview.png": "894c6e987b11b55da695d5793e3787f660abbf8e87ff58432d097889f4b7c817"
+          },
+          "path": "packages/clock/s3f-studio-timecode",
+          "sha256": "16f1730299c7cbb7fa5117e722fcc1a41beb770344f55057e2fc0b216ba58691",
+          "tag": "clock/s3f-studio-timecode@0.1.0"
+        }
+      }
+    },
+    "clock/s3f-timeout-minute-mark": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "7d419922e4fb5aef1ca25f3430dc8c07276faca908d5fdc59d9274e6d8c11289",
+            "lumix.json": "ebfd74b1d87310824c814042e06036e1b9724b34685b23b2d748a6d74a6c9f6c",
+            "preview.png": "515720355ad1c5e8375e325f36a3c9d156bceb6cd94b97b28d888ebbdde6a336"
+          },
+          "path": "packages/clock/s3f-timeout-minute-mark",
+          "sha256": "55662997b5f5486dcfffb998ebdefc7a9e03c7d272bd9c1c6b847d86e5885311",
+          "tag": "clock/s3f-timeout-minute-mark@0.1.0"
         }
       }
     },
@@ -4169,6 +6869,906 @@
           "path": "packages/fx/ripple",
           "sha256": "5e6382c5f4f3d71de10fde55ffe4bd15cfa860dd64464f5467d74599b844cb64",
           "tag": "fx/ripple@0.1.0"
+        }
+      }
+    },
+    "fx/s3a-crosswalk-timer": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "0cb117bb28bdef818f56185370fda0ff7850ad37ffad9519ef97e15e5fc4bc17",
+            "lumix.json": "d899ed94cf9361a45a6ea9eb089d195f6ed2ad741029baa3e1f7d99b7f668d2d",
+            "preview.png": "b00cc77a6ce931f5771f11da7a047a6e2b8f9f08b67199fed294e04f49fb9298"
+          },
+          "path": "packages/fx/s3a-crosswalk-timer",
+          "sha256": "433d0e20538fb21b8179280bb0bfad3eebeebb6d73aeba358087aabb0555db30",
+          "tag": "fx/s3a-crosswalk-timer@0.1.0"
+        }
+      }
+    },
+    "fx/s3a-destination-ribbon": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "b086c0b0945e9ac81d6881154401b0460d9106b0bde8b3e2a8e9a2e9d0a5ac2b",
+            "lumix.json": "6fccdc07ff3a33baa4e4ca764e7a9e619e59fb8c6c2d1c60c27ca988351bfc16",
+            "preview.png": "09f8f5de050f5bad0cec52a30d374a73a703321801e10cfed6d4057690df384a"
+          },
+          "path": "packages/fx/s3a-destination-ribbon",
+          "sha256": "edf2f91370ce8da3188bec59507db417d3156ab5215323f4433cd990f6529446",
+          "tag": "fx/s3a-destination-ribbon@0.1.0"
+        }
+      }
+    },
+    "fx/s3a-dock-beacon": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "57edaa2133dc9131a1577d229d9925a95b90203c7b539b10c19df73fa7e9ed54",
+            "lumix.json": "a9a54c43caed9a3acfff6bc067e86b59b06a4ed13524dcddfc8338b18c424b09",
+            "preview.png": "b885eee4ebcb0b6f62359c0c06c60145cd3858951ef302c6a29d2a8a2dc9ae69"
+          },
+          "path": "packages/fx/s3a-dock-beacon",
+          "sha256": "312734e42bd2c1446451c006f2148dd2a3b2e3ff20477f7a302d20d9282f903e",
+          "tag": "fx/s3a-dock-beacon@0.1.0"
+        }
+      }
+    },
+    "fx/s3a-elevator-meter": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "1ad5dda8a6f0a09afab98d1b3c417f8c0ef056bfe8d6ff75e96193207fe299b0",
+            "lumix.json": "5cbebffce372015ca9319d974d8e5321e8a70a6e8be57d65b145926a173ccb03",
+            "preview.png": "0fd57a430f884d7f6854cdc609d5e296ea8c971c247eda4b1789d026771be031"
+          },
+          "path": "packages/fx/s3a-elevator-meter",
+          "sha256": "ea97495b72b54d5b99dd596a223c5df8040399676584457bd1ef75d3eeb8a019",
+          "tag": "fx/s3a-elevator-meter@0.1.0"
+        }
+      }
+    },
+    "fx/s3a-fare-gate": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "6afc55cddfceb1fe22158a0f07773776644395fa6d0354aad111c9d7da18255d",
+            "lumix.json": "da17e571c62adc6a3f48413c705021548d50f85edfa96c3eeb5f0da12c64038e",
+            "preview.png": "b6bcccb0d292cccce382113b3421f8560b0d3129fb1ac3aa7f9496fcf33a74f3"
+          },
+          "path": "packages/fx/s3a-fare-gate",
+          "sha256": "dce36a3e84e6a32cd526c8f40009e9eb8afb27057fa23ca603affd4c1a35a965",
+          "tag": "fx/s3a-fare-gate@0.1.0"
+        }
+      }
+    },
+    "fx/s3a-magnet-track": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "5db31b8c3d66be908eb2b6c6e8fbcce6470bb23e54269020fd44f032adcd74ef",
+            "lumix.json": "3d5066690437f12f253f725991c9aeef136e3c5eff0a2d60d10922a71ee4f88e",
+            "preview.png": "f1d8ed4bb2b054d77d235e7ef84e62fa9822b927f4e0c52727db16559a4d7b5f"
+          },
+          "path": "packages/fx/s3a-magnet-track",
+          "sha256": "31349af61cd31dd06a099ebe844023af28303ce9c9fcbef13c2c11cecd37fefc",
+          "tag": "fx/s3a-magnet-track@0.1.0"
+        }
+      }
+    },
+    "fx/s3a-map-unfold": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "a772a3c07e4e40f727a080481fc2eb0899a580fcd8bd0a90a2b6ad4c72fbd432",
+            "lumix.json": "05f4a72a6568796fa93f7146d1fd563b5e6669e425b8ec04cbe1fc60e5bf7c39",
+            "preview.png": "781315f424eca4d78bf14ffbb3f5a4a9634c7385a7eb21e626857669631dc6cb"
+          },
+          "path": "packages/fx/s3a-map-unfold",
+          "sha256": "5f12b7f4b3efa57e947236ef535afb4d8656d6a80872ed7b0a70c39ac907e951",
+          "tag": "fx/s3a-map-unfold@0.1.0"
+        }
+      }
+    },
+    "fx/s3a-semaphore-arm": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "a3b95eb774fc0c274cdcf69bdf6b58886c88e17ba50c9658a22d53016f7b7965",
+            "lumix.json": "16b9b4969327de4babed278addb68425b3996a8309e2f17b33eedd64528649b7",
+            "preview.png": "d7affdf3ca228ed27004dbe51620c73ec7bb69f6707587d69fbcbdeb7b98c4e4"
+          },
+          "path": "packages/fx/s3a-semaphore-arm",
+          "sha256": "b9612f0437aac9ed1df14005532f29f76b34888236684749a9b98a4df31fa826",
+          "tag": "fx/s3a-semaphore-arm@0.1.0"
+        }
+      }
+    },
+    "fx/s3a-subway-door": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "8f6b3c195c9debc67c9c9f3d6ded0407c1f7be99c9df4583e1a6b0266c2fac11",
+            "lumix.json": "336d48e176b743c6406769baf7e6e0917bb4fb81e7c973e37229b4160fbfe195",
+            "preview.png": "63092d5aea59224b6a29e4f72bfda3bde961d48fd2dffb6d63816099b302824d"
+          },
+          "path": "packages/fx/s3a-subway-door",
+          "sha256": "84b551da0a07febc8c9caef76beffb3b10584bbc51b4f248c2bd137604bcd4ad",
+          "tag": "fx/s3a-subway-door@0.1.0"
+        }
+      }
+    },
+    "fx/s3a-ticket-feed": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "0b75c5a1a1167b61141b1c44ad578a94afcf3b0cb8853dd96f4a182a1eceb90c",
+            "lumix.json": "69129e3fb4b86486ab41b33cd0ab453f1ab597ab1b5a2925f1ccc05c09371ea5",
+            "preview.png": "f927a37f330285e5dbcc9bc088a5021316fb7be14a15637007795a51569a26a5"
+          },
+          "path": "packages/fx/s3a-ticket-feed",
+          "sha256": "cb57f72b16fcddc7f23ddd5f9517e5db59435905a3f8685ac44b3ee1959a6a8b",
+          "tag": "fx/s3a-ticket-feed@0.1.0"
+        }
+      }
+    },
+    "fx/s3b-blossom-calendar": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "cfbfc066aac348019caf989b0f5295b40fbdef141ed51c12a60a6709f80fc512",
+            "lumix.json": "eaa24d125540e84bdb46ae041f9042e8b6dad902a2d74c5fd78b052fb0b5c7ea",
+            "preview.png": "a33c3278b932fea9d86395e43321189594b479e3865c86a9e7cb38530b4ede87"
+          },
+          "path": "packages/fx/s3b-blossom-calendar",
+          "sha256": "dc698675315922e3b4d021655801b10e6001939c0e8f51510208d942f1dab0e7",
+          "tag": "fx/s3b-blossom-calendar@0.1.0"
+        }
+      }
+    },
+    "fx/s3b-dune-beacon": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "f69354b88c3b7417e7c635f09dc94075946463acd35a3be8ea410b732e69adf2",
+            "lumix.json": "5d0423816d22c6e28796c5be7b51267658396c80351d6bb32008c0ff85d3eb9e",
+            "preview.png": "89ebc479449393d3db0ea3f1f19213a426ae44064c35e4e6e52be33e6f6798cc"
+          },
+          "path": "packages/fx/s3b-dune-beacon",
+          "sha256": "0178ce548e68c90bacd3f8296f4cadc12d50d44cd0d32108b4d25eb9675bb275",
+          "tag": "fx/s3b-dune-beacon@0.1.0"
+        }
+      }
+    },
+    "fx/s3b-eclipse-occlusion": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "98dfd63801446373cc836dd67c40d9c9bc1a98c76437061feccc1b9979f941bf",
+            "lumix.json": "3b6dfbaa014d8eae624337ad061fbeb59c584f8e27c9b2b3abcf57e0932189a8",
+            "preview.png": "b09f8fe2e870573f6d1edc0455f644dfad7c30065ee679ccef6d6f75320b03f9"
+          },
+          "path": "packages/fx/s3b-eclipse-occlusion",
+          "sha256": "a8ff00f0b52c7d2113ef32889bd5e89c2f5b35ab5510103265b1d88101345404",
+          "tag": "fx/s3b-eclipse-occlusion@0.1.0"
+        }
+      }
+    },
+    "fx/s3b-lake-stone-echo": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "c440cffc952f54bd451ef98c45984045895d5fe3085c608b7beac3aa0fb371ea",
+            "lumix.json": "86fcfc556baba94fe76f9e3122fd6d083bb4212baf7067d11df22cbccde28092",
+            "preview.png": "428bee888f98d25c003d3ce448ff4eb9866a3eb14460e9956837e0e6e105dc54"
+          },
+          "path": "packages/fx/s3b-lake-stone-echo",
+          "sha256": "db0cd69709f9b1f5065c8050d6d506759c96cdd4963545c1b6529e4be7c90396",
+          "tag": "fx/s3b-lake-stone-echo@0.1.0"
+        }
+      }
+    },
+    "fx/s3b-lotus-basin": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "4c99486b70994941828c4797b2384392a807b9c78b32773bd6385b6a7b013447",
+            "lumix.json": "015304c95f2db00aeb195aea7d41fde707af2ab1db6c7e1546bb5054e9605bde",
+            "preview.png": "b2c4d5c49526b13f9dd4b9e4820a59d4dcd29ddd57519c3340481c8cf1aebe06"
+          },
+          "path": "packages/fx/s3b-lotus-basin",
+          "sha256": "964520820ad66d47b3d3797abdbe59a189d54b4e6d688a0855477d2d8c3038a7",
+          "tag": "fx/s3b-lotus-basin@0.1.0"
+        }
+      }
+    },
+    "fx/s3b-migration-vs": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "d1f45f56742c9d7c1c1fe447b7d06351def0acca07b6c530242f58d30e466a08",
+            "lumix.json": "a01b75895ef8beebff8dabd373a99999c9faf1473ebba102b12d60e39ba19fc3",
+            "preview.png": "9bf4bc306dc72fe27bbc7d3e65cd49afedc2caa0d297ef2f016b4b0c5ff5e510"
+          },
+          "path": "packages/fx/s3b-migration-vs",
+          "sha256": "236d4e9c504fcff905597567e2689864ef7b2df178e884c44bed147f2d1355bb",
+          "tag": "fx/s3b-migration-vs@0.1.0"
+        }
+      }
+    },
+    "fx/s3b-river-tributary": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "e08d0babae3ed6b4b28cb3b5960caaead9a78d113f2ba177b0c32cd0aed4bea5",
+            "lumix.json": "1b90ede9c220d45fab24245a91a927ebcd8224929f0a7150d9d9cd7dda3b237a",
+            "preview.png": "0ea1c81a07cab951e657247ad545c3eec394d9a73a9c0416e089adbeb3a19e74"
+          },
+          "path": "packages/fx/s3b-river-tributary",
+          "sha256": "8ee9a7af6a3fb5a1a253e0ab171a1a9e340e8ac29313fbcf7a61264b40b2d664",
+          "tag": "fx/s3b-river-tributary@0.1.0"
+        }
+      }
+    },
+    "fx/s3b-sundial-shadow": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "3eccf2098d445b772304fcd8a84032cb9136f23ffa8ef3b5f0df95f478ce65be",
+            "lumix.json": "5dc65eabc149740b7eace94b50cdedd07c3a602df2793706d2383d0fd504e19e",
+            "preview.png": "7a44a1be7c883c0d2c7162f49e565a38a20d7f80e900338a20932123d6d0e470"
+          },
+          "path": "packages/fx/s3b-sundial-shadow",
+          "sha256": "479cb6e45243f75096506392fefaac8da4437f64fc1990821ccac38e9f162c06",
+          "tag": "fx/s3b-sundial-shadow@0.1.0"
+        }
+      }
+    },
+    "fx/s3b-thaw-slab": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "7851bcbf7d4f07f17a600f1ce89a71df6da9c39a618cd413bfd05bfce6329467",
+            "lumix.json": "50998ba6c94037d1789ecce9595dec14cb9405a77c638ae822b5172a0a5d49bd",
+            "preview.png": "041eeb5718f56da8c26f26eef9debf56fbe60dcc4128cc5d0da5aa56bbeb0db2"
+          },
+          "path": "packages/fx/s3b-thaw-slab",
+          "sha256": "34054a4938731e40ce05129be7743288fa35505330b3cc49fd829342f1a33a33",
+          "tag": "fx/s3b-thaw-slab@0.1.0"
+        }
+      }
+    },
+    "fx/s3b-wind-map": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "8f321bb81004688b10b479a7ea067dce79ffa78d568c50abf6573bc24a8229f7",
+            "lumix.json": "0bf042d4bd4f4e70971e5dd539a59f406407995d26ed79346ee2abdd53bf758f",
+            "preview.png": "2a5695abdad2f84d450aaaeba3e4f7a63cda756c27ce17b701bee35c98e649d0"
+          },
+          "path": "packages/fx/s3b-wind-map",
+          "sha256": "d3cab30786717ede22c14960fdb620f2754451005e4e15a684295635863c11c8",
+          "tag": "fx/s3b-wind-map@0.1.0"
+        }
+      }
+    },
+    "fx/s3c-arc-labels": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "fd3b390aa278f3fa6463294d3a928eddc7a942bb9f2b059abdef5ce36eacb6a5",
+            "lumix.json": "86e33c6ba020f0f3d9f32fac6fb2d028b8ff9e70aff2a672930cb9e3e0eaad48",
+            "preview.png": "7293a141b128cdec6f6a2b4b52d5052db425892c8bb01a8c5c7a85eb4d527ca8"
+          },
+          "path": "packages/fx/s3c-arc-labels",
+          "sha256": "fcdfe4e8a3af551d22fc40b1227fd806ee6cd0afef317f689f0e70001484547d",
+          "tag": "fx/s3c-arc-labels@0.1.0"
+        }
+      }
+    },
+    "fx/s3c-foil-crease": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "5eebc0816307f6815a8a40b5b52f77f0fac5eb6028029dbb098a7e49bd1c508a",
+            "lumix.json": "ae817bb576fd2fb282759e35cab34a977e8c5c5d907576ede255e94919ef8557",
+            "preview.png": "aeda8a1f1ccb3d227512e24fc5c0b22e4a7ca906ed3f166c38aebe2fd8f3af1e"
+          },
+          "path": "packages/fx/s3c-foil-crease",
+          "sha256": "5c9f46bfb76614becbdcaa8590bcb5cbdb9c0ecec3d5459f08b55b2585b0d393",
+          "tag": "fx/s3c-foil-crease@0.1.0"
+        }
+      }
+    },
+    "fx/s3c-folio-page-peel": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "6ef42a028c5262472dfbf2b953b60fed5c68219f06e5972112971594b3a87f3e",
+            "lumix.json": "52b25fb5328252d1914e615caa6ef2e593694583451a2e4400249bacb490376c",
+            "preview.png": "0a58bc1fbed8da8564d64fbae69e7d8c7c3eefc1a3d58c379693daeb0a5cf45f"
+          },
+          "path": "packages/fx/s3c-folio-page-peel",
+          "sha256": "634c4ad38cc0dbc60ca1dc047f07906c0b0951e1d7503ff17f4af225bbf215a3",
+          "tag": "fx/s3c-folio-page-peel@0.1.0"
+        }
+      }
+    },
+    "fx/s3c-framed-proof": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "e41125d60f3a8c0d1048d115fc225a737ad82034100ddb83f71ec1f700434339",
+            "lumix.json": "69a36db7c2b3586c8dcd8a8c23e1eb5ffb7032ae4a08dc1279ac387b57ec02e5",
+            "preview.png": "086aaa1c2ecfb456d41f0224431f19acf69a073a2fb9f319d1e8eaebf9a566aa"
+          },
+          "path": "packages/fx/s3c-framed-proof",
+          "sha256": "c9dfe55bd92692e08729f69bb8bdc1206a0affddbd5d88a14b543767b8cda362",
+          "tag": "fx/s3c-framed-proof@0.1.0"
+        }
+      }
+    },
+    "fx/s3c-index-sweep": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "1303577e409d74bc0ef4b0cba75122619fe1bc13ea5403c2d7e38da0e36f1219",
+            "lumix.json": "b8232fd778859518ce9733fdd8dadbea740a7417bf155ccf51013769616c3bdc",
+            "preview.png": "87aa6be3b5adad1e31c04eb3470cb28d30fd70c83ae092299ab38874264ff6af"
+          },
+          "path": "packages/fx/s3c-index-sweep",
+          "sha256": "1b2cbaa2f7627a4afd81e3ec2d1015cd5efc248a4f55ec5f21574dca9a788e70",
+          "tag": "fx/s3c-index-sweep@0.1.0"
+        }
+      }
+    },
+    "fx/s3c-ink-stamp-chain": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "183501f247d7433f068d2405b403a97e834fa3b6e13c41b2bc9567b5632f8028",
+            "lumix.json": "cc423f29f2ef556a3eaa5c81087ccff624e080aab03aff26f3a1c4fe13c49f9a",
+            "preview.png": "7bb9d9e0d820a2fd897a76223a944f0844d520d1077514d6a141836804837b15"
+          },
+          "path": "packages/fx/s3c-ink-stamp-chain",
+          "sha256": "615a0fc74d37563fed5922071d6aa7bde41bd3a0df8bb3a7747aab4344e18a25",
+          "tag": "fx/s3c-ink-stamp-chain@0.1.0"
+        }
+      }
+    },
+    "fx/s3c-lettertray": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "f63385266c686dfe081bf7bac06a418e8b2aceddc357ef57c6f994f9a5611bc1",
+            "lumix.json": "4340b016ff1c5941678b72287592379b23dae2f02168aab6c5105d1fab4ae91c",
+            "preview.png": "5ccd562c77fce60f73a8efad82b83047fcf841bc6d6a3e4d33c406d8bc7882c7"
+          },
+          "path": "packages/fx/s3c-lettertray",
+          "sha256": "125b68db4c0141960a74e6f95f9c6f2d6bfdf595e3e308087ee7f39684c3b1b4",
+          "tag": "fx/s3c-lettertray@0.1.0"
+        }
+      }
+    },
+    "fx/s3c-register-stroke": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "2ae64690dddf6adfde580ab7a26f72bf3a80ad54f4d07712bbc0187a1aebc798",
+            "lumix.json": "cb40c3f0885917128fd44489efaf8bb0c0eeb23db501e321e938a77d5cf5bbcc",
+            "preview.png": "f5350a84d8151d9edb8fc5c37d644cd76fb71f58460a771b74cfec6815f45837"
+          },
+          "path": "packages/fx/s3c-register-stroke",
+          "sha256": "7db8bc7d32388a5a7fee9ace7f26cf97ca3099f3769d49f7ded6a3835113ef06",
+          "tag": "fx/s3c-register-stroke@0.1.0"
+        }
+      }
+    },
+    "fx/s3c-stereo-proof-bars": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "38bf51d0f4019fe24c8f806cfe4348d4d333414fef22d75bbdb8ca2629dae2dd",
+            "lumix.json": "bfc6dbcccbb0e18a987dc13e7d226981676a5b3ac1018111df19a76237ca7a51",
+            "preview.png": "0fa6589d22f990e9b1e1d17991161f2ef9bec274ed1c94d146d2ee4639c212bc"
+          },
+          "path": "packages/fx/s3c-stereo-proof-bars",
+          "sha256": "bc2514cf5edf6027914029c2a154cd57ad78b1c7e9c66b352c730b3d6f543ea4",
+          "tag": "fx/s3c-stereo-proof-bars@0.1.0"
+        }
+      }
+    },
+    "fx/s3c-typemallet": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "2d769c30639f0f75f29d1b2a8ad4e9b1d4aa4aa3f4cc10e85d056afc34d57e51",
+            "lumix.json": "05e09a21dff4717e47b523c4381a30c5d695e4a6627cc84aa45183f193f14f65",
+            "preview.png": "e9090992e3a16e6f5f76cd064cfad862522b36b1a6743a9940af3b0bb7a747f0"
+          },
+          "path": "packages/fx/s3c-typemallet",
+          "sha256": "05b417ba23e6b8ac03d425ecd78c7c3155ecd768fab18c4a2abcb80c5b8f36c3",
+          "tag": "fx/s3c-typemallet@0.1.0"
+        }
+      }
+    },
+    "fx/s3d-contact-sheet": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "e67f4f3336ef378553680d41b9186032fdeacb7addffd92456b124e743a64063",
+            "lumix.json": "953153449e88e778c1ad6ff3e2998d2b33c9817a89c19726285994ed54494e21",
+            "preview.png": "1b8627e7b922587597fc88d3ce4f7637ddc19c966eb5afe8cbfc1013ea128425"
+          },
+          "path": "packages/fx/s3d-contact-sheet",
+          "sha256": "2cf49890ce2957265e122caaeecd057ffc5254da71be51e7104299a327538b7b",
+          "tag": "fx/s3d-contact-sheet@0.1.0"
+        }
+      }
+    },
+    "fx/s3d-crossbar-traffic": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "7c756c41d572c30a2440156e941265e89750b75d70df7ac059941c5e0bd48b21",
+            "lumix.json": "76c11ff59c0d8ce4e809c26ff44b88cb4ebe474cddedfbf293db31e135295100",
+            "preview.png": "1e838ee63da641479ad17a6c03f85b4014a122edd06de654b5f6de49498d301f"
+          },
+          "path": "packages/fx/s3d-crossbar-traffic",
+          "sha256": "9f99b93041d498859c5d64b2896cd6a5dc053193a94db61895c07b70814cf463",
+          "tag": "fx/s3d-crossbar-traffic@0.1.0"
+        }
+      }
+    },
+    "fx/s3d-dot-splitter": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "bfa6bcd3d7aab509024109f79a731f5fa98f81a3b313e67553c71d875a3f48df",
+            "lumix.json": "36409a4b07e89098f61e54a3c36c74c24adeb41c9f5fd372a5aaee9aff821f51",
+            "preview.png": "4c33ccf23c35b5a9bd3f556284956980750b691f8516f0d9d2e3ea7e419038f7"
+          },
+          "path": "packages/fx/s3d-dot-splitter",
+          "sha256": "9bc52128fb1b8dc5d5e1fcb6301931f77705edcd1463ed2aa2fbc3ebd2412a4e",
+          "tag": "fx/s3d-dot-splitter@0.1.0"
+        }
+      }
+    },
+    "fx/s3d-fader-bank": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "72a6910660ed62588377641c955b89418da2ed1cc4425df3632be745284da596",
+            "lumix.json": "e772b06040faaf14c0685d0ddb2857ee20109e039ab62e92ba531a7d7cece651",
+            "preview.png": "fb1f9f41ce854cb0352c3146ed278c64260b2bfe02c960fb3e2b124598840b93"
+          },
+          "path": "packages/fx/s3d-fader-bank",
+          "sha256": "7e5c813609825fd20a25e4f478e0ce3a221de68aed74c622e64cd7c79c8e8199",
+          "tag": "fx/s3d-fader-bank@0.1.0"
+        }
+      }
+    },
+    "fx/s3d-gear-index": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "5c99ec47acce5f9067672c8f257a1ddb04de854414829b696bb1e3e3200efdd7",
+            "lumix.json": "63913da5e09fe67510ca56f0f8270472ecf154bc4baf8a640f330b787ba4e97c",
+            "preview.png": "1308a6135d1275d201099cc881c8998a4ff0659c864937a756c2e35696a0a39a"
+          },
+          "path": "packages/fx/s3d-gear-index",
+          "sha256": "ef58a6051679efe1aeda23302fe930f47ea5fc5eb533741531b2eba0788ba99d",
+          "tag": "fx/s3d-gear-index@0.1.0"
+        }
+      }
+    },
+    "fx/s3d-inclined-ramp": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "702d9a517a25914ad5cb9eda5eb9bd8e23cfc58bd8dc2be798363aaefb0d0287",
+            "lumix.json": "a14ed21c9bd5485d46de030e5155dfedffddfea6e34b7fa25361703daf50a8bd",
+            "preview.png": "7f739c505f3e6388f593ad4beafb9eb601e43f23ae12ebaf67ea48c4175e86cf"
+          },
+          "path": "packages/fx/s3d-inclined-ramp",
+          "sha256": "a73738011c6ae5ebe826c06ee4e20cea60524247219de487eb10e9bc2ec63c96",
+          "tag": "fx/s3d-inclined-ramp@0.1.0"
+        }
+      }
+    },
+    "fx/s3d-polar-dial": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "c93daf65dd64b41920352ba312abb61156f85ab1dc31c4a62d2810d4d41d9145",
+            "lumix.json": "f484e6c3364f483637379f2cf2b96610478538568fa8def0436ba51a4866f41d",
+            "preview.png": "78c740b367945e8b84a633e8aec41123a87ac48600c18284dc68e7a0f37f23b0"
+          },
+          "path": "packages/fx/s3d-polar-dial",
+          "sha256": "3420671615599107ca6ee4d876b3376f0fc8e2e519ec5e97bbac9bf48cc72091",
+          "tag": "fx/s3d-polar-dial@0.1.0"
+        }
+      }
+    },
+    "fx/s3d-rebound-masses": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "78ce09126f992fae6e52cd6708bd81773c5d0c5ad1b9eaf4ef2d3ee67df41e85",
+            "lumix.json": "6bd5b8c76c5fd8331db94343c3730a06e7915620575914327d4d66f707e8a735",
+            "preview.png": "a330417c3036a3ede41026b0bf83a65deefdc003bc98ea8640e11398e026463b"
+          },
+          "path": "packages/fx/s3d-rebound-masses",
+          "sha256": "55d83a1e41320cb21a9abf8143c3676972cc16514f92ee06f9f365fa91642e28",
+          "tag": "fx/s3d-rebound-masses@0.1.0"
+        }
+      }
+    },
+    "fx/s3d-splice-plate": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "984d0478d4a6833b95b8974de70e0caba276a753d233749de17d3939fe822f44",
+            "lumix.json": "3da3d65dfc01c582c830d41bed2c678b38d272c3c5e02d9d5b2f882a045bc05b",
+            "preview.png": "acffa758dcbdf5000380be0621414b93cd63a699bc67a136ad4a94b12da33962"
+          },
+          "path": "packages/fx/s3d-splice-plate",
+          "sha256": "63b0dfd8164c0bdbf297a87c45792ba361dae5c21b814351670b9f6faff0e62c",
+          "tag": "fx/s3d-splice-plate@0.1.0"
+        }
+      }
+    },
+    "fx/s3d-square-relay": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "6f4a93d0b26b5dc6aa0edde0af9c57185ce86a56a14235d48c511fc4617c9ea9",
+            "lumix.json": "1ce1abbb9c5f9c1cb8adfb949dfca8b42fe4f1ccae92581a34c4bb2c63c448eb",
+            "preview.png": "1cb64d39be6cdb7e330009aebedf6049bea428060eaca0c094c48b92b3625b41"
+          },
+          "path": "packages/fx/s3d-square-relay",
+          "sha256": "65ed684b0f44e42975c46393159aa97516fee4e66d63f92f7e1621162e01fd0e",
+          "tag": "fx/s3d-square-relay@0.1.0"
+        }
+      }
+    },
+    "fx/s3e-dumpling-fold": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "6dae4c4eb57699b0a0d44b6709938aea4c0a28245a91d8a919d7eb892a80c134",
+            "lumix.json": "570fb6ef8c4040d59b0af5e8dcd697ceaabe6ab678f9a4c8022b282fe80a8aa9",
+            "preview.png": "cb0c533c311105f13aecfa281cb2f32b79762425c5be9c0019c5263fe2d6ea4e"
+          },
+          "path": "packages/fx/s3e-dumpling-fold",
+          "sha256": "33b2b1089b852360545b4d08e728b9a685bd7acf77c14300e7bc3abdd448a560",
+          "tag": "fx/s3e-dumpling-fold@0.1.0"
+        }
+      }
+    },
+    "fx/s3e-festival-drum": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "d87ccc8ee2874c6ae22ab0a4ebcba8e022776af59ea867dd8dc8b98548b37acf",
+            "lumix.json": "9158b5794aeb60eb880d55268bcda56a7a8b9c8820c555b60dc7e30d3b7251d8",
+            "preview.png": "cb9ad79917cb018fd67fb42d1f0d6c77e135007da681c4df9580f4e0e84a0413"
+          },
+          "path": "packages/fx/s3e-festival-drum",
+          "sha256": "330073e8ad5d54a3243fdbc28f2f8432ca67affad309122ed640a9da0f8eb731",
+          "tag": "fx/s3e-festival-drum@0.1.0"
+        }
+      }
+    },
+    "fx/s3e-loom-shuttle": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "564df3e15170cd79e4319e80a759f4c23cd0292378e5c8bb7af3e64773c92a00",
+            "lumix.json": "4a7f9e3ff2f3a2a3975806d4a5e89a2fba9f78b83be83dc66134e1af3fcb82fc",
+            "preview.png": "9d4a94d374eec0f0ea2b543b0191262cf831b8b272c17bb94282130eab3ac568"
+          },
+          "path": "packages/fx/s3e-loom-shuttle",
+          "sha256": "b13a862b4b5065277f633d0e2f04d33ce2d5e0a9ecb6d5ada95cb9391310da29",
+          "tag": "fx/s3e-loom-shuttle@0.1.0"
+        }
+      }
+    },
+    "fx/s3e-market-scale": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "6afac0f0bb10b2bba084b27d44db2487102ae755d5176650e337ea33fbdcaf92",
+            "lumix.json": "25592ece9ac06071743098e9d01ce0b2a05adf7f5555c52678f9e02d16c3e1a1",
+            "preview.png": "2bf36fcb696e44a1d20b88d7e3bc02a97f9fc020a680d6776561239a297893bd"
+          },
+          "path": "packages/fx/s3e-market-scale",
+          "sha256": "9eb25a238b95851cf52f4173416b9dff2deb1100f1946b63ccc7396a62bc110c",
+          "tag": "fx/s3e-market-scale@0.1.0"
+        }
+      }
+    },
+    "fx/s3e-mochi-press": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "84e1c5428f35b4ec54b8629fbd7118ec6e08f265b977e6ec98fecac8ebbe6776",
+            "lumix.json": "c6f19916cef1e7525ba24b8c482e7ac455435036b42cd104ab9ff7bafc1a9433",
+            "preview.png": "cf8ab0fbc4796f378d9be4995602ef542da03bfdab191885a1ddb9566b9ede9b"
+          },
+          "path": "packages/fx/s3e-mochi-press",
+          "sha256": "488ac6b241b957df833ba46f47a02ca439f1d8c73dc7d592f2324f654d90d855",
+          "tag": "fx/s3e-mochi-press@0.1.0"
+        }
+      }
+    },
+    "fx/s3e-paper-pleat": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "fb5b786636e346c99c96c60b2811ef956bd72bbaccaf80c2675538b56d714548",
+            "lumix.json": "74d911c70f804fecf8b694b4c55057edadada50f75c8e9dda1b46910e87a04d3",
+            "preview.png": "f9711a93ba7f95ab9edd200eeb056d1d6b0d87fd2ec2ba11700647e13bacdb96"
+          },
+          "path": "packages/fx/s3e-paper-pleat",
+          "sha256": "faefcf88961510ededd0f6e88dad5117fdaadaab5a70d280a8352e524882fdc9",
+          "tag": "fx/s3e-paper-pleat@0.1.0"
+        }
+      }
+    },
+    "fx/s3e-steam-basket": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "319fee1a0c41491ea86ab8f7f0ed2b87615459b81ba4e3f83d44a81f9c2ea887",
+            "lumix.json": "343e557d5f9dbce0d9486787ea492e0557ba3a850c3bd033a5ff030a28ea556c",
+            "preview.png": "ad9cb29199ecce6bcb8eec433adfe3a65dd0a4cf00e27da67403615cb6312202"
+          },
+          "path": "packages/fx/s3e-steam-basket",
+          "sha256": "a25e3950cd652ba650709fca68eba4a6321c683d40622c885a93ebe039f77ec2",
+          "tag": "fx/s3e-steam-basket@0.1.0"
+        }
+      }
+    },
+    "fx/s3e-sushi-belt": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "cad69e067abb6420b564c117a62134e63b4f20291c3ebec38b8bbef93af62cdc",
+            "lumix.json": "f680b50de58deff2510d49a592394bf144201945ef6fedaf215a2c76765f0f61",
+            "preview.png": "3473e669049f5b4c434d59265238743d5cfd7a68adee956df5124fad6965a6b0"
+          },
+          "path": "packages/fx/s3e-sushi-belt",
+          "sha256": "d75bdf9e867a54a034bb82eff718277995249b5c26a804fd10f3d3fb92d0ab34",
+          "tag": "fx/s3e-sushi-belt@0.1.0"
+        }
+      }
+    },
+    "fx/s3e-tea-whisk": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "7a849e0e3668a29b98ef7454acb05cf735813ead1a9bdd03f450ae22505868ee",
+            "lumix.json": "cb6cad58d4ac4845e7c71081ce3fb3f1f841a5fdb6d7623e6dc01135dfbcf5e0",
+            "preview.png": "ff9cc794bb9a53059b2b6f559df6746b558c4a2bfd50ddb87f37773b6e7fb6e1"
+          },
+          "path": "packages/fx/s3e-tea-whisk",
+          "sha256": "102d815e09049ae659091351dae4aa162a9d8e176bc9cde08687f408d72dd832",
+          "tag": "fx/s3e-tea-whisk@0.1.0"
+        }
+      }
+    },
+    "fx/s3e-tile-stamp": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "e9bc9161aea81c5d8f9773ebb3ed511e225c6b27b96d63d4b9fc86f6c2ab1659",
+            "lumix.json": "68cf0e8dc44c518ca8eaa7332a5a0af2049c3e3bd37d746ac3226dfb45c546ec",
+            "preview.png": "47d33bc2da5193f8590076a57fef8822c486783a1184740a6987e36357a39bd6"
+          },
+          "path": "packages/fx/s3e-tile-stamp",
+          "sha256": "0516963e7300aa03cfe81fd4ed72672209877e944a273cf84c9a78a08c138e34",
+          "tag": "fx/s3e-tile-stamp@0.1.0"
+        }
+      }
+    },
+    "fx/s3f-aerial-wipe": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "3d70e0623e36b165a7b985130d3ddb045e820e54e8b3a783976971a009ba3b53",
+            "lumix.json": "e15527aa6838e2382da02b98b49d0b316601e97cd62dac22fd97b31dcdfd527b",
+            "preview.png": "cddd0207ee81bd4ddc876307ba4fe5fc8013511a9c403ae4c8258c9c55cd7f2e"
+          },
+          "path": "packages/fx/s3f-aerial-wipe",
+          "sha256": "f542aa5b493102351c42bf3f71ef6b69308166ad55b0fecc885f9b0276bc8aef",
+          "tag": "fx/s3f-aerial-wipe@0.1.0"
+        }
+      }
+    },
+    "fx/s3f-checkered-run": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "c631967f7a0382f9a52148812d4b5ff723c2f4ea1e47a8281336024b389b198e",
+            "lumix.json": "8653d614e330e45a0abad3f30bc7a59a7b3391933dfe3fe08386a566181d48ab",
+            "preview.png": "afbaf0e1cf51ff3a381cd902e17b4fbcba25407c545e7495cdee58fc3326372a"
+          },
+          "path": "packages/fx/s3f-checkered-run",
+          "sha256": "e568d252e92f5bf80e84f89544315c42624c23c960f0a2b654838651b31f4349",
+          "tag": "fx/s3f-checkered-run@0.1.0"
+        }
+      }
+    },
+    "fx/s3f-finish-gate": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "179a96720f7ba24638db74a39b6e4df4a389c4faf60401e88433772ea3a44741",
+            "lumix.json": "8ba27cd1c40a78f6eb6146fc7b5d3badbd1c7572835107cee0250175220a7561",
+            "preview.png": "4b527142c777ca8fa4348071228d25720aab1021c7b3fbf74f11fd8f4c2f39d1"
+          },
+          "path": "packages/fx/s3f-finish-gate",
+          "sha256": "72470cb1c6aa9b5824245dfc3ba466e47e199dde6ae03e319c5e54b52517a9e1",
+          "tag": "fx/s3f-finish-gate@0.1.0"
+        }
+      }
+    },
+    "fx/s3f-football-pass": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "3e1f832cc3f9eecc758feb82be4a4f8c18d30346b1f52adee374ab3be2738088",
+            "lumix.json": "7e6df247b24c02b89e1c5e00a0bd5fc54c70dc3fc456245f471b125e007801b4",
+            "preview.png": "76a7c601a1f654a942b57625585f747ac1dd315e74a4bb44f50356bb63483cc9"
+          },
+          "path": "packages/fx/s3f-football-pass",
+          "sha256": "de62fc9443fc680b6651475bcf4cfb0a80d9b377958e933ea09472b7e2ed7335",
+          "tag": "fx/s3f-football-pass@0.1.0"
+        }
+      }
+    },
+    "fx/s3f-penalty-card": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "b23880ed8239097c96c7094a676ddf3912595b63713afbbd76cc8428cab872b0",
+            "lumix.json": "4c5c7a4f3ffa31cfa3aa368975c97821157cbcc27e26414ad30d685fd1c9b9a0",
+            "preview.png": "fe21fd348d3ac063639c0924dfc3ca43539c18209c91b948cbc5db43343d6544"
+          },
+          "path": "packages/fx/s3f-penalty-card",
+          "sha256": "4696166d47f12178d51211d78038633486f7b4a8b486c0876ba45993db2ea78c",
+          "tag": "fx/s3f-penalty-card@0.1.0"
+        }
+      }
+    },
+    "fx/s3f-podium-rise": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "75684e80aa872ea5d1902d57c56bf6b46b5771c91216d5872cf4185631ddf5b6",
+            "lumix.json": "70e5bf8e99f8329d483ade115dd16effc1325462eae9ebf81faad9b2ad383374",
+            "preview.png": "0892b426b41311c651db7ce1622111783a0262cec958d43db3de9fb348c9937f"
+          },
+          "path": "packages/fx/s3f-podium-rise",
+          "sha256": "10489e436c1e4989356bc6cec629130166ebf1d47bd37acb730a9a67b34a897e",
+          "tag": "fx/s3f-podium-rise@0.1.0"
+        }
+      }
+    },
+    "fx/s3f-referee-cue": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "c4d772875026abd9fe68d2e090826247b006c0858533fb6f29828cc0dcb093ca",
+            "lumix.json": "4779235d7af403dc6c85d487f31ccfc45aea40c3f7eee50e8601a2c46197d09a",
+            "preview.png": "c9c8603829969048d45436fc7bed8c0ddeee056dcd04a7236793089b2934b083"
+          },
+          "path": "packages/fx/s3f-referee-cue",
+          "sha256": "ec7488d905226157c619baad046f5803ca5bb616208f17a073b26e5d541d458d",
+          "tag": "fx/s3f-referee-cue@0.1.0"
+        }
+      }
+    },
+    "fx/s3f-relay-baton": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "a322e5f2f5b06b5b8ee64a2709b813ab7ca5355ccf36465f92d24cb5d121207e",
+            "lumix.json": "62caf20ed0da6d48d8f957f46cd34c726a8366ad5416d658cbd33c6b65216696",
+            "preview.png": "45b70fb6b36f4b0e8d4381e1537c6d69ebcd9d246d22c8a56df81bdd0b734a00"
+          },
+          "path": "packages/fx/s3f-relay-baton",
+          "sha256": "465cbb4147b14642a654a1c924d9301aadf05c66638078d31558e78eb168b174",
+          "tag": "fx/s3f-relay-baton@0.1.0"
+        }
+      }
+    },
+    "fx/s3f-shot-tracer": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "57815c2e2de79b6bad0f4d8fe5960664ba9b3b65e6fba4ebb59244313efeeac0",
+            "lumix.json": "f046b441f6cd87bc29bc92b21bba06d117874865ac7c4330a6acb219a130fe78",
+            "preview.png": "123046f434f741f13e8b9e808226262071112d73b8c7ec8b7ac6a4d83c1771fc"
+          },
+          "path": "packages/fx/s3f-shot-tracer",
+          "sha256": "48df9b399a3413ce72f440f5ba08f9e728c5bf037f4d55bd14bfd53ab68bf244",
+          "tag": "fx/s3f-shot-tracer@0.1.0"
+        }
+      }
+    },
+    "fx/s3f-speed-gates": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "c952926c5b803625acf17ca28b7b9f4ec719075f65e2acbad9e395c3ca449ece",
+            "lumix.json": "e455609ac7a954b4e19cb5ab1ce344beaca82ff3c004ab5c18db1a88528bfa11",
+            "preview.png": "0a9907801bc82d1e61439e2a05143c6b64d8e747a024296bec684251554d14f2"
+          },
+          "path": "packages/fx/s3f-speed-gates",
+          "sha256": "5e1c69069534fe83f5629a6eab0aaaeedb40ba118e7b542d2ef07207cd57626b",
+          "tag": "fx/s3f-speed-gates@0.1.0"
         }
       }
     },
@@ -5469,6 +9069,906 @@
           "path": "packages/typo/rubber-band",
           "sha256": "1cb3bdd963ab8848be7c9be5e25560d675f8fa4aca195e9ba8f678cac853c686",
           "tag": "typo/rubber-band@0.1.0"
+        }
+      }
+    },
+    "typo/s3a-concourse-reveal": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "4c30a1228abf5ef5d538b4030ee4fae1b1e0e93a8f7bdae2b7583e59bba85e17",
+            "lumix.json": "62e182fedf22c8ead2647ae1ce5830621b73163472be947c90c5e088c0bd9f5b",
+            "preview.png": "74490d4ed1da49c47824f47eed87de26cfc4baea480cc3f3875a795a76a126a9"
+          },
+          "path": "packages/typo/s3a-concourse-reveal",
+          "sha256": "9dd071f8f9def995a08e7d6a88bcfe48ce5f62976f8c331d0059ef590e10d471",
+          "tag": "typo/s3a-concourse-reveal@0.1.0"
+        }
+      }
+    },
+    "typo/s3a-elevator-flaps": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "1d2dcc396ffc04dd4cb0d71b3df60161414c7c7014364d50ff9fe4811656c188",
+            "lumix.json": "f66e10f24a67e909bf18db72fea97713b0db6d938c117c5bcac8267e8371271a",
+            "preview.png": "5238a189680019d886196516eb05af0dc26cdacd76118a563308ad17336ae19c"
+          },
+          "path": "packages/typo/s3a-elevator-flaps",
+          "sha256": "08bea3b826c098d6b3d0c78eb806aadeb2d7e536c894cfd6cea339d8cea3725a",
+          "tag": "typo/s3a-elevator-flaps@0.1.0"
+        }
+      }
+    },
+    "typo/s3a-ink-sweep": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "b6fb9ade37ebf1736bc6f96ab792200d233383b24535dc7b88068cbe5e6f0246",
+            "lumix.json": "29e6599c66a9f73a11829a4aa612b4265928bc91e78ad5f1835341c19ab12b82",
+            "preview.png": "a1fabfbdafa8abdf4742df1eb2075689497e2fc9f7a3d3b87d5277bde835fc99"
+          },
+          "path": "packages/typo/s3a-ink-sweep",
+          "sha256": "02deffbe043d66e4543e80c1787a8beee20621f9aa277b1ac577d7ccb1a68c4b",
+          "tag": "typo/s3a-ink-sweep@0.1.0"
+        }
+      }
+    },
+    "typo/s3a-lanes-align": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "bf1234ebbd2abd2dad7d12b18252b89e26108cb8245cfa261c7d39d9e65ab90f",
+            "lumix.json": "209c4a9a97152509cb89d02e6dc092015a103627d16992328c93a3c733711c68",
+            "preview.png": "26c4cbfc8bd8007c94190d77b3fe7307720410ba77ac9fbe1e5d6da2a8ccaec2"
+          },
+          "path": "packages/typo/s3a-lanes-align",
+          "sha256": "dbcbf0944c3040c4ee83f2f57c50cd08424a68efab2f9df7c66133afd84b4b8c",
+          "tag": "typo/s3a-lanes-align@0.1.0"
+        }
+      }
+    },
+    "typo/s3a-platform-switch": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "89fdd8a95eed515881bd814313c50b8aa1c57abc3967a6a842627a9fa080e513",
+            "lumix.json": "b70dfaca1b1ff1af6c0553fc1359c99e32c2837175bd79ff79e5d12500138d97",
+            "preview.png": "4abb9d7d14691e2ef2737d85bdb5c06e2b6f1156831d871de2be41575969a60d"
+          },
+          "path": "packages/typo/s3a-platform-switch",
+          "sha256": "b27b02ee3be57bb83b1bf56faedd0eaafca3492f7736cc958628a4e4f0055bdb",
+          "tag": "typo/s3a-platform-switch@0.1.0"
+        }
+      }
+    },
+    "typo/s3a-queue-cycle": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "e5d5e9ac98e6d43a7bf28eee67d046c06dbf7d7721f640ff6275c49591298ae0",
+            "lumix.json": "4c00c663aa0c6a71ffabe16ff43f6aef034cab8aa54b9a149487e6a8da7ad647",
+            "preview.png": "4cc27863734acd9bccc9c2198591f5ab2bedd5abb4ec43ad9ddad85dec3a28d4"
+          },
+          "path": "packages/typo/s3a-queue-cycle",
+          "sha256": "40d9a06f9a87fe59d28134a33d28e9eaf79555264925e21fe338ee43e1ebf539",
+          "tag": "typo/s3a-queue-cycle@0.1.0"
+        }
+      }
+    },
+    "typo/s3a-service-runlight": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "4e7065de222534c139d8570b63bb6ee630a7491bc3be8109777c8d1ec11141c4",
+            "lumix.json": "bfdf5a6871f1d65355b5f9d6f056252b9f7b236b1e97a7adb871876498558c56",
+            "preview.png": "280abeb58f6c91b209bee7455673d8035479e7c10cc5afd34ef34099dc04101b"
+          },
+          "path": "packages/typo/s3a-service-runlight",
+          "sha256": "805a8c32c0c6f9bbe32ced9e67662e21cbbe457300af349818dd7b646fc1bf80",
+          "tag": "typo/s3a-service-runlight@0.1.0"
+        }
+      }
+    },
+    "typo/s3a-street-shear": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "7da8e52c6912788590136fcee671b17e18169c32ca0e5cd484ee5f783fdea371",
+            "lumix.json": "180d1828a736f7f931b7004936c5a39ed835db783265593d4c5365b0e205c525",
+            "preview.png": "dd90e0bcfdb495013a3602aa8aae703949bf30c528f155dc43efa7459acba2b8"
+          },
+          "path": "packages/typo/s3a-street-shear",
+          "sha256": "f507974604446873aac937e068e5e85692f77564fc253eb47a4e65b44500d48e",
+          "tag": "typo/s3a-street-shear@0.1.0"
+        }
+      }
+    },
+    "typo/s3a-twin-arrival": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "dd0096264e9e28d78efb7067c33e5d4bfd182577afef894e18ef880011a119ee",
+            "lumix.json": "f468c531fc32950582e06e441dfdf4ccf1392ec9d4326ea7ff3f58962bd4f58b",
+            "preview.png": "ef1bda7c78fa45e103bac4bfe3d184233685c0f13d2c221891f0cfb467e5e05a"
+          },
+          "path": "packages/typo/s3a-twin-arrival",
+          "sha256": "685378c1af0ffd95d9a30e3f1b24805e7c7b9ba83c353e52db2d71f50b625904",
+          "tag": "typo/s3a-twin-arrival@0.1.0"
+        }
+      }
+    },
+    "typo/s3a-wayfinding-snap": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "7012ebdf3619292ea172a5e1a0bb79497f62208436521549d0e0dc6aca4fdaf2",
+            "lumix.json": "d1a6d6d1fbbf2add8d4ef5127632eed5ae5668c655fb91ab9360bb99f27abb82",
+            "preview.png": "54c0b8fbc9f3f5e8640e1ca831e7803a1ece0fa72e38817ebf1ed3ed396dbd53"
+          },
+          "path": "packages/typo/s3a-wayfinding-snap",
+          "sha256": "ea991768b932da7d89d5768abdc129beb0d82367749a3c571f5ed2d4dbd752bf",
+          "tag": "typo/s3a-wayfinding-snap@0.1.0"
+        }
+      }
+    },
+    "typo/s3b-compass-quartets": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "1119781b2428a30c73d3d3e8831bf11b29d7fcab06fbd2436cc3dc7ce126932a",
+            "lumix.json": "b61097e70ab6942427eab7ccb390ac79a1203af9be075e5e825d97dd01bd0431",
+            "preview.png": "3c5099e4c607e11e84cfb24e9c14011c3b2c99bb40382ef900583fd7a0f03219"
+          },
+          "path": "packages/typo/s3b-compass-quartets",
+          "sha256": "0e2addb911671dc54eaed6e1fefc1caf5a66688ad4c4be578699d474bb4703bd",
+          "tag": "typo/s3b-compass-quartets@0.1.0"
+        }
+      }
+    },
+    "typo/s3b-delta-forks": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "236aa0f91752ca0cd79d23d63c14176274f88f6d6c0122ff1d545c2df123a48f",
+            "lumix.json": "628c56f5a2afebe27731d2ffa5c3e850f4e030c53cbe424db1978dee32da964b",
+            "preview.png": "beb0b7a6d0d8923524bbd74ea97c97ae3f9c8e3d5eef5f1ee256e42da3fbb637"
+          },
+          "path": "packages/typo/s3b-delta-forks",
+          "sha256": "42169d3bfcb14a7cd660fd2226478e316de652a6f1029ca56ae53acf438d8020",
+          "tag": "typo/s3b-delta-forks@0.1.0"
+        }
+      }
+    },
+    "typo/s3b-drift-register": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "c1e71595cd683f59c28c633463026aacec88010539fbc58e116992869e573b87",
+            "lumix.json": "fc988e64433701b2c0edf0a40d59a1d6055e52fbb9a5ac2f32530307e983137e",
+            "preview.png": "f45cefb40a198de1bcc7fded66179d5252d6cea540de07f947db420c6f1b8add"
+          },
+          "path": "packages/typo/s3b-drift-register",
+          "sha256": "0fe730e7625c92dacf58a364d8e4c1030b951d397491ec795359bacd425a1bfd",
+          "tag": "typo/s3b-drift-register@0.1.0"
+        }
+      }
+    },
+    "typo/s3b-estuary-recede": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "d0205e9f7e52125b3cb3b55876fec0bbc3ff6b60216e1dafa98d868551851ab5",
+            "lumix.json": "d7c9a11fdd51da8903e8d121d1f0b9a7b850bf9f16512156bd75a9e1c0404459",
+            "preview.png": "357bd810e4550853e11f2ca9e851680786dda2a777d48e7e57b38a88d5f3916a"
+          },
+          "path": "packages/typo/s3b-estuary-recede",
+          "sha256": "671de72a0c6f5116e7f3d6998c271e25a1a9b47041b4a10469416d27d9f49e56",
+          "tag": "typo/s3b-estuary-recede@0.1.0"
+        }
+      }
+    },
+    "typo/s3b-ice-latch": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "8b7c92f280431f637331b108eca1ee8618a994aa5cb55ecf00bffb7f179cd456",
+            "lumix.json": "93e36592ab1b920f563242514c41f6b3c6bfa9a32551c1e8fd611af9eb919cde",
+            "preview.png": "648c375e698a4017132bcf408e133b49012d7dc8e7a807a28d6e08d4249e68ca"
+          },
+          "path": "packages/typo/s3b-ice-latch",
+          "sha256": "606b4ed7b6251ee5d63aa0d688d6628099057fd11f98b162d2891989aa9148ac",
+          "tag": "typo/s3b-ice-latch@0.1.0"
+        }
+      }
+    },
+    "typo/s3b-leaf-rustle": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "23cd6a25cc44a6015dd44b522027fd6f01618485051cf3456dda44770c3b4703",
+            "lumix.json": "6b396038057b9d37cba865d8b69698dfd3252d50469cf499c718afe7b13c78f2",
+            "preview.png": "28bdf379bfa9b4063639908c3c842e9a189e16c296d23629dd7b71432e704cfe"
+          },
+          "path": "packages/typo/s3b-leaf-rustle",
+          "sha256": "5674b55fba0b0c60f0b7a49bb68331a4572279ca96ce97dbb17a9c7fd5c00724",
+          "tag": "typo/s3b-leaf-rustle@0.1.0"
+        }
+      }
+    },
+    "typo/s3b-rainline-weft": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "462fb0fccf4d085d0d5099e88d1466ce291c6621025ef5920a84dd5aec7ed0c3",
+            "lumix.json": "f684a1d2aa17915108c9e59e7f827d14b9541fbc10bd71d3f0b622209dcfa616",
+            "preview.png": "88585d41a0df31fd4ed702099944f8f389e0edb36a1159b01520ffaa88007921"
+          },
+          "path": "packages/typo/s3b-rainline-weft",
+          "sha256": "f4bf95db4a74c8bd7900ea4387ed67fa0a66b07971001911f346b4ded6791a98",
+          "tag": "typo/s3b-rainline-weft@0.1.0"
+        }
+      }
+    },
+    "typo/s3b-ridge-index": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "af774c0b561b1862c6e931f358d5eef90cf3df30e0c372a3b459168422e06d8d",
+            "lumix.json": "cb28f0fd5739cb2d0ddef03a994c170d5c497d582d298919f593151bcfceff93",
+            "preview.png": "aec2ed70d8fa34b7f3fe89552527a41cbdaa5f66d0d076ea12bc2686ad4eeca6"
+          },
+          "path": "packages/typo/s3b-ridge-index",
+          "sha256": "9b68eb09dd740255ff49b8a4e1798f976dd3a1795f80844da07164af5f016720",
+          "tag": "typo/s3b-ridge-index@0.1.0"
+        }
+      }
+    },
+    "typo/s3b-season-cut": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "48d2ab3f416a9f4764e5217337cd4ded79668ac86dc86b35d6e06755ffbb636d",
+            "lumix.json": "ea9751a53906cc3cbd3f20ab4da977d1cbd68d34ea5b2e46ed45325dc37625ba",
+            "preview.png": "8f9e9f115453f011aa6cea081a83c1497a899f00393973bd6308a38ccc48675e"
+          },
+          "path": "packages/typo/s3b-season-cut",
+          "sha256": "1f9cbd5f1f7969cbfeb1246d42eeb19233c5a312c121fac822a7f19509bf2f9c",
+          "tag": "typo/s3b-season-cut@0.1.0"
+        }
+      }
+    },
+    "typo/s3b-watermark-echo": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "1a94bc43890fb02270b6f86fb5c7213d158f2f9d0482f8264e81c5fb33833a22",
+            "lumix.json": "72e8a528451157eca43506fce22569b4d1be409e939b766569f64f71ec1a1f81",
+            "preview.png": "b3135fe6ff554fefac58a6712d440c49c3dd338cf6d306d3e3518659b446149d"
+          },
+          "path": "packages/typo/s3b-watermark-echo",
+          "sha256": "6e3fab7555296adb779a9dadd9c6ed3b91c94ba05769ade3c2130e4ac827d2d8",
+          "tag": "typo/s3b-watermark-echo@0.1.0"
+        }
+      }
+    },
+    "typo/s3c-compositor-spacing": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "cbbb6726409559fca962001602738fb5c6d0a0df4214bd289cc8f3bc82051411",
+            "lumix.json": "0606afe684ed28af2304edc18bfd39c26392b9d9cfd23c7d41bd7ff807a33302",
+            "preview.png": "66ad88a9962243ffb17a3677e111711f773f18b595a0045cdf8c488dc0c3d729"
+          },
+          "path": "packages/typo/s3c-compositor-spacing",
+          "sha256": "494a46a59946ebe599c0c555267f4e151d89d1bc7b2e34f7a65ab5ff2d26f950",
+          "tag": "typo/s3c-compositor-spacing@0.1.0"
+        }
+      }
+    },
+    "typo/s3c-first-impression": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "e0fe643ff43d3bd37a9847f0f6ddeb21c42585b3b490369b2100999f17e4d1ec",
+            "lumix.json": "66da33e9535a001db87c00c9efaf02fd06721a8630a0dfc7e40698ff6ed09f6e",
+            "preview.png": "8d73bdd115209cad3dae61a417a5df075cec8ce3f71b5c6672660c03e24984c3"
+          },
+          "path": "packages/typo/s3c-first-impression",
+          "sha256": "47a6e74a6fae9428cd96336ca85288ca55d39ff998fdcedad8efdf25e97a350d",
+          "tag": "typo/s3c-first-impression@0.1.0"
+        }
+      }
+    },
+    "typo/s3c-gutter-transfer": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "bad1c854d72743321100f57b2b2eb60a1d8b8e96b30b3b9c105ebda7b3d16562",
+            "lumix.json": "f0ff421ad00dc8f71e4cb176b1131b44012af18d5230d4b312c841d0efc84620",
+            "preview.png": "029c11bb902315528f1dbad81377f35e4f42d6585b1d3aa4ba1cede19655107e"
+          },
+          "path": "packages/typo/s3c-gutter-transfer",
+          "sha256": "c191c053e446588cc5c10848cd79233089675ce71632e9d86297acd010c396a5",
+          "tag": "typo/s3c-gutter-transfer@0.1.0"
+        }
+      }
+    },
+    "typo/s3c-histoire-highlight": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "8e8fa78df56a2991708c5d467174f5ea0b84e8a77e6af96c595e4df894044f06",
+            "lumix.json": "2e7a6ae2cdcde62470c565662e9957e51f4de9f53257d0d7e3f2e42d7624ca91",
+            "preview.png": "5d24f87ce80375e8281a1726a8a716c5cf05e7166908cb8ef796ad72ca04a796"
+          },
+          "path": "packages/typo/s3c-histoire-highlight",
+          "sha256": "fa6179b47dccb91f749cbb6759be69c0e4f1f402eae1b1c5318b8a70b4d0435d",
+          "tag": "typo/s3c-histoire-highlight@0.1.0"
+        }
+      }
+    },
+    "typo/s3c-italic-false-sort": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "4dfdb8f9985c7de95f59f997d04bbba18309b1550c6c3c4198b4e2dfa8793a89",
+            "lumix.json": "b1b43df59e217eb693cbfcb8108c0333099bd714bde555cd10355d966cfc7b7f",
+            "preview.png": "df8dd3c4c590ecd97be8b6205e1a1625e3f359e138fcaed05bcba06c2e3b0ae4"
+          },
+          "path": "packages/typo/s3c-italic-false-sort",
+          "sha256": "92bf43628219f59a9d8050376ffb145e34bf1fe85d6d466469e98d76f5bf1c33",
+          "tag": "typo/s3c-italic-false-sort@0.1.0"
+        }
+      }
+    },
+    "typo/s3c-ledger-shutters": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "83e54de30010a8c4fab2838dc3ce82a8df47bd630d5c5b3b9c71ed41c62e0ddc",
+            "lumix.json": "6ee782e8e3a3967304544b12280b9a24b40c3c5c8b80e8a138fb01f8d2c4fdad",
+            "preview.png": "15accb4a4f8b61dd6fd14ec71fcee2da67a16b0645a5fcdb0adbe55948fe6f35"
+          },
+          "path": "packages/typo/s3c-ledger-shutters",
+          "sha256": "981331fc72bb4736c77f1c636b33664137216f80f7a292da68ed6a862a6d7a0b",
+          "tag": "typo/s3c-ledger-shutters@0.1.0"
+        }
+      }
+    },
+    "typo/s3c-proof-cursor": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "9dc80ae25542bb8ab2ae1d0559312a0b2aec9a88a4a267594dda3151b715730d",
+            "lumix.json": "72a29ee153f68cf637a276bdc08214de71273cf08c1b55b3e7cc3a7ca9e7d04d",
+            "preview.png": "9d62323e0790f4cc3a0ed0ddf91eac87ca7ae94a24b635ab61831d5aa2afd8b3"
+          },
+          "path": "packages/typo/s3c-proof-cursor",
+          "sha256": "d99b795cb86cc45e83f2451fcf5f2c00329e6aa1a9890a9c1053f1ba21a1898e",
+          "tag": "typo/s3c-proof-cursor@0.1.0"
+        }
+      }
+    },
+    "typo/s3c-quiet-baselines": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "dddfe4ea25b9dcc8e89b42f893a47d8c547c68f413e54e9aded8df3620f1e3f7",
+            "lumix.json": "aecf2225f4d0f454ae2be222f99bb96879a1e8da54827492d413d36b3839504f",
+            "preview.png": "14f8d43d9d5bdf21d5b7f11e552f21e44c6862d7acfe71fa6d709074ba19df99"
+          },
+          "path": "packages/typo/s3c-quiet-baselines",
+          "sha256": "d7fc4fd2ac4a40dfb46955aa1ac8add8eb340cd035c606839b468115f3dc0d9e",
+          "tag": "typo/s3c-quiet-baselines@0.1.0"
+        }
+      }
+    },
+    "typo/s3c-ribbon-dip": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "975404aa38a23d6076450d7e06d58dbf87752ce362d27b4757392e7b6daf4de4",
+            "lumix.json": "e7bc31d1fda9e5d000e5ffdd418e21ce1d7e2f63eb66fd1347bb438beed6b535",
+            "preview.png": "e530d0464440178ad95fd53cb210056f501f31f28462ca9b23ff502d8ac94a34"
+          },
+          "path": "packages/typo/s3c-ribbon-dip",
+          "sha256": "f5fd05164c19edf4a87d18c376fee121c7abfe222a58a3d03237e3f118c1db57",
+          "tag": "typo/s3c-ribbon-dip@0.1.0"
+        }
+      }
+    },
+    "typo/s3c-two-column-snap": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "3f981b00212484c3567e6f541502a5dddf7b0387d807c103e62d680acccbc3eb",
+            "lumix.json": "bcd11992d4ffaaaa3439ed5afb3826e03e3f2e449a54e9554127eb0d0c9cf556",
+            "preview.png": "62ca79962fd4e6403ea946d608c221063cfc6c8fc79858e1771f506b9aab94f9"
+          },
+          "path": "packages/typo/s3c-two-column-snap",
+          "sha256": "215e0d386dc4a1b9c10a726ce8e9b0cd9e32409c915a3d2987f0549703e3e3bd",
+          "tag": "typo/s3c-two-column-snap@0.1.0"
+        }
+      }
+    },
+    "typo/s3d-counterweight": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "50830d2ea1ea5b078aa79d1427f4264e18f64e2a1829e962a1099988d1187db6",
+            "lumix.json": "11ce539db682615a724ddc0e6e88e9ead4a0253c4ac4fd5f2c4ca53485edf141",
+            "preview.png": "b0f76f49b5e658930e1a663f96d33be8290b5569cd9f80549003f2f5e16bf0e5"
+          },
+          "path": "packages/typo/s3d-counterweight",
+          "sha256": "285b2aa4def72cfeccd6bfd93353c5f943f379c6de85599ef309c8de9304c359",
+          "tag": "typo/s3d-counterweight@0.1.0"
+        }
+      }
+    },
+    "typo/s3d-datum-pair": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "874605030c65f43b395c89f35d9a03a94a171b15d27f12e85535c9f2d9aed401",
+            "lumix.json": "c88e5694683be9981d59723bc2b2dcc0b68e7a7bcc915d0aa051239f567ec99f",
+            "preview.png": "0de99daa86e5b81d8b5adec25c7b1d30ab7fbbe2f2b22fff76e0415ca72bfe1a"
+          },
+          "path": "packages/typo/s3d-datum-pair",
+          "sha256": "3c0d734d61286b2469e96d4a54856b50f892be9ceff4bc2d559df5a0dce7923a",
+          "tag": "typo/s3d-datum-pair@0.1.0"
+        }
+      }
+    },
+    "typo/s3d-elevation-stepper": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "74c75b081ae38713959c1535e9b72977193b524d6f6212e6267d12e2c83d4a79",
+            "lumix.json": "53f96a1fe89243b5e0061cdf87fb9a135751a698b5ee3c8d12961354ad2c8ecc",
+            "preview.png": "80f01a505dbd480f4285728a3e4c23f5a9f8836d84c90939158394ba859a5b1e"
+          },
+          "path": "packages/typo/s3d-elevation-stepper",
+          "sha256": "9d3fed15b58a194273de86132cc6cab1aba175f05e4f76d7d387743bbe89c1bd",
+          "tag": "typo/s3d-elevation-stepper@0.1.0"
+        }
+      }
+    },
+    "typo/s3d-index-fall": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "3123b8396354b454943b45569c67e2717f0dea94605d8266c5bf9f51224e4754",
+            "lumix.json": "051199ee2d05f950387966a4fff9fab3fa299ed627e749c71a03b62a41c478a9",
+            "preview.png": "fd13de28d472c4956809edb2c455fa1007df41d84e5a487a975ed792160a4b69"
+          },
+          "path": "packages/typo/s3d-index-fall",
+          "sha256": "e0861e48f037cc22840490769569480a85e106b827a438dc9e47e915afe28648",
+          "tag": "typo/s3d-index-fall@0.1.0"
+        }
+      }
+    },
+    "typo/s3d-phase-inverter": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "9510dacdeb2283aaee5ca19e6d276eb5e4bfe57167cdcbd54a47d0bb23db8a2a",
+            "lumix.json": "e13dc0fa408b146a2f21e4721e160fa02ea23d5fc47c1c3809ad5cdf3afbc34c",
+            "preview.png": "d7f117e75193ba2e62dd82864b0765fc521c2d4206560592949e95d120e301e7"
+          },
+          "path": "packages/typo/s3d-phase-inverter",
+          "sha256": "33e7ed6d18b17aafe4af9e196e8d969ac3b50391888c1530ad179ed8331c0d81",
+          "tag": "typo/s3d-phase-inverter@0.1.0"
+        }
+      }
+    },
+    "typo/s3d-platen-shift": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "78d3f867d26a3c1e8cc9241f36f4f8895e107438d82fd92d6c2166cb8319a4b8",
+            "lumix.json": "af447441f09c48bba6c58b54720531d20b04f781986c822f2df34b9260232dcf",
+            "preview.png": "2653b1d61507d8208ae2dbabfb01e53d3acf1dc9308aa1f3b10a83e434ee9f08"
+          },
+          "path": "packages/typo/s3d-platen-shift",
+          "sha256": "b66072fd3ca5c0ff603da0597b6b910887d155463df730412af3e91302a23252",
+          "tag": "typo/s3d-platen-shift@0.1.0"
+        }
+      }
+    },
+    "typo/s3d-punchline": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "ede0746f155a7efc96e578b1e7148a3829f3aa1f97d8d1542c982acfaf382b76",
+            "lumix.json": "20fd438c3ce1ba8a38403cd27a37c73c746fd98adc9fd693bc17c065226237ce",
+            "preview.png": "5873bbb80b5951189d444be0db07754b5dfb8b0a57523b43fdfa9f8975db8925"
+          },
+          "path": "packages/typo/s3d-punchline",
+          "sha256": "a3c58b4536a4fed9bb2b33686c5dcf08a302f8d75b4174619cfa708a3862b1b6",
+          "tag": "typo/s3d-punchline@0.1.0"
+        }
+      }
+    },
+    "typo/s3d-raster-align": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "bb417aea86c2e19ff07df3203ca3cfe8308dfa0b827153c01a8d8818de82f663",
+            "lumix.json": "601847825918af4093713a27c4291b1d33972d55cf8d8b8cf43dc1ebc2643b90",
+            "preview.png": "6d06a6b5b6e04c75cd8b4826e62c5a73ee2b88356be2a36a814e8c57f8e9dcbe"
+          },
+          "path": "packages/typo/s3d-raster-align",
+          "sha256": "a9b070f7e5d1e757e818e39f39477f645b5074e4c6c8d41a6304b55d0db8064a",
+          "tag": "typo/s3d-raster-align@0.1.0"
+        }
+      }
+    },
+    "typo/s3d-stencil-window": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "d9e4c485a53fcb3fe582cde8225bd7e03cfb92c42d6b0812e7e79e419fe5c225",
+            "lumix.json": "aa8edbc07da70177f5d02b6ef2ef7d885a3aa72d4e32cf7ea7516c282c000054",
+            "preview.png": "1aa8d8818eca53c078d3eb7a259f2126521699dc27c68b69bfd9eacac6c5d837"
+          },
+          "path": "packages/typo/s3d-stencil-window",
+          "sha256": "192e25715479a5497040b7a2771d82de7a7f5b4e0905625de1871409a1a7fbfe",
+          "tag": "typo/s3d-stencil-window@0.1.0"
+        }
+      }
+    },
+    "typo/s3d-timing-offset": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "6ab29fcb1176bfb6d1e391c13c1ef44555f849c07e51c4177f4f9d0d7583f3f9",
+            "lumix.json": "b2c61a7f529c70487f097c16fe0b087d8c705424ab3d9ae3cab75cbdc7205a97",
+            "preview.png": "15432509a60dda32105df83581ff32f90dd23886593aaa61be746603c45cb153"
+          },
+          "path": "packages/typo/s3d-timing-offset",
+          "sha256": "f37a9825b2ab2f8819acc6be14407d9dbe8db1214e61fda3809612e65d49e3b2",
+          "tag": "typo/s3d-timing-offset@0.1.0"
+        }
+      }
+    },
+    "typo/s3e-carved-seal": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "97c4fb7ed4e8da568a515ae4e1b0effe5bcea91fda7a94527a99f8508c1d4b2f",
+            "lumix.json": "4b50c19f83e6038e420203cd5a2bde1d0c21226de561b9e3dc65493ed002828e",
+            "preview.png": "f84aef16a474229c08c0ad76df5f2aff5beb7199312da1d1bb722cf0ea201073"
+          },
+          "path": "packages/typo/s3e-carved-seal",
+          "sha256": "b73f0a0f66a4f7c546c7176deb396a2b00b973d2b50d2584dcb55345adf8e263",
+          "tag": "typo/s3e-carved-seal@0.1.0"
+        }
+      }
+    },
+    "typo/s3e-festival-rollcall": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "c4850654a0cef9b98cc27f5bf4edcc23364ef1610b85e1e982ee947ce8c519d1",
+            "lumix.json": "4750828622db0f55c8845d1e0af6e2afc0319c5dd3ddca6963ff8d4248927ef4",
+            "preview.png": "4442dfbd676267877d0878ed736267c978d8b0b5c8835092abf801bff4ec804f"
+          },
+          "path": "packages/typo/s3e-festival-rollcall",
+          "sha256": "8723f29db6abcd9191cb60da11998b93cbfdb48eeea513fe5829ccd3db35bbc7",
+          "tag": "typo/s3e-festival-rollcall@0.1.0"
+        }
+      }
+    },
+    "typo/s3e-jade-rhythm": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "e624149a85a8bf39662f714bae63c2963fe675da28f35527bd12498f1ff4cc54",
+            "lumix.json": "edb4e1363132e24840110db943ad1310222ee63205664fa50f4ace739cde67e7",
+            "preview.png": "0db97dda89c72b5f4e71e71d919c550352812ca7783cca5843d61049c8815067"
+          },
+          "path": "packages/typo/s3e-jade-rhythm",
+          "sha256": "74ecff229b99eaae169d4c2bb52bff13f7d7871d0b9e57aefc31bc01eb462979",
+          "tag": "typo/s3e-jade-rhythm@0.1.0"
+        }
+      }
+    },
+    "typo/s3e-market-barker": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "b1a558b60e415f54bb09f798f966e4ffe1d59863c77b9e50fe9f0e8519c8de1d",
+            "lumix.json": "8ba0f72168c520a08200235d26ddec8040aeb270348548f02a58178d51c19792",
+            "preview.png": "c8adf4d3cb347afe3e8f5338c413cc7d522a3bb0d7730f047350ff18b66ddf4c"
+          },
+          "path": "packages/typo/s3e-market-barker",
+          "sha256": "18d5187d7d81031f6b9ca167a896d9a36cc50c9e01b36467eabd455a1b997f11",
+          "tag": "typo/s3e-market-barker@0.1.0"
+        }
+      }
+    },
+    "typo/s3e-paper-hinge": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "47c3ce7fb3e5ce751b7e9386e843e06dd2f3e5b687447ec843eb7d058d279412",
+            "lumix.json": "0baa9635ae849f9d380e8db080b394b01b1d840b725ae04e103b0f2c6b8be6e5",
+            "preview.png": "1e06413c7ee1ab60ce88d22e9812f2bf61ceedf374757f8e3f662a70c3e28439"
+          },
+          "path": "packages/typo/s3e-paper-hinge",
+          "sha256": "1831d0da305861bfdd7b3402122aad4b02ea404e1575bc2829ba0377fd0d65ad",
+          "tag": "typo/s3e-paper-hinge@0.1.0"
+        }
+      }
+    },
+    "typo/s3e-price-strike": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "f0a35a775817dd0f381ed5cda9416adcaea8be9535c0cb1d52b0e2687ff4af1a",
+            "lumix.json": "513e583a47a089e05c94a093486eb57694bd94f1be7580333d4643c1c1e556dc",
+            "preview.png": "86e3afb3f0aaafcffd476db78cce0f0a59df1327dc17872938c6242e9249167b"
+          },
+          "path": "packages/typo/s3e-price-strike",
+          "sha256": "573e8b205b3c07fda3898e2986afebc744ab46a4d7cfcff8d0c227909cc66d1d",
+          "tag": "typo/s3e-price-strike@0.1.0"
+        }
+      }
+    },
+    "typo/s3e-rice-sign": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "91180e7787d55932560fd9a1adb832f7acd007b1ce618e49c4aa25277aa514a3",
+            "lumix.json": "dc9666d983d4962dad341fd303f2237f8a82f7efb3fe6ba6d80bfcb44594442b",
+            "preview.png": "e686f8d183b10fb6b7f84286570dcb72999a479dfb3d0a73a2e3d2ca53aeeb84"
+          },
+          "path": "packages/typo/s3e-rice-sign",
+          "sha256": "ea9a2c141b700c00bb1fd5359e2e3d3f703cb994d50864a1d84222e7247dbca7",
+          "tag": "typo/s3e-rice-sign@0.1.0"
+        }
+      }
+    },
+    "typo/s3e-stitch-reveal": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "00c8ea2be784d701b1a1af24e74406f81ba7a9ad8b14ac39c8f8167d1d253f4e",
+            "lumix.json": "357455843891a0afae6dd917068cbc89b19e222db1ba5a71da1cdf49c31fd117",
+            "preview.png": "978f2aba2d6d05fed1100f9b947c52d9a540edc0d215eb1dd8f2846e1794bc22"
+          },
+          "path": "packages/typo/s3e-stitch-reveal",
+          "sha256": "64a11d6871eadc74a7aab2a40015a74d9414a6832577b69014ccc8e61879bf48",
+          "tag": "typo/s3e-stitch-reveal@0.1.0"
+        }
+      }
+    },
+    "typo/s3e-sumi-centering": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "b110f593b7f2caeb6ead628782ecb0acf822b6c91e45bf4bdb92ad8f42c240e1",
+            "lumix.json": "1356dcb4a64e984fcd9270b3801b1ccbc92727c13298d7ac05f8fc8811d895b1",
+            "preview.png": "7722f2227641c822cc92fb169bddd9eb1d4cce05adfdc876fea1cafd7c82ef19"
+          },
+          "path": "packages/typo/s3e-sumi-centering",
+          "sha256": "708df20755e027f94de7412847247ecb72194353d842590edba62c7f99b791d3",
+          "tag": "typo/s3e-sumi-centering@0.1.0"
+        }
+      }
+    },
+    "typo/s3e-teahouse-pairs": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "4af17a505f04d654df9f6a750a38e7f0356c23ad7a706bc24905cf5d030f07c3",
+            "lumix.json": "e0c3ce7277e46e09315d5299323b5fcb6d682b761cffb92ee7b125d1397d2f3e",
+            "preview.png": "aac8f98334969d22aade768daf5ac41fdea5e99a17b98a042b118aae6fc52520"
+          },
+          "path": "packages/typo/s3e-teahouse-pairs",
+          "sha256": "c232e3647b61e8d4a838a427a532d87540881cd8c6dfa0562af3f2131446ca64",
+          "tag": "typo/s3e-teahouse-pairs@0.1.0"
+        }
+      }
+    },
+    "typo/s3f-desk-open": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "c1bdda4488266c8975c6f6689b987cb25ef1faf2ff863d577312a9472ce0ee4d",
+            "lumix.json": "7edd7100a724858a25ec4c53b5fbc3da29f066697dc40c19beeac8165e589ae2",
+            "preview.png": "0d5ebafa7848b2a30efe6467bb25bd90514d98b2611178d21107d791cd92625b"
+          },
+          "path": "packages/typo/s3f-desk-open",
+          "sha256": "84351ca69805bbdadf8b11eae1ad026602069d0c1a8ef0fcb794a9b392f94966",
+          "tag": "typo/s3f-desk-open@0.1.0"
+        }
+      }
+    },
+    "typo/s3f-goal-call": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "09a4abaef888fe96c440131371acd4c01aa56b35c0e94af519a48b8f49839206",
+            "lumix.json": "c0056d31a26a82a08f4bff17ae82aa0209ee3bf26895de486c327c865ad9378f",
+            "preview.png": "33146f585b11d5efa0249e2138e8683d2716163c1aac58cccfff609146ca290a"
+          },
+          "path": "packages/typo/s3f-goal-call",
+          "sha256": "91259a4ef1475a7b6d342bb91b356af36dca690461b667e3ff0241281783182f",
+          "tag": "typo/s3f-goal-call@0.1.0"
+        }
+      }
+    },
+    "typo/s3f-podium-type": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "6e94140e1c6d3c961eeeb7170087dd59f09870563ea0b322dc3814b4f3627799",
+            "lumix.json": "370f822bfd33d59033922ff04a98b9fdb83e6eb0c10b6c1fd6eead9fefe2908f",
+            "preview.png": "b0f8835404a794241d4b993036fc88e0107ee52712cf95811475cd21672b9bdc"
+          },
+          "path": "packages/typo/s3f-podium-type",
+          "sha256": "61dea147681915ec840d27fb85a3848343b781397a94216ba7df859f8cd1776a",
+          "tag": "typo/s3f-podium-type@0.1.0"
+        }
+      }
+    },
+    "typo/s3f-rally-light": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "a3ba3c87f88fd363fa06b1a37d90fc9392d9f41f38588c67d8a4efe9403a6774",
+            "lumix.json": "6253a9c117992b5babdedde2ad95575a09398304646018a2e2975f206a0cf7bb",
+            "preview.png": "1e547a99e3a1ed921df0cc4afa3d3ee15702e24ddea7eb40abfe2c898d9a2067"
+          },
+          "path": "packages/typo/s3f-rally-light",
+          "sha256": "7631983611d537757324d5e9ece6b6486ef085ff417c51453b518c541283cb1a",
+          "tag": "typo/s3f-rally-light@0.1.0"
+        }
+      }
+    },
+    "typo/s3f-route-run": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "7c0d54de9593d813a30cbb01bcff9e7e834698b1303ea3cc604c3cd5b1d1036f",
+            "lumix.json": "002a978bda3d79a1416046707815cad6cbbc23933ef8a8fd83eb3778d8982025",
+            "preview.png": "657db40497ee788e668f6fe0c8daf27f39bccacca8a02fbdbaaea861068790c8"
+          },
+          "path": "packages/typo/s3f-route-run",
+          "sha256": "d1b732849498f326d11551e342dfaa5179f18c0e524209bc3baaf258322cd88b",
+          "tag": "typo/s3f-route-run@0.1.0"
+        }
+      }
+    },
+    "typo/s3f-split-stage": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "9b735410999ac22f557e3d1e2a8a14c57c1a162cab4cb8be270b98cda94d273e",
+            "lumix.json": "5c03d8dfa785c73a1f0878f82f11f3f442f2c95b90a64e17d3eebd4989bd5124",
+            "preview.png": "8f3a5cd4abb8176b3258b4afde5dc567dd9503c719dc6a0678e0075e2dc40fc4"
+          },
+          "path": "packages/typo/s3f-split-stage",
+          "sha256": "dabcb0feb8576667c54540982045ea11d6002aea762bd32751d727a4c72d58e1",
+          "tag": "typo/s3f-split-stage@0.1.0"
+        }
+      }
+    },
+    "typo/s3f-stacked-score": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "ade107f35e950e194db7f3ad3b887d319e8cb8d7b6d724c2dfad94d04728a055",
+            "lumix.json": "dd85c9899a9e75102a6f9dc2f94af21a4fcf29dcbce6bc4c8716edc30a749c7f",
+            "preview.png": "e05898e179a24c5f1f6900ca97f5e8797d0c41c49a2ffa76f74e8f2806594ac7"
+          },
+          "path": "packages/typo/s3f-stacked-score",
+          "sha256": "45fcf9ff6196c06bb1035c3a6c94d853182c326b4544e99b06d19a781fdb816f",
+          "tag": "typo/s3f-stacked-score@0.1.0"
+        }
+      }
+    },
+    "typo/s3f-tackle-swap": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "d90570cfe218ac287f66f8a85d043d8f0adcb3c4bb67b0f81234a6001b416095",
+            "lumix.json": "d6c7d6e73483b0fac98ad0806752910bde79c79d766302b42faa091817cbc77e",
+            "preview.png": "f749b05facf88c18bc3c458b8074daa7fab5c1fa712317866e91d6fd6c00c102"
+          },
+          "path": "packages/typo/s3f-tackle-swap",
+          "sha256": "014d0ce596658702832e147e2ca65d94bbcac167301660c7a5b4bde0a28157db",
+          "tag": "typo/s3f-tackle-swap@0.1.0"
+        }
+      }
+    },
+    "typo/s3f-throw-entry": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "662aa9b6f92babdf1d07392ca956f13e4500370cb1f49095972e15a4cf50c157",
+            "lumix.json": "babcdca37e86619f5f81e9e424e163d855a1b0015a1a914f1ab9a486ff08cec7",
+            "preview.png": "7d99f4db50846af318a37b3e5635b46515c7485ded0d060fb1e6d522d1c189bd"
+          },
+          "path": "packages/typo/s3f-throw-entry",
+          "sha256": "6c7b95cf5ae6f4fd40d5362c55ce29692fdfc5aa7e29139689cbf0aff4913f11",
+          "tag": "typo/s3f-throw-entry@0.1.0"
+        }
+      }
+    },
+    "typo/s3f-wave-rollcall": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "90686feb68e3a2cffad205fe3c0a18dc065f4c8539a95efc163cc117f4a7ceda",
+            "lumix.json": "9acc66fa10fc275e591cbf8d68c413fb4e173584fa659881b2a93098116876d9",
+            "preview.png": "e0a85681f616871d045a9d97c46bc0b92837e515db58a2e5f59815262c3c84c6"
+          },
+          "path": "packages/typo/s3f-wave-rollcall",
+          "sha256": "a381c05c79f7d1dc524f8569a5b67e54cdcfbdc8177b7d7eaf35e246199c95e7",
+          "tag": "typo/s3f-wave-rollcall@0.1.0"
         }
       }
     },

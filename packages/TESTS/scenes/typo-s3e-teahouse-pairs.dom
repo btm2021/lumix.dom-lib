@@ -1,0 +1,32 @@
+<!-- dom 2.0 -->
+<!-- marks: 47 163 359 -->
+<description>
+template: {id: test-typo-s3e-teahouse-pairs, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #24243c"></div>
+<div rect="7,7,178,1" style="background: #b2a6cf"></div>
+<div rect="7,56,178,1" style="background: #b2a6cf"></div>
+<div rect="0,44,192,13"><text id="caption" style="font-family: pixel8; text-align: center; color: #f4cfa0">ƯỚP SEN THẬT</text></div>
+<div rect="33,16,18,26"><text id="glyph0" style="font-family: pixel16; text-align: center; color: #b2a6cf">T</text></div>
+<div rect="51,16,18,26"><text id="glyph1" style="font-family: pixel16; text-align: center; color: #b2a6cf">R</text></div>
+<div rect="69,16,18,26"><text id="glyph2" style="font-family: pixel16; text-align: center; color: #b2a6cf">À</text></div>
+<div rect="105,16,18,26"><text id="glyph4" style="font-family: pixel16; text-align: center; color: #b2a6cf">S</text></div>
+<div rect="123,16,18,26"><text id="glyph5" style="font-family: pixel16; text-align: center; color: #b2a6cf">E</text></div>
+<div rect="141,16,18,26"><text id="glyph6" style="font-family: pixel16; text-align: center; color: #b2a6cf">N</text></div>
+</scene>
+<script>
+import { s3e_teahouse_pairs_add, s3e_teahouse_pairs_setup, s3e_teahouse_pairs_step } from "typo/s3e-teahouse-pairs";
+function init() {
+  s3e_teahouse_pairs_add(#glyph0);
+  s3e_teahouse_pairs_add(#glyph1);
+  s3e_teahouse_pairs_add(#glyph2);
+  s3e_teahouse_pairs_add(#glyph4);
+  s3e_teahouse_pairs_add(#glyph5);
+  s3e_teahouse_pairs_add(#glyph6);
+  s3e_teahouse_pairs_setup(#b2a6cf, #f4cfa0, 5080ms);
+}
+function update(dt: time) { s3e_teahouse_pairs_step(dt); }
+</script>

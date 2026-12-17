@@ -1,0 +1,38 @@
+{
+  "name": "typo/s3a-service-runlight",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A two-part service indicator trades color between alternating letters with soft transitions.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "base",
+      "type": "color",
+      "default": "#a78ecd",
+      "label": "Màu nền chữ"
+    },
+    {
+      "name": "accent",
+      "type": "color",
+      "default": "#dfceff",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 6500,
+      "min": 3600,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s3a-service-runlight",
+    "add": "s3a_service_runlight_add",
+    "setup": "s3a_service_runlight_setup",
+    "step": "s3a_service_runlight_step"
+  },
+  "requires": {}
+}

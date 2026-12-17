@@ -1,0 +1,38 @@
+{
+  "name": "clock/s3b-daylight-window",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Board-local time and a configurable daily daylight window, not an astronomical sunrise prediction.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "startmin",
+      "type": "int",
+      "default": 360,
+      "min": 0,
+      "max": 1438,
+      "label": "Bắt đầu"
+    },
+    {
+      "name": "endmin",
+      "type": "int",
+      "default": 1080,
+      "min": 1,
+      "max": 1439,
+      "label": "Kết thúc"
+    }
+  ],
+  "register": {
+    "kind": "clock",
+    "name": "s3b-daylight-window",
+    "setup": "s3b_daylight_window_setup",
+    "step": "s3b_daylight_window_tick",
+    "functions": [
+      "s3b_daylight_window_setup",
+      "s3b_daylight_window_bind",
+      "s3b_daylight_window_tick"
+    ]
+  },
+  "requires": {}
+}

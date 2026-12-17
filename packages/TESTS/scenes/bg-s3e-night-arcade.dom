@@ -1,0 +1,19 @@
+<!-- dom 2.0 -->
+<!-- marks: 47 163 359 -->
+<description>
+template: {id: test-bg-s3e-night-arcade, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64"><canvas id="cv"></canvas></div>
+<div rect="29,23,134,18" style="background: #201c20"></div>
+<div rect="0,25,192,13"><text id="hero" style="font-family: pixel8; text-align: center; color: #f3dfc1">HIÊN CHỢ ĐÊM</text></div>
+
+</scene>
+<script for="cv">
+import { setup, step, paint } from "bg/s3e-night-arcade";
+function init() { setup(cv.w, cv.h, 4050); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>

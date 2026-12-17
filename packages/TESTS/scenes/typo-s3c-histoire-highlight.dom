@@ -1,0 +1,24 @@
+<!-- dom 2.0 -->
+<!-- marks: 27 132 239 -->
+<description>
+template: {id: test-typo-s3c-histoire-highlight, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #101616"></div>
+<div rect="12,8,42,2" style="background: #6da48d"></div>
+<div rect="138,8,42,2" style="background: #6da48d"></div>
+<div rect="47,15,16,26"><text id="g0" style="font-family: pixel16; text-align: center; color: #d8eadf">M</text></div>
+<div rect="62,15,16,26"><text id="g1" style="font-family: pixel16; text-align: center; color: #d8eadf">Ụ</text></div>
+<div rect="77,15,16,26"><text id="g2" style="font-family: pixel16; text-align: center; color: #d8eadf">C</text></div>
+<div rect="100,15,16,26"><text id="g3" style="font-family: pixel16; text-align: center; color: #d8eadf">L</text></div>
+<div rect="115,15,16,26"><text id="g4" style="font-family: pixel16; text-align: center; color: #d8eadf">Ụ</text></div>
+<div rect="130,15,16,26"><text id="g5" style="font-family: pixel16; text-align: center; color: #d8eadf">C</text></div>
+<div rect="6,47,180,13"><text style="font-family: pixel8; text-align: center; color: #6da48d">NHÓM MỤC ĐANG ĐỌC</text></div>
+</scene>
+<script>
+import { s3c_histoire_highlight_add, s3c_histoire_highlight_setup, s3c_histoire_highlight_step } from "typo/s3c-histoire-highlight";
+function init() { s3c_histoire_highlight_add(#g0); s3c_histoire_highlight_add(#g1); s3c_histoire_highlight_add(#g2); s3c_histoire_highlight_add(#g3); s3c_histoire_highlight_add(#g4); s3c_histoire_highlight_add(#g5); s3c_histoire_highlight_setup(5100); }
+function update(dt: time) { s3c_histoire_highlight_step(dt); }
+</script>

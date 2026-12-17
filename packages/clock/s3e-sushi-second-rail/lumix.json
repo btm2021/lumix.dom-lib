@@ -1,0 +1,19 @@
+{
+  "name": "clock/s3e-sushi-second-rail",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "A low-distraction minute-second sign changes color by ten-second segment.",
+  "native": [],
+  "params": [],
+  "register": {
+    "name": "s3e-sushi-second-rail",
+    "kind": "clock",
+    "functions": [
+      "s3e_sushi_second_rail_setup",
+      "s3e_sushi_second_rail_tick"
+    ],
+    "step": "s3e_sushi_second_rail_tick"
+  },
+  "requires": {}
+}

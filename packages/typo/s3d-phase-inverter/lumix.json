@@ -1,0 +1,38 @@
+{
+  "name": "typo/s3d-phase-inverter",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Small horizontal and vertical swings reverse direction on successive characters",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "min": 2600,
+      "max": 14000,
+      "default": 6600,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "strength",
+      "type": "int",
+      "min": 2,
+      "max": 10,
+      "default": 7,
+      "label": "Biên độ (px)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s3d-phase-inverter",
+    "functions": [
+      "s3d_phase_inverter_add",
+      "s3d_phase_inverter_setup",
+      "s3d_phase_inverter_step"
+    ],
+    "setup": "s3d_phase_inverter_setup",
+    "step": "s3d_phase_inverter_step"
+  },
+  "requires": {}
+}

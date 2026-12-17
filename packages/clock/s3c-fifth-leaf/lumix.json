@@ -1,0 +1,21 @@
+{
+  "name": "clock/s3c-fifth-leaf",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Editorial clock with minute groups of five and a separate current-position marker.",
+  "script": "index.djs",
+  "native": [],
+  "params": [],
+  "register": {
+    "kind": "clock",
+    "name": "s3c-fifth-leaf",
+    "functions": [
+      "s3c_fifth_leaf_setup",
+      "s3c_fifth_leaf_tick",
+      "s3c_fifth_leaf_set_sample"
+    ],
+    "setup": "s3c_fifth_leaf_setup",
+    "step": "s3c_fifth_leaf_tick"
+  },
+  "requires": {}
+}

@@ -1,0 +1,30 @@
+{
+  "name": "typo/s3c-proof-cursor",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "An ink-gold cursor walks across readable letters while a two-character afterglow marks the proofing position.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tempo",
+      "type": "int",
+      "default": 5300,
+      "label": "Chu kỳ (ms)",
+      "min": 3000,
+      "max": 12000
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s3c-proof-cursor",
+    "functions": [
+      "s3c_proof_cursor_add",
+      "s3c_proof_cursor_setup",
+      "s3c_proof_cursor_step"
+    ],
+    "setup": "s3c_proof_cursor_setup",
+    "step": "s3c_proof_cursor_step"
+  },
+  "requires": {}
+}

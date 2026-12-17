@@ -1,0 +1,28 @@
+{
+  "name": "typo/s3f-route-run",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Route Run animates independent LED glyphs with broadcast timing and a readable resting phase.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 4200,
+      "label": "Chu kỳ (mili giây)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s3f-route-run",
+    "setup": "s3f_route_run_setup",
+    "step": "s3f_route_run_step",
+    "functions": [
+      "s3f_route_run_add",
+      "s3f_route_run_setup",
+      "s3f_route_run_step"
+    ]
+  },
+  "requires": {}
+}

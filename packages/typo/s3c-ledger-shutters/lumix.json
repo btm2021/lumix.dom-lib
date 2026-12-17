@@ -1,0 +1,38 @@
+{
+  "name": "typo/s3c-ledger-shutters",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Even and odd letters narrow their brightness at alternating phases like open ledger shutters.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tempo",
+      "type": "int",
+      "default": 6700,
+      "label": "Chu kỳ (ms)",
+      "min": 3000,
+      "max": 12000
+    },
+    {
+      "name": "depth",
+      "type": "int",
+      "default": 4,
+      "label": "Biên độ (px hoặc mức nhấn)",
+      "min": 2,
+      "max": 9
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s3c-ledger-shutters",
+    "functions": [
+      "s3c_ledger_shutters_add",
+      "s3c_ledger_shutters_setup",
+      "s3c_ledger_shutters_step"
+    ],
+    "setup": "s3c_ledger_shutters_setup",
+    "step": "s3c_ledger_shutters_step"
+  },
+  "requires": {}
+}

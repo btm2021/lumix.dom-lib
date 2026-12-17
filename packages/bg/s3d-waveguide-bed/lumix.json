@@ -1,0 +1,35 @@
+{
+  "name": "bg/s3d-waveguide-bed",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Three paired bars at each station show a moving guided-wave envelope; dark opaque canvas under sign text.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 6000,
+      "min": 2400,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "s3d-waveguide-bed",
+    "functions": [
+      "setup",
+      "step",
+      "paint"
+    ],
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

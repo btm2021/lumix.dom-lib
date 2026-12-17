@@ -1,0 +1,31 @@
+{
+  "name": "typo/s3b-leaf-rustle",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Paired glyphs rock against a central stem in low-amplitude alternating sways with distinct rest pauses.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 7900,
+      "min": 2200,
+      "max": 14000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s3b-leaf-rustle",
+    "add": "s3b_leaf_rustle_add",
+    "setup": "s3b_leaf_rustle_setup",
+    "step": "s3b_leaf_rustle_step",
+    "functions": [
+      "s3b_leaf_rustle_add",
+      "s3b_leaf_rustle_setup",
+      "s3b_leaf_rustle_step"
+    ]
+  },
+  "requires": {}
+}

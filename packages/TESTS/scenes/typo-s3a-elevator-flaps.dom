@@ -1,0 +1,32 @@
+<!-- dom 2.0 -->
+<!-- marks: 97 313 647 -->
+<description>
+template: {id: test-typo-s3a-elevator-flaps, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #200e20"></div>
+<div rect="14,48,15,2" style="background: #d9874e"></div>
+<div rect="163,48,15,2" style="background: #d9874e"></div>
+<div rect="4,45,184,13"><text style="font-family: pixel8; text-align: center; color: #d9874e">THANG MÁY ĐANG MỞ</text></div>
+<div rect="29,15,19,26"><text id="g0" style="font-family: pixel16; color: #d9874e; text-align: center">T</text></div>
+<div rect="48,15,19,26"><text id="g1" style="font-family: pixel16; color: #d9874e; text-align: center">Ầ</text></div>
+<div rect="67,15,19,26"><text id="g2" style="font-family: pixel16; color: #d9874e; text-align: center">N</text></div>
+<div rect="86,15,19,26"><text id="g3" style="font-family: pixel16; color: #d9874e; text-align: center">G</text></div>
+<div rect="124,15,19,26"><text id="g4" style="font-family: pixel16; color: #d9874e; text-align: center">0</text></div>
+<div rect="143,15,19,26"><text id="g5" style="font-family: pixel16; color: #d9874e; text-align: center">8</text></div>
+</scene>
+<script>
+import { s3a_elevator_flaps_add, s3a_elevator_flaps_setup, s3a_elevator_flaps_step } from "typo/s3a-elevator-flaps";
+function init() {
+  s3a_elevator_flaps_add(#g0);
+  s3a_elevator_flaps_add(#g1);
+  s3a_elevator_flaps_add(#g2);
+  s3a_elevator_flaps_add(#g3);
+  s3a_elevator_flaps_add(#g4);
+  s3a_elevator_flaps_add(#g5);
+  s3a_elevator_flaps_setup(#d9874e, #ffd59a, 8600ms);
+}
+function update(dt: time) { s3a_elevator_flaps_step(dt); }
+</script>

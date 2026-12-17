@@ -1,0 +1,18 @@
+<!-- dom 2.0 -->
+<!-- marks: 67 217 371 -->
+<description>
+template: {id: test-fx-s3f-podium-rise, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,45"><canvas id="cv"></canvas></div><div rect="0,45,192,19" style="background: #211b24"></div><div rect="7,49,2,9" style="background: #f9d78f"></div>
+<div rect="14,48,125,13"><text style="color: #f5f7fc; font-family: pixel8; text-align: left">PODIUM</text></div><div rect="142,48,42,13"><text style="color: #f9d78f; font-family: pixel8; text-align: left">LIVE</text></div>
+<script for="cv">
+import { setup, step, paint } from "fx/s3f-podium-rise";
+function init() { setup(cv.w, cv.h, 4800ms); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>
+</scene>
+

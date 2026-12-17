@@ -1,0 +1,20 @@
+<!-- dom 2.0 -->
+<!-- marks: 47 163 359 -->
+<description>
+template: {id: test-clock-s3e-market-next-hour, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #28323c"></div>
+<div rect="8,9,44,2" style="background: #bbc9df"></div>
+<div rect="140,9,44,2" style="background: #eaae7b"></div>
+<div rect="8,51,176,1" style="background: #bbc9df"></div>
+<div rect="0,15,192,26"><text id="digital" max="18" style="font-family: pixel16; text-align: center; color: #bbc9df">00:00:00</text></div>
+<div rect="0,38,192,13"><text id="caption" style="font-family: pixel8; text-align: center; color: #eaae7b">ĐỔI BIỂN · ĐẦU GIỜ</text></div>
+</scene>
+<script>
+import { s3e_market_next_hour_setup, s3e_market_next_hour_tick } from "clock/s3e-market-next-hour";
+function init() { s3e_market_next_hour_setup(#digital); }
+function update(dt: time) { s3e_market_next_hour_tick(); }
+</script>

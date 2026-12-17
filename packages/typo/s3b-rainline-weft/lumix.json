@@ -1,0 +1,31 @@
+{
+  "name": "typo/s3b-rainline-weft",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Letter groups interleave in two lanes and settle into the reading line with an alternating horizontal bias.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 8200,
+      "min": 2200,
+      "max": 14000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s3b-rainline-weft",
+    "add": "s3b_rainline_weft_add",
+    "setup": "s3b_rainline_weft_setup",
+    "step": "s3b_rainline_weft_step",
+    "functions": [
+      "s3b_rainline_weft_add",
+      "s3b_rainline_weft_setup",
+      "s3b_rainline_weft_step"
+    ]
+  },
+  "requires": {}
+}

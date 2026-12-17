@@ -1,0 +1,31 @@
+{
+  "name": "typo/s3b-delta-forks",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Adjacent letter pairs fork away from the combined line and rejoin in two independently timed cohorts.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 9800,
+      "min": 2200,
+      "max": 14000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s3b-delta-forks",
+    "add": "s3b_delta_forks_add",
+    "setup": "s3b_delta_forks_setup",
+    "step": "s3b_delta_forks_step",
+    "functions": [
+      "s3b_delta_forks_add",
+      "s3b_delta_forks_setup",
+      "s3b_delta_forks_step"
+    ]
+  },
+  "requires": {}
+}

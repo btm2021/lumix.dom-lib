@@ -1,0 +1,18 @@
+<!-- dom 2.0 -->
+<!-- marks: 67 217 371 -->
+<description>
+template: {id: test-border-s3f-starting-grid, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64"><canvas id="cv"></canvas></div>
+<div rect="10,18,172,26"><text style="color: #eef3fe; font-family: pixel16; text-align: center">GRID</text></div><div rect="10,43,172,13"><text style="color: #84ffaf; font-family: pixel8; text-align: center">MATCH 02</text></div>
+<script for="cv">
+import { setup, step, paint } from "border/s3f-starting-grid";
+function init() { setup(cv.w, cv.h, 4800ms); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>
+</scene>
+

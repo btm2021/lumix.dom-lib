@@ -1,0 +1,31 @@
+{
+  "name": "typo/s3b-ice-latch",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Each glyph freezes into an offset shelf, then melts out with a stepped release and a pale moving highlight.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 9000,
+      "min": 2200,
+      "max": 14000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s3b-ice-latch",
+    "add": "s3b_ice_latch_add",
+    "setup": "s3b_ice_latch_setup",
+    "step": "s3b_ice_latch_step",
+    "functions": [
+      "s3b_ice_latch_add",
+      "s3b_ice_latch_setup",
+      "s3b_ice_latch_step"
+    ]
+  },
+  "requires": {}
+}

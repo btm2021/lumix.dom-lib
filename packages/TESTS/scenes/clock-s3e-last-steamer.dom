@@ -1,0 +1,20 @@
+<!-- dom 2.0 -->
+<!-- marks: 47 163 359 -->
+<description>
+template: {id: test-clock-s3e-last-steamer, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #332b32"></div>
+<div rect="3,5,5,53" style="background: #deb5a2"></div>
+<div rect="184,5,5,53" style="background: #f2c090"></div>
+<div rect="25,7,142,1" style="background: #deb5a2"></div>
+<div rect="0,15,192,26"><text id="digital" max="18" style="font-family: pixel16; text-align: center; color: #deb5a2">00:00:00</text></div>
+<div rect="0,43,192,13"><text id="caption" style="font-family: pixel8; text-align: center; color: #f2c090">XỬNG HẤP · MỖI 15 PHÚT</text></div>
+</scene>
+<script>
+import { s3e_last_steamer_setup, s3e_last_steamer_tick } from "clock/s3e-last-steamer";
+function init() { s3e_last_steamer_setup(#digital); }
+function update(dt: time) { s3e_last_steamer_tick(); }
+</script>

@@ -1,0 +1,19 @@
+{
+  "name": "clock/s3e-morning-stall",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "A dark time board highlights the morning stall opening window after 08:00.",
+  "native": [],
+  "params": [],
+  "register": {
+    "name": "s3e-morning-stall",
+    "kind": "clock",
+    "functions": [
+      "s3e_morning_stall_setup",
+      "s3e_morning_stall_tick"
+    ],
+    "step": "s3e_morning_stall_tick"
+  },
+  "requires": {}
+}

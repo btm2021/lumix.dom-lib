@@ -1,0 +1,30 @@
+{
+  "name": "clock/s3b-hour-angle",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Native local time and an angular day dial relative to a user-selected noon, without claiming solar ephemeris.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "noonmin",
+      "type": "int",
+      "default": 720,
+      "min": 0,
+      "max": 1439,
+      "label": "Mốc giữa ngày (phút)"
+    }
+  ],
+  "register": {
+    "kind": "clock",
+    "name": "s3b-hour-angle",
+    "setup": "s3b_hour_angle_setup",
+    "step": "s3b_hour_angle_tick",
+    "functions": [
+      "s3b_hour_angle_setup",
+      "s3b_hour_angle_bind",
+      "s3b_hour_angle_tick"
+    ]
+  },
+  "requires": {}
+}

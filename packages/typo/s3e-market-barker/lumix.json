@@ -1,0 +1,41 @@
+{
+  "name": "typo/s3e-market-barker",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "A stepped call-and-response moves alternate glyph banks through offset positions.",
+  "native": [],
+  "params": [
+    {
+      "name": "baseIn",
+      "type": "color",
+      "default": "#9ed0c8",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "highlight",
+      "type": "color",
+      "default": "#f9bd72",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "cycle",
+      "type": "time",
+      "default": 3290,
+      "label": "Chu kỳ (ms)",
+      "min": 1800,
+      "max": 10000
+    }
+  ],
+  "register": {
+    "name": "s3e-market-barker",
+    "kind": "text-effect",
+    "functions": [
+      "s3e_market_barker_add",
+      "s3e_market_barker_setup",
+      "s3e_market_barker_step"
+    ],
+    "step": "s3e_market_barker_step"
+  },
+  "requires": {}
+}

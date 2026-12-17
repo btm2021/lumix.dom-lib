@@ -1,0 +1,20 @@
+{
+  "name": "clock/s3f-pool-session-clock",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Pool Session Clock reads the native venue clock and refreshes text only once for each distinct second.",
+  "script": "index.djs",
+  "native": [],
+  "params": [],
+  "register": {
+    "kind": "clock",
+    "name": "s3f-pool-session-clock",
+    "setup": "s3f_pool_session_clock_setup",
+    "step": "s3f_pool_session_clock_tick",
+    "functions": [
+      "s3f_pool_session_clock_setup",
+      "s3f_pool_session_clock_tick"
+    ]
+  },
+  "requires": {}
+}

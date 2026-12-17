@@ -1,0 +1,38 @@
+{
+  "name": "typo/s3c-compositor-spacing",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Editorial glyph spacing breathes outward from a fixed midpoint, keeping each letter on its baseline.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tempo",
+      "type": "int",
+      "default": 4600,
+      "label": "Chu kỳ (ms)",
+      "min": 3000,
+      "max": 12000
+    },
+    {
+      "name": "depth",
+      "type": "int",
+      "default": 5,
+      "label": "Biên độ (px hoặc mức nhấn)",
+      "min": 2,
+      "max": 9
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s3c-compositor-spacing",
+    "functions": [
+      "s3c_compositor_spacing_add",
+      "s3c_compositor_spacing_setup",
+      "s3c_compositor_spacing_step"
+    ],
+    "setup": "s3c_compositor_spacing_setup",
+    "step": "s3c_compositor_spacing_step"
+  },
+  "requires": {}
+}

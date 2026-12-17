@@ -1,0 +1,18 @@
+<!-- dom 2.0 -->
+<!-- marks: 67 217 371 -->
+<description>
+template: {id: test-bg-s3f-velodrome, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64"><canvas id="cv"></canvas></div>
+<div rect="16,25,160,16" style="background: #0a0e18"></div><div rect="20,27,110,13"><text style="color: #edf5ff; font-family: pixel8; text-align: left">VELO</text></div><div rect="143,29,2,7" style="background: #ffc388"></div><div rect="152,27,24,13"><text style="color: #ffc388; font-family: pixel8; text-align: left">06</text></div>
+<script for="cv">
+import { setup, step, paint } from "bg/s3f-velodrome";
+function init() { setup(cv.w, cv.h, 4800ms); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>
+</scene>
+

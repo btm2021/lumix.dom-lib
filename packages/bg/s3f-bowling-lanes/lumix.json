@@ -1,0 +1,28 @@
+{
+  "name": "bg/s3f-bowling-lanes",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Bowling Lanes draws a moving bg motif for sports boards with pixel-safe timing and opaque canvas.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 4800,
+      "label": "Chu kỳ (mili giây)"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "s3f-bowling-lanes",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

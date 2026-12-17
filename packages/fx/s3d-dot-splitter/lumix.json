@@ -1,0 +1,35 @@
+{
+  "name": "fx/s3d-dot-splitter",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A central gate separates tight square-dot columns into diverging beams; opaque canvas tuned for low-resolution LED panels.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 6000,
+      "min": 2400,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "s3d-dot-splitter",
+    "functions": [
+      "setup",
+      "step",
+      "paint"
+    ],
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

@@ -1,0 +1,30 @@
+{
+  "name": "border/s3b-tide-lines",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Two incised tidelines brighten where a wave reaches each tide mark on an opaque LED rim.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 9200,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "s3b-tide-lines",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

@@ -1,0 +1,24 @@
+<!-- dom 2.0 -->
+<!-- clock/s3d-octal-register | marks: 66 205 661 -->
+<description>
+template: {id: test-clock-s3d-octal-register, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #11101b"></div>
+<div rect="5,14,182,2" style="background: #332a4a"></div>
+<div rect="5,45,182,2" style="background: #332a4a"></div>
+<div rect="9,19,2,23" style="background: #aa95e1"></div>
+<div rect="181,19,2,23" style="background: #aa95e1"></div>
+<div rect="7,49,13,5" style="background: #332a4a"></div>
+<div rect="23,49,7,5" style="background: #aa95e1"></div>
+<div rect="11,2,172,13"><text id="badge" style="font-family: pixel8; text-align: center; color: #aa95e1">C03  OCTAL REGISTER</text></div>
+<div rect="14,18,164,26"><text id="readout" max="24" style="font-family: pixel16; text-align: center; color: #f0daf7">--:--:--</text></div>
+<div rect="34,47,152,13"><text id="subline" max="30" style="font-family: pixel8; text-align: left; color: #aa95e1">SEC BASE 8</text></div>
+</scene>
+<script>
+import { s3d_octal_register_setup, s3d_octal_register_tick } from "clock/s3d-octal-register";
+function init() { s3d_octal_register_setup(#readout, #subline); }
+function update(dt: time) { s3d_octal_register_tick(); }
+</script>

@@ -1,0 +1,30 @@
+{
+  "name": "clock/s3c-atelier-dual",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Displays civil time and a configurable offset clock with rollover across local midnight.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "offset",
+      "type": "int",
+      "default": 180,
+      "label": "Độ lệch giờ phụ (phút)",
+      "min": -720,
+      "max": 840
+    }
+  ],
+  "register": {
+    "kind": "clock",
+    "name": "s3c-atelier-dual",
+    "functions": [
+      "s3c_atelier_dual_setup",
+      "s3c_atelier_dual_tick",
+      "s3c_atelier_dual_set_sample"
+    ],
+    "setup": "s3c_atelier_dual_setup",
+    "step": "s3c_atelier_dual_tick"
+  },
+  "requires": {}
+}

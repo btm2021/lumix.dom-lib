@@ -1,0 +1,30 @@
+{
+  "name": "clock/s3a-service-window",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Local clock with a live countdown to the next regular service-window boundary.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "window_minutes",
+      "type": "int",
+      "min": 1,
+      "max": 30,
+      "default": 5,
+      "label": "Chu kỳ (phút)"
+    }
+  ],
+  "register": {
+    "kind": "clock",
+    "name": "s3a-service-window",
+    "setup": "s3a_service_window_setup",
+    "tick": "s3a_service_window_tick",
+    "step": "s3a_service_window_tick",
+    "functions": [
+      "s3a_service_window_setup",
+      "s3a_service_window_tick"
+    ]
+  },
+  "requires": {}
+}

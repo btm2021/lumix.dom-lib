@@ -1,0 +1,19 @@
+{
+  "name": "clock/s3e-rice-lunch-window",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "Before lunch the sign counts to 11:00; after it shows elapsed lunch service.",
+  "native": [],
+  "params": [],
+  "register": {
+    "name": "s3e-rice-lunch-window",
+    "kind": "clock",
+    "functions": [
+      "s3e_rice_lunch_window_setup",
+      "s3e_rice_lunch_window_tick"
+    ],
+    "step": "s3e_rice_lunch_window_tick"
+  },
+  "requires": {}
+}

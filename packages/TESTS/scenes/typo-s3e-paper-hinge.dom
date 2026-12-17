@@ -1,0 +1,34 @@
+<!-- dom 2.0 -->
+<!-- marks: 47 163 359 -->
+<description>
+template: {id: test-typo-s3e-paper-hinge, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #31253b"></div>
+<div rect="7,7,178,1" style="background: #dc9eaf"></div>
+<div rect="7,56,178,1" style="background: #dc9eaf"></div>
+<div rect="0,44,192,13"><text id="caption" style="font-family: pixel8; text-align: center; color: #ffe3bc">PHỐ ĐÊM CUỐI TUẦN</text></div>
+<div rect="24,16,18,26"><text id="glyph0" style="font-family: pixel16; text-align: center; color: #dc9eaf">Đ</text></div>
+<div rect="42,16,18,26"><text id="glyph1" style="font-family: pixel16; text-align: center; color: #dc9eaf">È</text></div>
+<div rect="60,16,18,26"><text id="glyph2" style="font-family: pixel16; text-align: center; color: #dc9eaf">N</text></div>
+<div rect="96,16,18,26"><text id="glyph4" style="font-family: pixel16; text-align: center; color: #dc9eaf">G</text></div>
+<div rect="114,16,18,26"><text id="glyph5" style="font-family: pixel16; text-align: center; color: #dc9eaf">I</text></div>
+<div rect="132,16,18,26"><text id="glyph6" style="font-family: pixel16; text-align: center; color: #dc9eaf">Ấ</text></div>
+<div rect="150,16,18,26"><text id="glyph7" style="font-family: pixel16; text-align: center; color: #dc9eaf">Y</text></div>
+</scene>
+<script>
+import { s3e_paper_hinge_add, s3e_paper_hinge_setup, s3e_paper_hinge_step } from "typo/s3e-paper-hinge";
+function init() {
+  s3e_paper_hinge_add(#glyph0);
+  s3e_paper_hinge_add(#glyph1);
+  s3e_paper_hinge_add(#glyph2);
+  s3e_paper_hinge_add(#glyph4);
+  s3e_paper_hinge_add(#glyph5);
+  s3e_paper_hinge_add(#glyph6);
+  s3e_paper_hinge_add(#glyph7);
+  s3e_paper_hinge_setup(#dc9eaf, #ffe3bc, 4420ms);
+}
+function update(dt: time) { s3e_paper_hinge_step(dt); }
+</script>

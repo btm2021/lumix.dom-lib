@@ -1,0 +1,23 @@
+<!-- dom 2.0 -->
+<!-- marks: 27 132 239 -->
+<description>
+template: {id: test-typo-s3c-proof-cursor, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #14101a"></div>
+<div rect="12,8,42,2" style="background: #c4a16a"></div>
+<div rect="138,8,42,2" style="background: #c4a16a"></div>
+<div rect="54,15,16,26"><text id="g0" style="font-family: pixel16; text-align: center; color: #eee0d4">B</text></div>
+<div rect="69,15,16,26"><text id="g1" style="font-family: pixel16; text-align: center; color: #eee0d4">Ả</text></div>
+<div rect="84,15,16,26"><text id="g2" style="font-family: pixel16; text-align: center; color: #eee0d4">N</text></div>
+<div rect="107,15,16,26"><text id="g3" style="font-family: pixel16; text-align: center; color: #eee0d4">I</text></div>
+<div rect="122,15,16,26"><text id="g4" style="font-family: pixel16; text-align: center; color: #eee0d4">N</text></div>
+<div rect="6,47,180,13"><text style="font-family: pixel8; text-align: center; color: #c4a16a">DẤU SOÁT BẢN</text></div>
+</scene>
+<script>
+import { s3c_proof_cursor_add, s3c_proof_cursor_setup, s3c_proof_cursor_step } from "typo/s3c-proof-cursor";
+function init() { s3c_proof_cursor_add(#g0); s3c_proof_cursor_add(#g1); s3c_proof_cursor_add(#g2); s3c_proof_cursor_add(#g3); s3c_proof_cursor_add(#g4); s3c_proof_cursor_setup(5300); }
+function update(dt: time) { s3c_proof_cursor_step(dt); }
+</script>

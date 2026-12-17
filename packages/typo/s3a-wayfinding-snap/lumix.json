@@ -1,0 +1,38 @@
+{
+  "name": "typo/s3a-wayfinding-snap",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Each wayfinding glyph settles through a small visible overshoot rather than blinking.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "base",
+      "type": "color",
+      "default": "#7dc6a4",
+      "label": "Màu nền chữ"
+    },
+    {
+      "name": "accent",
+      "type": "color",
+      "default": "#caf5df",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 7000,
+      "min": 3600,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s3a-wayfinding-snap",
+    "add": "s3a_wayfinding_snap_add",
+    "setup": "s3a_wayfinding_snap_setup",
+    "step": "s3a_wayfinding_snap_step"
+  },
+  "requires": {}
+}

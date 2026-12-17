@@ -1,0 +1,28 @@
+{
+  "name": "border/s3f-starting-grid",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Starting Grid draws a moving border motif for sports boards with pixel-safe timing and opaque canvas.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 4800,
+      "label": "Chu kỳ (mili giây)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "s3f-starting-grid",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

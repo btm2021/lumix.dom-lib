@@ -1,0 +1,41 @@
+{
+  "name": "typo/s3e-teahouse-pairs",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "Left and right word pairs trade emphasis in a soft repeating balance.",
+  "native": [],
+  "params": [
+    {
+      "name": "baseIn",
+      "type": "color",
+      "default": "#b2a6cf",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "highlight",
+      "type": "color",
+      "default": "#f4cfa0",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "cycle",
+      "type": "time",
+      "default": 5080,
+      "label": "Chu kỳ (ms)",
+      "min": 1800,
+      "max": 10000
+    }
+  ],
+  "register": {
+    "name": "s3e-teahouse-pairs",
+    "kind": "text-effect",
+    "functions": [
+      "s3e_teahouse_pairs_add",
+      "s3e_teahouse_pairs_setup",
+      "s3e_teahouse_pairs_step"
+    ],
+    "step": "s3e_teahouse_pairs_step"
+  },
+  "requires": {}
+}

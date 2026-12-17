@@ -1,0 +1,20 @@
+{
+  "name": "clock/s3d-relay-panel",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A 24-hour relay display shows whole-second time and the quarter-hour channel",
+  "script": "index.djs",
+  "native": [],
+  "params": [],
+  "register": {
+    "kind": "clock",
+    "name": "s3d-relay-panel",
+    "functions": [
+      "s3d_relay_panel_setup",
+      "s3d_relay_panel_tick"
+    ],
+    "setup": "s3d_relay_panel_setup",
+    "tick": "s3d_relay_panel_tick"
+  },
+  "requires": {}
+}

@@ -1,0 +1,35 @@
+{
+  "name": "border/s3d-rafter-count",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Truss braces ripple around the frame as triangular corner gaps shift; keeps the opaque center clear for content above.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 8100,
+      "min": 2400,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "s3d-rafter-count",
+    "functions": [
+      "setup",
+      "step",
+      "paint"
+    ],
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

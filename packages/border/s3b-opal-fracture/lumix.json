@@ -1,0 +1,30 @@
+{
+  "name": "border/s3b-opal-fracture",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Opalescent triangular facets seem to refract along shifting diagonal joins on an opaque LED edge.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 8800,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "s3b-opal-fracture",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

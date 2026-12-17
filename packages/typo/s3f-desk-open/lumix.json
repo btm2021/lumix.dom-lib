@@ -1,0 +1,28 @@
+{
+  "name": "typo/s3f-desk-open",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Desk Open animates independent LED glyphs with broadcast timing and a readable resting phase.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 4200,
+      "label": "Chu kỳ (mili giây)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s3f-desk-open",
+    "setup": "s3f_desk_open_setup",
+    "step": "s3f_desk_open_step",
+    "functions": [
+      "s3f_desk_open_add",
+      "s3f_desk_open_setup",
+      "s3f_desk_open_step"
+    ]
+  },
+  "requires": {}
+}

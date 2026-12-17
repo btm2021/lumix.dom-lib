@@ -1,0 +1,22 @@
+<!-- dom 2.0 -->
+<!-- clock/s3d-relay-panel | marks: 66 205 661 -->
+<description>
+template: {id: test-clock-s3d-relay-panel, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #0e0e13"></div>
+<div rect="8,17,176,30" style="background: #2e2631"></div>
+<div rect="10,19,172,26" style="background: #0e0e13"></div>
+<div rect="13,6,18,3" style="background: #e2b76e"></div>
+<div rect="159,52,20,3" style="background: #e2b76e"></div>
+<div rect="37,3,150,13"><text id="badge" style="font-family: pixel8; text-align: left; color: #e2b76e">C01  RELAY CONTROL</text></div>
+<div rect="14,20,164,26"><text id="readout" max="24" style="font-family: pixel16; text-align: center; color: #fff0bd">--:--:--</text></div>
+<div rect="12,49,146,13"><text id="subline" max="30" style="font-family: pixel8; text-align: left; color: #e2b76e">QUARTER CHANNEL</text></div>
+</scene>
+<script>
+import { s3d_relay_panel_setup, s3d_relay_panel_tick } from "clock/s3d-relay-panel";
+function init() { s3d_relay_panel_setup(#readout, #subline); }
+function update(dt: time) { s3d_relay_panel_tick(); }
+</script>

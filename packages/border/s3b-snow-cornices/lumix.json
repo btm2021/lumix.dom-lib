@@ -1,0 +1,30 @@
+{
+  "name": "border/s3b-snow-cornices",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Overhanging snow ledges slowly uncurl, shedding pixel clumps along the opaque LED rim.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 10800,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "s3b-snow-cornices",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

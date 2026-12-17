@@ -1,0 +1,23 @@
+<!-- dom 2.0 -->
+<!-- marks: 27 132 239 -->
+<description>
+template: {id: test-typo-s3c-quiet-baselines, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #1a1510"></div>
+<div rect="12,8,42,2" style="background: #c19460"></div>
+<div rect="138,8,42,2" style="background: #c19460"></div>
+<div rect="54,15,16,26"><text id="g0" style="font-family: pixel16; text-align: center; color: #f6e1b7">N</text></div>
+<div rect="69,15,16,26"><text id="g1" style="font-family: pixel16; text-align: center; color: #f6e1b7">É</text></div>
+<div rect="84,15,16,26"><text id="g2" style="font-family: pixel16; text-align: center; color: #f6e1b7">T</text></div>
+<div rect="107,15,16,26"><text id="g3" style="font-family: pixel16; text-align: center; color: #f6e1b7">I</text></div>
+<div rect="122,15,16,26"><text id="g4" style="font-family: pixel16; text-align: center; color: #f6e1b7">N</text></div>
+<div rect="6,47,180,13"><text style="font-family: pixel8; text-align: center; color: #c19460">HAI ĐƯỜNG CHÂN</text></div>
+</scene>
+<script>
+import { s3c_quiet_baselines_add, s3c_quiet_baselines_setup, s3c_quiet_baselines_step } from "typo/s3c-quiet-baselines";
+function init() { s3c_quiet_baselines_add(#g0); s3c_quiet_baselines_add(#g1); s3c_quiet_baselines_add(#g2); s3c_quiet_baselines_add(#g3); s3c_quiet_baselines_add(#g4); s3c_quiet_baselines_setup(7400, 5); }
+function update(dt: time) { s3c_quiet_baselines_step(dt); }
+</script>

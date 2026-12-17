@@ -1,0 +1,30 @@
+{
+  "name": "clock/s3b-city-shift",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Shows an exact second-by-second clock for a fixed offset from the board-local time and the local time beneath.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "delta",
+      "type": "int",
+      "default": -300,
+      "min": -1439,
+      "max": 1439,
+      "label": "Phút chênh"
+    }
+  ],
+  "register": {
+    "kind": "clock",
+    "name": "s3b-city-shift",
+    "setup": "s3b_city_shift_setup",
+    "step": "s3b_city_shift_tick",
+    "functions": [
+      "s3b_city_shift_setup",
+      "s3b_city_shift_bind",
+      "s3b_city_shift_tick"
+    ]
+  },
+  "requires": {}
+}

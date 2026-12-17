@@ -1,0 +1,30 @@
+{
+  "name": "clock/s3a-terminal-offset",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A second-zone HH:MM:SS readout using a fixed minute offset from the card local clock.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "offset_minutes",
+      "type": "int",
+      "min": -720,
+      "max": 840,
+      "default": 60,
+      "label": "Phút lệch giờ card"
+    }
+  ],
+  "register": {
+    "kind": "clock",
+    "name": "s3a-terminal-offset",
+    "setup": "s3a_terminal_offset_setup",
+    "tick": "s3a_terminal_offset_tick",
+    "step": "s3a_terminal_offset_tick",
+    "functions": [
+      "s3a_terminal_offset_setup",
+      "s3a_terminal_offset_tick"
+    ]
+  },
+  "requires": {}
+}

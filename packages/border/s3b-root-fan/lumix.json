@@ -1,0 +1,30 @@
+{
+  "name": "border/s3b-root-fan",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Fan-shaped rootlets branch sideways when growth reaches their split points on an opaque LED frame.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 13200,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "s3b-root-fan",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

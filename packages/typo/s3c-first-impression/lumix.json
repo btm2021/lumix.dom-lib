@@ -1,0 +1,38 @@
+{
+  "name": "typo/s3c-first-impression",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "The first glyph rises and brightens in a restrained drop-cap gesture while the remaining title is stable.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tempo",
+      "type": "int",
+      "default": 6500,
+      "label": "Chu kỳ (ms)",
+      "min": 3000,
+      "max": 12000
+    },
+    {
+      "name": "depth",
+      "type": "int",
+      "default": 6,
+      "label": "Biên độ (px hoặc mức nhấn)",
+      "min": 2,
+      "max": 9
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s3c-first-impression",
+    "functions": [
+      "s3c_first_impression_add",
+      "s3c_first_impression_setup",
+      "s3c_first_impression_step"
+    ],
+    "setup": "s3c_first_impression_setup",
+    "step": "s3c_first_impression_step"
+  },
+  "requires": {}
+}

@@ -1,0 +1,32 @@
+{
+  "name": "typo/s3b-watermark-echo",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A separate low-contrast text layer drifts below the readable glyphs with independent phase and decay.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 11100,
+      "min": 2200,
+      "max": 14000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s3b-watermark-echo",
+    "add": "s3b_watermark_echo_add",
+    "setup": "s3b_watermark_echo_setup",
+    "step": "s3b_watermark_echo_step",
+    "functions": [
+      "s3b_watermark_echo_add",
+      "s3b_watermark_echo_setup",
+      "s3b_watermark_echo_step",
+      "s3b_watermark_echo_ghost"
+    ]
+  },
+  "requires": {}
+}

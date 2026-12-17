@@ -1,0 +1,35 @@
+{
+  "name": "border/s3d-plated-corners",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Circular pin contacts advance around four right-angle corner tracks; keeps the opaque center clear for content above.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 5600,
+      "min": 2400,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "s3d-plated-corners",
+    "functions": [
+      "setup",
+      "step",
+      "paint"
+    ],
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

@@ -1,0 +1,30 @@
+{
+  "name": "clock/s3c-workday-window",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Shows live time and classifies the current minute against an editable local workday opening.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "offset",
+      "type": "int",
+      "default": 480,
+      "label": "Giờ mở (phút từ 00:00)",
+      "min": 0,
+      "max": 1439
+    }
+  ],
+  "register": {
+    "kind": "clock",
+    "name": "s3c-workday-window",
+    "functions": [
+      "s3c_workday_window_setup",
+      "s3c_workday_window_tick",
+      "s3c_workday_window_set_sample"
+    ],
+    "setup": "s3c_workday_window_setup",
+    "step": "s3c_workday_window_tick"
+  },
+  "requires": {}
+}

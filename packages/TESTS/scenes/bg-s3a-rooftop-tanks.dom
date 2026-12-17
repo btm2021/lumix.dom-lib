@@ -1,0 +1,18 @@
+<!-- dom 2.0 -->
+<!-- marks: 97 313 647 -->
+<description>
+template: {id: test-bg-s3a-rooftop-tanks, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64"><canvas id="cv"></canvas></div>
+
+<div rect="4,17,184,26"><text style="font-family: pixel16; text-align: center; color: #defaff">MÁI ĐÊM</text></div>
+<script for="cv">
+import { setup, step, paint } from "bg/s3a-rooftop-tanks";
+function init() { setup(cv.w, cv.h, 0, 8900ms); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>
+</scene>

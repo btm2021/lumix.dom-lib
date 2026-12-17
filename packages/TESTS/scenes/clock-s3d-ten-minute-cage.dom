@@ -1,0 +1,23 @@
+<!-- dom 2.0 -->
+<!-- clock/s3d-ten-minute-cage | marks: 66 205 661 -->
+<description>
+template: {id: test-clock-s3d-ten-minute-cage, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #0c1420"></div>
+<div rect="10,3,172,12" style="background: #263c51"></div>
+<div rect="16,50,11,2" style="background: #263c51"></div>
+<div rect="165,50,11,2" style="background: #263c51"></div>
+<div rect="16,51,6,4" style="background: #86b7cc"></div>
+<div rect="170,51,6,4" style="background: #86b7cc"></div>
+<div rect="13,2,166,13"><text id="badge" style="font-family: pixel8; text-align: center; color: #86b7cc">C04  TEN-MINUTE CAGE</text></div>
+<div rect="11,17,170,26"><text id="readout" max="24" style="font-family: pixel16; text-align: center; color: #e4f1e9">--:--:--</text></div>
+<div rect="16,46,160,13"><text id="subline" max="30" style="font-family: pixel8; text-align: center; color: #e4f1e9">TEN-MIN BLOCK</text></div>
+</scene>
+<script>
+import { s3d_ten_minute_cage_setup, s3d_ten_minute_cage_tick } from "clock/s3d-ten-minute-cage";
+function init() { s3d_ten_minute_cage_setup(#readout, #subline); }
+function update(dt: time) { s3d_ten_minute_cage_tick(); }
+</script>

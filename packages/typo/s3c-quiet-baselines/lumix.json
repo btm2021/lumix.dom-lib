@@ -1,0 +1,38 @@
+{
+  "name": "typo/s3c-quiet-baselines",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Interleaved glyph rows trade subtle up/down motion with a pause at the fully aligned baseline.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tempo",
+      "type": "int",
+      "default": 7400,
+      "label": "Chu kỳ (ms)",
+      "min": 3000,
+      "max": 12000
+    },
+    {
+      "name": "depth",
+      "type": "int",
+      "default": 5,
+      "label": "Biên độ (px hoặc mức nhấn)",
+      "min": 2,
+      "max": 9
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s3c-quiet-baselines",
+    "functions": [
+      "s3c_quiet_baselines_add",
+      "s3c_quiet_baselines_setup",
+      "s3c_quiet_baselines_step"
+    ],
+    "setup": "s3c_quiet_baselines_setup",
+    "step": "s3c_quiet_baselines_step"
+  },
+  "requires": {}
+}

@@ -1,0 +1,30 @@
+{
+  "name": "fx/s3b-wind-map",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Four wind streamlines bend around a fixed mountain block and carry short directional marks.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 8700,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "s3b-wind-map",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

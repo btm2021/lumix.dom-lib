@@ -1,0 +1,30 @@
+{
+  "name": "fx/s3b-thaw-slab",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "An ice slab splits into four blocks; wedge highlights and melt marks reveal gaps without full-screen flashes.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 10400,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "s3b-thaw-slab",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

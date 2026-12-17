@@ -1,0 +1,20 @@
+{
+  "name": "clock/s3d-octal-register",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A digital register writes hours and minutes in decimal and encodes seconds in octal",
+  "script": "index.djs",
+  "native": [],
+  "params": [],
+  "register": {
+    "kind": "clock",
+    "name": "s3d-octal-register",
+    "functions": [
+      "s3d_octal_register_setup",
+      "s3d_octal_register_tick"
+    ],
+    "setup": "s3d_octal_register_setup",
+    "tick": "s3d_octal_register_tick"
+  },
+  "requires": {}
+}

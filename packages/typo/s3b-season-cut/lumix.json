@@ -1,0 +1,31 @@
+{
+  "name": "typo/s3b-season-cut",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "The front and rear halves trade two-season color bands with alternating hanger offsets and subdued inactive ink.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 10200,
+      "min": 2200,
+      "max": 14000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s3b-season-cut",
+    "add": "s3b_season_cut_add",
+    "setup": "s3b_season_cut_setup",
+    "step": "s3b_season_cut_step",
+    "functions": [
+      "s3b_season_cut_add",
+      "s3b_season_cut_setup",
+      "s3b_season_cut_step"
+    ]
+  },
+  "requires": {}
+}

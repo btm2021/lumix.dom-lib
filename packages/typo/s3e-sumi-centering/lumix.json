@@ -1,0 +1,41 @@
+{
+  "name": "typo/s3e-sumi-centering",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "Glyphs compress toward the midpoint and return at different opacities.",
+  "native": [],
+  "params": [
+    {
+      "name": "baseIn",
+      "type": "color",
+      "default": "#93b59a",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "highlight",
+      "type": "color",
+      "default": "#f0d5a4",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "cycle",
+      "type": "time",
+      "default": 3860,
+      "label": "Chu kỳ (ms)",
+      "min": 1800,
+      "max": 10000
+    }
+  ],
+  "register": {
+    "name": "s3e-sumi-centering",
+    "kind": "text-effect",
+    "functions": [
+      "s3e_sumi_centering_add",
+      "s3e_sumi_centering_setup",
+      "s3e_sumi_centering_step"
+    ],
+    "step": "s3e_sumi_centering_step"
+  },
+  "requires": {}
+}

@@ -1,0 +1,41 @@
+{
+  "name": "typo/s3e-price-strike",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "A moving pair of half-height banks stagger the price into place without replacing it.",
+  "native": [],
+  "params": [
+    {
+      "name": "baseIn",
+      "type": "color",
+      "default": "#e7b884",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "highlight",
+      "type": "color",
+      "default": "#fff3c7",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "cycle",
+      "type": "time",
+      "default": 3160,
+      "label": "Chu kỳ (ms)",
+      "min": 1800,
+      "max": 10000
+    }
+  ],
+  "register": {
+    "name": "s3e-price-strike",
+    "kind": "text-effect",
+    "functions": [
+      "s3e_price_strike_add",
+      "s3e_price_strike_setup",
+      "s3e_price_strike_step"
+    ],
+    "step": "s3e_price_strike_step"
+  },
+  "requires": {}
+}

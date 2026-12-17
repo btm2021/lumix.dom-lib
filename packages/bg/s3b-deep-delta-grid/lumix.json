@@ -1,0 +1,30 @@
+{
+  "name": "bg/s3b-deep-delta-grid",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Tidal delta channels widen and narrow across a shaded basin while keeping the center available for copy.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 16500,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "s3b-deep-delta-grid",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

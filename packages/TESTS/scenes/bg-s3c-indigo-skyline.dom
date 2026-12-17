@@ -1,0 +1,17 @@
+<!-- dom 2.0 -->
+<!-- marks: 68 197 433 -->
+<description>
+template: {id: test-bg-s3c-indigo-skyline, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64"><canvas id="cv"></canvas></div>
+<script for="cv">
+import { setup, step, paint } from "bg/s3c-indigo-skyline";
+function init() { setup(cv.w, cv.h, 2, 10400); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>
+<div rect="12,20,168,26"><text style="font-family: pixel16; color: #f2e4ca; text-align: center">NHÀ IN</text></div>
+</scene>

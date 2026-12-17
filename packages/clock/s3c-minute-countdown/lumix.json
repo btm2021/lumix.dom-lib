@@ -1,0 +1,21 @@
+{
+  "name": "clock/s3c-minute-countdown",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Pairs civil time with a countdown that rolls from sixty seconds to one at each minute boundary.",
+  "script": "index.djs",
+  "native": [],
+  "params": [],
+  "register": {
+    "kind": "clock",
+    "name": "s3c-minute-countdown",
+    "functions": [
+      "s3c_minute_countdown_setup",
+      "s3c_minute_countdown_tick",
+      "s3c_minute_countdown_set_sample"
+    ],
+    "setup": "s3c_minute_countdown_setup",
+    "step": "s3c_minute_countdown_tick"
+  },
+  "requires": {}
+}

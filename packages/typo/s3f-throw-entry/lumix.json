@@ -1,0 +1,28 @@
+{
+  "name": "typo/s3f-throw-entry",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Throw Entry animates independent LED glyphs with broadcast timing and a readable resting phase.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 4200,
+      "label": "Chu kỳ (mili giây)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s3f-throw-entry",
+    "setup": "s3f_throw_entry_setup",
+    "step": "s3f_throw_entry_step",
+    "functions": [
+      "s3f_throw_entry_add",
+      "s3f_throw_entry_setup",
+      "s3f_throw_entry_step"
+    ]
+  },
+  "requires": {}
+}

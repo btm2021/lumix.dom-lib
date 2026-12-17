@@ -1,0 +1,20 @@
+<!-- dom 2.0 -->
+<!-- marks: 47 163 359 -->
+<description>
+template: {id: test-clock-s3e-counter-elapsed, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #2a2b26"></div>
+<div rect="8,30,9,2" style="background: #e4c79d"></div>
+<div rect="175,30,9,2" style="background: #a5b383"></div>
+<div rect="17,54,158,1" style="background: #e4c79d"></div>
+<div rect="0,15,192,26"><text id="digital" max="18" style="font-family: pixel16; text-align: center; color: #e4c79d">00:00:00</text></div>
+<div rect="0,43,192,13"><text id="caption" style="font-family: pixel8; text-align: center; color: #a5b383">ĐÃ MỞ QUẦY · TỪ 08:00</text></div>
+</scene>
+<script>
+import { s3e_counter_elapsed_setup, s3e_counter_elapsed_tick } from "clock/s3e-counter-elapsed";
+function init() { s3e_counter_elapsed_setup(#digital); }
+function update(dt: time) { s3e_counter_elapsed_tick(); }
+</script>

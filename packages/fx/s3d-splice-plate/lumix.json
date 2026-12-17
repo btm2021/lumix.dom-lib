@@ -1,0 +1,35 @@
+{
+  "name": "fx/s3d-splice-plate",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Two overlapping tape fields exchange a registration slot at the midpoint; opaque canvas tuned for low-resolution LED panels.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 5400,
+      "min": 2400,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "s3d-splice-plate",
+    "functions": [
+      "setup",
+      "step",
+      "paint"
+    ],
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

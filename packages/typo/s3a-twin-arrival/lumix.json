@@ -1,0 +1,38 @@
+{
+  "name": "typo/s3a-twin-arrival",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Two traveling light accents approach the midpoint from opposite sides.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "base",
+      "type": "color",
+      "default": "#7dc6a4",
+      "label": "Màu nền chữ"
+    },
+    {
+      "name": "accent",
+      "type": "color",
+      "default": "#caf5df",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 8900,
+      "min": 3600,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s3a-twin-arrival",
+    "add": "s3a_twin_arrival_add",
+    "setup": "s3a_twin_arrival_setup",
+    "step": "s3a_twin_arrival_step"
+  },
+  "requires": {}
+}

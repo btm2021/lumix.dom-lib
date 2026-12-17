@@ -1,0 +1,21 @@
+{
+  "name": "clock/s3c-minute-rail",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A two-line ledger pairs civil time with a minute-of-day counter and live seconds.",
+  "script": "index.djs",
+  "native": [],
+  "params": [],
+  "register": {
+    "kind": "clock",
+    "name": "s3c-minute-rail",
+    "functions": [
+      "s3c_minute_rail_setup",
+      "s3c_minute_rail_tick",
+      "s3c_minute_rail_set_sample"
+    ],
+    "setup": "s3c_minute_rail_setup",
+    "step": "s3c_minute_rail_tick"
+  },
+  "requires": {}
+}

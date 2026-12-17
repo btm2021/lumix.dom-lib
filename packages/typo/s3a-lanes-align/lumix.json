@@ -1,0 +1,38 @@
+{
+  "name": "typo/s3a-lanes-align",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A split title converges from two shallow diagonal lanes and holds in alignment.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "base",
+      "type": "color",
+      "default": "#b3aa77",
+      "label": "Màu nền chữ"
+    },
+    {
+      "name": "accent",
+      "type": "color",
+      "default": "#fff2ad",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 8500,
+      "min": 3600,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s3a-lanes-align",
+    "add": "s3a_lanes_align_add",
+    "setup": "s3a_lanes_align_setup",
+    "step": "s3a_lanes_align_step"
+  },
+  "requires": {}
+}

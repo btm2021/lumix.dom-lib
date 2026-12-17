@@ -1,0 +1,20 @@
+<!-- dom 2.0 -->
+<!-- marks: 47 163 359 -->
+<description>
+template: {id: test-clock-s3e-night-market-12h, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #322236"></div>
+<div rect="10,11,1,42" style="background: #e8bbc9"></div>
+<div rect="181,11,1,42" style="background: #e0a985"></div>
+<div rect="16,55,160,2" style="background: #e8bbc9"></div>
+<div rect="0,15,192,26"><text id="digital" max="18" style="font-family: pixel16; text-align: center; color: #e8bbc9">00:00:00</text></div>
+<div rect="0,43,192,13"><text id="caption" style="font-family: pixel8; text-align: center; color: #e0a985">PHỐ ĐÊM · AM / PM</text></div>
+</scene>
+<script>
+import { s3e_night_market_12h_setup, s3e_night_market_12h_tick } from "clock/s3e-night-market-12h";
+function init() { s3e_night_market_12h_setup(#digital); }
+function update(dt: time) { s3e_night_market_12h_tick(); }
+</script>

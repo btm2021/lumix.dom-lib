@@ -1,0 +1,30 @@
+{
+  "name": "fx/s3b-blossom-calendar",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A flower opens in quadrant order with progressively longer petals and a small rhythmic center badge.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 10100,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "s3b-blossom-calendar",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}
