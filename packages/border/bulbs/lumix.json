@@ -1,0 +1,65 @@
+{
+  "name": "border/bulbs",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Round multicolour bulbs spaced along the canvas edge on a thin wire; the colours shift one bulb along every beat (imports border/ring)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "pal",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 3,
+      "label": "Bộ màu",
+      "options": [
+        "festive",
+        "warm",
+        "cool",
+        "candy"
+      ]
+    },
+    {
+      "name": "size",
+      "type": "int",
+      "default": 3,
+      "min": 3,
+      "max": 5,
+      "label": "Cỡ bóng (px)"
+    },
+    {
+      "name": "gap",
+      "type": "int",
+      "default": 10,
+      "min": 6,
+      "max": 24,
+      "label": "Khoảng cách (px)"
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 600,
+      "min": 150,
+      "max": 3000,
+      "label": "Nhịp đổi màu (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "bulbs",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "cost": {
+    "card_vm_steps_max": 188,
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 1220,
+    "measured": "devkit check + dpv_play 2026-12-17, border-bulbs.dom, 1000 frames"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "name": "border/ticks",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Ruler ticks scrolling along the top and bottom edges in opposite directions, long marks every few ticks (imports border/ring)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "g",
+      "type": "enum",
+      "default": 4,
+      "min": 0,
+      "max": 7,
+      "label": "Màu sáng",
+      "options": [
+        "gold",
+        "red",
+        "green",
+        "blue",
+        "white",
+        "pink",
+        "cyan",
+        "orange"
+      ]
+    },
+    {
+      "name": "speed",
+      "type": "int",
+      "default": 12,
+      "min": -60,
+      "max": 60,
+      "label": "Tốc độ (px/s)"
+    },
+    {
+      "name": "gap",
+      "type": "int",
+      "default": 8,
+      "min": 4,
+      "max": 16,
+      "label": "Khoảng cách vạch (px)"
+    },
+    {
+      "name": "every",
+      "type": "int",
+      "default": 5,
+      "min": 2,
+      "max": 10,
+      "label": "Vạch dài mỗi N vạch"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "ticks",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "cost": {
+    "card_vm_steps_max": 107,
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 1580,
+    "measured": "devkit check + dpv_play 2026-12-17, border-ticks.dom, 1000 frames"
+  }
+}

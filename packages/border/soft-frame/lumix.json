@@ -1,0 +1,61 @@
+{
+  "name": "border/soft-frame",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Soft rounded frame of four glowing lines (dim, bright, medium, faint) with cut corners, breathing very gently (imports border/ring)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "g",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 7,
+      "label": "Màu sáng",
+      "options": [
+        "gold",
+        "red",
+        "green",
+        "blue",
+        "white",
+        "pink",
+        "cyan",
+        "orange"
+      ]
+    },
+    {
+      "name": "rad",
+      "type": "int",
+      "default": 4,
+      "min": 1,
+      "max": 8,
+      "label": "Bán kính góc (px)"
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 5000,
+      "min": 2000,
+      "max": 12000,
+      "label": "Chu kỳ thở (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "soft-frame",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "cost": {
+    "card_vm_steps_max": 182,
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 7012,
+    "measured": "devkit check + dpv_play 2026-12-17, border-soft-frame.dom, 1000 frames"
+  }
+}

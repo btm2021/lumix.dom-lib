@@ -1,0 +1,59 @@
+{
+  "name": "border/gold-frame",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Luxurious double gold frame with studded corners and a slow glint running along the outer line (imports border/ring)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "g",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 7,
+      "label": "Màu khung",
+      "options": [
+        "gold",
+        "red",
+        "green",
+        "blue",
+        "white",
+        "pink",
+        "cyan",
+        "orange"
+      ]
+    },
+    {
+      "name": "speed",
+      "type": "int",
+      "default": 40,
+      "min": 0,
+      "max": 120,
+      "label": "Tốc độ vệt sáng (px/s, 0 = tắt)"
+    },
+    {
+      "name": "studs",
+      "type": "bool",
+      "default": true,
+      "label": "Đinh ở góc"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "gold-frame",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "cost": {
+    "card_vm_steps_max": 93,
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 3912,
+    "measured": "devkit check + dpv_play 2026-12-17, border-gold-frame.dom, 1000 frames"
+  }
+}

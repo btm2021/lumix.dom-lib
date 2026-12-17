@@ -1,0 +1,57 @@
+{
+  "name": "border/xmas",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Christmas light garlands swagged along the top and bottom edges with twinkling coloured bulbs on a dim green wire (imports border/ring)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "pal",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 3,
+      "label": "Bộ màu",
+      "options": [
+        "festive",
+        "warm",
+        "cool",
+        "candy"
+      ]
+    },
+    {
+      "name": "span",
+      "type": "int",
+      "default": 24,
+      "min": 16,
+      "max": 48,
+      "label": "Độ rộng mỗi nhịp võng (px)"
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 500,
+      "min": 200,
+      "max": 2000,
+      "label": "Nhịp nhấp nháy (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "xmas",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "cost": {
+    "card_vm_steps_max": 235,
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 2400,
+    "measured": "devkit check + dpv_play 2026-12-17, border-xmas.dom, 1000 frames"
+  }
+}

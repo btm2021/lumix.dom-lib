@@ -1,0 +1,69 @@
+{
+  "name": "border/draw-on",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "The frame draws itself clockwise from the top left with a bright tip, holds, then erases itself in the same direction (imports border/ring)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "g",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 7,
+      "label": "Màu sáng",
+      "options": [
+        "gold",
+        "red",
+        "green",
+        "blue",
+        "white",
+        "pink",
+        "cyan",
+        "orange"
+      ]
+    },
+    {
+      "name": "thick",
+      "type": "int",
+      "default": 2,
+      "min": 1,
+      "max": 3,
+      "label": "Độ dày (px)"
+    },
+    {
+      "name": "speed",
+      "type": "int",
+      "default": 90,
+      "min": 20,
+      "max": 250,
+      "label": "Tốc độ (px/s)"
+    },
+    {
+      "name": "hold",
+      "type": "int",
+      "default": 1000,
+      "min": 200,
+      "max": 5000,
+      "label": "Giữ khung đầy (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "draw-on",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "cost": {
+    "card_vm_steps_max": 145,
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 4568,
+    "measured": "devkit check + dpv_play 2026-12-17, border-draw-on.dom, 1000 frames"
+  }
+}

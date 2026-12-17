@@ -1,0 +1,61 @@
+{
+  "name": "border/breathe",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Frame that breathes: its thickness and brightness swell and ebb smoothly, one cycle every few seconds (imports border/ring)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "g",
+      "type": "enum",
+      "default": 3,
+      "min": 0,
+      "max": 7,
+      "label": "Màu sáng",
+      "options": [
+        "gold",
+        "red",
+        "green",
+        "blue",
+        "white",
+        "pink",
+        "cyan",
+        "orange"
+      ]
+    },
+    {
+      "name": "tmax",
+      "type": "int",
+      "default": 3,
+      "min": 2,
+      "max": 5,
+      "label": "Độ dày tối đa (px)"
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 4000,
+      "min": 1500,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "breathe",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "cost": {
+    "card_vm_steps_max": 96,
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 3632,
+    "measured": "devkit check + dpv_play 2026-12-17, border-breathe.dom, 1000 frames"
+  }
+}

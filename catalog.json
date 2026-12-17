@@ -1690,6 +1690,125 @@
    "tag": "border/blink@0.1.0"
   },
   {
+   "name": "border/breathe",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Frame that breathes: its thickness and brightness swell and ebb smoothly, one cycle every few seconds (imports border/ring)",
+   "register": "border",
+   "params": [
+    {
+     "name": "g",
+     "type": "enum",
+     "default": 3,
+     "min": 0,
+     "max": 7,
+     "label": "Màu sáng",
+     "options": [
+      "gold",
+      "red",
+      "green",
+      "blue",
+      "white",
+      "pink",
+      "cyan",
+      "orange"
+     ]
+    },
+    {
+     "name": "tmax",
+     "type": "int",
+     "default": 3,
+     "min": 2,
+     "max": 5,
+     "label": "Độ dày tối đa (px)"
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 4000,
+     "min": 1500,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, g: int, tmax_: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 96,
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 3632,
+    "measured": "devkit check + dpv_play 2026-12-17, border-breathe.dom, 1000 frames"
+   },
+   "preview": "packages/border/breathe/preview.png",
+   "tag": "border/breathe@0.1.0"
+  },
+  {
+   "name": "border/bulbs",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Round multicolour bulbs spaced along the canvas edge on a thin wire; the colours shift one bulb along every beat (imports border/ring)",
+   "register": "border",
+   "params": [
+    {
+     "name": "pal",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "festive",
+      "warm",
+      "cool",
+      "candy"
+     ]
+    },
+    {
+     "name": "size",
+     "type": "int",
+     "default": 3,
+     "min": 3,
+     "max": 5,
+     "label": "Cỡ bóng (px)"
+    },
+    {
+     "name": "gap",
+     "type": "int",
+     "default": 10,
+     "min": 6,
+     "max": 24,
+     "label": "Khoảng cách (px)"
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 600,
+     "min": 150,
+     "max": 3000,
+     "label": "Nhịp đổi màu (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Pal { festive, warm, cool, candy }",
+    "function setup(w: int, h: int, palv: int, size: int, gap: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 188,
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 1220,
+    "measured": "devkit check + dpv_play 2026-12-17, border-bulbs.dom, 1000 frames"
+   },
+   "preview": "packages/border/bulbs/preview.png",
+   "tag": "border/bulbs@0.1.0"
+  },
+  {
    "name": "border/chase",
    "kind": "border",
    "version": "2.0.0",
@@ -1755,6 +1874,284 @@
    },
    "preview": null,
    "tag": "border/chase@2.0.0"
+  },
+  {
+   "name": "border/checker",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Two-row chequered border, squares of one glow on another, scrolling slowly like a racing flag (imports border/ring)",
+   "register": "border",
+   "params": [
+    {
+     "name": "g",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 7,
+     "label": "Màu ô",
+     "options": [
+      "gold",
+      "red",
+      "green",
+      "blue",
+      "white",
+      "pink",
+      "cyan",
+      "orange"
+     ]
+    },
+    {
+     "name": "g2",
+     "type": "enum",
+     "default": 4,
+     "min": 0,
+     "max": 7,
+     "label": "Màu nền ô",
+     "options": [
+      "gold",
+      "red",
+      "green",
+      "blue",
+      "white",
+      "pink",
+      "cyan",
+      "orange"
+     ]
+    },
+    {
+     "name": "sq",
+     "type": "int",
+     "default": 2,
+     "min": 2,
+     "max": 4,
+     "label": "Cạnh ô vuông (px)"
+    },
+    {
+     "name": "speed",
+     "type": "int",
+     "default": 10,
+     "min": -40,
+     "max": 40,
+     "label": "Tốc độ (px/s, âm = ngược)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, g: int, g2: int, sqv: int, speed: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 644,
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 2484,
+    "measured": "devkit check + dpv_play 2026-12-17, border-checker.dom, 1000 frames"
+   },
+   "preview": "packages/border/checker/preview.png",
+   "tag": "border/checker@0.1.0"
+  },
+  {
+   "name": "border/comet",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "One to four comets circling the canvas edge, each a bright head with a fading tail of 7 levels (imports border/ring)",
+   "register": "border",
+   "params": [
+    {
+     "name": "g",
+     "type": "enum",
+     "default": 6,
+     "min": 0,
+     "max": 7,
+     "label": "Màu sáng",
+     "options": [
+      "gold",
+      "red",
+      "green",
+      "blue",
+      "white",
+      "pink",
+      "cyan",
+      "orange"
+     ]
+    },
+    {
+     "name": "thick",
+     "type": "int",
+     "default": 2,
+     "min": 1,
+     "max": 3,
+     "label": "Độ dày (px)"
+    },
+    {
+     "name": "n",
+     "type": "int",
+     "default": 2,
+     "min": 1,
+     "max": 4,
+     "label": "Số sao chổi"
+    },
+    {
+     "name": "tail",
+     "type": "int",
+     "default": 5,
+     "min": 2,
+     "max": 8,
+     "label": "Độ dài mỗi nấc đuôi (px)"
+    },
+    {
+     "name": "speed",
+     "type": "int",
+     "default": 48,
+     "min": -120,
+     "max": 120,
+     "label": "Tốc độ (px/s, âm = ngược)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, g: int, thick: int, n: int, tail: int, speed: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 136,
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 4536,
+    "measured": "devkit check + dpv_play 2026-12-17, border-comet.dom, 1000 frames"
+   },
+   "preview": "packages/border/comet/preview.png",
+   "tag": "border/comet@0.1.0"
+  },
+  {
+   "name": "border/converge",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Two comets leave the top centre in opposite directions and meet at the bottom centre, where the frame glows and fades (imports border/ring)",
+   "register": "border",
+   "params": [
+    {
+     "name": "g",
+     "type": "enum",
+     "default": 6,
+     "min": 0,
+     "max": 7,
+     "label": "Màu sáng",
+     "options": [
+      "gold",
+      "red",
+      "green",
+      "blue",
+      "white",
+      "pink",
+      "cyan",
+      "orange"
+     ]
+    },
+    {
+     "name": "thick",
+     "type": "int",
+     "default": 2,
+     "min": 1,
+     "max": 3,
+     "label": "Độ dày (px)"
+    },
+    {
+     "name": "tail",
+     "type": "int",
+     "default": 5,
+     "min": 2,
+     "max": 8,
+     "label": "Độ dài mỗi nấc đuôi (px)"
+    },
+    {
+     "name": "speed",
+     "type": "int",
+     "default": 70,
+     "min": 20,
+     "max": 120,
+     "label": "Tốc độ (px/s)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, g: int, thick: int, tail: int, speed: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 166,
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 10844,
+    "measured": "devkit check + dpv_play 2026-12-17, border-converge.dom, 1000 frames"
+   },
+   "preview": "packages/border/converge/preview.png",
+   "tag": "border/converge@0.1.0"
+  },
+  {
+   "name": "border/corner-hop",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "A bright L-shaped bracket hops from corner to corner clockwise, each fading slowly after it leaves (imports border/ring)",
+   "register": "border",
+   "params": [
+    {
+     "name": "g",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 7,
+     "label": "Màu sáng",
+     "options": [
+      "gold",
+      "red",
+      "green",
+      "blue",
+      "white",
+      "pink",
+      "cyan",
+      "orange"
+     ]
+    },
+    {
+     "name": "arm",
+     "type": "int",
+     "default": 12,
+     "min": 4,
+     "max": 24,
+     "label": "Độ dài cạnh góc (px)"
+    },
+    {
+     "name": "thick",
+     "type": "int",
+     "default": 2,
+     "min": 1,
+     "max": 3,
+     "label": "Độ dày (px)"
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 800,
+     "min": 300,
+     "max": 3000,
+     "label": "Nhịp nhảy (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, g: int, armv: int, thick: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 56,
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 7524,
+    "measured": "devkit check + dpv_play 2026-12-17, border-corner-hop.dom, 1000 frames"
+   },
+   "preview": "packages/border/corner-hop/preview.png",
+   "tag": "border/corner-hop@0.1.0"
   },
   {
    "name": "border/corners",
@@ -1837,6 +2234,406 @@
    "tag": "border/corners@0.1.0"
   },
   {
+   "name": "border/dash-march",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Marching ants: dashes of one colour crawling around the canvas edge over a frame of a second colour (imports border/ring)",
+   "register": "border",
+   "params": [
+    {
+     "name": "g",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 7,
+     "label": "Màu nét",
+     "options": [
+      "gold",
+      "red",
+      "green",
+      "blue",
+      "white",
+      "pink",
+      "cyan",
+      "orange"
+     ]
+    },
+    {
+     "name": "g2",
+     "type": "enum",
+     "default": 3,
+     "min": 0,
+     "max": 7,
+     "label": "Màu nền khung",
+     "options": [
+      "gold",
+      "red",
+      "green",
+      "blue",
+      "white",
+      "pink",
+      "cyan",
+      "orange"
+     ]
+    },
+    {
+     "name": "thick",
+     "type": "int",
+     "default": 1,
+     "min": 1,
+     "max": 4,
+     "label": "Độ dày (px)"
+    },
+    {
+     "name": "dashv",
+     "type": "int",
+     "default": 4,
+     "min": 2,
+     "max": 16,
+     "label": "Độ dài nét (px)"
+    },
+    {
+     "name": "speed",
+     "type": "int",
+     "default": 12,
+     "min": -60,
+     "max": 60,
+     "label": "Tốc độ (px/s, âm = ngược)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, g: int, g2: int, thick: int, dashv: int, speed: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 170,
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 1700,
+    "measured": "devkit check + dpv_play 2026-12-17, border-dash-march.dom, 1000 frames"
+   },
+   "preview": "packages/border/dash-march/preview.png",
+   "tag": "border/dash-march@0.1.0"
+  },
+  {
+   "name": "border/double-line",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Two nested 1 px frames with dashes running in opposite directions, outer in one glow and inner in another (imports border/ring)",
+   "register": "border",
+   "params": [
+    {
+     "name": "g",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 7,
+     "label": "Màu viền ngoài",
+     "options": [
+      "gold",
+      "red",
+      "green",
+      "blue",
+      "white",
+      "pink",
+      "cyan",
+      "orange"
+     ]
+    },
+    {
+     "name": "g2",
+     "type": "enum",
+     "default": 6,
+     "min": 0,
+     "max": 7,
+     "label": "Màu viền trong",
+     "options": [
+      "gold",
+      "red",
+      "green",
+      "blue",
+      "white",
+      "pink",
+      "cyan",
+      "orange"
+     ]
+    },
+    {
+     "name": "dashv",
+     "type": "int",
+     "default": 6,
+     "min": 2,
+     "max": 16,
+     "label": "Độ dài vạch (px)"
+    },
+    {
+     "name": "speed",
+     "type": "int",
+     "default": 14,
+     "min": -60,
+     "max": 60,
+     "label": "Tốc độ (px/s)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, g: int, g2: int, dashv: int, speed: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 247,
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 2944,
+    "measured": "devkit check + dpv_play 2026-12-17, border-double-line.dom, 1000 frames"
+   },
+   "preview": "packages/border/double-line/preview.png",
+   "tag": "border/double-line@0.1.0"
+  },
+  {
+   "name": "border/draw-on",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "The frame draws itself clockwise from the top left with a bright tip, holds, then erases itself in the same direction (imports border/ring)",
+   "register": "border",
+   "params": [
+    {
+     "name": "g",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 7,
+     "label": "Màu sáng",
+     "options": [
+      "gold",
+      "red",
+      "green",
+      "blue",
+      "white",
+      "pink",
+      "cyan",
+      "orange"
+     ]
+    },
+    {
+     "name": "thick",
+     "type": "int",
+     "default": 2,
+     "min": 1,
+     "max": 3,
+     "label": "Độ dày (px)"
+    },
+    {
+     "name": "speed",
+     "type": "int",
+     "default": 90,
+     "min": 20,
+     "max": 250,
+     "label": "Tốc độ (px/s)"
+    },
+    {
+     "name": "hold",
+     "type": "int",
+     "default": 1000,
+     "min": 200,
+     "max": 5000,
+     "label": "Giữ khung đầy (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, g: int, thick: int, speed: int, holdv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 145,
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 4568,
+    "measured": "devkit check + dpv_play 2026-12-17, border-draw-on.dom, 1000 frames"
+   },
+   "preview": "packages/border/draw-on/preview.png",
+   "tag": "border/draw-on@0.1.0"
+  },
+  {
+   "name": "border/gold-frame",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Luxurious double gold frame with studded corners and a slow glint running along the outer line (imports border/ring)",
+   "register": "border",
+   "params": [
+    {
+     "name": "g",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 7,
+     "label": "Màu khung",
+     "options": [
+      "gold",
+      "red",
+      "green",
+      "blue",
+      "white",
+      "pink",
+      "cyan",
+      "orange"
+     ]
+    },
+    {
+     "name": "speed",
+     "type": "int",
+     "default": 40,
+     "min": 0,
+     "max": 120,
+     "label": "Tốc độ vệt sáng (px/s, 0 = tắt)"
+    },
+    {
+     "name": "studs",
+     "type": "bool",
+     "default": true,
+     "label": "Đinh ở góc"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, g: int, speed: int, studsv: bool)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 93,
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 3912,
+    "measured": "devkit check + dpv_play 2026-12-17, border-gold-frame.dom, 1000 frames"
+   },
+   "preview": "packages/border/gold-frame/preview.png",
+   "tag": "border/gold-frame@0.1.0"
+  },
+  {
+   "name": "border/heartbeat",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Frame that beats like a heart: two quick pulses (lub-dub) then a rest, repeating (imports border/ring)",
+   "register": "border",
+   "params": [
+    {
+     "name": "g",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 7,
+     "label": "Màu sáng",
+     "options": [
+      "gold",
+      "red",
+      "green",
+      "blue",
+      "white",
+      "pink",
+      "cyan",
+      "orange"
+     ]
+    },
+    {
+     "name": "thick",
+     "type": "int",
+     "default": 2,
+     "min": 1,
+     "max": 3,
+     "label": "Độ dày nền (px)"
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 1400,
+     "min": 700,
+     "max": 4000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, g: int, thick: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 96,
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 3656,
+    "measured": "devkit check + dpv_play 2026-12-17, border-heartbeat.dom, 1000 frames"
+   },
+   "preview": "packages/border/heartbeat/preview.png",
+   "tag": "border/heartbeat@0.1.0"
+  },
+  {
+   "name": "border/lightning",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Faint frame with a soft lightning flicker travelling along a random stretch of the edge every few seconds (imports border/ring)",
+   "register": "border",
+   "params": [
+    {
+     "name": "g",
+     "type": "enum",
+     "default": 6,
+     "min": 0,
+     "max": 7,
+     "label": "Màu tia chớp",
+     "options": [
+      "gold",
+      "red",
+      "green",
+      "blue",
+      "white",
+      "pink",
+      "cyan",
+      "orange"
+     ]
+    },
+    {
+     "name": "thick",
+     "type": "int",
+     "default": 2,
+     "min": 1,
+     "max": 3,
+     "label": "Độ dày (px)"
+    },
+    {
+     "name": "length",
+     "type": "int",
+     "default": 56,
+     "min": 16,
+     "max": 128,
+     "label": "Độ dài đoạn loé (px)"
+    },
+    {
+     "name": "gap",
+     "type": "int",
+     "default": 3500,
+     "min": 1000,
+     "max": 10000,
+     "label": "Khoảng cách TB giữa hai lần loé (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, g: int, thick: int, length: int, gap: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 87,
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 10752,
+    "measured": "devkit check + dpv_play 2026-12-17, border-lightning.dom, 1000 frames"
+   },
+   "preview": "packages/border/lightning/preview.png",
+   "tag": "border/lightning@0.1.0"
+  },
+  {
    "name": "border/lights",
    "kind": "border",
    "version": "0.1.0",
@@ -1908,6 +2705,104 @@
    },
    "preview": null,
    "tag": "border/lights@0.1.0"
+  },
+  {
+   "name": "border/neon-on",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Neon frame switching on with a stutter, glowing steadily, then fading out, in a loop (imports border/ring)",
+   "register": "border",
+   "params": [
+    {
+     "name": "g",
+     "type": "enum",
+     "default": 6,
+     "min": 0,
+     "max": 7,
+     "label": "Màu neon",
+     "options": [
+      "gold",
+      "red",
+      "green",
+      "blue",
+      "white",
+      "pink",
+      "cyan",
+      "orange"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 9000,
+     "min": 4000,
+     "max": 30000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, g: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 98,
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 10124,
+    "measured": "devkit check + dpv_play 2026-12-17, border-neon-on.dom, 1000 frames"
+   },
+   "preview": "packages/border/neon-on/preview.png",
+   "tag": "border/neon-on@0.1.0"
+  },
+  {
+   "name": "border/neon-tube",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Neon tube frame: steady soft glow with a short, gentle flicker every few seconds (imports border/ring)",
+   "register": "border",
+   "params": [
+    {
+     "name": "g",
+     "type": "enum",
+     "default": 5,
+     "min": 0,
+     "max": 7,
+     "label": "Màu neon",
+     "options": [
+      "gold",
+      "red",
+      "green",
+      "blue",
+      "white",
+      "pink",
+      "cyan",
+      "orange"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7000,
+     "min": 2000,
+     "max": 20000,
+     "label": "Chu kỳ chập chờn (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, g: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 98,
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 9996,
+    "measured": "devkit check + dpv_play 2026-12-17, border-neon-tube.dom, 1000 frames"
+   },
+   "preview": "packages/border/neon-tube/preview.png",
+   "tag": "border/neon-tube@0.1.0"
   },
   {
    "name": "border/rainbow",
@@ -1992,6 +2887,377 @@
    "cost": null,
    "preview": null,
    "tag": "border/ring@2.0.0"
+  },
+  {
+   "name": "border/shine",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "A glint sweeping once around a dim frame like light on polished metal, then a pause, in a loop (imports border/ring)",
+   "register": "border",
+   "params": [
+    {
+     "name": "g",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 7,
+     "label": "Màu sáng",
+     "options": [
+      "gold",
+      "red",
+      "green",
+      "blue",
+      "white",
+      "pink",
+      "cyan",
+      "orange"
+     ]
+    },
+    {
+     "name": "thick",
+     "type": "int",
+     "default": 2,
+     "min": 1,
+     "max": 3,
+     "label": "Độ dày (px)"
+    },
+    {
+     "name": "width",
+     "type": "int",
+     "default": 6,
+     "min": 3,
+     "max": 16,
+     "label": "Độ rộng lõi (px)"
+    },
+    {
+     "name": "speed",
+     "type": "int",
+     "default": 70,
+     "min": 20,
+     "max": 200,
+     "label": "Tốc độ (px/s)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, g: int, thick: int, width: int, speed: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 98,
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 3980,
+    "measured": "devkit check + dpv_play 2026-12-17, border-shine.dom, 1000 frames"
+   },
+   "preview": "packages/border/shine/preview.png",
+   "tag": "border/shine@0.1.0"
+  },
+  {
+   "name": "border/soft-frame",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Soft rounded frame of four glowing lines (dim, bright, medium, faint) with cut corners, breathing very gently (imports border/ring)",
+   "register": "border",
+   "params": [
+    {
+     "name": "g",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 7,
+     "label": "Màu sáng",
+     "options": [
+      "gold",
+      "red",
+      "green",
+      "blue",
+      "white",
+      "pink",
+      "cyan",
+      "orange"
+     ]
+    },
+    {
+     "name": "rad",
+     "type": "int",
+     "default": 4,
+     "min": 1,
+     "max": 8,
+     "label": "Bán kính góc (px)"
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 5000,
+     "min": 2000,
+     "max": 12000,
+     "label": "Chu kỳ thở (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, g: int, radv: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 182,
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 7012,
+    "measured": "devkit check + dpv_play 2026-12-17, border-soft-frame.dom, 1000 frames"
+   },
+   "preview": "packages/border/soft-frame/preview.png",
+   "tag": "border/soft-frame@0.1.0"
+  },
+  {
+   "name": "border/sparkle-edge",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Little stars twinkling at random places along the canvas edge over a faint frame (imports border/ring)",
+   "register": "border",
+   "params": [
+    {
+     "name": "g",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 7,
+     "label": "Màu sao",
+     "options": [
+      "gold",
+      "red",
+      "green",
+      "blue",
+      "white",
+      "pink",
+      "cyan",
+      "orange"
+     ]
+    },
+    {
+     "name": "count",
+     "type": "int",
+     "default": 20,
+     "min": 4,
+     "max": 32,
+     "label": "Số sao"
+    },
+    {
+     "name": "size",
+     "type": "int",
+     "default": 2,
+     "min": 1,
+     "max": 3,
+     "label": "Cỡ sao (px)"
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 1600,
+     "min": 400,
+     "max": 6000,
+     "label": "Thời gian sống TB (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, g: int, count: int, size: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 105,
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 2288,
+    "measured": "devkit check + dpv_play 2026-12-17, border-sparkle-edge.dom, 1000 frames"
+   },
+   "preview": "packages/border/sparkle-edge/preview.png",
+   "tag": "border/sparkle-edge@0.1.0"
+  },
+  {
+   "name": "border/ticks",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Ruler ticks scrolling along the top and bottom edges in opposite directions, long marks every few ticks (imports border/ring)",
+   "register": "border",
+   "params": [
+    {
+     "name": "g",
+     "type": "enum",
+     "default": 4,
+     "min": 0,
+     "max": 7,
+     "label": "Màu sáng",
+     "options": [
+      "gold",
+      "red",
+      "green",
+      "blue",
+      "white",
+      "pink",
+      "cyan",
+      "orange"
+     ]
+    },
+    {
+     "name": "speed",
+     "type": "int",
+     "default": 12,
+     "min": -60,
+     "max": 60,
+     "label": "Tốc độ (px/s)"
+    },
+    {
+     "name": "gap",
+     "type": "int",
+     "default": 8,
+     "min": 4,
+     "max": 16,
+     "label": "Khoảng cách vạch (px)"
+    },
+    {
+     "name": "every",
+     "type": "int",
+     "default": 5,
+     "min": 2,
+     "max": 10,
+     "label": "Vạch dài mỗi N vạch"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, g: int, speed: int, gapv: int, every: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 107,
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 1580,
+    "measured": "devkit check + dpv_play 2026-12-17, border-ticks.dom, 1000 frames"
+   },
+   "preview": "packages/border/ticks/preview.png",
+   "tag": "border/ticks@0.1.0"
+  },
+  {
+   "name": "border/wave",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Brightness waves travelling around the canvas edge: the frame swells and dims along its length like a ripple (imports border/ring)",
+   "register": "border",
+   "params": [
+    {
+     "name": "g",
+     "type": "enum",
+     "default": 6,
+     "min": 0,
+     "max": 7,
+     "label": "Màu sáng",
+     "options": [
+      "gold",
+      "red",
+      "green",
+      "blue",
+      "white",
+      "pink",
+      "cyan",
+      "orange"
+     ]
+    },
+    {
+     "name": "thick",
+     "type": "int",
+     "default": 2,
+     "min": 1,
+     "max": 4,
+     "label": "Độ dày (px)"
+    },
+    {
+     "name": "wlen",
+     "type": "int",
+     "default": 96,
+     "min": 32,
+     "max": 256,
+     "label": "Bước sóng (px)"
+    },
+    {
+     "name": "speed",
+     "type": "int",
+     "default": 30,
+     "min": -80,
+     "max": 80,
+     "label": "Tốc độ (px/s, âm = ngược)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, g: int, thick: int, wlen: int, speed: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 192,
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 4064,
+    "measured": "devkit check + dpv_play 2026-12-17, border-wave.dom, 1000 frames"
+   },
+   "preview": "packages/border/wave/preview.png",
+   "tag": "border/wave@0.1.0"
+  },
+  {
+   "name": "border/xmas",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Christmas light garlands swagged along the top and bottom edges with twinkling coloured bulbs on a dim green wire (imports border/ring)",
+   "register": "border",
+   "params": [
+    {
+     "name": "pal",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "festive",
+      "warm",
+      "cool",
+      "candy"
+     ]
+    },
+    {
+     "name": "span",
+     "type": "int",
+     "default": 24,
+     "min": 16,
+     "max": 48,
+     "label": "Độ rộng mỗi nhịp võng (px)"
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 500,
+     "min": 200,
+     "max": 2000,
+     "label": "Nhịp nhấp nháy (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Pal { festive, warm, cool, candy }",
+    "function setup(w: int, h: int, palv: int, span: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 235,
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 2400,
+    "measured": "devkit check + dpv_play 2026-12-17, border-xmas.dom, 1000 frames"
+   },
+   "preview": "packages/border/xmas/preview.png",
+   "tag": "border/xmas@0.1.0"
   },
   {
    "name": "clock/countdown",

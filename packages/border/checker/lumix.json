@@ -1,0 +1,79 @@
+{
+  "name": "border/checker",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Two-row chequered border, squares of one glow on another, scrolling slowly like a racing flag (imports border/ring)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "g",
+      "type": "enum",
+      "default": 1,
+      "min": 0,
+      "max": 7,
+      "label": "Màu ô",
+      "options": [
+        "gold",
+        "red",
+        "green",
+        "blue",
+        "white",
+        "pink",
+        "cyan",
+        "orange"
+      ]
+    },
+    {
+      "name": "g2",
+      "type": "enum",
+      "default": 4,
+      "min": 0,
+      "max": 7,
+      "label": "Màu nền ô",
+      "options": [
+        "gold",
+        "red",
+        "green",
+        "blue",
+        "white",
+        "pink",
+        "cyan",
+        "orange"
+      ]
+    },
+    {
+      "name": "sq",
+      "type": "int",
+      "default": 2,
+      "min": 2,
+      "max": 4,
+      "label": "Cạnh ô vuông (px)"
+    },
+    {
+      "name": "speed",
+      "type": "int",
+      "default": 10,
+      "min": -40,
+      "max": 40,
+      "label": "Tốc độ (px/s, âm = ngược)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "checker",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "cost": {
+    "card_vm_steps_max": 644,
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 2484,
+    "measured": "devkit check + dpv_play 2026-12-17, border-checker.dom, 1000 frames"
+  }
+}

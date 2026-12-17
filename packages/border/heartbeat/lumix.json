@@ -1,0 +1,61 @@
+{
+  "name": "border/heartbeat",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Frame that beats like a heart: two quick pulses (lub-dub) then a rest, repeating (imports border/ring)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "g",
+      "type": "enum",
+      "default": 1,
+      "min": 0,
+      "max": 7,
+      "label": "Màu sáng",
+      "options": [
+        "gold",
+        "red",
+        "green",
+        "blue",
+        "white",
+        "pink",
+        "cyan",
+        "orange"
+      ]
+    },
+    {
+      "name": "thick",
+      "type": "int",
+      "default": 2,
+      "min": 1,
+      "max": 3,
+      "label": "Độ dày nền (px)"
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 1400,
+      "min": 700,
+      "max": 4000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "heartbeat",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "cost": {
+    "card_vm_steps_max": 96,
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 3656,
+    "measured": "devkit check + dpv_play 2026-12-17, border-heartbeat.dom, 1000 frames"
+  }
+}

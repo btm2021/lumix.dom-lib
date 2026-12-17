@@ -54,11 +54,11 @@ Không làm gói hạt trùng `<particles preset>` (mưa, tuyết, pháo giấy,
 
 ## border (viền)
 
-- [ ] `border/dash-march` viền nét đứt chạy quanh tấm (kiểu vùng chọn)
-- [ ] `border/double-line` hai viền lồng nhau chạy ngược chiều nhau
-- [ ] `border/sparkle-edge` lấp lánh ngẫu nhiên dọc viền
-- [ ] `border/neon-tube` viền neon sáng dịu, thỉnh thoảng chập chờn
-- [ ] `border/ticks` vạch như thước chạy dọc cạnh trên/dưới
+- [x] `border/dash-march` viền nét đứt chạy quanh tấm (kiểu vùng chọn) (xong: lumix, 0.1.0)
+- [x] `border/double-line` hai viền lồng nhau chạy ngược chiều nhau (xong: lumix, 0.1.0)
+- [x] `border/sparkle-edge` lấp lánh ngẫu nhiên dọc viền (xong: lumix, 0.1.0)
+- [x] `border/neon-tube` viền neon sáng dịu, thỉnh thoảng chập chờn (xong: lumix, 0.1.0)
+- [x] `border/ticks` vạch như thước chạy dọc cạnh trên/dưới (xong: lumix, 0.1.0)
 
 ## clock (đồng hồ)
 

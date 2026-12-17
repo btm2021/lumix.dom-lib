@@ -1,0 +1,87 @@
+{
+  "name": "border/dash-march",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Marching ants: dashes of one colour crawling around the canvas edge over a frame of a second colour (imports border/ring)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "g",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 7,
+      "label": "Màu nét",
+      "options": [
+        "gold",
+        "red",
+        "green",
+        "blue",
+        "white",
+        "pink",
+        "cyan",
+        "orange"
+      ]
+    },
+    {
+      "name": "g2",
+      "type": "enum",
+      "default": 3,
+      "min": 0,
+      "max": 7,
+      "label": "Màu nền khung",
+      "options": [
+        "gold",
+        "red",
+        "green",
+        "blue",
+        "white",
+        "pink",
+        "cyan",
+        "orange"
+      ]
+    },
+    {
+      "name": "thick",
+      "type": "int",
+      "default": 1,
+      "min": 1,
+      "max": 4,
+      "label": "Độ dày (px)"
+    },
+    {
+      "name": "dashv",
+      "type": "int",
+      "default": 4,
+      "min": 2,
+      "max": 16,
+      "label": "Độ dài nét (px)"
+    },
+    {
+      "name": "speed",
+      "type": "int",
+      "default": 12,
+      "min": -60,
+      "max": 60,
+      "label": "Tốc độ (px/s, âm = ngược)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "dash-march",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "cost": {
+    "card_vm_steps_max": 170,
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 1700,
+    "measured": "devkit check + dpv_play 2026-12-17, border-dash-march.dom, 1000 frames"
+  }
+}

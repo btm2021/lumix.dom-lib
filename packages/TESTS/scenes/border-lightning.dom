@@ -1,0 +1,17 @@
+<!-- dom 2.0 -->
+<!-- Test of border/lightning at its default parameters on a full 192x64 canvas. -->
+<!-- marks: 51 60 69 -->
+<description>
+template: {id: test-border-lightning, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="nen" rect="0,0,192,64"><canvas id="cv"></canvas></div>
+</scene>
+<script for="cv" seed="7">
+import { setup, step, paint } from "border/lightning";
+function init() { setup(cv.w, cv.h, 6, 2, 56, 3500); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>

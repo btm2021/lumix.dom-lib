@@ -1,0 +1,53 @@
+{
+  "name": "border/neon-on",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Neon frame switching on with a stutter, glowing steadily, then fading out, in a loop (imports border/ring)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "g",
+      "type": "enum",
+      "default": 6,
+      "min": 0,
+      "max": 7,
+      "label": "Màu neon",
+      "options": [
+        "gold",
+        "red",
+        "green",
+        "blue",
+        "white",
+        "pink",
+        "cyan",
+        "orange"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 9000,
+      "min": 4000,
+      "max": 30000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "neon-on",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "cost": {
+    "card_vm_steps_max": 98,
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 10124,
+    "measured": "devkit check + dpv_play 2026-12-17, border-neon-on.dom, 1000 frames"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "name": "border/double-line",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Two nested 1 px frames with dashes running in opposite directions, outer in one glow and inner in another (imports border/ring)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "g",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 7,
+      "label": "Màu viền ngoài",
+      "options": [
+        "gold",
+        "red",
+        "green",
+        "blue",
+        "white",
+        "pink",
+        "cyan",
+        "orange"
+      ]
+    },
+    {
+      "name": "g2",
+      "type": "enum",
+      "default": 6,
+      "min": 0,
+      "max": 7,
+      "label": "Màu viền trong",
+      "options": [
+        "gold",
+        "red",
+        "green",
+        "blue",
+        "white",
+        "pink",
+        "cyan",
+        "orange"
+      ]
+    },
+    {
+      "name": "dashv",
+      "type": "int",
+      "default": 6,
+      "min": 2,
+      "max": 16,
+      "label": "Độ dài vạch (px)"
+    },
+    {
+      "name": "speed",
+      "type": "int",
+      "default": 14,
+      "min": -60,
+      "max": 60,
+      "label": "Tốc độ (px/s)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "double-line",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "cost": {
+    "card_vm_steps_max": 247,
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 2944,
+    "measured": "devkit check + dpv_play 2026-12-17, border-double-line.dom, 1000 frames"
+  }
+}
