@@ -1,0 +1,44 @@
+{
+  "name": "border/b2-tech-scope-trigger",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Opposed oscilloscope traces show a stepped pulse and a held peak marker, with a free interior on an opaque canvas.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "palette",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 3,
+      "label": "Bộ màu",
+      "options": [
+        "antenna-blue",
+        "amber-signal",
+        "green-phosphor",
+        "night-violet"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 5400,
+      "min": 2800,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "b2-tech-scope-trigger",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

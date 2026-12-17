@@ -1,0 +1,44 @@
+{
+  "name": "border/b2-tech-teleprinter",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Rows of holes feed behind periodically stepping print blocks, recalling a warm electromechanical teleprinter.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "palette",
+      "type": "enum",
+      "default": 1,
+      "min": 0,
+      "max": 3,
+      "label": "Bộ màu",
+      "options": [
+        "antenna-blue",
+        "amber-signal",
+        "green-phosphor",
+        "night-violet"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 6400,
+      "min": 2800,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "b2-tech-teleprinter",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

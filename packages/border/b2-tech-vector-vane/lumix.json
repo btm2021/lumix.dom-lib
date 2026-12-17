@@ -1,0 +1,44 @@
+{
+  "name": "border/b2-tech-vector-vane",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Staggered three-step vanes slide between open and closed silhouettes, evoking a compact workshop airflow meter.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "palette",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 3,
+      "label": "Bộ màu",
+      "options": [
+        "antenna-blue",
+        "amber-signal",
+        "green-phosphor",
+        "night-violet"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 6200,
+      "min": 2800,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "b2-tech-vector-vane",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

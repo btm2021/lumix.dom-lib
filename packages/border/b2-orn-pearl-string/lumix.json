@@ -1,0 +1,44 @@
+{
+  "name": "border/b2-orn-pearl-string",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Pearls of offset sizes hang on a thin strand and catch one moving glint at a time.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "palette",
+      "type": "enum",
+      "default": 2,
+      "min": 0,
+      "max": 3,
+      "label": "Bộ màu",
+      "options": [
+        "gilt-paper",
+        "wine-velvet",
+        "ivory-sage",
+        "lavender-silver"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 8400,
+      "min": 2800,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "b2-orn-pearl-string",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

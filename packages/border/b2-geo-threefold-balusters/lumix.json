@@ -1,0 +1,43 @@
+{
+  "name": "border/b2-geo-threefold-balusters",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Three baluster silhouettes widen in alternating order along an opaque LED frame.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 9300,
+      "min": 3600,
+      "max": 18000,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "theme",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Bảng màu",
+      "options": [
+        "signature",
+        "amber",
+        "ice"
+      ]
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "b2-geo-threefold-balusters",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

@@ -1,0 +1,44 @@
+{
+  "name": "border/b2-orn-cameo-brocade",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Small cameo medallions take turns revealing a thin inner outline beneath a heavier brocade edge.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "palette",
+      "type": "enum",
+      "default": 1,
+      "min": 0,
+      "max": 3,
+      "label": "Bộ màu",
+      "options": [
+        "gilt-paper",
+        "wine-velvet",
+        "ivory-sage",
+        "lavender-silver"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 9100,
+      "min": 2800,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "b2-orn-cameo-brocade",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

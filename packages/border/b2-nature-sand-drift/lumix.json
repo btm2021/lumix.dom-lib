@@ -1,0 +1,43 @@
+{
+  "name": "border/b2-nature-sand-drift",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Low wind-shaped ridges shed bright grains across the rim of an opaque LED canvas.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 9400,
+      "min": 3600,
+      "max": 18000,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "theme",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Bảng màu",
+      "options": [
+        "signature",
+        "amber",
+        "ice"
+      ]
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "b2-nature-sand-drift",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

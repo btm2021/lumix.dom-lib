@@ -1,0 +1,44 @@
+{
+  "name": "border/b2-tech-punch-clock",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A small stamp carriage retracts at each card station, leaving alternating square patterns along both edges.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "palette",
+      "type": "enum",
+      "default": 1,
+      "min": 0,
+      "max": 3,
+      "label": "Bộ màu",
+      "options": [
+        "antenna-blue",
+        "amber-signal",
+        "green-phosphor",
+        "night-violet"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 8800,
+      "min": 2800,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "b2-tech-punch-clock",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

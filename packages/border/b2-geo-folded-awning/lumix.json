@@ -1,0 +1,43 @@
+{
+  "name": "border/b2-geo-folded-awning",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Pleated awning stripes extend from a dry canopy rail on an opaque LED border.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 9700,
+      "min": 3600,
+      "max": 18000,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "theme",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Bảng màu",
+      "options": [
+        "signature",
+        "amber",
+        "ice"
+      ]
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "b2-geo-folded-awning",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

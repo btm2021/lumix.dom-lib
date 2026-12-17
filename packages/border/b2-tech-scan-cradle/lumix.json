@@ -1,0 +1,44 @@
+{
+  "name": "border/b2-tech-scan-cradle",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Compact guide rails hold slowly rocking scanner heads; blue and amber heads run out of phase.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "palette",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 3,
+      "label": "Bộ màu",
+      "options": [
+        "antenna-blue",
+        "amber-signal",
+        "green-phosphor",
+        "night-violet"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 4700,
+      "min": 2800,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "b2-tech-scan-cradle",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

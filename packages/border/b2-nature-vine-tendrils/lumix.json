@@ -1,0 +1,43 @@
+{
+  "name": "border/b2-nature-vine-tendrils",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Climbing vine hooks coil in alternate directions past small fixed nodes on an opaque LED rim.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 10800,
+      "min": 3600,
+      "max": 18000,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "theme",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Bảng màu",
+      "options": [
+        "signature",
+        "amber",
+        "ice"
+      ]
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "b2-nature-vine-tendrils",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}
