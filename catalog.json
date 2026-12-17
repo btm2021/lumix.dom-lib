@@ -64,6 +64,49 @@
    "tag": "bg/aurora@0.1.0"
   },
   {
+   "name": "bg/bamboo",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Segmented bamboo stems with pairs of leaves bending in a travelling gust (opaque canvas, on-card script)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "jade",
+      "lagoon",
+      "tea"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8900,
+     "min": 3600,
+     "max": 24000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, tone: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 980,
+    "measured": "devkit 92cced0, bg-bamboo.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+   },
+   "preview": "packages/bg/bamboo/preview.png",
+   "tag": "bg/bamboo@0.1.0"
+  },
+  {
    "name": "bg/bokeh",
    "kind": "bg",
    "version": "0.1.0",
@@ -174,6 +217,49 @@
    },
    "preview": "packages/bg/breathe/preview.png",
    "tag": "bg/breathe@0.1.0"
+  },
+  {
+   "name": "bg/bricks",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "A travelling diagonal sheen over offset rows of bevelled bricks (opaque canvas, on-card script)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "citrine",
+      "jade",
+      "indigo"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 11700,
+     "min": 3600,
+     "max": 24000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, tone: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 1016,
+    "measured": "devkit 92cced0, bg-bricks.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+   },
+   "preview": "packages/bg/bricks/preview.png",
+   "tag": "bg/bricks@0.1.0"
   },
   {
    "name": "bg/checker",
@@ -300,6 +386,49 @@
    "tag": "bg/chevron@0.1.0"
   },
   {
+   "name": "bg/circuit-board",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Tiny packets travel between solder pads and a central integrated circuit (opaque canvas, on-card script)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "jade",
+      "lagoon",
+      "indigo"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 5600,
+     "min": 3600,
+     "max": 24000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, tone: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 1444,
+    "measured": "devkit 92cced0, bg-circuit-board.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+   },
+   "preview": "packages/bg/circuit-board/preview.png",
+   "tag": "bg/circuit-board@0.1.0"
+  },
+  {
    "name": "bg/clouds",
    "kind": "bg",
    "version": "0.1.0",
@@ -350,6 +479,221 @@
    },
    "preview": "packages/bg/clouds/preview.png",
    "tag": "bg/clouds@0.1.0"
+  },
+  {
+   "name": "bg/coffee-break",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Steam curls above a ceramic cup on a little saucer (opaque canvas, on-card script)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "tea",
+      "rose",
+      "jade"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 6600,
+     "min": 3600,
+     "max": 24000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, tone: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 1460,
+    "measured": "devkit 92cced0, bg-coffee-break.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+   },
+   "preview": "packages/bg/coffee-break/preview.png",
+   "tag": "bg/coffee-break@0.1.0"
+  },
+  {
+   "name": "bg/dot-wave",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "A sheet of rounded pixels rippling vertically as a bright crest moves across it (opaque canvas, on-card script)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "citrine",
+      "orchid"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 5600,
+     "min": 3600,
+     "max": 24000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, tone: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 796,
+    "measured": "devkit 92cced0, bg-dot-wave.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+   },
+   "preview": "packages/bg/dot-wave/preview.png",
+   "tag": "bg/dot-wave@0.1.0"
+  },
+  {
+   "name": "bg/double-helix",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Two molecular strands turning around paired rungs with alternating depth (opaque canvas, on-card script)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "orchid",
+      "jade"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8500,
+     "min": 3600,
+     "max": 24000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, tone: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 748,
+    "measured": "devkit 92cced0, bg-double-helix.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+   },
+   "preview": "packages/bg/double-helix/preview.png",
+   "tag": "bg/double-helix@0.1.0"
+  },
+  {
+   "name": "bg/dunes",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Three silhouettes of drifting sand dunes with parallax and a sunlit ridge (opaque canvas, on-card script)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "tea",
+      "marine",
+      "berry"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 18600,
+     "min": 3600,
+     "max": 24000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, tone: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 884,
+    "measured": "devkit 92cced0, bg-dunes.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+   },
+   "preview": "packages/bg/dunes/preview.png",
+   "tag": "bg/dunes@0.1.0"
+  },
+  {
+   "name": "bg/ferris-wheel",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Eight suspended gondolas turning on a lit observation wheel (opaque canvas, on-card script)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "orchid",
+      "lagoon",
+      "citrine"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 19700,
+     "min": 3600,
+     "max": 24000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, tone: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 1660,
+    "measured": "devkit 92cced0, bg-ferris-wheel.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+   },
+   "preview": "packages/bg/ferris-wheel/preview.png",
+   "tag": "bg/ferris-wheel@0.1.0"
   },
   {
    "name": "bg/field",
@@ -488,6 +832,79 @@
    },
    "preview": "packages/bg/fireflies/preview.png",
    "tag": "bg/fireflies@0.1.0"
+  },
+  {
+   "name": "bg/fish-scales",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Overlapping scales with crescent edges catching a travelling highlight (opaque canvas, on-card script)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "marine",
+      "jade",
+      "tea"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 13500,
+     "min": 3600,
+     "max": 24000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, tone: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 1108,
+    "measured": "devkit 92cced0, bg-fish-scales.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+   },
+   "preview": "packages/bg/fish-scales/preview.png",
+   "tag": "bg/fish-scales@0.1.0"
+  },
+  {
+   "name": "bg/flag-vn",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "A centred Vietnamese flag with a gentle red fabric glint behind its upright gold star (opaque canvas, on-card script)",
+   "register": "background",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8200,
+     "min": 3600,
+     "max": 24000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 1088,
+    "measured": "devkit 92cced0, bg-flag-vn.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+   },
+   "preview": "packages/bg/flag-vn/preview.png",
+   "tag": "bg/flag-vn@0.1.0"
   },
   {
    "name": "bg/glow",
@@ -657,6 +1074,208 @@
    "tag": "bg/grid@0.1.0"
   },
   {
+   "name": "bg/harbor-sails",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Layered sailing boats with two-tone canvas and broken reflections (opaque canvas, on-card script)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "marine",
+      "citrine"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 19300,
+     "min": 3600,
+     "max": 24000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, tone: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 1420,
+    "measured": "devkit 92cced0, bg-harbor-sails.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+   },
+   "preview": "packages/bg/harbor-sails/preview.png",
+   "tag": "bg/harbor-sails@0.1.0"
+  },
+  {
+   "name": "bg/honeycomb",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Hexagonal cells with a narrow pulse of light finding its way along the seams (opaque canvas, on-card script)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "tea",
+      "lagoon",
+      "orchid"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 12500,
+     "min": 3600,
+     "max": 24000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, tone: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 904,
+    "measured": "devkit 92cced0, bg-honeycomb.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+   },
+   "preview": "packages/bg/honeycomb/preview.png",
+   "tag": "bg/honeycomb@0.1.0"
+  },
+  {
+   "name": "bg/kelp-forest",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Ribbon kelp bending in a current below broken shafts of light (opaque canvas, on-card script)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "marine",
+      "jade"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8200,
+     "min": 3600,
+     "max": 24000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, tone: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 1004,
+    "measured": "devkit 92cced0, bg-kelp-forest.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+   },
+   "preview": "packages/bg/kelp-forest/preview.png",
+   "tag": "bg/kelp-forest@0.1.0"
+  },
+  {
+   "name": "bg/koi-stream",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Two koi drifting in opposite directions with swishing fins and white markings (opaque canvas, on-card script)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "marine",
+      "jade",
+      "indigo"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 16200,
+     "min": 3600,
+     "max": 24000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, tone: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 1068,
+    "measured": "devkit 92cced0, bg-koi-stream.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+   },
+   "preview": "packages/bg/koi-stream/preview.png",
+   "tag": "bg/koi-stream@0.1.0"
+  },
+  {
+   "name": "bg/lantern-alley",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Ribbed silk lanterns swaying on a suspended cable with golden tassels (opaque canvas, on-card script)",
+   "register": "background",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 5200,
+     "min": 3600,
+     "max": 24000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 812,
+    "measured": "devkit 92cced0, bg-lantern-alley.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+   },
+   "preview": "packages/bg/lantern-alley/preview.png",
+   "tag": "bg/lantern-alley@0.1.0"
+  },
+  {
    "name": "bg/lava",
    "kind": "bg",
    "version": "0.1.0",
@@ -715,6 +1334,49 @@
    },
    "preview": "packages/bg/lava/preview.png",
    "tag": "bg/lava@0.1.0"
+  },
+  {
+   "name": "bg/lighthouse",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "A tapered coastal beacon casting a slowly tilting beam above the water (opaque canvas, on-card script)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "marine",
+      "indigo",
+      "berry"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 11600,
+     "min": 3600,
+     "max": 24000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, tone: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 1236,
+    "measured": "devkit 92cced0, bg-lighthouse.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+   },
+   "preview": "packages/bg/lighthouse/preview.png",
+   "tag": "bg/lighthouse@0.1.0"
   },
   {
    "name": "bg/matrix",
@@ -945,6 +1607,264 @@
    "tag": "bg/mosaic@0.1.0"
   },
   {
+   "name": "bg/neon-grid",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "A striped half sun above a synthwave floor receding towards the horizon (opaque canvas, on-card script)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "orchid",
+      "indigo",
+      "lagoon"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 5100,
+     "min": 3600,
+     "max": 24000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, tone: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 1040,
+    "measured": "devkit 92cced0, bg-neon-grid.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+   },
+   "preview": "packages/bg/neon-grid/preview.png",
+   "tag": "bg/neon-grid@0.1.0"
+  },
+  {
+   "name": "bg/night-train",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "A lit passenger train sliding across a low viaduct with a moving headlamp (opaque canvas, on-card script)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "marine",
+      "citrine",
+      "jade"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 16400,
+     "min": 3600,
+     "max": 24000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, tone: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 1488,
+    "measured": "devkit 92cced0, bg-night-train.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+   },
+   "preview": "packages/bg/night-train/preview.png",
+   "tag": "bg/night-train@0.1.0"
+  },
+  {
+   "name": "bg/orrery",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "An inclined miniature solar system with three elliptical orbits and a warm central sun (opaque canvas, on-card script)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "indigo",
+      "orchid",
+      "lagoon"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 21500,
+     "min": 3600,
+     "max": 24000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, tone: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 1184,
+    "measured": "devkit 92cced0, bg-orrery.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+   },
+   "preview": "packages/bg/orrery/preview.png",
+   "tag": "bg/orrery@0.1.0"
+  },
+  {
+   "name": "bg/paper-fans",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Folding paper fans opening from offset pivots along the bottom of the panel (opaque canvas, on-card script)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "rose",
+      "jade",
+      "indigo"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 12000,
+     "min": 3600,
+     "max": 24000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, tone: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 980,
+    "measured": "devkit 92cced0, bg-paper-fans.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+   },
+   "preview": "packages/bg/paper-fans/preview.png",
+   "tag": "bg/paper-fans@0.1.0"
+  },
+  {
+   "name": "bg/paper-plane",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "A folded paper plane following a gentle arc with a dashed contrail (opaque canvas, on-card script)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "marine",
+      "jade",
+      "citrine"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 16400,
+     "min": 3600,
+     "max": 24000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, tone: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 1140,
+    "measured": "devkit 92cced0, bg-paper-plane.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+   },
+   "preview": "packages/bg/paper-plane/preview.png",
+   "tag": "bg/paper-plane@0.1.0"
+  },
+  {
+   "name": "bg/piano-keys",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "A small keyboard playing an original looping chord pattern in light (opaque canvas, on-card script)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "indigo",
+      "tea",
+      "berry"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 9800,
+     "min": 3600,
+     "max": 24000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, tone: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 1080,
+    "measured": "devkit 92cced0, bg-piano-keys.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+   },
+   "preview": "packages/bg/piano-keys/preview.png",
+   "tag": "bg/piano-keys@0.1.0"
+  },
+  {
    "name": "bg/plaid",
    "kind": "bg",
    "version": "0.1.0",
@@ -1114,6 +2034,122 @@
    },
    "preview": "packages/bg/pond/preview.png",
    "tag": "bg/pond@0.1.0"
+  },
+  {
+   "name": "bg/prism",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "A pencil of white light split into a gently moving spectrum by a dark prism (opaque canvas, on-card script)",
+   "register": "background",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 10800,
+     "min": 3600,
+     "max": 24000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 840,
+    "measured": "devkit 92cced0, bg-prism.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+   },
+   "preview": "packages/bg/prism/preview.png",
+   "tag": "bg/prism@0.1.0"
+  },
+  {
+   "name": "bg/rays",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Nine broad sunbeams turning through a precomputed angle field (opaque canvas, on-card script)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "citrine",
+      "orchid",
+      "lagoon"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 16600,
+     "min": 3600,
+     "max": 24000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, tone: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 1232,
+    "measured": "devkit 92cced0, bg-rays.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+   },
+   "preview": "packages/bg/rays/preview.png",
+   "tag": "bg/rays@0.1.0"
+  },
+  {
+   "name": "bg/rice-terraces",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Layered rice terraces with narrow irrigation channels catching the evening light (opaque canvas, on-card script)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "jade",
+      "tea",
+      "lagoon"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 14400,
+     "min": 3600,
+     "max": 24000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, tone: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 1096,
+    "measured": "devkit 92cced0, bg-rice-terraces.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+   },
+   "preview": "packages/bg/rice-terraces/preview.png",
+   "tag": "bg/rice-terraces@0.1.0"
   },
   {
    "name": "bg/ripple",
@@ -1471,6 +2507,49 @@
    "tag": "bg/sunset@0.1.0"
   },
   {
+   "name": "bg/suspension-bridge",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "A suspension bridge with two towers, illuminated cables and passing traffic (opaque canvas, on-card script)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "indigo",
+      "marine",
+      "citrine"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 14600,
+     "min": 3600,
+     "max": 24000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, tone: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 1256,
+    "measured": "devkit 92cced0, bg-suspension-bridge.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+   },
+   "preview": "packages/bg/suspension-bridge/preview.png",
+   "tag": "bg/suspension-bridge@0.1.0"
+  },
+  {
    "name": "bg/sweep",
    "kind": "bg",
    "version": "0.1.0",
@@ -1534,6 +2613,208 @@
    },
    "preview": "packages/bg/sweep/preview.png",
    "tag": "bg/sweep@0.1.0"
+  },
+  {
+   "name": "bg/tape-reels",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "A pair of spinning magnetic tape reels joined by a moving strip of tape (opaque canvas, on-card script)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "citrine",
+      "indigo",
+      "lagoon"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 9400,
+     "min": 3600,
+     "max": 24000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, tone: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 1392,
+    "measured": "devkit 92cced0, bg-tape-reels.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+   },
+   "preview": "packages/bg/tape-reels/preview.png",
+   "tag": "bg/tape-reels@0.1.0"
+  },
+  {
+   "name": "bg/tet-pattern",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Five-petal apricot blossoms and diamond knots on a red brocade, glowing in sequence (opaque canvas, on-card script)",
+   "register": "background",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8600,
+     "min": 3600,
+     "max": 24000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 744,
+    "measured": "devkit 92cced0, bg-tet-pattern.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+   },
+   "preview": "packages/bg/tet-pattern/preview.png",
+   "tag": "bg/tet-pattern@0.1.0"
+  },
+  {
+   "name": "bg/tile-flip",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Alternating rows of square shutters turn on edge before revealing their other face (opaque canvas, on-card script)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "orchid",
+      "lagoon",
+      "tea"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 9400,
+     "min": 3600,
+     "max": 24000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, tone: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 1048,
+    "measured": "devkit 92cced0, bg-tile-flip.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+   },
+   "preview": "packages/bg/tile-flip/preview.png",
+   "tag": "bg/tile-flip@0.1.0"
+  },
+  {
+   "name": "bg/vignette",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "A breathing, rounded light well with dark corners framing a central caption (opaque canvas, on-card script)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "indigo",
+      "tea",
+      "lagoon"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 10100,
+     "min": 3600,
+     "max": 24000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, tone: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 1228,
+    "measured": "devkit 92cced0, bg-vignette.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+   },
+   "preview": "packages/bg/vignette/preview.png",
+   "tag": "bg/vignette@0.1.0"
+  },
+  {
+   "name": "bg/vinyl",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "An off-centre vinyl record with grooves, twin rotating highlights and a pickup arm (opaque canvas, on-card script)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "berry",
+      "lagoon",
+      "tea"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 9700,
+     "min": 3600,
+     "max": 24000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, tone: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 1492,
+    "measured": "devkit 92cced0, bg-vinyl.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+   },
+   "preview": "packages/bg/vinyl/preview.png",
+   "tag": "bg/vinyl@0.1.0"
   },
   {
    "name": "bg/waves",
@@ -1607,6 +2888,334 @@
    },
    "preview": null,
    "tag": "bg/waves@0.1.0"
+  },
+  {
+   "name": "bg/wind-farm",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "Slowly rotating three-bladed wind turbines on two distant hills (opaque canvas, on-card script)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "jade",
+      "tea"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 15900,
+     "min": 3600,
+     "max": 24000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, tone: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 1028,
+    "measured": "devkit 92cced0, bg-wind-farm.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+   },
+   "preview": "packages/bg/wind-farm/preview.png",
+   "tag": "bg/wind-farm@0.1.0"
+  },
+  {
+   "name": "bg/zigzag",
+   "kind": "bg",
+   "version": "0.1.0",
+   "description": "An offset herringbone fabric with three coloured bands travelling sideways (opaque canvas, on-card script)",
+   "register": "background",
+   "params": [
+    {
+     "name": "tone",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "jade",
+      "tea",
+      "orchid"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 5600,
+     "min": 3600,
+     "max": 24000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, tone: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": {
+    "scene_pdp_bytes": 1936,
+    "scene_dpv_bytes": 648,
+    "measured": "devkit 92cced0, bg-zigzag.dom, 2026-12-17: 2 x 1000 frames on dp.wasm at 16 ms, zero cutoffs"
+   },
+   "preview": "packages/bg/zigzag/preview.png",
+   "tag": "bg/zigzag@0.1.0"
+  },
+  {
+   "name": "border/accordion",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Four bellows compress and extend in pairs between moving LED stops on an opaque canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "ocean",
+      "amber",
+      "jade",
+      "orchid"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 6200,
+     "min": 3200,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "reverse",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "label": "Chiều diễn hoạt",
+     "options": [
+      "forward",
+      "reverse"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int, reverse: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/accordion/preview.png",
+   "tag": "border/accordion@0.1.0"
+  },
+  {
+   "name": "border/art-deco",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Stepped Deco corners, fluted pillars and a breathing central jewel on an opaque card canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 7,
+     "label": "Cặp màu",
+     "options": [
+      "gold-orange",
+      "jade-gold",
+      "cyan-blue",
+      "pink-cyan",
+      "red-gold",
+      "silver-blue",
+      "pink-gold",
+      "green-cyan"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 5200,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {
+    "border/ring": "2.0.0"
+   },
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/art-deco/preview.png",
+   "tag": "border/art-deco@0.1.0"
+  },
+  {
+   "name": "border/bamboo-poles",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Jointed bamboo poles with pairs of leaves lifting in a breeze on an opaque card canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 7,
+     "label": "Cặp màu",
+     "options": [
+      "gold-orange",
+      "jade-gold",
+      "cyan-blue",
+      "pink-cyan",
+      "red-gold",
+      "silver-blue",
+      "pink-gold",
+      "green-cyan"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 6900,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {
+    "border/ring": "2.0.0"
+   },
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/bamboo-poles/preview.png",
+   "tag": "border/bamboo-poles@0.1.0"
+  },
+  {
+   "name": "border/barcode-belt",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Irregular barcode bars ride a conveyor belt and turn bright while crossing two fixed readers on an opaque canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "ocean",
+      "amber",
+      "jade",
+      "orchid"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8100,
+     "min": 3200,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "reverse",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "label": "Chiều diễn hoạt",
+     "options": [
+      "forward",
+      "reverse"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int, reverse: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/barcode-belt/preview.png",
+   "tag": "border/barcode-belt@0.1.0"
+  },
+  {
+   "name": "border/basket-weave",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Overlapping strips that alternate between over and under in a woven frame on an opaque card canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 7,
+     "label": "Cặp màu",
+     "options": [
+      "gold-orange",
+      "jade-gold",
+      "cyan-blue",
+      "pink-cyan",
+      "red-gold",
+      "silver-blue",
+      "pink-gold",
+      "green-cyan"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 4900,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {
+    "border/ring": "2.0.0"
+   },
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/basket-weave/preview.png",
+   "tag": "border/basket-weave@0.1.0"
   },
   {
    "name": "border/blink",
@@ -1688,6 +3297,98 @@
    },
    "preview": null,
    "tag": "border/blink@0.1.0"
+  },
+  {
+   "name": "border/blueprint",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Drafting grid corners with floating reference marks and sliding dimension lines on an opaque card canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 2,
+     "min": 0,
+     "max": 7,
+     "label": "Cặp màu",
+     "options": [
+      "gold-orange",
+      "jade-gold",
+      "cyan-blue",
+      "pink-cyan",
+      "red-gold",
+      "silver-blue",
+      "pink-gold",
+      "green-cyan"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 5400,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {
+    "border/ring": "2.0.0"
+   },
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/blueprint/preview.png",
+   "tag": "border/blueprint@0.1.0"
+  },
+  {
+   "name": "border/bow-tie",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Twin bows with folding loops and loose ribbon tails on an opaque card canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 6,
+     "min": 0,
+     "max": 7,
+     "label": "Cặp màu",
+     "options": [
+      "gold-orange",
+      "jade-gold",
+      "cyan-blue",
+      "pink-cyan",
+      "red-gold",
+      "silver-blue",
+      "pink-gold",
+      "green-cyan"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 5500,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {
+    "border/ring": "2.0.0"
+   },
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/bow-tie/preview.png",
+   "tag": "border/bow-tie@0.1.0"
   },
   {
    "name": "border/breathe",
@@ -1807,6 +3508,150 @@
    },
    "preview": "packages/border/bulbs/preview.png",
    "tag": "border/bulbs@0.1.0"
+  },
+  {
+   "name": "border/cassette",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Twin cassette spools with turning spokes and a rocking tape meter on an opaque card canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 5,
+     "min": 0,
+     "max": 7,
+     "label": "Cặp màu",
+     "options": [
+      "gold-orange",
+      "jade-gold",
+      "cyan-blue",
+      "pink-cyan",
+      "red-gold",
+      "silver-blue",
+      "pink-gold",
+      "green-cyan"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 4500,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {
+    "border/ring": "2.0.0"
+   },
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/cassette/preview.png",
+   "tag": "border/cassette@0.1.0"
+  },
+  {
+   "name": "border/caterpillar",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Segmented caterpillars inch forward by lifting their middle, then pulling the tail on an opaque LED border.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 2,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "ocean",
+      "amber",
+      "jade",
+      "orchid"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 11900,
+     "min": 3200,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "reverse",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "label": "Chiều diễn hoạt",
+     "options": [
+      "forward",
+      "reverse"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int, reverse: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/caterpillar/preview.png",
+   "tag": "border/caterpillar@0.1.0"
+  },
+  {
+   "name": "border/cathedral",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Rows of pointed arches with paired clerestory lights opening overhead on an opaque card canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 3,
+     "min": 0,
+     "max": 7,
+     "label": "Cặp màu",
+     "options": [
+      "gold-orange",
+      "jade-gold",
+      "cyan-blue",
+      "pink-cyan",
+      "red-gold",
+      "silver-blue",
+      "pink-gold",
+      "green-cyan"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 6400,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {
+    "border/ring": "2.0.0"
+   },
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/cathedral/preview.png",
+   "tag": "border/cathedral@0.1.0"
   },
   {
    "name": "border/chase",
@@ -1949,6 +3794,98 @@
    },
    "preview": "packages/border/checker/preview.png",
    "tag": "border/checker@0.1.0"
+  },
+  {
+   "name": "border/circuit-trace",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Right-angle circuit traces with alternating via lights and charging pads on an opaque card canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 7,
+     "min": 0,
+     "max": 7,
+     "label": "Cặp màu",
+     "options": [
+      "gold-orange",
+      "jade-gold",
+      "cyan-blue",
+      "pink-cyan",
+      "red-gold",
+      "silver-blue",
+      "pink-gold",
+      "green-cyan"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 4400,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {
+    "border/ring": "2.0.0"
+   },
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/circuit-trace/preview.png",
+   "tag": "border/circuit-trace@0.1.0"
+  },
+  {
+   "name": "border/cloud-scroll",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Layered cloud curls lifting gently around a moonlit rim on an opaque card canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 5,
+     "min": 0,
+     "max": 7,
+     "label": "Cặp màu",
+     "options": [
+      "gold-orange",
+      "jade-gold",
+      "cyan-blue",
+      "pink-cyan",
+      "red-gold",
+      "silver-blue",
+      "pink-gold",
+      "green-cyan"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7800,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {
+    "border/ring": "2.0.0"
+   },
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/cloud-scroll/preview.png",
+   "tag": "border/cloud-scroll@0.1.0"
   },
   {
    "name": "border/comet",
@@ -2234,6 +4171,104 @@
    "tag": "border/corners@0.1.0"
   },
   {
+   "name": "border/courier-route",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Packets pick up a parcel, take it to a drop point and return empty on the inner edge of an opaque LED canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "ocean",
+      "amber",
+      "jade",
+      "orchid"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8400,
+     "min": 3200,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "reverse",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "label": "Chiều diễn hoạt",
+     "options": [
+      "forward",
+      "reverse"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int, reverse: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/courier-route/preview.png",
+   "tag": "border/courier-route@0.1.0"
+  },
+  {
+   "name": "border/crown",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "A gold coronet rising at the top with faceted pendant gems below on an opaque card canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 7,
+     "label": "Cặp màu",
+     "options": [
+      "gold-orange",
+      "jade-gold",
+      "cyan-blue",
+      "pink-cyan",
+      "red-gold",
+      "silver-blue",
+      "pink-gold",
+      "green-cyan"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 5200,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {
+    "border/ring": "2.0.0"
+   },
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/crown/preview.png",
+   "tag": "border/crown@0.1.0"
+  },
+  {
    "name": "border/dash-march",
    "kind": "border",
    "version": "0.1.0",
@@ -2315,6 +4350,110 @@
    },
    "preview": "packages/border/dash-march/preview.png",
    "tag": "border/dash-march@0.1.0"
+  },
+  {
+   "name": "border/dna-helix",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Two LED filaments exchange depth over travelling crossbars to form a double helix on an opaque canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 3,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "ocean",
+      "amber",
+      "jade",
+      "orchid"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 4900,
+     "min": 3200,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "reverse",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "label": "Chiều diễn hoạt",
+     "options": [
+      "forward",
+      "reverse"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int, reverse: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/dna-helix/preview.png",
+   "tag": "border/dna-helix@0.1.0"
+  },
+  {
+   "name": "border/domino-run",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "A tile wave knocks bright upright dominoes flat and raises the fallen row again along the opaque LED rim.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "ocean",
+      "amber",
+      "jade",
+      "orchid"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 9200,
+     "min": 3200,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "reverse",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "label": "Chiều diễn hoạt",
+     "options": [
+      "forward",
+      "reverse"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int, reverse: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/domino-run/preview.png",
+   "tag": "border/domino-run@0.1.0"
   },
   {
    "name": "border/double-line",
@@ -2457,6 +4596,150 @@
    "tag": "border/draw-on@0.1.0"
   },
   {
+   "name": "border/echo-pair",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "A travelling strike triggers expanding twin afterimages at each pillar of an opaque LED frame.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 3,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "ocean",
+      "amber",
+      "jade",
+      "orchid"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 9900,
+     "min": 3200,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "reverse",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "label": "Chiều diễn hoạt",
+     "options": [
+      "forward",
+      "reverse"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int, reverse: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/echo-pair/preview.png",
+   "tag": "border/echo-pair@0.1.0"
+  },
+  {
+   "name": "border/fan-fold",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Pleated fans opening from all four corners with lit paper ribs on an opaque card canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 4,
+     "min": 0,
+     "max": 7,
+     "label": "Cặp màu",
+     "options": [
+      "gold-orange",
+      "jade-gold",
+      "cyan-blue",
+      "pink-cyan",
+      "red-gold",
+      "silver-blue",
+      "pink-gold",
+      "green-cyan"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 5600,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {
+    "border/ring": "2.0.0"
+   },
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/fan-fold/preview.png",
+   "tag": "border/fan-fold@0.1.0"
+  },
+  {
+   "name": "border/filmstrip",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Cinema sprocket strips with opening side shutters and a three-beat cue on an opaque card canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 5,
+     "min": 0,
+     "max": 7,
+     "label": "Cặp màu",
+     "options": [
+      "gold-orange",
+      "jade-gold",
+      "cyan-blue",
+      "pink-cyan",
+      "red-gold",
+      "silver-blue",
+      "pink-gold",
+      "green-cyan"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 4700,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {
+    "border/ring": "2.0.0"
+   },
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/filmstrip/preview.png",
+   "tag": "border/filmstrip@0.1.0"
+  },
+  {
    "name": "border/gold-frame",
    "kind": "border",
    "version": "0.1.0",
@@ -2510,6 +4793,58 @@
    },
    "preview": "packages/border/gold-frame/preview.png",
    "tag": "border/gold-frame@0.1.0"
+  },
+  {
+   "name": "border/guitar-string",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "A moving pick excites four strings whose vibrations decay between fixed bridges on an opaque LED border.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "ocean",
+      "amber",
+      "jade",
+      "orchid"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7200,
+     "min": 3200,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "reverse",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "label": "Chiều diễn hoạt",
+     "options": [
+      "forward",
+      "reverse"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int, reverse: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/guitar-string/preview.png",
+   "tag": "border/guitar-string@0.1.0"
   },
   {
    "name": "border/heartbeat",
@@ -2567,6 +4902,248 @@
    },
    "preview": "packages/border/heartbeat/preview.png",
    "tag": "border/heartbeat@0.1.0"
+  },
+  {
+   "name": "border/honey-cells",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "A honeycomb rim with staggered cells filling and draining on an opaque card canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 7,
+     "label": "Cặp màu",
+     "options": [
+      "gold-orange",
+      "jade-gold",
+      "cyan-blue",
+      "pink-cyan",
+      "red-gold",
+      "silver-blue",
+      "pink-gold",
+      "green-cyan"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 6200,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {
+    "border/ring": "2.0.0"
+   },
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/honey-cells/preview.png",
+   "tag": "border/honey-cells@0.1.0"
+  },
+  {
+   "name": "border/horse-race",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Staggered pairs race in separate lanes, alternating the lead at the finish lines of an opaque LED track.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 2,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "ocean",
+      "amber",
+      "jade",
+      "orchid"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 9800,
+     "min": 3200,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "reverse",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "label": "Chiều diễn hoạt",
+     "options": [
+      "forward",
+      "reverse"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int, reverse: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/horse-race/preview.png",
+   "tag": "border/horse-race@0.1.0"
+  },
+  {
+   "name": "border/iris-shutter",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Bevelled aperture blades closing diagonally around a clear centre on an opaque card canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 2,
+     "min": 0,
+     "max": 7,
+     "label": "Cặp màu",
+     "options": [
+      "gold-orange",
+      "jade-gold",
+      "cyan-blue",
+      "pink-cyan",
+      "red-gold",
+      "silver-blue",
+      "pink-gold",
+      "green-cyan"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 4800,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {
+    "border/ring": "2.0.0"
+   },
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/iris-shutter/preview.png",
+   "tag": "border/iris-shutter@0.1.0"
+  },
+  {
+   "name": "border/lane-merge",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Twin lanes feed a single central track before each fork splits the LED flow again on an opaque canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 3,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "ocean",
+      "amber",
+      "jade",
+      "orchid"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8100,
+     "min": 3200,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "reverse",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "label": "Chiều diễn hoạt",
+     "options": [
+      "forward",
+      "reverse"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int, reverse: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/lane-merge/preview.png",
+   "tag": "border/lane-merge@0.1.0"
+  },
+  {
+   "name": "border/lanterns",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Suspended festival lanterns rocking above a braided tassel fringe on an opaque card canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 4,
+     "min": 0,
+     "max": 7,
+     "label": "Cặp màu",
+     "options": [
+      "gold-orange",
+      "jade-gold",
+      "cyan-blue",
+      "pink-cyan",
+      "red-gold",
+      "silver-blue",
+      "pink-gold",
+      "green-cyan"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 6100,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {
+    "border/ring": "2.0.0"
+   },
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/lanterns/preview.png",
+   "tag": "border/lanterns@0.1.0"
   },
   {
    "name": "border/lightning",
@@ -2707,6 +5284,150 @@
    "tag": "border/lights@0.1.0"
   },
   {
+   "name": "border/lotus",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Two reflected lotuses unfurling along a floating line of lily pads on an opaque card canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 6,
+     "min": 0,
+     "max": 7,
+     "label": "Cặp màu",
+     "options": [
+      "gold-orange",
+      "jade-gold",
+      "cyan-blue",
+      "pink-cyan",
+      "red-gold",
+      "silver-blue",
+      "pink-gold",
+      "green-cyan"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7000,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {
+    "border/ring": "2.0.0"
+   },
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/lotus/preview.png",
+   "tag": "border/lotus@0.1.0"
+  },
+  {
+   "name": "border/metro-line",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Two metro trains ease into opposite stops and dwell on a dotted LED route; opaque canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "ocean",
+      "amber",
+      "jade",
+      "orchid"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 12800,
+     "min": 3200,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "reverse",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "label": "Chiều diễn hoạt",
+     "options": [
+      "forward",
+      "reverse"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int, reverse: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/metro-line/preview.png",
+   "tag": "border/metro-line@0.1.0"
+  },
+  {
+   "name": "border/mountain-range",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "A sunrise between layered peaks with glowing sky bands on an opaque card canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 2,
+     "min": 0,
+     "max": 7,
+     "label": "Cặp màu",
+     "options": [
+      "gold-orange",
+      "jade-gold",
+      "cyan-blue",
+      "pink-cyan",
+      "red-gold",
+      "silver-blue",
+      "pink-gold",
+      "green-cyan"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8500,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {
+    "border/ring": "2.0.0"
+   },
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/mountain-range/preview.png",
+   "tag": "border/mountain-range@0.1.0"
+  },
+  {
    "name": "border/neon-on",
    "kind": "border",
    "version": "0.1.0",
@@ -2805,6 +5526,306 @@
    "tag": "border/neon-tube@0.1.0"
   },
   {
+   "name": "border/orbit-moons",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Pairs of satellites orbit travelling discs along an opaque LED frame, alternating in front and behind.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "ocean",
+      "amber",
+      "jade",
+      "orchid"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 12700,
+     "min": 3200,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "reverse",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "label": "Chiều diễn hoạt",
+     "options": [
+      "forward",
+      "reverse"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int, reverse: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/orbit-moons/preview.png",
+   "tag": "border/orbit-moons@0.1.0"
+  },
+  {
+   "name": "border/overtaking",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "A fast capsule leaves a slow convoy lane and returns after overtaking on the opaque canvas border.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "ocean",
+      "amber",
+      "jade",
+      "orchid"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 14800,
+     "min": 3200,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "reverse",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "label": "Chiều diễn hoạt",
+     "options": [
+      "forward",
+      "reverse"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int, reverse: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/overtaking/preview.png",
+   "tag": "border/overtaking@0.1.0"
+  },
+  {
+   "name": "border/pagoda",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Layered pagoda eaves with swaying bell pendants at the corners on an opaque card canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 4,
+     "min": 0,
+     "max": 7,
+     "label": "Cặp màu",
+     "options": [
+      "gold-orange",
+      "jade-gold",
+      "cyan-blue",
+      "pink-cyan",
+      "red-gold",
+      "silver-blue",
+      "pink-gold",
+      "green-cyan"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 6600,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {
+    "border/ring": "2.0.0"
+   },
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/pagoda/preview.png",
+   "tag": "border/pagoda@0.1.0"
+  },
+  {
+   "name": "border/pulse-transfer",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Twelve linked LED cells squeeze light from one reservoir into the next along an opaque canvas rim.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 2,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "ocean",
+      "amber",
+      "jade",
+      "orchid"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8600,
+     "min": 3200,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "reverse",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "label": "Chiều diễn hoạt",
+     "options": [
+      "forward",
+      "reverse"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int, reverse: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/pulse-transfer/preview.png",
+   "tag": "border/pulse-transfer@0.1.0"
+  },
+  {
+   "name": "border/quilt",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Pieced diamond patches with centre stitches turning between two axes on an opaque card canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 3,
+     "min": 0,
+     "max": 7,
+     "label": "Cặp màu",
+     "options": [
+      "gold-orange",
+      "jade-gold",
+      "cyan-blue",
+      "pink-cyan",
+      "red-gold",
+      "silver-blue",
+      "pink-gold",
+      "green-cyan"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 5800,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {
+    "border/ring": "2.0.0"
+   },
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/quilt/preview.png",
+   "tag": "border/quilt@0.1.0"
+  },
+  {
+   "name": "border/rail-switch",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Small switchyard wagons alternate tracks at diagonal points along the opaque canvas border.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "ocean",
+      "amber",
+      "jade",
+      "orchid"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 10800,
+     "min": 3200,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "reverse",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "label": "Chiều diễn hoạt",
+     "options": [
+      "forward",
+      "reverse"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int, reverse: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/rail-switch/preview.png",
+   "tag": "border/rail-switch@0.1.0"
+  },
+  {
    "name": "border/rainbow",
    "kind": "border",
    "version": "2.0.0",
@@ -2869,6 +5890,156 @@
    "tag": "border/rainbow@2.0.0"
   },
   {
+   "name": "border/ratchet",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "A pawl lifts while the teeth advance one pitch, then seats into the next notch on an opaque LED border.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "ocean",
+      "amber",
+      "jade",
+      "orchid"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7900,
+     "min": 3200,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "reverse",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "label": "Chiều diễn hoạt",
+     "options": [
+      "forward",
+      "reverse"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int, reverse: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/ratchet/preview.png",
+   "tag": "border/ratchet@0.1.0"
+  },
+  {
+   "name": "border/relay-baton",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Four relay teams hand off light at fixed posts around an opaque LED canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "ocean",
+      "amber",
+      "jade",
+      "orchid"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7800,
+     "min": 3200,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "reverse",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "label": "Chiều diễn hoạt",
+     "options": [
+      "forward",
+      "reverse"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int, reverse: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/relay-baton/preview.png",
+   "tag": "border/relay-baton@0.1.0"
+  },
+  {
+   "name": "border/ribbon-fold",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Folded satin ribbons tightening from the corners into central clasps on an opaque card canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 6,
+     "min": 0,
+     "max": 7,
+     "label": "Cặp màu",
+     "options": [
+      "gold-orange",
+      "jade-gold",
+      "cyan-blue",
+      "pink-cyan",
+      "red-gold",
+      "silver-blue",
+      "pink-gold",
+      "green-cyan"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 5200,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {
+    "border/ring": "2.0.0"
+   },
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/ribbon-fold/preview.png",
+   "tag": "border/ribbon-fold@0.1.0"
+  },
+  {
    "name": "border/ring",
    "kind": "border",
    "version": "2.0.0",
@@ -2887,6 +6058,98 @@
    "cost": null,
    "preview": null,
    "tag": "border/ring@2.0.0"
+  },
+  {
+   "name": "border/scallops",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "A seaside scalloped valance rippling above a row of pearl lights on an opaque card canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 2,
+     "min": 0,
+     "max": 7,
+     "label": "Cặp màu",
+     "options": [
+      "gold-orange",
+      "jade-gold",
+      "cyan-blue",
+      "pink-cyan",
+      "red-gold",
+      "silver-blue",
+      "pink-gold",
+      "green-cyan"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 6000,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {
+    "border/ring": "2.0.0"
+   },
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/scallops/preview.png",
+   "tag": "border/scallops@0.1.0"
+  },
+  {
+   "name": "border/seal-script",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Nested seals and a pair of engraved bars closing around each inscription on an opaque card canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 4,
+     "min": 0,
+     "max": 7,
+     "label": "Cặp màu",
+     "options": [
+      "gold-orange",
+      "jade-gold",
+      "cyan-blue",
+      "pink-cyan",
+      "red-gold",
+      "silver-blue",
+      "pink-gold",
+      "green-cyan"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 6800,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {
+    "border/ring": "2.0.0"
+   },
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/seal-script/preview.png",
+   "tag": "border/seal-script@0.1.0"
   },
   {
    "name": "border/shine",
@@ -2954,6 +6217,104 @@
    "tag": "border/shine@0.1.0"
   },
   {
+   "name": "border/slalom",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Four bright skiers weave alternately inside and outside an array of gates along an opaque LED frame.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 2,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "ocean",
+      "amber",
+      "jade",
+      "orchid"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8900,
+     "min": 3200,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "reverse",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "label": "Chiều diễn hoạt",
+     "options": [
+      "forward",
+      "reverse"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int, reverse: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/slalom/preview.png",
+   "tag": "border/slalom@0.1.0"
+  },
+  {
+   "name": "border/snow-lace",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Six-point frost rosettes forming crystal tips above a lace hem on an opaque card canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 5,
+     "min": 0,
+     "max": 7,
+     "label": "Cặp màu",
+     "options": [
+      "gold-orange",
+      "jade-gold",
+      "cyan-blue",
+      "pink-cyan",
+      "red-gold",
+      "silver-blue",
+      "pink-gold",
+      "green-cyan"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7200,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {
+    "border/ring": "2.0.0"
+   },
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/snow-lace/preview.png",
+   "tag": "border/snow-lace@0.1.0"
+  },
+  {
    "name": "border/soft-frame",
    "kind": "border",
    "version": "0.1.0",
@@ -3009,6 +6370,58 @@
    },
    "preview": "packages/border/soft-frame/preview.png",
    "tag": "border/soft-frame@0.1.0"
+  },
+  {
+   "name": "border/sonar-reticle",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Four rotating sonar windows expose bright targets and their echo brackets along an opaque LED border.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 2,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "ocean",
+      "amber",
+      "jade",
+      "orchid"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8500,
+     "min": 3200,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "reverse",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "label": "Chiều diễn hoạt",
+     "options": [
+      "forward",
+      "reverse"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int, reverse: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/sonar-reticle/preview.png",
+   "tag": "border/sonar-reticle@0.1.0"
   },
   {
    "name": "border/sparkle-edge",
@@ -3076,6 +6489,150 @@
    "tag": "border/sparkle-edge@0.1.0"
   },
   {
+   "name": "border/staccato",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Short and long notes pass a moving beat marker in a syncopated rhythm on the opaque LED rim.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 3,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "ocean",
+      "amber",
+      "jade",
+      "orchid"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7400,
+     "min": 3200,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "reverse",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "label": "Chiều diễn hoạt",
+     "options": [
+      "forward",
+      "reverse"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int, reverse: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/staccato/preview.png",
+   "tag": "border/staccato@0.1.0"
+  },
+  {
+   "name": "border/stadium",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Corner floodlight banks with paired score rails and a soft crowd swell on an opaque card canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 7,
+     "min": 0,
+     "max": 7,
+     "label": "Cặp màu",
+     "options": [
+      "gold-orange",
+      "jade-gold",
+      "cyan-blue",
+      "pink-cyan",
+      "red-gold",
+      "silver-blue",
+      "pink-gold",
+      "green-cyan"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 5800,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {
+    "border/ring": "2.0.0"
+   },
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/stadium/preview.png",
+   "tag": "border/stadium@0.1.0"
+  },
+  {
+   "name": "border/stained-glass",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Lead-lined mosaic panes with uneven facets catching alternating light on an opaque card canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 3,
+     "min": 0,
+     "max": 7,
+     "label": "Cặp màu",
+     "options": [
+      "gold-orange",
+      "jade-gold",
+      "cyan-blue",
+      "pink-cyan",
+      "red-gold",
+      "silver-blue",
+      "pink-gold",
+      "green-cyan"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8100,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {
+    "border/ring": "2.0.0"
+   },
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/stained-glass/preview.png",
+   "tag": "border/stained-glass@0.1.0"
+  },
+  {
    "name": "border/ticks",
    "kind": "border",
    "version": "0.1.0",
@@ -3139,6 +6696,162 @@
    },
    "preview": "packages/border/ticks/preview.png",
    "tag": "border/ticks@0.1.0"
+  },
+  {
+   "name": "border/tidal-gates",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Travelling gate pairs close over a stream of colour in six offset stages on the opaque LED border.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "ocean",
+      "amber",
+      "jade",
+      "orchid"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7600,
+     "min": 3200,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "reverse",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "label": "Chiều diễn hoạt",
+     "options": [
+      "forward",
+      "reverse"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int, reverse: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/tidal-gates/preview.png",
+   "tag": "border/tidal-gates@0.1.0"
+  },
+  {
+   "name": "border/turnstile",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Passing tickets rotate a sequence of small turnstiles on the rim of an opaque LED canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "ocean",
+      "amber",
+      "jade",
+      "orchid"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 10900,
+     "min": 3200,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "reverse",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "label": "Chiều diễn hoạt",
+     "options": [
+      "forward",
+      "reverse"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int, reverse: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/turnstile/preview.png",
+   "tag": "border/turnstile@0.1.0"
+  },
+  {
+   "name": "border/twin-gauges",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Two split gauges grow in opposite directions as peak markers linger and recede along an opaque LED border.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 2,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "ocean",
+      "amber",
+      "jade",
+      "orchid"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8300,
+     "min": 3200,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "reverse",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "label": "Chiều diễn hoạt",
+     "options": [
+      "forward",
+      "reverse"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int, reverse: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/twin-gauges/preview.png",
+   "tag": "border/twin-gauges@0.1.0"
   },
   {
    "name": "border/wave",
@@ -3206,6 +6919,58 @@
    "tag": "border/wave@0.1.0"
   },
   {
+   "name": "border/wave-courier",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Envelopes move above an undulating ribbon on the edge of an opaque canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 2,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "ocean",
+      "amber",
+      "jade",
+      "orchid"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 10600,
+     "min": 3200,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "reverse",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "label": "Chiều diễn hoạt",
+     "options": [
+      "forward",
+      "reverse"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int, reverse: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/wave-courier/preview.png",
+   "tag": "border/wave-courier@0.1.0"
+  },
+  {
    "name": "border/xmas",
    "kind": "border",
    "version": "0.1.0",
@@ -3260,6 +7025,58 @@
    "tag": "border/xmas@0.1.0"
   },
   {
+   "name": "border/zipper-lock",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Paired zipper teeth slide into a closed seam behind two travelling sliders on an opaque canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 3,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "ocean",
+      "amber",
+      "jade",
+      "orchid"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 13700,
+     "min": 3200,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "reverse",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "label": "Chiều diễn hoạt",
+     "options": [
+      "forward",
+      "reverse"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, theme: int, period: int, reverse: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/zipper-lock/preview.png",
+   "tag": "border/zipper-lock@0.1.0"
+  },
+  {
    "name": "clock/countdown",
    "kind": "clock",
    "version": "1.0.0",
@@ -3304,6 +7121,141 @@
    },
    "preview": null,
    "tag": "clock/digital@1.0.0"
+  },
+  {
+   "name": "fx/arrow-flow",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Marching chevrons with a traveling highlight and reversible direction (opaque canvas, card VM).",
+   "register": "effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 4500,
+     "min": 2200,
+     "max": 14000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 3,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "honey",
+      "orchid",
+      "spring"
+     ]
+    },
+    {
+     "name": "direction",
+     "type": "enum",
+     "label": "Hướng chạy (0 phải, 1 trái)",
+     "min": 0,
+     "max": 1,
+     "default": 0,
+     "options": [
+      "right",
+      "left"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { lagoon, honey, orchid, spring }",
+    "function setup(w: int, h: int, period: int, tintv: int, direction: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/arrow-flow/preview.png",
+   "tag": "fx/arrow-flow@0.1.0"
+  },
+  {
+   "name": "fx/audio-scope",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Twin modulated waveforms, center reticle and calibrated oscilloscope ticks (opaque canvas, card VM).",
+   "register": "effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7900,
+     "min": 2200,
+     "max": 14000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 3,
+     "min": 0,
+     "max": 3,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "honey",
+      "orchid",
+      "spring"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { lagoon, honey, orchid, spring }",
+    "function setup(w: int, h: int, period: int, tintv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/audio-scope/preview.png",
+   "tag": "fx/audio-scope@0.1.0"
+  },
+  {
+   "name": "fx/bokeh-rise",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Soft solid bokeh lights drifting up in staggered focal planes (opaque canvas, card VM).",
+   "register": "effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 9100,
+     "min": 2200,
+     "max": 14000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 3,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "honey",
+      "orchid",
+      "spring"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { lagoon, honey, orchid, spring }",
+    "function setup(w: int, h: int, period: int, tintv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/bokeh-rise/preview.png",
+   "tag": "fx/bokeh-rise@0.1.0"
   },
   {
    "name": "fx/bubbles",
@@ -3354,6 +7306,129 @@
    "tag": "fx/bubbles@0.1.0"
   },
   {
+   "name": "fx/card-carousel",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Three illustrated cards exchanging front and back positions in a horizontal carousel (opaque canvas, card VM).",
+   "register": "effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 13500,
+     "min": 2200,
+     "max": 14000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 2,
+     "min": 0,
+     "max": 3,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "honey",
+      "orchid",
+      "spring"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { lagoon, honey, orchid, spring }",
+    "function setup(w: int, h: int, period: int, tintv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/card-carousel/preview.png",
+   "tag": "fx/card-carousel@0.1.0"
+  },
+  {
+   "name": "fx/coffee-steam",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Three tapering steam curls rising over a ceramic coffee cup and saucer (opaque canvas, card VM).",
+   "register": "effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 5900,
+     "min": 2200,
+     "max": 14000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 3,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "honey",
+      "orchid",
+      "spring"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { lagoon, honey, orchid, spring }",
+    "function setup(w: int, h: int, period: int, tintv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/coffee-steam/preview.png",
+   "tag": "fx/coffee-steam@0.1.0"
+  },
+  {
+   "name": "fx/coin-spin",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Oblique spinning coin with a milled rim, diamond mint mark and a floor reflection (opaque canvas, card VM).",
+   "register": "effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 5300,
+     "min": 2200,
+     "max": 14000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 3,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "honey",
+      "orchid",
+      "spring"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { lagoon, honey, orchid, spring }",
+    "function setup(w: int, h: int, period: int, tintv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/coin-spin/preview.png",
+   "tag": "fx/coin-spin@0.1.0"
+  },
+  {
    "name": "fx/confetti",
    "kind": "fx",
    "version": "1.0.0",
@@ -3400,6 +7475,47 @@
    "cost": null,
    "preview": null,
    "tag": "fx/confetti@1.0.0"
+  },
+  {
+   "name": "fx/double-helix",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Two twisting strands with alternating near and far beads linked by paired rungs (opaque canvas, card VM).",
+   "register": "effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 5400,
+     "min": 2200,
+     "max": 14000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "honey",
+      "orchid",
+      "spring"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { lagoon, honey, orchid, spring }",
+    "function setup(w: int, h: int, period: int, tintv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/double-helix/preview.png",
+   "tag": "fx/double-helix@0.1.0"
   },
   {
    "name": "fx/dust",
@@ -3496,6 +7612,55 @@
    "cost": null,
    "preview": "packages/fx/embers/preview.png",
    "tag": "fx/embers@0.1.0"
+  },
+  {
+   "name": "fx/equalizer",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Segmented music level bars with seeded dynamics and slowly falling peak markers (opaque canvas, card VM).",
+   "register": "effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 5600,
+     "min": 2200,
+     "max": 14000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "honey",
+      "orchid",
+      "spring"
+     ]
+    },
+    {
+     "name": "count",
+     "type": "int",
+     "label": "Số cột",
+     "min": 6,
+     "max": 24,
+     "default": 20
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { lagoon, honey, orchid, spring }",
+    "function setup(w: int, h: int, period: int, tintv: int, count: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/equalizer/preview.png",
+   "tag": "fx/equalizer@0.1.0"
   },
   {
    "name": "fx/fireflies",
@@ -3602,6 +7767,211 @@
    "tag": "fx/fireworks@0.1.0"
   },
   {
+   "name": "fx/focus-lock",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "A moving subject tracked by four focusing brackets that gradually lock (opaque canvas, card VM).",
+   "register": "effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7300,
+     "min": 2200,
+     "max": 14000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 3,
+     "min": 0,
+     "max": 3,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "honey",
+      "orchid",
+      "spring"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { lagoon, honey, orchid, spring }",
+    "function setup(w: int, h: int, period: int, tintv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/focus-lock/preview.png",
+   "tag": "fx/focus-lock@0.1.0"
+  },
+  {
+   "name": "fx/folding-fan",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "A hand fan opening along alternating pleats with bright gold tips (opaque canvas, card VM).",
+   "register": "effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7700,
+     "min": 2200,
+     "max": 14000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 3,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "honey",
+      "orchid",
+      "spring"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { lagoon, honey, orchid, spring }",
+    "function setup(w: int, h: int, period: int, tintv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/folding-fan/preview.png",
+   "tag": "fx/folding-fan@0.1.0"
+  },
+  {
+   "name": "fx/gift-open",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Ribboned box opening to release a growing burst of five glints (opaque canvas, card VM).",
+   "register": "effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 6800,
+     "min": 2200,
+     "max": 14000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 2,
+     "min": 0,
+     "max": 3,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "honey",
+      "orchid",
+      "spring"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { lagoon, honey, orchid, spring }",
+    "function setup(w: int, h: int, period: int, tintv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/gift-open/preview.png",
+   "tag": "fx/gift-open@0.1.0"
+  },
+  {
+   "name": "fx/glint",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "A traveling diagonal glint refracted into twin rails and four-pointed stars (opaque canvas, card VM).",
+   "register": "effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7200,
+     "min": 2200,
+     "max": 14000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 3,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "honey",
+      "orchid",
+      "spring"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { lagoon, honey, orchid, spring }",
+    "function setup(w: int, h: int, period: int, tintv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/glint/preview.png",
+   "tag": "fx/glint@0.1.0"
+  },
+  {
+   "name": "fx/heartbeat",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "ECG trace with a bright moving lead and a fading persistence sweep (opaque canvas, card VM).",
+   "register": "effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 6500,
+     "min": 2200,
+     "max": 14000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 3,
+     "min": 0,
+     "max": 3,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "honey",
+      "orchid",
+      "spring"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { lagoon, honey, orchid, spring }",
+    "function setup(w: int, h: int, period: int, tintv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/heartbeat/preview.png",
+   "tag": "fx/heartbeat@0.1.0"
+  },
+  {
    "name": "fx/hearts",
    "kind": "fx",
    "version": "0.1.0",
@@ -3648,6 +8018,129 @@
    "cost": null,
    "preview": "packages/fx/hearts/preview.png",
    "tag": "fx/hearts@0.1.0"
+  },
+  {
+   "name": "fx/hourglass",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Sand timer alternating gravity with a narrowed stream and accumulating pile (opaque canvas, card VM).",
+   "register": "effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 10600,
+     "min": 2200,
+     "max": 14000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 3,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "honey",
+      "orchid",
+      "spring"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { lagoon, honey, orchid, spring }",
+    "function setup(w: int, h: int, period: int, tintv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/hourglass/preview.png",
+   "tag": "fx/hourglass@0.1.0"
+  },
+  {
+   "name": "fx/infinity-trails",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Counterphase luminous tracers twisting through a figure-eight crossing (opaque canvas, card VM).",
+   "register": "effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7600,
+     "min": 2200,
+     "max": 14000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 2,
+     "min": 0,
+     "max": 3,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "honey",
+      "orchid",
+      "spring"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { lagoon, honey, orchid, spring }",
+    "function setup(w: int, h: int, period: int, tintv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/infinity-trails/preview.png",
+   "tag": "fx/infinity-trails@0.1.0"
+  },
+  {
+   "name": "fx/kite-tail",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Diamond kite with split panels and a sinuous tail tied with tiny bows (opaque canvas, card VM).",
+   "register": "effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 9400,
+     "min": 2200,
+     "max": 14000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 3,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "honey",
+      "orchid",
+      "spring"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { lagoon, honey, orchid, spring }",
+    "function setup(w: int, h: int, period: int, tintv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/kite-tail/preview.png",
+   "tag": "fx/kite-tail@0.1.0"
   },
   {
    "name": "fx/leaves",
@@ -3698,6 +8191,47 @@
    "tag": "fx/leaves@0.1.0"
   },
   {
+   "name": "fx/lighthouse",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "A striped lighthouse throwing a moving fan of light over rolling wavelets (opaque canvas, card VM).",
+   "register": "effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8200,
+     "min": 2200,
+     "max": 14000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "honey",
+      "orchid",
+      "spring"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { lagoon, honey, orchid, spring }",
+    "function setup(w: int, h: int, period: int, tintv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/lighthouse/preview.png",
+   "tag": "fx/lighthouse@0.1.0"
+  },
+  {
    "name": "fx/lightning",
    "kind": "fx",
    "version": "0.1.0",
@@ -3744,6 +8278,47 @@
    "cost": null,
    "preview": "packages/fx/lightning/preview.png",
    "tag": "fx/lightning@0.1.0"
+  },
+  {
+   "name": "fx/loading-dots",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Three bouncing dots with staggered landings and compressing shadows (opaque canvas, card VM).",
+   "register": "effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 3450,
+     "min": 2200,
+     "max": 14000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 2,
+     "min": 0,
+     "max": 3,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "honey",
+      "orchid",
+      "spring"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { lagoon, honey, orchid, spring }",
+    "function setup(w: int, h: int, period: int, tintv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/loading-dots/preview.png",
+   "tag": "fx/loading-dots@0.1.0"
   },
   {
    "name": "fx/meteor",
@@ -3814,6 +8389,170 @@
    "tag": "fx/meteor@0.1.0"
   },
   {
+   "name": "fx/newton-cradle",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Five suspended balls passing a swing from side to side (opaque canvas, card VM).",
+   "register": "effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 5300,
+     "min": 2200,
+     "max": 14000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "honey",
+      "orchid",
+      "spring"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { lagoon, honey, orchid, spring }",
+    "function setup(w: int, h: int, period: int, tintv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/newton-cradle/preview.png",
+   "tag": "fx/newton-cradle@0.1.0"
+  },
+  {
+   "name": "fx/orbit-atom",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Three inclined orbital paths with separate electrons and a bright core (opaque canvas, card VM).",
+   "register": "effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 5700,
+     "min": 2200,
+     "max": 14000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "honey",
+      "orchid",
+      "spring"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { lagoon, honey, orchid, spring }",
+    "function setup(w: int, h: int, period: int, tintv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/orbit-atom/preview.png",
+   "tag": "fx/orbit-atom@0.1.0"
+  },
+  {
+   "name": "fx/paper-plane",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Folded paper plane following a sine path with a broken vapor trail (opaque canvas, card VM).",
+   "register": "effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 10200,
+     "min": 2200,
+     "max": 14000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "honey",
+      "orchid",
+      "spring"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { lagoon, honey, orchid, spring }",
+    "function setup(w: int, h: int, period: int, tintv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/paper-plane/preview.png",
+   "tag": "fx/paper-plane@0.1.0"
+  },
+  {
+   "name": "fx/pendulum-wave",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "A row of pendulums swinging in a continuous traveling wave (opaque canvas, card VM).",
+   "register": "effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 6650,
+     "min": 2200,
+     "max": 14000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 3,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "honey",
+      "orchid",
+      "spring"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { lagoon, honey, orchid, spring }",
+    "function setup(w: int, h: int, period: int, tintv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/pendulum-wave/preview.png",
+   "tag": "fx/pendulum-wave@0.1.0"
+  },
+  {
    "name": "fx/petals",
    "kind": "fx",
    "version": "0.1.0",
@@ -3868,6 +8607,129 @@
    "cost": null,
    "preview": "packages/fx/petals/preview.png",
    "tag": "fx/petals@0.1.0"
+  },
+  {
+   "name": "fx/progress-bar",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Segmented progress with a bright leading cap, charge pause and smooth discharge (opaque canvas, card VM).",
+   "register": "effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7000,
+     "min": 2200,
+     "max": 14000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 3,
+     "min": 0,
+     "max": 3,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "honey",
+      "orchid",
+      "spring"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { lagoon, honey, orchid, spring }",
+    "function setup(w: int, h: int, period: int, tintv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/progress-bar/preview.png",
+   "tag": "fx/progress-bar@0.1.0"
+  },
+  {
+   "name": "fx/pulse-ring",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Three circular radio pulses fading outwards around a breathing transmitter (opaque canvas, card VM).",
+   "register": "effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 4900,
+     "min": 2200,
+     "max": 14000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 2,
+     "min": 0,
+     "max": 3,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "honey",
+      "orchid",
+      "spring"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { lagoon, honey, orchid, spring }",
+    "function setup(w: int, h: int, period: int, tintv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/pulse-ring/preview.png",
+   "tag": "fx/pulse-ring@0.1.0"
+  },
+  {
+   "name": "fx/radar",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Rotating radar sweep with rings, calibrated ticks and fading echo clusters (opaque canvas, card VM).",
+   "register": "effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 6200,
+     "min": 2200,
+     "max": 14000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 3,
+     "min": 0,
+     "max": 3,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "honey",
+      "orchid",
+      "spring"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { lagoon, honey, orchid, spring }",
+    "function setup(w: int, h: int, period: int, tintv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/radar/preview.png",
+   "tag": "fx/radar@0.1.0"
   },
   {
    "name": "fx/rain",
@@ -4086,6 +8948,88 @@
    "tag": "fx/shine@0.1.0"
   },
   {
+   "name": "fx/shutter-lens",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Six mechanical iris blades opening and rotating within a lens barrel (opaque canvas, card VM).",
+   "register": "effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7450,
+     "min": 2200,
+     "max": 14000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "honey",
+      "orchid",
+      "spring"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { lagoon, honey, orchid, spring }",
+    "function setup(w: int, h: int, period: int, tintv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/shutter-lens/preview.png",
+   "tag": "fx/shutter-lens@0.1.0"
+  },
+  {
+   "name": "fx/signal-beacon",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "A stylized transmitter radiating paired, sequentially lit signal arcs (opaque canvas, card VM).",
+   "register": "effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 3800,
+     "min": 2200,
+     "max": 14000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "honey",
+      "orchid",
+      "spring"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { lagoon, honey, orchid, spring }",
+    "function setup(w: int, h: int, period: int, tintv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/signal-beacon/preview.png",
+   "tag": "fx/signal-beacon@0.1.0"
+  },
+  {
    "name": "fx/smoke",
    "kind": "fx",
    "version": "0.1.0",
@@ -4206,6 +9150,47 @@
    "tag": "fx/snow@1.0.0"
   },
   {
+   "name": "fx/speedometer",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "A responsive dial with an illuminated graduated scale and redline sector (opaque canvas, card VM).",
+   "register": "effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7100,
+     "min": 2200,
+     "max": 14000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "honey",
+      "orchid",
+      "spring"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { lagoon, honey, orchid, spring }",
+    "function setup(w: int, h: int, period: int, tintv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/speedometer/preview.png",
+   "tag": "fx/speedometer@0.1.0"
+  },
+  {
    "name": "fx/spotlight",
    "kind": "fx",
    "version": "0.1.0",
@@ -4310,6 +9295,88 @@
    "tag": "fx/sweep@0.1.0"
   },
   {
+   "name": "fx/tape-reel",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "A cassette window with moving tape, rotating hubs and transferring reels (opaque canvas, card VM).",
+   "register": "effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 11500,
+     "min": 2200,
+     "max": 14000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 3,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "honey",
+      "orchid",
+      "spring"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { lagoon, honey, orchid, spring }",
+    "function setup(w: int, h: int, period: int, tintv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/tape-reel/preview.png",
+   "tag": "fx/tape-reel@0.1.0"
+  },
+  {
+   "name": "fx/train-route",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Animated metro train making four stops along a station line (opaque canvas, card VM).",
+   "register": "effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 13800,
+     "min": 2200,
+     "max": 14000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "honey",
+      "orchid",
+      "spring"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { lagoon, honey, orchid, spring }",
+    "function setup(w: int, h: int, period: int, tintv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/train-route/preview.png",
+   "tag": "fx/train-route@0.1.0"
+  },
+  {
    "name": "fx/twinkle",
    "kind": "fx",
    "version": "0.1.0",
@@ -4356,6 +9423,170 @@
    "cost": null,
    "preview": "packages/fx/twinkle/preview.png",
    "tag": "fx/twinkle@0.1.0"
+  },
+  {
+   "name": "fx/vinyl-spin",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Turning vinyl platter with twin moving specular arcs, cue mark and tonearm (opaque canvas, card VM).",
+   "register": "effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 6500,
+     "min": 2200,
+     "max": 14000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 2,
+     "min": 0,
+     "max": 3,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "honey",
+      "orchid",
+      "spring"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { lagoon, honey, orchid, spring }",
+    "function setup(w: int, h: int, period: int, tintv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/vinyl-spin/preview.png",
+   "tag": "fx/vinyl-spin@0.1.0"
+  },
+  {
+   "name": "fx/wind-farm",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Three wind turbines turning at two speeds above a moving terrain contour (opaque canvas, card VM).",
+   "register": "effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 10400,
+     "min": 2200,
+     "max": 14000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 3,
+     "min": 0,
+     "max": 3,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "honey",
+      "orchid",
+      "spring"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { lagoon, honey, orchid, spring }",
+    "function setup(w: int, h: int, period: int, tintv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/wind-farm/preview.png",
+   "tag": "fx/wind-farm@0.1.0"
+  },
+  {
+   "name": "fx/wingbeat",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "A butterfly with two pairs of folding, patterned wings flying on a slow arc (opaque canvas, card VM).",
+   "register": "effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8400,
+     "min": 2200,
+     "max": 14000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 2,
+     "min": 0,
+     "max": 3,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "honey",
+      "orchid",
+      "spring"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { lagoon, honey, orchid, spring }",
+    "function setup(w: int, h: int, period: int, tintv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/wingbeat/preview.png",
+   "tag": "fx/wingbeat@0.1.0"
+  },
+  {
+   "name": "fx/wire-cube",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Orthographic rotating cube with highlighted vertices and depth-coded edges (opaque canvas, card VM).",
+   "register": "effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8600,
+     "min": 2200,
+     "max": 14000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Bảng màu",
+     "options": [
+      "lagoon",
+      "honey",
+      "orchid",
+      "spring"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Tint { lagoon, honey, orchid, spring }",
+    "function setup(w: int, h: int, period: int, tintv: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/wire-cube/preview.png",
+   "tag": "fx/wire-cube@0.1.0"
   },
   {
    "name": "lumix/base",
@@ -5885,6 +11116,40 @@
    "tag": "lumix/tween@0.1.0"
   },
   {
+   "name": "typo/anaglyph",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Red and cyan text plates drift out of registration and reunite under a white face.",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "time",
+     "default": 5600,
+     "label": "Chu kỳ (ms)",
+     "min": 2000,
+     "max": 16000
+    },
+    {
+     "name": "distance",
+     "type": "int",
+     "default": 3,
+     "label": "Độ tách màu (px)",
+     "min": 1,
+     "max": 6
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function anaglyph_add(e: el)",
+    "function anaglyph_setup(periodIn: time, distanceIn: int)",
+    "function anaglyph_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/anaglyph/preview.png",
+   "tag": "typo/anaglyph@0.1.0"
+  },
+  {
    "name": "typo/blink",
    "kind": "typo",
    "version": "0.1.0",
@@ -5907,6 +11172,40 @@
    "tag": "typo/blink@0.1.0"
   },
   {
+   "name": "typo/book-fold",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A hinged book fold compresses both sides toward the spine, then opens back to the full title.",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "time",
+     "default": 6300,
+     "label": "Chu kỳ (ms)",
+     "min": 4200,
+     "max": 16000
+    },
+    {
+     "name": "distance",
+     "type": "int",
+     "default": 9,
+     "label": "Biên độ (px)",
+     "min": 2,
+     "max": 12
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function bookfold_add(e: el)",
+    "function bookfold_setup(periodIn: time, distanceIn: int)",
+    "function bookfold_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/book-fold/preview.png",
+   "tag": "typo/book-fold@0.1.0"
+  },
+  {
    "name": "typo/bounce-in",
    "kind": "typo",
    "version": "0.1.0",
@@ -5927,6 +11226,86 @@
    },
    "preview": "packages/typo/bounce-in/preview.png",
    "tag": "typo/bounce-in@0.1.0"
+  },
+  {
+   "name": "typo/bowline",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A parabolic baseline arches in and out while its two end letters stay pinned.",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "time",
+     "default": 5300,
+     "label": "Chu kỳ (ms)",
+     "min": 2000,
+     "max": 16000
+    },
+    {
+     "name": "distance",
+     "type": "int",
+     "default": 8,
+     "label": "Biên độ (px)",
+     "min": 2,
+     "max": 12
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function bowline_add(e: el)",
+    "function bowline_setup(periodIn: time, distanceIn: int)",
+    "function bowline_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/bowline/preview.png",
+   "tag": "typo/bowline@0.1.0"
+  },
+  {
+   "name": "typo/braid",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Two interleaved strands trade foreground and background along a traveling braid.",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "base",
+     "type": "color",
+     "default": "#ff836c",
+     "label": "Màu chữ"
+    },
+    {
+     "name": "accent",
+     "type": "color",
+     "default": "#64f5d2",
+     "label": "Màu nhấn"
+    },
+    {
+     "name": "period",
+     "type": "time",
+     "default": 5200,
+     "label": "Chu kỳ (ms)",
+     "min": 2000,
+     "max": 16000
+    },
+    {
+     "name": "distance",
+     "type": "int",
+     "default": 6,
+     "label": "Biên độ (px)",
+     "min": 2,
+     "max": 8
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function braid_add(e: el)",
+    "function braid_setup(baseIn: color, accentIn: color, periodIn: time, distanceIn: int)",
+    "function braid_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/braid/preview.png",
+   "tag": "typo/braid@0.1.0"
   },
   {
    "name": "typo/breathe",
@@ -5973,6 +11352,40 @@
    "tag": "typo/caret@0.1.0"
   },
   {
+   "name": "typo/carousel",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Three short labels orbit on an ellipse; the nearest one brightens and the rear one recedes.",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "time",
+     "default": 11500,
+     "label": "Chu kỳ (ms)",
+     "min": 8000,
+     "max": 24000
+    },
+    {
+     "name": "distance",
+     "type": "int",
+     "default": 49,
+     "label": "Bán kính ngang (px)",
+     "min": 24,
+     "max": 65
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function carousel_add(e: el)",
+    "function carousel_setup(periodIn: time, distanceIn: int)",
+    "function carousel_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/carousel/preview.png",
+   "tag": "typo/carousel@0.1.0"
+  },
+  {
    "name": "typo/count-up",
    "kind": "typo",
    "version": "1.0.0",
@@ -5996,6 +11409,86 @@
    },
    "preview": null,
    "tag": "typo/count-up@1.0.0"
+  },
+  {
+   "name": "typo/crossroads",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Two static destinations exchange lanes in wide opposing arcs without swapping text data.",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "time",
+     "default": 11300,
+     "label": "Chu kỳ (ms)",
+     "min": 8000,
+     "max": 16000
+    },
+    {
+     "name": "distance",
+     "type": "int",
+     "default": 15,
+     "label": "Độ cao cung (px)",
+     "min": 10,
+     "max": 17
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function crossroads_add(e: el)",
+    "function crossroads_setup(periodIn: time, distanceIn: int)",
+    "function crossroads_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/crossroads/preview.png",
+   "tag": "typo/crossroads@0.1.0"
+  },
+  {
+   "name": "typo/echo-pairs",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Two rings open from the central pair of letters; a smaller second jump follows each crest.",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "base",
+     "type": "color",
+     "default": "#68dcca",
+     "label": "Màu chữ"
+    },
+    {
+     "name": "accent",
+     "type": "color",
+     "default": "#fff1b4",
+     "label": "Màu nhấn"
+    },
+    {
+     "name": "period",
+     "type": "time",
+     "default": 4750,
+     "label": "Chu kỳ (ms)",
+     "min": 2000,
+     "max": 16000
+    },
+    {
+     "name": "distance",
+     "type": "int",
+     "default": 9,
+     "label": "Biên độ (px)",
+     "min": 2,
+     "max": 12
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function echopairs_add(e: el)",
+    "function echopairs_setup(baseIn: color, accentIn: color, periodIn: time, distanceIn: int)",
+    "function echopairs_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/echo-pairs/preview.png",
+   "tag": "typo/echo-pairs@0.1.0"
   },
   {
    "name": "typo/fade-in",
@@ -6042,6 +11535,64 @@
    "tag": "typo/fall-out@0.1.0"
   },
   {
+   "name": "typo/flap-board",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Character tiles exchange two preprinted captions with a staggered split-flap motion.",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "time",
+     "default": 8100,
+     "label": "Chu kỳ (ms)",
+     "min": 5200,
+     "max": 16000
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function flapboard_add(e: el)",
+    "function flapboard_setup(periodIn: time)",
+    "function flapboard_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/flap-board/preview.png",
+   "tag": "typo/flap-board@0.1.0"
+  },
+  {
+   "name": "typo/flash",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A single soft white exposure settles into the chosen ink colour on native text.",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "base",
+     "type": "color",
+     "default": "#ff8744",
+     "label": "Màu chữ cuối"
+    },
+    {
+     "name": "duration",
+     "type": "time",
+     "default": 1150,
+     "label": "Thời gian chạy (ms)",
+     "min": 500,
+     "max": 5000
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function flash_add(e: el)",
+    "function flash_setup(baseIn: color, durationIn: time)",
+    "function flash_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/flash/preview.png",
+   "tag": "typo/flash@0.1.0"
+  },
+  {
    "name": "typo/glitch",
    "kind": "typo",
    "version": "0.1.0",
@@ -6086,6 +11637,44 @@
    "tag": "typo/gradient-flow@0.1.0"
   },
   {
+   "name": "typo/heartbeat",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Two rounded beats with a quiet interval tint text without turning the sign off.",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "base",
+     "type": "color",
+     "default": "#ff5683",
+     "label": "Màu chữ"
+    },
+    {
+     "name": "accent",
+     "type": "color",
+     "default": "#fff8c4",
+     "label": "Màu nhấn"
+    },
+    {
+     "name": "period",
+     "type": "time",
+     "default": 3200,
+     "label": "Chu kỳ (ms)",
+     "min": 2800,
+     "max": 16000
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function heartbeat_add(e: el)",
+    "function heartbeat_setup(baseIn: color, accentIn: color, periodIn: time)",
+    "function heartbeat_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/heartbeat/preview.png",
+   "tag": "typo/heartbeat@0.1.0"
+  },
+  {
    "name": "typo/hop-color",
    "kind": "typo",
    "version": "0.1.0",
@@ -6106,6 +11695,343 @@
    },
    "preview": "packages/typo/hop-color/preview.png",
    "tag": "typo/hop-color@0.1.0"
+  },
+  {
+   "name": "typo/karaoke",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Progressive lyric coloring retains sung syllables, holds the last note and resets the entire line softly.",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "base",
+     "type": "color",
+     "default": "#8eacfd",
+     "label": "Màu chữ"
+    },
+    {
+     "name": "accent",
+     "type": "color",
+     "default": "#ffdf42",
+     "label": "Màu nhấn"
+    },
+    {
+     "name": "period",
+     "type": "time",
+     "default": 6600,
+     "label": "Chu kỳ (ms)",
+     "min": 3200,
+     "max": 16000
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function karaoke_add(e: el)",
+    "function karaoke_setup(baseIn: color, accentIn: color, periodIn: time)",
+    "function karaoke_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/karaoke/preview.png",
+   "tag": "typo/karaoke@0.1.0"
+  },
+  {
+   "name": "typo/letter-glow",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A traveling light blooms into two offset text copies while the original face stays perfectly still.",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "time",
+     "default": 4900,
+     "label": "Chu kỳ (ms)",
+     "min": 2000,
+     "max": 16000
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function letterglow_add(e: el)",
+    "function letterglow_setup(periodIn: time)",
+    "function letterglow_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/letter-glow/preview.png",
+   "tag": "typo/letter-glow@0.1.0"
+  },
+  {
+   "name": "typo/lyric-ball",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A bouncing marker arcs between syllables, touching each word in time and fading during the return.",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "base",
+     "type": "color",
+     "default": "#addaff",
+     "label": "Màu chữ"
+    },
+    {
+     "name": "accent",
+     "type": "color",
+     "default": "#ffcc55",
+     "label": "Màu nhấn"
+    },
+    {
+     "name": "period",
+     "type": "time",
+     "default": 4500,
+     "label": "Chu kỳ (ms)",
+     "min": 3000,
+     "max": 16000
+    },
+    {
+     "name": "distance",
+     "type": "int",
+     "default": 14,
+     "label": "Biên độ (px)",
+     "min": 4,
+     "max": 22
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function lyricball_add(e: el)",
+    "function lyricball_setup(baseIn: color, accentIn: color, periodIn: time, distanceIn: int)",
+    "function lyricball_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/lyric-ball/preview.png",
+   "tag": "typo/lyric-ball@0.1.0"
+  },
+  {
+   "name": "typo/menu-chips",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A reverse-video plate hands the active menu selection from one label to the next.",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "time",
+     "default": 3000,
+     "label": "Thời gian mỗi mục (ms)",
+     "min": 1800,
+     "max": 8000
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function menuchips_add(e: el)",
+    "function menuchips_setup(periodIn: time)",
+    "function menuchips_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/menu-chips/preview.png",
+   "tag": "typo/menu-chips@0.1.0"
+  },
+  {
+   "name": "typo/meter-type",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A pair of slow harmonics drives a peak marker below each letter and tints its face by the level.",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "base",
+     "type": "color",
+     "default": "#50afa6",
+     "label": "Màu chữ"
+    },
+    {
+     "name": "accent",
+     "type": "color",
+     "default": "#ffdf73",
+     "label": "Màu nhấn"
+    },
+    {
+     "name": "period",
+     "type": "time",
+     "default": 6100,
+     "label": "Chu kỳ (ms)",
+     "min": 2000,
+     "max": 16000
+    },
+    {
+     "name": "distance",
+     "type": "int",
+     "default": 7,
+     "label": "Hành trình đỉnh (px)",
+     "min": 2,
+     "max": 9
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function metertype_add(e: el)",
+    "function metertype_setup(baseIn: color, accentIn: color, periodIn: time, distanceIn: int)",
+    "function metertype_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/meter-type/preview.png",
+   "tag": "typo/meter-type@0.1.0"
+  },
+  {
+   "name": "typo/motion-trail",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A moving headline leaves three progressively dimmer delayed copies along an eased path.",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "time",
+     "default": 4600,
+     "label": "Chu kỳ (ms)",
+     "min": 2000,
+     "max": 16000
+    },
+    {
+     "name": "distance",
+     "type": "int",
+     "default": 25,
+     "label": "Quãng trượt mỗi bên (px)",
+     "min": 5,
+     "max": 42
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function motiontrail_add(e: el)",
+    "function motiontrail_setup(periodIn: time, distanceIn: int)",
+    "function motiontrail_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/motion-trail/preview.png",
+   "tag": "typo/motion-trail@0.1.0"
+  },
+  {
+   "name": "typo/neon-flicker",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Sequential tube ignition with two soft voltage dips before each letter reaches steady light.",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "duration",
+     "type": "time",
+     "default": 2700,
+     "label": "Thời gian chạy (ms)",
+     "min": 2400,
+     "max": 9000
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function neonflicker_add(e: el)",
+    "function neonflicker_setup(durationIn: time)",
+    "function neonflicker_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/neon-flicker/preview.png",
+   "tag": "typo/neon-flicker@0.1.0"
+  },
+  {
+   "name": "typo/orbit-shadow",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A colored backplate of the headline travels in a tight orbit under the fixed face.",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "time",
+     "default": 5400,
+     "label": "Chu kỳ (ms)",
+     "min": 2000,
+     "max": 16000
+    },
+    {
+     "name": "distance",
+     "type": "int",
+     "default": 3,
+     "label": "Bán kính bóng (px)",
+     "min": 1,
+     "max": 5
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function orbitshadow_add(e: el)",
+    "function orbitshadow_setup(periodIn: time, distanceIn: int)",
+    "function orbitshadow_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/orbit-shadow/preview.png",
+   "tag": "typo/orbit-shadow@0.1.0"
+  },
+  {
+   "name": "typo/pendulum",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A hanging word follows a constant-radius arc and pauses naturally at both turning points.",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "time",
+     "default": 6200,
+     "label": "Chu kỳ (ms)",
+     "min": 3500,
+     "max": 16000
+    },
+    {
+     "name": "distance",
+     "type": "int",
+     "default": 32,
+     "label": "Chiều dài dây ảo (px)",
+     "min": 10,
+     "max": 45
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function pendulum_add(e: el)",
+    "function pendulum_setup(periodIn: time, distanceIn: int)",
+    "function pendulum_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/pendulum/preview.png",
+   "tag": "typo/pendulum@0.1.0"
+  },
+  {
+   "name": "typo/price-tick",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A real price update adds an up or down indicator and briefly tints the value before returning to neutral.",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "duration",
+     "type": "time",
+     "default": 1100,
+     "label": "Thời gian báo đổi giá (ms)",
+     "min": 500,
+     "max": 4000
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function pricetick_add(e: el)",
+    "function pricetick_setup(durationIn: time)",
+    "function pricetick_set(value: int)",
+    "function pricetick_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/price-tick/preview.png",
+   "tag": "typo/price-tick@0.1.0"
   },
   {
    "name": "typo/rainbow",
@@ -6130,6 +12056,158 @@
    "tag": "typo/rainbow@0.1.0"
   },
   {
+   "name": "typo/reading-lens",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A passing reading lens opens the spacing on both sides of its focus and lifts the selected glyph.",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "base",
+     "type": "color",
+     "default": "#77d0ff",
+     "label": "Màu chữ"
+    },
+    {
+     "name": "accent",
+     "type": "color",
+     "default": "#ffdf6b",
+     "label": "Màu nhấn"
+    },
+    {
+     "name": "period",
+     "type": "time",
+     "default": 5500,
+     "label": "Chu kỳ (ms)",
+     "min": 2000,
+     "max": 16000
+    },
+    {
+     "name": "distance",
+     "type": "int",
+     "default": 5,
+     "label": "Độ giãn (px)",
+     "min": 2,
+     "max": 9
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function readinglens_add(e: el)",
+    "function readinglens_setup(baseIn: color, accentIn: color, periodIn: time, distanceIn: int)",
+    "function readinglens_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/reading-lens/preview.png",
+   "tag": "typo/reading-lens@0.1.0"
+  },
+  {
+   "name": "typo/rise-fade",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A staggered line of letters drifts upward and fades, then returns from below.",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "time",
+     "default": 6100,
+     "label": "Chu kỳ (ms)",
+     "min": 2000,
+     "max": 16000
+    },
+    {
+     "name": "distance",
+     "type": "int",
+     "default": 10,
+     "label": "Biên độ (px)",
+     "min": 2,
+     "max": 12
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function risefade_add(e: el)",
+    "function risefade_setup(periodIn: time, distanceIn: int)",
+    "function risefade_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/rise-fade/preview.png",
+   "tag": "typo/rise-fade@0.1.0"
+  },
+  {
+   "name": "typo/row-focus",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A moving tab highlights matched item and price columns, preserving their alignment.",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "base",
+     "type": "color",
+     "default": "#89a2bd",
+     "label": "Màu chữ"
+    },
+    {
+     "name": "accent",
+     "type": "color",
+     "default": "#ffda77",
+     "label": "Màu nhấn"
+    },
+    {
+     "name": "period",
+     "type": "time",
+     "default": 2900,
+     "label": "Thời gian mỗi hàng (ms)",
+     "min": 2300,
+     "max": 8000
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function rowfocus_add(e: el)",
+    "function rowfocus_setup(baseIn: color, accentIn: color, periodIn: time)",
+    "function rowfocus_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/row-focus/preview.png",
+   "tag": "typo/row-focus@0.1.0"
+  },
+  {
+   "name": "typo/rubber-band",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "An elastic pull anchored at the first glyph releases into a damped horizontal oscillation.",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "time",
+     "default": 4600,
+     "label": "Chu kỳ (ms)",
+     "min": 3600,
+     "max": 16000
+    },
+    {
+     "name": "distance",
+     "type": "int",
+     "default": 20,
+     "label": "Độ kéo tổng (px)",
+     "min": 4,
+     "max": 32
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function rubberband_add(e: el)",
+    "function rubberband_setup(periodIn: time, distanceIn: int)",
+    "function rubberband_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/rubber-band/preview.png",
+   "tag": "typo/rubber-band@0.1.0"
+  },
+  {
    "name": "typo/scan-bar",
    "kind": "typo",
    "version": "0.1.0",
@@ -6149,6 +12227,79 @@
    },
    "preview": "packages/typo/scan-bar/preview.png",
    "tag": "typo/scan-bar@0.1.0"
+  },
+  {
+   "name": "typo/scramble",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Seeded code-wheel reveal on one text element; the complete original Unicode string is restored.",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "duration",
+     "type": "time",
+     "default": 2400,
+     "label": "Thời gian chạy (ms)",
+     "min": 1600,
+     "max": 8000
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function scramble_add(e: el)",
+    "function scramble_setup(durationIn: time)",
+    "function scramble_show(value: str(48)",
+    "function scramble_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/scramble/preview.png",
+   "tag": "typo/scramble@0.1.0"
+  },
+  {
+   "name": "typo/seesaw",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A straight baseline rocks about its midpoint and shifts warmth to the higher end.",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "base",
+     "type": "color",
+     "default": "#5f9bff",
+     "label": "Màu chữ"
+    },
+    {
+     "name": "accent",
+     "type": "color",
+     "default": "#ffd455",
+     "label": "Màu nhấn"
+    },
+    {
+     "name": "period",
+     "type": "time",
+     "default": 5900,
+     "label": "Chu kỳ (ms)",
+     "min": 2000,
+     "max": 16000
+    },
+    {
+     "name": "distance",
+     "type": "int",
+     "default": 8,
+     "label": "Biên độ (px)",
+     "min": 2,
+     "max": 12
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function seesaw_add(e: el)",
+    "function seesaw_setup(baseIn: color, accentIn: color, periodIn: time, distanceIn: int)",
+    "function seesaw_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/seesaw/preview.png",
+   "tag": "typo/seesaw@0.1.0"
   },
   {
    "name": "typo/shimmer",
@@ -6216,6 +12367,74 @@
    "tag": "typo/slot-digits@0.1.0"
   },
   {
+   "name": "typo/spiral-in",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Each letter follows a shrinking spiral into its typeset position, then locks in place.",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "duration",
+     "type": "time",
+     "default": 3200,
+     "label": "Thời gian chạy (ms)",
+     "min": 2200,
+     "max": 8000
+    },
+    {
+     "name": "distance",
+     "type": "int",
+     "default": 10,
+     "label": "Biên độ (px)",
+     "min": 2,
+     "max": 12
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function spiralin_add(e: el)",
+    "function spiralin_setup(durationIn: time, distanceIn: int)",
+    "function spiralin_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/spiral-in/preview.png",
+   "tag": "typo/spiral-in@0.1.0"
+  },
+  {
+   "name": "typo/split-reveal",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Left and right halves slide together as two rigid groups, hold and reopen on a loop.",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "time",
+     "default": 6000,
+     "label": "Chu kỳ (ms)",
+     "min": 2000,
+     "max": 16000
+    },
+    {
+     "name": "distance",
+     "type": "int",
+     "default": 18,
+     "label": "Khoảng mở mỗi bên (px)",
+     "min": 2,
+     "max": 40
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function splitreveal_add(e: el)",
+    "function splitreveal_setup(periodIn: time, distanceIn: int)",
+    "function splitreveal_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/split-reveal/preview.png",
+   "tag": "typo/split-reveal@0.1.0"
+  },
+  {
    "name": "typo/spread",
    "kind": "typo",
    "version": "0.1.0",
@@ -6238,6 +12457,66 @@
    "tag": "typo/spread@0.1.0"
   },
   {
+   "name": "typo/stair-run",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A stepped baseline builds one tread at a time and unwinds in reverse order.",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "time",
+     "default": 6400,
+     "label": "Chu kỳ (ms)",
+     "min": 2000,
+     "max": 16000
+    },
+    {
+     "name": "distance",
+     "type": "int",
+     "default": 12,
+     "label": "Tổng độ nâng (px)",
+     "min": 4,
+     "max": 16
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function stairrun_add(e: el)",
+    "function stairrun_setup(periodIn: time, distanceIn: int)",
+    "function stairrun_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/stair-run/preview.png",
+   "tag": "typo/stair-run@0.1.0"
+  },
+  {
+   "name": "typo/stamp",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A single offset press seats the text and dissipates a short two-pixel recoil.",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "duration",
+     "type": "time",
+     "default": 1000,
+     "label": "Thời gian chạy (ms)",
+     "min": 800,
+     "max": 3000
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function stamp_add(e: el)",
+    "function stamp_setup(durationIn: time)",
+    "function stamp_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/stamp/preview.png",
+   "tag": "typo/stamp@0.1.0"
+  },
+  {
    "name": "typo/sway",
    "kind": "typo",
    "version": "0.1.0",
@@ -6258,6 +12537,70 @@
    },
    "preview": "packages/typo/sway/preview.png",
    "tag": "typo/sway@0.1.0"
+  },
+  {
+   "name": "typo/ticker-swap",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A vertical two-line exchange crossfades the outgoing and incoming headlines at the ends of their travel.",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "time",
+     "default": 3500,
+     "label": "Thời gian cho mỗi câu (ms)",
+     "min": 2400,
+     "max": 20000
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function tickerswap_add(e: el)",
+    "function tickerswap_setup(periodIn: time)",
+    "function tickerswap_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/ticker-swap/preview.png",
+   "tag": "typo/ticker-swap@0.1.0"
+  },
+  {
+   "name": "typo/time-strip",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A segmented cue strip empties under a fixed title; the title warms as its display interval ends.",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "base",
+     "type": "color",
+     "default": "#ffdf68",
+     "label": "Màu chữ"
+    },
+    {
+     "name": "accent",
+     "type": "color",
+     "default": "#ff7048",
+     "label": "Màu nhấn"
+    },
+    {
+     "name": "period",
+     "type": "time",
+     "default": 9500,
+     "label": "Thời lượng hiển thị (ms)",
+     "min": 5000,
+     "max": 30000
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function timestrip_add(e: el)",
+    "function timestrip_setup(baseIn: color, accentIn: color, periodIn: time)",
+    "function timestrip_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/time-strip/preview.png",
+   "tag": "typo/time-strip@0.1.0"
   },
   {
    "name": "typo/twinkle",
@@ -6348,6 +12691,40 @@
    },
    "preview": null,
    "tag": "typo/wave@1.0.0"
+  },
+  {
+   "name": "typo/word-brackets",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A pair of inward-facing brackets closes around one headline and lights the lock point.",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "time",
+     "default": 4500,
+     "label": "Chu kỳ (ms)",
+     "min": 2000,
+     "max": 16000
+    },
+    {
+     "name": "distance",
+     "type": "int",
+     "default": 20,
+     "label": "Khoảng đóng (px)",
+     "min": 3,
+     "max": 36
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function wordbrackets_add(e: el)",
+    "function wordbrackets_setup(periodIn: time, distanceIn: int)",
+    "function wordbrackets_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/word-brackets/preview.png",
+   "tag": "typo/word-brackets@0.1.0"
   },
   {
    "name": "typo/zipper",
