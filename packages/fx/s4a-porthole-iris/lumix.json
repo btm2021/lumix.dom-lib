@@ -1,6 +1,6 @@
 {
   "name": "fx/s4a-porthole-iris",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "lang": "2.0",
   "description": "Eight radial shutters curl outward to a small centered opening.",
   "script": "index.djs",

@@ -1,6 +1,6 @@
 {
   "name": "fx/s4e-menu-stand-tilt",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "lang": "2.0",
   "script": "index.djs",
   "description": "An A-frame menu silhouette changes viewing angle without hiding the line item.",

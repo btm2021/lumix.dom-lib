@@ -1,6 +1,6 @@
 {
   "name": "border/s4e-quiet-entry-reed",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "lang": "2.0",
   "script": "index.djs",
   "description": "Corner latch bars extend independently along the quiet side of the rectangular frame.",

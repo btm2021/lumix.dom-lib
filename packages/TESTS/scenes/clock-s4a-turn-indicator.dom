@@ -30,7 +30,7 @@ license: "Lumix, test"
 <div rect="169,52,8,2" style="background: #a1873c"></div>
 <div id="a_pin" rect="18,7,4,4" style="background: #fff0bc"></div>
 <div id="b_pin" rect="18,50,4,4" style="background: #f5c85f"></div>
-<div rect="17,6,158,12"><text style="font-family: pixel8; text-align: center; color: #fff0bc">BƯỚC CHUYỂN</text></div>
+<div rect="17,6,158,13"><text style="font-family: pixel8; text-align: center; color: #fff0bc">BƯỚC CHUYỂN</text></div>
 <div rect="22,19,148,26"><text id="readout" style="font-family: pixel16; text-align: center; color: #fff0bc">88:88:88</text></div>
 <div rect="22,43,148,13"><text id="sidev" style="font-family: pixel8; text-align: center; color: #f5c85f">------------------</text></div>
 </scene>

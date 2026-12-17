@@ -48,7 +48,7 @@ license: "Lumix, test"
 <div rect="174,50,4,4" style="background: #ad5149"></div>
 <div id="a_pin" rect="13,6,4,5" style="background: #ffdbbf"></div>
 <div id="b_pin" rect="176,50,4,5" style="background: #ec835d"></div>
-<div rect="17,6,158,12"><text style="font-family: pixel8; text-align: center; color: #ffdbbf">GIỜ TẢN NHIỆT</text></div>
+<div rect="17,6,158,13"><text style="font-family: pixel8; text-align: center; color: #ffdbbf">GIỜ TẢN NHIỆT</text></div>
 <div rect="22,19,148,26"><text id="readout" style="font-family: pixel16; text-align: center; color: #ffdbbf">88:88:88</text></div>
 <div rect="22,43,148,13"><text id="sidev" style="font-family: pixel8; text-align: center; color: #ec835d">------------------</text></div>
 </scene>

@@ -1,6 +1,6 @@
 {
   "name": "fx/s4e-queue-divider-flags",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "lang": "2.0",
   "script": "index.djs",
   "description": "Alternating pennants fold along two fixed queue lanes with bounded opening width.",

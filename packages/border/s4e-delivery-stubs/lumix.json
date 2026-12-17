@@ -1,6 +1,6 @@
 {
   "name": "border/s4e-delivery-stubs",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "lang": "2.0",
   "script": "index.djs",
   "description": "Tab numbers are shaped by perforation and a moving cut line along two short route segments.",

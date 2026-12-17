@@ -1,6 +1,6 @@
 {
   "name": "fx/s3e-mochi-press",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "lang": "2.0",
   "script": "index.djs",
   "description": "A bouncy mochi unit compresses under a wooden press and releases with a rebound.",

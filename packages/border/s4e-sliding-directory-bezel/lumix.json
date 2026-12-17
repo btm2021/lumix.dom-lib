@@ -1,6 +1,6 @@
 {
   "name": "border/s4e-sliding-directory-bezel",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "lang": "2.0",
   "script": "index.djs",
   "description": "Modular brushed panels slide past rail rivets without recoloring the central field.",

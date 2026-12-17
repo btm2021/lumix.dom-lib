@@ -1,6 +1,6 @@
 {
   "name": "bg/s4e-crosswalk-inset",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "lang": "2.0",
   "script": "index.djs",
   "description": "Soft fill travels along diagonal reflective crossings above a dark central curb.",

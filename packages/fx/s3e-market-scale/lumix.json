@@ -1,6 +1,6 @@
 {
   "name": "fx/s3e-market-scale",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "lang": "2.0",
   "script": "index.djs",
   "description": "A mechanical market scale shifts bars and rings around a weight indicator.",

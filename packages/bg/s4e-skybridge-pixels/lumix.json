@@ -1,6 +1,6 @@
 {
   "name": "bg/s4e-skybridge-pixels",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "lang": "2.0",
   "script": "index.djs",
   "description": "Suspended glass bays catch a purple-green reflected train moving under the bridge.",

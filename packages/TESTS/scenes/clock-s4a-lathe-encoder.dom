@@ -22,7 +22,7 @@ license: "Lumix, test"
 <div rect="177,8,2,4" style="background: #426989"></div>
 <div id="a_pin" rect="18,7,3,6" style="background: #dbf3ff"></div>
 <div id="b_pin" rect="18,49,3,6" style="background: #74c6fb"></div>
-<div rect="17,6,158,12"><text style="font-family: pixel8; text-align: center; color: #dbf3ff">GIỜ TRỤC QUAY</text></div>
+<div rect="17,6,158,13"><text style="font-family: pixel8; text-align: center; color: #dbf3ff">GIỜ TRỤC QUAY</text></div>
 <div rect="22,19,148,26"><text id="readout" style="font-family: pixel16; text-align: center; color: #dbf3ff">88:88:88</text></div>
 <div rect="22,43,148,13"><text id="sidev" style="font-family: pixel8; text-align: center; color: #74c6fb">------------------</text></div>
 </scene>

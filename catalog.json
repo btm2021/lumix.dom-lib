@@ -3666,7 +3666,7 @@
   {
    "name": "bg/s3e-porcelain-wave",
    "kind": "bg",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "description": "Porcelain blue wave traces overlap in rhythmic rows but leave open negative space.",
    "register": "background",
    "params": [
@@ -3687,7 +3687,7 @@
    ],
    "cost": null,
    "preview": "packages/bg/s3e-porcelain-wave/preview.png",
-   "tag": "bg/s3e-porcelain-wave@0.1.0"
+   "tag": "bg/s3e-porcelain-wave@0.1.1"
   },
   {
    "name": "bg/s3e-rattan-grid",
@@ -6246,7 +6246,7 @@
   {
    "name": "bg/s4e-crosswalk-inset",
    "kind": "bg",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "description": "Soft fill travels along diagonal reflective crossings above a dark central curb.",
    "register": "background",
    "params": [
@@ -6267,7 +6267,7 @@
    ],
    "cost": null,
    "preview": "packages/bg/s4e-crosswalk-inset/preview.png",
-   "tag": "bg/s4e-crosswalk-inset@0.1.0"
+   "tag": "bg/s4e-crosswalk-inset@0.1.1"
   },
   {
    "name": "bg/s4e-district-jogs",
@@ -6480,7 +6480,7 @@
   {
    "name": "bg/s4e-skybridge-pixels",
    "kind": "bg",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "description": "Suspended glass bays catch a purple-green reflected train moving under the bridge.",
    "register": "background",
    "params": [
@@ -6501,7 +6501,7 @@
    ],
    "cost": null,
    "preview": "packages/bg/s4e-skybridge-pixels/preview.png",
-   "tag": "bg/s4e-skybridge-pixels@0.1.0"
+   "tag": "bg/s4e-skybridge-pixels@0.1.1"
   },
   {
    "name": "bg/s4e-split-terminal-bank",
@@ -18864,7 +18864,7 @@
   {
    "name": "border/s4e-delivery-stubs",
    "kind": "border",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "description": "Tab numbers are shaped by perforation and a moving cut line along two short route segments.",
    "register": "border",
    "params": [
@@ -18885,7 +18885,7 @@
    ],
    "cost": null,
    "preview": "packages/border/s4e-delivery-stubs/preview.png",
-   "tag": "border/s4e-delivery-stubs@0.1.0"
+   "tag": "border/s4e-delivery-stubs@0.1.1"
   },
   {
    "name": "border/s4e-docked-guide-rings",
@@ -19046,7 +19046,7 @@
   {
    "name": "border/s4e-quiet-entry-reed",
    "kind": "border",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "description": "Corner latch bars extend independently along the quiet side of the rectangular frame.",
    "register": "border",
    "params": [
@@ -19067,7 +19067,7 @@
    ],
    "cost": null,
    "preview": "packages/border/s4e-quiet-entry-reed/preview.png",
-   "tag": "border/s4e-quiet-entry-reed@0.1.0"
+   "tag": "border/s4e-quiet-entry-reed@0.1.1"
   },
   {
    "name": "border/s4e-rounded-block-caps",
@@ -19124,7 +19124,7 @@
   {
    "name": "border/s4e-sliding-directory-bezel",
    "kind": "border",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "description": "Modular brushed panels slide past rail rivets without recoloring the central field.",
    "register": "border",
    "params": [
@@ -19145,7 +19145,7 @@
    ],
    "cost": null,
    "preview": "packages/border/s4e-sliding-directory-bezel/preview.png",
-   "tag": "border/s4e-sliding-directory-bezel@0.1.0"
+   "tag": "border/s4e-sliding-directory-bezel@0.1.1"
   },
   {
    "name": "border/s4e-split-flap-frame",
@@ -26632,7 +26632,7 @@
   {
    "name": "fx/s3e-market-scale",
    "kind": "fx",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "description": "A mechanical market scale shifts bars and rings around a weight indicator.",
    "register": "effect",
    "params": [
@@ -26653,12 +26653,12 @@
    ],
    "cost": null,
    "preview": "packages/fx/s3e-market-scale/preview.png",
-   "tag": "fx/s3e-market-scale@0.1.0"
+   "tag": "fx/s3e-market-scale@0.1.1"
   },
   {
    "name": "fx/s3e-mochi-press",
    "kind": "fx",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "description": "A bouncy mochi unit compresses under a wooden press and releases with a rebound.",
    "register": "effect",
    "params": [
@@ -26679,7 +26679,7 @@
    ],
    "cost": null,
    "preview": "packages/fx/s3e-mochi-press/preview.png",
-   "tag": "fx/s3e-mochi-press@0.1.0"
+   "tag": "fx/s3e-mochi-press@0.1.1"
   },
   {
    "name": "fx/s3e-paper-pleat",
@@ -27483,7 +27483,7 @@
   {
    "name": "fx/s4a-porthole-iris",
    "kind": "fx",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "description": "Eight radial shutters curl outward to a small centered opening.",
    "register": "effect",
    "params": [
@@ -27517,7 +27517,7 @@
    ],
    "cost": null,
    "preview": "packages/fx/s4a-porthole-iris/preview.png",
-   "tag": "fx/s4a-porthole-iris@0.1.0"
+   "tag": "fx/s4a-porthole-iris@0.1.1"
   },
   {
    "name": "fx/s4a-propeller-profile",
@@ -29394,7 +29394,7 @@
   {
    "name": "fx/s4e-exit-turnstile",
    "kind": "fx",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "description": "Two moving turnstile spokes pass over a rigid central post under the exit marker.",
    "register": "effect",
    "params": [
@@ -29415,7 +29415,7 @@
    ],
    "cost": null,
    "preview": "packages/fx/s4e-exit-turnstile/preview.png",
-   "tag": "fx/s4e-exit-turnstile@0.1.0"
+   "tag": "fx/s4e-exit-turnstile@0.1.1"
   },
   {
    "name": "fx/s4e-floor-indicator-chime",
@@ -29472,7 +29472,7 @@
   {
    "name": "fx/s4e-lockbox-courier-shift",
    "kind": "fx",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "description": "A locker bank opens a narrow door, with a parcel rising in the announced bay.",
    "register": "effect",
    "params": [
@@ -29493,12 +29493,12 @@
    ],
    "cost": null,
    "preview": "packages/fx/s4e-lockbox-courier-shift/preview.png",
-   "tag": "fx/s4e-lockbox-courier-shift@0.1.0"
+   "tag": "fx/s4e-lockbox-courier-shift@0.1.1"
   },
   {
    "name": "fx/s4e-menu-stand-tilt",
    "kind": "fx",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "description": "An A-frame menu silhouette changes viewing angle without hiding the line item.",
    "register": "effect",
    "params": [
@@ -29519,12 +29519,12 @@
    ],
    "cost": null,
    "preview": "packages/fx/s4e-menu-stand-tilt/preview.png",
-   "tag": "fx/s4e-menu-stand-tilt@0.1.0"
+   "tag": "fx/s4e-menu-stand-tilt@0.1.1"
   },
   {
    "name": "fx/s4e-pickup-handoff",
    "kind": "fx",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "description": "Two conveyor lanes hand a small parcel off to a moving lower tray.",
    "register": "effect",
    "params": [
@@ -29545,7 +29545,7 @@
    ],
    "cost": null,
    "preview": "packages/fx/s4e-pickup-handoff/preview.png",
-   "tag": "fx/s4e-pickup-handoff@0.1.0"
+   "tag": "fx/s4e-pickup-handoff@0.1.1"
   },
   {
    "name": "fx/s4e-pylon-lens-shift",
@@ -29576,7 +29576,7 @@
   {
    "name": "fx/s4e-queue-divider-flags",
    "kind": "fx",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "description": "Alternating pennants fold along two fixed queue lanes with bounded opening width.",
    "register": "effect",
    "params": [
@@ -29597,7 +29597,7 @@
    ],
    "cost": null,
    "preview": "packages/fx/s4e-queue-divider-flags/preview.png",
-   "tag": "fx/s4e-queue-divider-flags@0.1.0"
+   "tag": "fx/s4e-queue-divider-flags@0.1.1"
   },
   {
    "name": "fx/s4e-roof-route-stencil",
@@ -29654,7 +29654,7 @@
   {
    "name": "fx/s4e-ticket-shear-motion",
    "kind": "fx",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "description": "A ticket draws from an open slot then a sloped shear cuts its perforated end.",
    "register": "effect",
    "params": [
@@ -29675,7 +29675,7 @@
    ],
    "cost": null,
    "preview": "packages/fx/s4e-ticket-shear-motion/preview.png",
-   "tag": "fx/s4e-ticket-shear-motion@0.1.0"
+   "tag": "fx/s4e-ticket-shear-motion@0.1.1"
   },
   {
    "name": "fx/s4f-arm-jog",

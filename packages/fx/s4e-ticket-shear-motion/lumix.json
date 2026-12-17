@@ -1,6 +1,6 @@
 {
   "name": "fx/s4e-ticket-shear-motion",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "lang": "2.0",
   "script": "index.djs",
   "description": "A ticket draws from an open slot then a sloped shear cuts its perforated end.",

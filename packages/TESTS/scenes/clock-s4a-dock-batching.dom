@@ -37,7 +37,7 @@ license: "Lumix, test"
 <div rect="176,52,6,2" style="background: #498c6a"></div>
 <div id="a_pin" rect="19,6,4,5" style="background: #dcffcc"></div>
 <div id="b_pin" rect="18,50,4,5" style="background: #78dfb5"></div>
-<div rect="17,6,158,12"><text style="font-family: pixel8; text-align: center; color: #dcffcc">GIỜ MẺ</text></div>
+<div rect="17,6,158,13"><text style="font-family: pixel8; text-align: center; color: #dcffcc">GIỜ MẺ</text></div>
 <div rect="22,19,148,26"><text id="readout" style="font-family: pixel16; text-align: center; color: #dcffcc">88:88:88</text></div>
 <div rect="22,43,148,13"><text id="sidev" style="font-family: pixel8; text-align: center; color: #78dfb5">------------------</text></div>
 </scene>

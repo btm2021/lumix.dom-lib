@@ -9,7 +9,7 @@ license: "Lumix, test"
 <div rect="0,0,192,64"><canvas id="cv"></canvas></div>
 
 <div rect="5,2,74,11" style="background: #201c20"></div>
-<div rect="5,2,74,11"><text id="caption" style="font-family: pixel8; text-align: center; color: #edcaa9">Tủ nhận đồ</text></div>
+<div rect="5,2,74,13"><text id="caption" style="font-family: pixel8; text-align: center; color: #edcaa9">Tủ nhận đồ</text></div>
 </scene>
 <script for="cv">
 import { setup, step, paint } from "fx/s4e-lockbox-courier-shift";

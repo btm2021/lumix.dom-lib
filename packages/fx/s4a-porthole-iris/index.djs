@@ -19,7 +19,7 @@ export function step(dt: time) {
 }
 function xx(a: int): int { return muldiv(W,a,192); }
 function yy(a: int): int { return muldiv(H,a,64); }
-function sw(a: int, b: int): int { return int(sin(fix((a + 720) % 360)) * b); }
+function sw(a: int, b: int): int { return int(sin(fix((a + 720) % 360)) * clamp(b,-1024,1024)); }
 function bl(x: int, y: int, w: int, h: int, a: color) {
   let u = xx(x);
   let v = yy(y);

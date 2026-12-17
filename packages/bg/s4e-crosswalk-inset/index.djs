@@ -1,4 +1,4 @@
-// bg/s4e-crosswalk-inset 0.1.0 - Soft fill travels along diagonal reflective crossings above a dark central curb.
+// bg/s4e-crosswalk-inset 0.1.1 - Soft fill travels along diagonal reflective crossings above a dark central curb.
 let planeW=192;
 let planeH=64;
 let exact=true;
@@ -22,9 +22,10 @@ function wave(offset: int,amplitude: int): int {
 // Normalize to the allocated canvas and let fill clip at its edge.
 function box(x: int,y: int,w: int,h: int,c: color) {
   if (exact) { fill(x,y,w,h,c); return; }
-  let sx=x*planeW/192;
-  let sy=y*planeH/64;
-  fill(sx,sy,max(1,(x+w)*planeW/192-sx),max(1,(y+h)*planeH/64-sy),c);
+  let bx=clamp(x,-2048,2048); let by=clamp(y,-2048,2048);
+  let sx=bx*planeW/192;
+  let sy=by*planeH/64;
+  fill(sx,sy,max(1,(bx+clamp(w,0,2048))*planeW/192-sx),max(1,(by+clamp(h,0,2048))*planeH/64-sy),c);
 }
 export function paint() {
  box(0,0,192,64,#262732);

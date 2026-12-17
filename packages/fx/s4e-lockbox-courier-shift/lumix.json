@@ -1,6 +1,6 @@
 {
   "name": "fx/s4e-lockbox-courier-shift",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "lang": "2.0",
   "script": "index.djs",
   "description": "A locker bank opens a narrow door, with a parcel rising in the announced bay.",
