@@ -1,0 +1,97 @@
+{
+  "name": "fx/shine",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A diagonal glass-like glint (wide soft stripe plus a thin bright one) gliding across, then a pause (opaque canvas, runs on the card)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "widthv",
+      "type": "int",
+      "default": 6,
+      "min": 2,
+      "max": 14,
+      "label": "Bề rộng dải (px)"
+    },
+    {
+      "name": "tint",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Màu",
+      "options": [
+        "white",
+        "gold",
+        "cyan"
+      ]
+    },
+    {
+      "name": "speedv",
+      "type": "int",
+      "default": 4,
+      "min": 1,
+      "max": 10,
+      "label": "Tốc độ"
+    },
+    {
+      "name": "pause",
+      "type": "int",
+      "default": 1500,
+      "min": 0,
+      "max": 10000,
+      "label": "Nghỉ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "shine",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "widthv",
+        "type": "int",
+        "default": 6,
+        "min": 2,
+        "max": 14,
+        "label": "Bề rộng dải (px)"
+      },
+      {
+        "name": "tint",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Màu",
+        "options": [
+          "white",
+          "gold",
+          "cyan"
+        ]
+      },
+      {
+        "name": "speedv",
+        "type": "int",
+        "default": 4,
+        "min": 1,
+        "max": 10,
+        "label": "Tốc độ"
+      },
+      {
+        "name": "pause",
+        "type": "int",
+        "default": 1500,
+        "min": 0,
+        "max": 10000,
+        "label": "Nghỉ (ms)"
+      }
+    ]
+  }
+}

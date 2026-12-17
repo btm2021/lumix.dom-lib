@@ -1,0 +1,81 @@
+{
+  "name": "fx/confetti",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Paper confetti falling and spinning in party, gold or pastel colours (opaque canvas, runs on the card)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "count",
+      "type": "int",
+      "default": 32,
+      "min": 1,
+      "max": 40,
+      "label": "Số mảnh"
+    },
+    {
+      "name": "tint",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Bộ màu",
+      "options": [
+        "party",
+        "gold",
+        "pastel"
+      ]
+    },
+    {
+      "name": "speedv",
+      "type": "int",
+      "default": 2,
+      "min": 1,
+      "max": 10,
+      "label": "Tốc độ rơi"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "confetti",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "count",
+        "type": "int",
+        "default": 32,
+        "min": 1,
+        "max": 40,
+        "label": "Số mảnh"
+      },
+      {
+        "name": "tint",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Bộ màu",
+        "options": [
+          "party",
+          "gold",
+          "pastel"
+        ]
+      },
+      {
+        "name": "speedv",
+        "type": "int",
+        "default": 2,
+        "min": 1,
+        "max": 10,
+        "label": "Tốc độ rơi"
+      }
+    ]
+  }
+}

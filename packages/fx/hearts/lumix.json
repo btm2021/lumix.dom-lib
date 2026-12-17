@@ -1,0 +1,81 @@
+{
+  "name": "fx/hearts",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Small pixel hearts floating up with a soft sway, two sizes (opaque canvas, runs on the card)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "count",
+      "type": "int",
+      "default": 12,
+      "min": 1,
+      "max": 24,
+      "label": "Số trái tim"
+    },
+    {
+      "name": "tint",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Màu",
+      "options": [
+        "pink",
+        "red",
+        "violet"
+      ]
+    },
+    {
+      "name": "speedv",
+      "type": "int",
+      "default": 2,
+      "min": 1,
+      "max": 10,
+      "label": "Tốc độ bay"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "hearts",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "count",
+        "type": "int",
+        "default": 12,
+        "min": 1,
+        "max": 24,
+        "label": "Số trái tim"
+      },
+      {
+        "name": "tint",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Màu",
+        "options": [
+          "pink",
+          "red",
+          "violet"
+        ]
+      },
+      {
+        "name": "speedv",
+        "type": "int",
+        "default": 2,
+        "min": 1,
+        "max": 10,
+        "label": "Tốc độ bay"
+      }
+    ]
+  }
+}

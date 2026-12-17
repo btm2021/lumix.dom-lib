@@ -1,0 +1,97 @@
+{
+  "name": "fx/petals",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Small flower petals drifting down and sideways with a soft flutter (opaque canvas, runs on the card)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "count",
+      "type": "int",
+      "default": 24,
+      "min": 1,
+      "max": 32,
+      "label": "Số cánh"
+    },
+    {
+      "name": "tint",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Màu cánh",
+      "options": [
+        "pink",
+        "white",
+        "peach"
+      ]
+    },
+    {
+      "name": "windv",
+      "type": "int",
+      "default": 3,
+      "min": -10,
+      "max": 10,
+      "label": "Gió ngang"
+    },
+    {
+      "name": "speedv",
+      "type": "int",
+      "default": 2,
+      "min": 1,
+      "max": 10,
+      "label": "Tốc độ rơi"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "petals",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "count",
+        "type": "int",
+        "default": 24,
+        "min": 1,
+        "max": 32,
+        "label": "Số cánh"
+      },
+      {
+        "name": "tint",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Màu cánh",
+        "options": [
+          "pink",
+          "white",
+          "peach"
+        ]
+      },
+      {
+        "name": "windv",
+        "type": "int",
+        "default": 3,
+        "min": -10,
+        "max": 10,
+        "label": "Gió ngang"
+      },
+      {
+        "name": "speedv",
+        "type": "int",
+        "default": 2,
+        "min": 1,
+        "max": 10,
+        "label": "Tốc độ rơi"
+      }
+    ]
+  }
+}

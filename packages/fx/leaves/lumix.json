@@ -1,0 +1,81 @@
+{
+  "name": "fx/leaves",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Autumn or green leaves tumbling down with a wide sway (opaque canvas, runs on the card)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "count",
+      "type": "int",
+      "default": 14,
+      "min": 1,
+      "max": 24,
+      "label": "Số lá"
+    },
+    {
+      "name": "tint",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Màu lá",
+      "options": [
+        "autumn",
+        "green",
+        "mixed"
+      ]
+    },
+    {
+      "name": "speedv",
+      "type": "int",
+      "default": 2,
+      "min": 1,
+      "max": 10,
+      "label": "Tốc độ rơi"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "leaves",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "count",
+        "type": "int",
+        "default": 14,
+        "min": 1,
+        "max": 24,
+        "label": "Số lá"
+      },
+      {
+        "name": "tint",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Màu lá",
+        "options": [
+          "autumn",
+          "green",
+          "mixed"
+        ]
+      },
+      {
+        "name": "speedv",
+        "type": "int",
+        "default": 2,
+        "min": 1,
+        "max": 10,
+        "label": "Tốc độ rơi"
+      }
+    ]
+  }
+}

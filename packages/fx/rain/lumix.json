@@ -1,0 +1,97 @@
+{
+  "name": "fx/rain",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Slanted rain streaks falling fast with a dim tail, three depth layers (opaque canvas, runs on the card)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "count",
+      "type": "int",
+      "default": 40,
+      "min": 1,
+      "max": 48,
+      "label": "Số hạt mưa"
+    },
+    {
+      "name": "tint",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Màu mưa",
+      "options": [
+        "blue",
+        "white",
+        "teal"
+      ]
+    },
+    {
+      "name": "slant",
+      "type": "int",
+      "default": 1,
+      "min": -4,
+      "max": 4,
+      "label": "Độ nghiêng"
+    },
+    {
+      "name": "speedv",
+      "type": "int",
+      "default": 2,
+      "min": 1,
+      "max": 10,
+      "label": "Tốc độ rơi"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "rain",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "count",
+        "type": "int",
+        "default": 40,
+        "min": 1,
+        "max": 48,
+        "label": "Số hạt mưa"
+      },
+      {
+        "name": "tint",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Màu mưa",
+        "options": [
+          "blue",
+          "white",
+          "teal"
+        ]
+      },
+      {
+        "name": "slant",
+        "type": "int",
+        "default": 1,
+        "min": -4,
+        "max": 4,
+        "label": "Độ nghiêng"
+      },
+      {
+        "name": "speedv",
+        "type": "int",
+        "default": 2,
+        "min": 1,
+        "max": 10,
+        "label": "Tốc độ rơi"
+      }
+    ]
+  }
+}

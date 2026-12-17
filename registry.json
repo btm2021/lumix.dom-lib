@@ -524,10 +524,34 @@
         }
       }
     },
+    "fx/bubbles": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "7224c61fc17ee178ed53358e18407e9474dca7fc8f167528d11bf2b8d19e0ec8",
+            "lumix.json": "cb178e59ef53fbe53c67289fdea9d2fda6bb352db085bfd1d0212f6fc0cc27ab",
+            "preview.png": "6e17c897a4bc5736c5b98f60145eea5c5809d25da544a8996ecc4da0c88f4113"
+          },
+          "path": "packages/fx/bubbles",
+          "sha256": "9a1fb84df18399384c0ab86bf1b5f073774ee078969d4e84865a66b2f2990c68",
+          "tag": "fx/bubbles@0.1.0"
+        }
+      }
+    },
     "fx/confetti": {
       "latest": "1.0.0",
-      "removed": true,
       "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "5f8509be1ba7fc87efd2259196fe72fd6440bdb3fa23e7a71435381a8502f9e5",
+            "lumix.json": "920fa357a3cfcc57a9b7622ff635593c31c1c434fced161a2a46d68605e8e8f5",
+            "preview.png": "bca9932b1d743b411792e3c63bddcfa4fabb1030cf362e201c04eb60a60489a6"
+          },
+          "path": "packages/fx/confetti",
+          "sha256": "ded1f1d32e160bbf926252f0f482989839bf17fcdc5b14246079dabf7eeac66e",
+          "tag": "fx/confetti@0.1.0"
+        },
         "1.0.0": {
           "files": {
             "index.djs": "e25ba11aed16ffa1be4830cf0566b584e4ee552bf2266b0ad7c02e119f0624eb",
@@ -536,6 +560,36 @@
           "path": "packages/fx/confetti",
           "sha256": "51df30300be729a0885d8912291fe47cfe0bb1f38db97e4caa62cc04189aad86",
           "tag": "fx/confetti@1.0.0"
+        }
+      }
+    },
+    "fx/dust": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "88052ee275a30486228b229db8d5f97b071bd271b54693b680ce66f2db03c21f",
+            "lumix.json": "b98fd0cc4007d83e7cd658b5b1939f0f33b7a9c5e6264b3e8be91cc82976be52",
+            "preview.png": "1defcdd223c626cabefd1e6b17f5ff1b5985e706d4f6d16c0edd2b3f372d1184"
+          },
+          "path": "packages/fx/dust",
+          "sha256": "fa6ff5df2dae4caf336c10ad68103afce8f735d5285f5ee24442d9032a326507",
+          "tag": "fx/dust@0.1.0"
+        }
+      }
+    },
+    "fx/embers": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "84c086770b34fcd894d2d2ef80ec741ec790de99231c40a1d1096ed25eb5c1db",
+            "lumix.json": "c670d0e10290ac4e27640817f844ed30640df89cad61bcb908ce93dd650d6a09",
+            "preview.png": "5020b1238d699072a0b9485a7d25485e58289080fac6d2b1f5788fc165542037"
+          },
+          "path": "packages/fx/embers",
+          "sha256": "75751483607b6b79ef3ae172a3da645bb435f1d654c0dd1868d90e2ec9f9f70a",
+          "tag": "fx/embers@0.1.0"
         }
       }
     },
@@ -554,10 +608,124 @@
         }
       }
     },
+    "fx/fireflies": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "8fa730cda927220e7edd90a321e0f933fc6dac16c76b0dae5618dcf5f2854945",
+            "lumix.json": "90b16a1dcf175ca8182dc920592e2b62e4ffca09e0a5b0b678e4be6707a5f0e0",
+            "preview.png": "ad69306832c47e6e085e89ad88835e0691e359725f827094ab0c0a078b015121"
+          },
+          "path": "packages/fx/fireflies",
+          "sha256": "a30ee21e315a3cff0feb39a7b5395fb52d23402c6611807e5f095742009ad1be",
+          "tag": "fx/fireflies@0.1.0"
+        }
+      }
+    },
+    "fx/fireworks": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "356f3bfa123b09de2b8862f0ce850439fc850b78138ed69a9736f3c98c5eff22",
+            "lumix.json": "6a505d02a1f7a31e76a5fcfdff50621ecfff4eeb6a273c9178214826d10a8ae6",
+            "preview.png": "8e8799bd231f998737d5404ad33b40a5fc4232b4573e0b85ae06c194cdbd33fe"
+          },
+          "path": "packages/fx/fireworks",
+          "sha256": "d87e1424c1d983777b3d3d91bc3f326afcfc1fefbf436840739ff28282ffd5ef",
+          "tag": "fx/fireworks@0.1.0"
+        }
+      }
+    },
+    "fx/hearts": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "a4d9116e9a65e8682c4fd2f4a3d16f15ff000f908781f9f7f322f57e948f1fbb",
+            "lumix.json": "b66a3a04dd8659e1384bb4ae59557997e60937203fb8eab57475a9e3e1608823",
+            "preview.png": "d3612bb01fa8860eed22cdd81c65176c5297408998672abd5eb2641183e63a06"
+          },
+          "path": "packages/fx/hearts",
+          "sha256": "bc50f6d40f0e42c341d10e3bb869c8fbd1461ecb86776aa6eed0383243d9f4cf",
+          "tag": "fx/hearts@0.1.0"
+        }
+      }
+    },
+    "fx/leaves": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "aa7f175b0463c18d46b372f9b1e226024fce6694c4b7af9d63667c8580e66bfe",
+            "lumix.json": "04f50239bf2238ee815ff027937d517959c7e1f4342e3349afc4f4e8e81957e3",
+            "preview.png": "6e44b545965c60e41b06fe2644f0a14e0f96780a165255ba23d82324e97f901d"
+          },
+          "path": "packages/fx/leaves",
+          "sha256": "0c8abf1b8b4e28c154c7195da9be8da723b28e424064e85e36a8222f9ed6a07b",
+          "tag": "fx/leaves@0.1.0"
+        }
+      }
+    },
+    "fx/lightning": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "4c6566bf6993203512ce1043e7835cbf99edb5e80064f0d596e81eb756ab3ada",
+            "lumix.json": "7f3f25e79233ea806f99b378cc95a61819324c48280966f3878bf18912f482e2",
+            "preview.png": "aa20b5bf7b3f7650ae151005e537b79e3a78185584202583ad506e544e4b5629"
+          },
+          "path": "packages/fx/lightning",
+          "sha256": "32557790662e96a3c577a4569ecdd8022820c7f0396d284afae6dc5c3970ee35",
+          "tag": "fx/lightning@0.1.0"
+        }
+      }
+    },
+    "fx/meteor": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "85bf72787eb8b4b4efbdbb0e5ef3ddbe5c341173b33dedb7467bc69f6fef63b7",
+            "lumix.json": "6f1b3d0052a24662b5271f0c5dc95f683578665dc628165cea018e273992999e",
+            "preview.png": "41fb90bb4ba03aad6fd72847702fabe36327ad90b624727c0736b2d120d75848"
+          },
+          "path": "packages/fx/meteor",
+          "sha256": "6b6ec261b51f3e5f0a893400ac5b5a4754bdb7480faeaf0071f7e43e359f059a",
+          "tag": "fx/meteor@0.1.0"
+        }
+      }
+    },
+    "fx/petals": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "fcd4844fa478290e62fd858dc3a3e967b2b921f3ca6b1d8252a75e22f6858b4c",
+            "lumix.json": "c30eb7dc623edbb9aed3b6534085b05933743e72e106747f7b7236b92debdb7e",
+            "preview.png": "17516bce5cf67ae8cf4a5deb3ec3307c3277e7d540cbddab23cf3d1f5b9cf877"
+          },
+          "path": "packages/fx/petals",
+          "sha256": "98f263a9c2809b161a41647292b9a84272f8c36192ad037bee726d51392ef1ad",
+          "tag": "fx/petals@0.1.0"
+        }
+      }
+    },
     "fx/rain": {
       "latest": "1.0.0",
-      "removed": true,
       "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "d1d251db92a70bc07fa3456220199a615721bd7b0d595b6c0a3b1623e9778d83",
+            "lumix.json": "10a5fbe607f768b7d467bf75f876323f2d78ff0e915a0c8bec53a0bbb376ebfc",
+            "preview.png": "181b8801b4aaf8772976ea34084fea792b010a698ef7c4838c90176b0ed7b132"
+          },
+          "path": "packages/fx/rain",
+          "sha256": "b9fd1cfe3e3c756fb830f8cde5c2001e4fe221779f9757bdca5695901de04cf7",
+          "tag": "fx/rain@0.1.0"
+        },
         "1.0.0": {
           "files": {
             "index.djs": "2bc6dc6171b883e50f26260575baeb41e1b6275da12c57c7b2a3a168f14b42cd",
@@ -569,10 +737,79 @@
         }
       }
     },
+    "fx/ripple": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "1b6f194a0c75503cc3f829f15d643683e1812ff298ab0b794bcd652d691905f3",
+            "lumix.json": "c25a2d16dff3029845d7c0ddfb790cbda9adc6d0b36a1e6a35aedaf1e2a3f9c1",
+            "preview.png": "711968118247387f29efd8372131f0002b186bb6de3f5186742840e348b9f6ff"
+          },
+          "path": "packages/fx/ripple",
+          "sha256": "5e6382c5f4f3d71de10fde55ffe4bd15cfa860dd64464f5467d74599b844cb64",
+          "tag": "fx/ripple@0.1.0"
+        }
+      }
+    },
+    "fx/scanline": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "424524abc7a709e21c3aad41f44c5a1f83c9f6b5510be2735a8e8fb1f1b2dc95",
+            "lumix.json": "b17b125db74cd886886f1e0dc74a50d5a4f94d22c572c2710a4cb7001064aff0",
+            "preview.png": "0fe9b939164efc76dcbaeb2bedcab48154fcf5be5bd0b0d3466ef88c934ce731"
+          },
+          "path": "packages/fx/scanline",
+          "sha256": "07370a0f35c709e3e7fb28e474a3146f87891d958ddbf0fa03fa0643d569438c",
+          "tag": "fx/scanline@0.1.0"
+        }
+      }
+    },
+    "fx/shine": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "bbced1302c733e8b8a64390c38a193add90f9adbd5789e7f0c8edd28dfdb9493",
+            "lumix.json": "1429177de7e4b620305419d5ca566ea6a0142a3cefd72b271e99698630ce6802",
+            "preview.png": "81d60d0621e1562bf8aa2f849f89a28ca7db39a81144c120747f1d5630744470"
+          },
+          "path": "packages/fx/shine",
+          "sha256": "c55aeab8d6e2b46d2de49df80953a16dd681307d596f4b1e476d51543109ca31",
+          "tag": "fx/shine@0.1.0"
+        }
+      }
+    },
+    "fx/smoke": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "5bcdb4d53cb992286c08ba42c9e2b7ce337046f48bc0c78fc58308b59fe70fb3",
+            "lumix.json": "17f7f3ab45f4a9c71626219ff349d6498dafb5eac475a45ba5101c7c26ab0492",
+            "preview.png": "68af24a18159eb95cf54de873e048f1da628d8befa001293ad7d698716af30a6"
+          },
+          "path": "packages/fx/smoke",
+          "sha256": "e99666de662f7093c77136ae7e09df32ac04ec368bbadd1d3923e59c45da12f5",
+          "tag": "fx/smoke@0.1.0"
+        }
+      }
+    },
     "fx/snow": {
       "latest": "1.0.0",
-      "removed": true,
       "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "affd789636a63511ffbab55d55f891dd9ece52e533cadc1074533687d60c6f24",
+            "lumix.json": "84705bf96fcc6445219eb4ed3ab2f4d588a03f10c4c4d26d1c70b776675e0021",
+            "preview.png": "6256623c21483c62daa362fadb27905bcfc785214193883f9b4d90e10cee65d5"
+          },
+          "path": "packages/fx/snow",
+          "sha256": "48e354d7e0b9661453724aa5cf5fd64cc3d79181d9338db83f350d1306e5df59",
+          "tag": "fx/snow@0.1.0"
+        },
         "1.0.0": {
           "files": {
             "index.djs": "2ef308e82b1e7babfb24b8a5db4bccae5a17c4c7fa0a466e0a3c550a1d72bf38",
@@ -596,6 +833,51 @@
           "path": "packages/fx/sparkle",
           "sha256": "91e5a083cd60882e93d5faa5f379317a35bc2d76a0f47ed5e6032771b80a1591",
           "tag": "fx/sparkle@1.0.0"
+        }
+      }
+    },
+    "fx/spotlight": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "d78758a47bfed5c1ef64a57d2ccf583cba705947110500b7e2cc724c3e3c5b6b",
+            "lumix.json": "2a232791c89b888d7acb126fa7f8015a453ccc4ab11255369f8fdb944a75188f",
+            "preview.png": "aabb44e62f661eab130ff08aba838dd00b3b7e3e0eed3613914d3795d2aacebc"
+          },
+          "path": "packages/fx/spotlight",
+          "sha256": "646e1efa29cad9895a946ab5f9f605308b0a9377bcb75fe4ffac6bfa05af9e9d",
+          "tag": "fx/spotlight@0.1.0"
+        }
+      }
+    },
+    "fx/sweep": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "c570e5af33775ac51640e30129d7508671cedda29d35cacdc7b5e3a14a89f502",
+            "lumix.json": "3bc60eb215f0aee8b6140ddf43bacc2e80382899569eff09af46ac2849aedcde",
+            "preview.png": "580da273e819c64d60b636b6c4bc6b47ce875d28561c7454b3d186fdb4c3923f"
+          },
+          "path": "packages/fx/sweep",
+          "sha256": "d1fd755dda47efdb512b3f5b5ee1ef197b5f406f2c6a6732f17964e25aeec100",
+          "tag": "fx/sweep@0.1.0"
+        }
+      }
+    },
+    "fx/twinkle": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "9b24c8f5bf14bb2fc6a437bd0badf4b15d7d8dfbe9f77d953a0fe7f13c2e57db",
+            "lumix.json": "b16403b091782ad74dff024cbc6e99fa506e4c093382ff8406ce6c1a99e90674",
+            "preview.png": "a0118c79627af5cf724a3cd706f40ba4a786480d0d49f8157067593cb3c3ff31"
+          },
+          "path": "packages/fx/twinkle",
+          "sha256": "9cf48dd562825717f177a1817bfc36f97b5437136210001b63a90137af34efa7",
+          "tag": "fx/twinkle@0.1.0"
         }
       }
     },

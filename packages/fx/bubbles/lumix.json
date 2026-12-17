@@ -1,0 +1,81 @@
+{
+  "name": "fx/bubbles",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Soap bubbles rising and wobbling, three sizes with a bright highlight (opaque canvas, runs on the card)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "count",
+      "type": "int",
+      "default": 14,
+      "min": 1,
+      "max": 24,
+      "label": "Số bong bóng"
+    },
+    {
+      "name": "tint",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Màu",
+      "options": [
+        "cyan",
+        "pink",
+        "white"
+      ]
+    },
+    {
+      "name": "speedv",
+      "type": "int",
+      "default": 2,
+      "min": 1,
+      "max": 10,
+      "label": "Tốc độ nổi"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "bubbles",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "count",
+        "type": "int",
+        "default": 14,
+        "min": 1,
+        "max": 24,
+        "label": "Số bong bóng"
+      },
+      {
+        "name": "tint",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Màu",
+        "options": [
+          "cyan",
+          "pink",
+          "white"
+        ]
+      },
+      {
+        "name": "speedv",
+        "type": "int",
+        "default": 2,
+        "min": 1,
+        "max": 10,
+        "label": "Tốc độ nổi"
+      }
+    ]
+  }
+}

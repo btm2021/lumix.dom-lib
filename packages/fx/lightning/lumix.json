@@ -1,0 +1,81 @@
+{
+  "name": "fx/lightning",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Occasional thin lightning bolts that flash and fade, no full-screen flash (opaque canvas, runs on the card)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "gap",
+      "type": "int",
+      "default": 4000,
+      "min": 1000,
+      "max": 15000,
+      "label": "Khoảng cách (ms)"
+    },
+    {
+      "name": "tint",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Màu",
+      "options": [
+        "white",
+        "violet",
+        "gold"
+      ]
+    },
+    {
+      "name": "rows",
+      "type": "int",
+      "default": 48,
+      "min": 16,
+      "max": 64,
+      "label": "Chiều dài (hàng)"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "lightning",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "gap",
+        "type": "int",
+        "default": 4000,
+        "min": 1000,
+        "max": 15000,
+        "label": "Khoảng cách (ms)"
+      },
+      {
+        "name": "tint",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Màu",
+        "options": [
+          "white",
+          "violet",
+          "gold"
+        ]
+      },
+      {
+        "name": "rows",
+        "type": "int",
+        "default": 48,
+        "min": 16,
+        "max": 64,
+        "label": "Chiều dài (hàng)"
+      }
+    ]
+  }
+}
