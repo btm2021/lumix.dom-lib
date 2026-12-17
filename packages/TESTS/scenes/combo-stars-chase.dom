@@ -1,0 +1,22 @@
+<!-- dom 2.0 -->
+<!-- Two packages on one canvas, one script: bg/stars, then border/chase over it. Also the scene of the "only what
+     is used" check: every package of packages/ is installed, only these two may appear in the script. They come in
+     through the scene-side glue files glue_*.djs (import has no "as", and both export setup/step/paint). -->
+<description>
+template: {id: test-combo-stars-chase, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="nen" rect="0,0,192,64"><canvas id="cv"></canvas></div>
+</scene>
+<script for="cv" seed="3">
+import { stars_setup, stars_step, stars_paint } from "./glue_stars.djs";
+import { chase_setup, chase_step, chase_paint } from "./glue_chase.djs";
+function init() {
+  stars_setup(cv.w, cv.h, 24, 0, 1, -2);
+  chase_setup(cv.w, cv.h, 0, 1, 6, 8);
+}
+function update(dt: time) { stars_step(dt); chase_step(dt); }
+function draw() { stars_paint(); chase_paint(); }
+</script>

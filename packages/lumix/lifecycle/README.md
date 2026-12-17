@@ -9,7 +9,7 @@ Chạy được trên card: cảnh thử dịch ra `.dpv` bằng `lumix.compiler
 
 Gói component (ví dụ một hiệu ứng) xuất: `<tên>_start()`, `<tên>_stop()`, `<tên>_step(dt)` (gọi từ `update`), `<tên>_paint()`
 (từ `draw` của canvas, nếu vẽ), `<tên>_duration(): int` (ms, -1 khi chạy tới lúc dừng). Component cần thời gian vào/ra thì lấy
-một khe `lc_new` và theo pha của nó. `lumix.json` ghi các hàm này ở `register` như gói `fx/`, `border/` hiện có.
+một khe `lc_new` và theo pha của nó. `lumix.json` ghi các hàm này ở `register` như gói `bg/`, `border/` hiện có.
 
 ## API
 

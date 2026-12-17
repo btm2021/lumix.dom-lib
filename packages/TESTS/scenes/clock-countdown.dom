@@ -1,6 +1,6 @@
 <!-- dom 2.0 -->
-<!-- Test of clock/countdown: to 10:00:10 today (stops at 00:00) and to Tết 2027 (17/02/2027 00:00). The test
-     host's clock reads 10:00:00 at load on 11/12/2026, so the first reaches zero 10 s in. -->
+<!-- Test of clock/countdown: to 08:00:10 today (stops at 00:00) and to Tết 2027 (17/02/2027 00:00). dpv_play's
+     clock reads 08:00:00 at load on 17/12/2026, so the first reaches zero 10 s in. -->
 <description>
 template: {id: test-clock-countdown, version: 1.0.0, lang: "2.0", target: led}
 frames: [K3]
@@ -13,7 +13,7 @@ license: "Lumix, test"
 <script>
 import { countdown_setup, countdown_to_date, countdown_tick } from "clock/countdown";
 function init() {
-  countdown_setup(#cd, 10 * 3600 + 10, false);
+  countdown_setup(#cd, 8 * 3600 + 10, false);
   countdown_to_date(#tet, 20270217, 0);
 }
 function update(dt: time) { countdown_tick(); }

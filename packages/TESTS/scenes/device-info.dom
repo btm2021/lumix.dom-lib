@@ -1,6 +1,6 @@
 <!-- dom 2.0 -->
 <!-- Test of lumix/device: readings, time, lunar date and a brightness schedule on the deterministic fake natives
-     (clock() = 10:00:00 + now, date 2026-12-11 Friday, lunar 23/10). init() and update() check values: a wrong value
+     (clock() = 08:00:00 + now, date 2026-12-17 Thursday, no lunar table). init() and update() check values: a wrong value
      divides by zero on that line (status stop:...@line N). marks: 100 500 999 -->
 <description>
 template: {id: test-device-info, version: 1.0.0, lang: "2.0", target: led}
@@ -24,20 +24,20 @@ let bad = 0;
 let lv = -1;
 let changes = 0;
 function init() {
-  if (!dev_has_time() || dev_synced() != 2) { bad = 1 / zero; }
-  if (dev_hour() != 10 || dev_minute() != 0 || dev_year() != 2026 || dev_month() != 12 || dev_day() != 11) { bad = 1 / zero; }
-  if (dev_weekday() != 4 || dev_lunar_day() != 23 || dev_lunar_month() != 10 || dev_lunar_leap()) { bad = 1 / zero; }
-  if (dev_tz() != 420 || dev_epoch() != 1796958000) { bad = 1 / zero; }
-  if (dev_until(dev_hm(10, 1)) != 60 || dev_until(dev_hm(9, 0)) != 82800) { bad = 1 / zero; }
-  if (!dev_ok(dev_temp()) || dev_ok(DEV_NA) || !dev_fw_at_least(0, 0, 1)) { bad = 1 / zero; }
-  // fake board: get(item) = item * 10 + 1, so control state is tested on the lib's own bookkeeping
+  if (!dev_has_time() || dev_synced() != 1) { bad = 1 / zero; }   // dpv_play: host clock, not synced
+  if (dev_hour() != 8 || dev_minute() != 0 || dev_year() != 2026 || dev_month() != 12 || dev_day() != 17) { bad = 1 / zero; }
+  if (dev_weekday() != 3 || dev_lunar_day() != 0 || dev_lunar_month() != 0 || dev_lunar_leap()) { bad = 1 / zero; }   // no lunar table
+  if (dev_tz() != 420 || dev_epoch() != 1797469200) { bad = 1 / zero; }
+  if (dev_until(dev_hm(8, 1)) != 60 || dev_until(dev_hm(7, 0)) != 82800) { bad = 1 / zero; }
+  if (dev_ok(dev_temp()) || dev_ok(DEV_NA) || dev_fw_at_least(0, 0, 1)) { bad = 1 / zero; }   // dpv_play board: panel size only
+  // dpv_play board: get() knows only panel_w / panel_h, so control state is tested on the lib's own bookkeeping
   if (!dev_light(70) || dev_light(70) || !dev_hold(true) || dev_hold(true) || !dev_next()) { bad = 1 / zero; }
   if (!dev_screen(true) || dev_prev()) { bad = 1 / zero; }   // 4th call of this frame passes, 5th is refused
   dev_emit(1, 42);
-  // 10:00:05 -> 40 %, 10:00:09 -> screen off, 10:00:12 -> 80 %; before 10:00:05 the last point (80) holds
-  dev_sched_at(36005, 40);
-  dev_sched_at(36012, 80);
-  dev_sched_at(36009, 0);
+  // 08:00:05 -> 40 %, 08:00:09 -> screen off, 08:00:12 -> 80 %; before 08:00:05 the last point (80) holds
+  dev_sched_at(28805, 40);
+  dev_sched_at(28812, 80);
+  dev_sched_at(28809, 0);
   ngay.text = "T" + str(dev_weekday() + 2) + " " + pad(dev_day(), 2) + "/" + pad(dev_month(), 2) + "/" + str(dev_year())
     + " AL " + str(dev_lunar_day()) + "/" + str(dev_lunar_month());
   bang.text = "t" + str(dev_temp()) + " fps" + str(dev_fps()) + " ram" + str(dev_ram()) + " fw" + str(dev_fw())

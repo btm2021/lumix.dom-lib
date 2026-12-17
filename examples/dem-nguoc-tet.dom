@@ -32,7 +32,7 @@ function init() { tet = cd_date(20270206, 0); }
 function update(dt: time) {
   cd_tick(dt);
   dd = cd_days(tet);
-  left = max(0, cd_left(tet)) % 86400 * 1000;   // cd_left_ms() = giây x 1000 tràn int sau 24,8 ngày
+  left = max(0, cd_left(tet)) % 86400 * 1000;   // cd_left_ms() dừng ở 24,8 ngày (int32)
   xong = cd_done(tet);
 }
 function draw() {

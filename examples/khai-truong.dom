@@ -2,7 +2,7 @@
 <!-- Quảng cáo khai trương 192x64, 3 trang x 4 s lặp mãi. Nhịp do lumix/timeline (vị trí tuyệt đối, cue cuối mỗi trang;
      thanh tiến độ chạy tuyến tính, tiêu đề hiện dần Ease.out_cubic của lumix/ease); đổi trang bằng lumix/transition
      (wipe trái, iris, curtain: 4 rect đen f0..f3, nội dung đổi ở tr_mid()). Canvas nền (một script, tự đếm trang cùng
-     nhịp 4 s): viền vàng (lumix/shape frame), trang 1 hạt "confetti" (fx/confetti 1.0.0 giữ màu trong mảng: card từ chối), trang 2 nhãn SALE và -50% (lumix/shape badge),
+     nhịp 4 s): viền vàng (lumix/shape frame), trang 1 hạt "confetti" (<particles preset="confetti">), trang 2 nhãn SALE và -50% (lumix/shape badge),
      trang 3 ngoặc góc thở + đèn chạy quanh mã QR (lumix/qr); ngoài trang 3 mã bị rect đen "nap" che. Chữ tiếng Việt: phần tử <text> pixel8/pixel16. -->
 <description>
 template: {id: example-khai-truong, version: 1.0.0, lang: "2.0", target: led}
@@ -108,7 +108,7 @@ function update(dt: time) {
   c1.alpha = page == 2 ? a : 0;
   c2.alpha = page == 2 ? 255 : 0;
   c3.alpha = page == 2 ? 255 : 0;
-  nap.alpha = page == 2 ? 0 : 255;   // a script cannot hide a <qr> on the card (dom2pdp drops qr.alpha / qr.x): a black rect covers it
+  nap.alpha = page == 2 ? 0 : 255;   // qr.alpha / qr.x reach only the background of a <qr> on the card, not its modules: a black rect covers it
   giay.alpha = page == 0 ? 255 : 0;
   tien.x = tl_val(0);
   f0.x = tr_x(0);

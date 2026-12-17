@@ -1,4 +1,4 @@
-// lumix/countdown 0.1.0: count down to a date and time, to a time of day (every day), or for a duration. Up to 4
+// lumix/countdown 0.1.1: count down to a date and time, to a time of day (every day), or for a duration. Up to 4
 // countdowns (slots). Time from sys/clock (clock() seconds since 00:00, date() yyyymmdd); dates become day numbers with
 // integer civil-calendar arithmetic, so days left are exact across months and leap years. A duration (cd_in) runs on
 // the dt of update() and needs no clock. The target can come from data (a pushed field, or sys/net get) as numbers:
@@ -99,8 +99,8 @@ export function cd_tick(dt: time) {
 
 /** Seconds left on slot s, rounded up (0 once reached; -1 while the card has no time or s is not a slot). */
 export function cd_left(s: int): int { return ok(s) ? left[s] : -1; }
-/** Milliseconds left of a duration slot (cd_in), else cd_left(s) * 1000. */
-export function cd_left_ms(s: int): int { return !ok(s) ? -1 : kind[s] == 3 ? rms[s] : left[s] * 1000; }
+/** Milliseconds left of a duration slot (cd_in), else cd_left(s) * 1000, at most 2147483000 (24.8 days: int32). */
+export function cd_left_ms(s: int): int { return !ok(s) ? -1 : kind[s] == 3 ? rms[s] : clamp(left[s], 0, 2147483) * 1000; }
 /** Parts of the time left: whole days, hours 0..23, minutes 0..59, seconds 0..59 (0 without time). */
 export function cd_days(s: int): int { return max(0, cd_left(s)) / 86400; }
 export function cd_hours(s: int): int { return max(0, cd_left(s)) / 3600 % 24; }

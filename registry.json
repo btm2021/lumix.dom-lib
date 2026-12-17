@@ -226,6 +226,7 @@
     },
     "fx/confetti": {
       "latest": "1.0.0",
+      "removed": true,
       "versions": {
         "1.0.0": {
           "files": {
@@ -240,6 +241,7 @@
     },
     "fx/fire": {
       "latest": "1.0.0",
+      "removed": true,
       "versions": {
         "1.0.0": {
           "files": {
@@ -254,6 +256,7 @@
     },
     "fx/rain": {
       "latest": "1.0.0",
+      "removed": true,
       "versions": {
         "1.0.0": {
           "files": {
@@ -268,6 +271,7 @@
     },
     "fx/snow": {
       "latest": "1.0.0",
+      "removed": true,
       "versions": {
         "1.0.0": {
           "files": {
@@ -282,6 +286,7 @@
     },
     "fx/sparkle": {
       "latest": "1.0.0",
+      "removed": true,
       "versions": {
         "1.0.0": {
           "files": {
@@ -365,7 +370,7 @@
       }
     },
     "lumix/countdown": {
-      "latest": "0.1.0",
+      "latest": "0.1.1",
       "versions": {
         "0.1.0": {
           "files": {
@@ -375,6 +380,15 @@
           "path": "packages/lumix/countdown",
           "sha256": "c6509415d7ddba20aee159ba3467a1de7bb87bf85741f67b1003c8152acf5b4f",
           "tag": "lumix/countdown@0.1.0"
+        },
+        "0.1.1": {
+          "files": {
+            "index.djs": "5eef89f13d58dedc2efe6399c4e7385aa49718dc5c06e9b2b8e3fd49a170a679",
+            "lumix.json": "24f9da20691f998847faa673e05a6368010d0f24014ece5e8b0b33faf76935a0"
+          },
+          "path": "packages/lumix/countdown",
+          "sha256": "06bfce392690689a8364b9236ecfdf59c9769cdb61dd632bc1c2a390810b129b",
+          "tag": "lumix/countdown@0.1.1"
         }
       }
     },
@@ -719,7 +733,7 @@
       }
     },
     "lumix/text": {
-      "latest": "0.1.0",
+      "latest": "0.1.1",
       "versions": {
         "0.1.0": {
           "files": {
@@ -729,6 +743,15 @@
           "path": "packages/lumix/text",
           "sha256": "642309d3a675b2e1ba7fd2afcf6eb2c03eff8b61ce0e094beb8d529afe78d5d0",
           "tag": "lumix/text@0.1.0"
+        },
+        "0.1.1": {
+          "files": {
+            "index.djs": "d1639c9416f8afef6f9119d54e845389f2a54cbe7491c6e8abb8a3abd5493f30",
+            "lumix.json": "9575a570b8d1f17b58223c430bcddbed0f8edd978b9e8a90b14d0c2b1f4f54b0"
+          },
+          "path": "packages/lumix/text",
+          "sha256": "39ba5e26001c647097b474282626ef9adf1784445cb137dd57f9e1f945a7d8c8",
+          "tag": "lumix/text@0.1.1"
         }
       }
     },
@@ -804,6 +827,7 @@
     },
     "typo/typewriter": {
       "latest": "1.0.0",
+      "removed": true,
       "versions": {
         "1.0.0": {
           "files": {

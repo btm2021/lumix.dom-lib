@@ -1,7 +1,8 @@
 <!-- dom 2.0 -->
-<!-- Test of lumix/data against the card's fetch rate limit: two jobs ask every 500 ms for URLs the fake answers 200
-     after 300 ms. The card's bucket (4, one more each 5 s) would refuse with E_RATE (-3); the lib keeps a slower copy
-     of it, so the scene must never see -3 and must send exactly 4 + 3 requests by 15.8 s (the lib refills at 5.2, 10.4 and 15.6 s; the card at 5, 10, 15). marks: 100 500 999 -->
+<!-- Test of lumix/data against the card's fetch rate limit: two jobs ask every 500 ms. The card's bucket (4, one more
+     each 5 s) would refuse with E_RATE (-3); the lib keeps a slower copy of it, so the scene must never see -3 and must
+     try exactly 4 + 3 times by 15.8 s (the lib refills at 5.2, 10.4 and 15.6 s; the card at 5, 10, 15). dpv_play has no
+     uplink: every try answers E_NONET (-5) at once and counts as a failure. marks: 100 500 999 -->
 <description>
 template: {id: test-data-rate, version: 1.0.0, lang: "2.0", target: led}
 frames: [K3]
@@ -14,7 +15,7 @@ license: "Lumix, test"
 </scene>
 <script>
 import { get } from "sys/net";
-import { dt_job, dt_step, dt_due, dt_sent, dt_status, dt_age, dt_fails } from "lumix/data";
+import { dt_job, dt_step, dt_due, dt_sent, dt_status, dt_age, dt_fails, DT_E_NONET } from "lumix/data";
 data va: str(32) = "";
 data vb: str(32) = "";
 let ja = -1;
@@ -32,11 +33,11 @@ function update(dt: time) {
   let rc = 1;
   if (dt_due(ja)) { rc = get(va, "http://h/fast/a"); dt_sent(ja, rc); }
   if (dt_due(jb)) { rc = get(vb, "http://h/fast/b"); dt_sent(jb, rc); }
-  if (rc < 0) { bad = 1 / zero; }
-  if (rc == 0) { sent = sent + 1; }
+  if (rc == -3 || rc == -4) { bad = 1 / zero; }
+  if (rc != 1) { sent = sent + 1; }
   if (!checked && now() >= 15800) {
     checked = true;
-    if (sent != 7 || dt_fails(ja) != 0 || dt_fails(jb) != 0 || dt_status(ja) != 200 || dt_status(jb) != 200) { bad = 1 / zero; }
+    if (sent != 7 || dt_fails(ja) + dt_fails(jb) != 7 || dt_status(ja) != DT_E_NONET || dt_status(jb) != DT_E_NONET) { bad = 1 / zero; }
   }
   ta.text = "A " + str(dt_status(ja)) + " age " + str(int(dt_age(ja)));
   tb.text = "B " + str(dt_status(jb)) + " age " + str(int(dt_age(jb)));

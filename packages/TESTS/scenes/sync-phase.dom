@@ -1,6 +1,6 @@
 <!-- dom 2.0 -->
 <!-- Test of lumix/sync: init() checks the phase arithmetic against 64-bit results (periods up to 2^31 - 1 ms) and the phase
-     of the fake time (2026-12-11 10:00:00 + frame time); on screen three slides that change every 2 s in step with any
+     of the fake time (2026-12-17 08:00:00 + frame time); on screen three slides that change every 2 s in step with any
      other card, a bar that sweeps every 4 s, and the same bar on a "second face" that lags 500 ms (offset). -->
 <description>
 template: {id: test-sync-phase, version: 1.0.0, lang: "2.0", target: led}
@@ -22,12 +22,12 @@ function init() {
   if (sy_phase_of(20433, 0, 2147483647) != 179642166 || sy_phase_of(1, 5, 1000003) != 399747) { zz[0] = 1 / zz[0]; }
   if (sy_phase_of(20433, 86399999, 65536) != 30719 || sy_phase_of(5, 7, 1) != 0) { zz[0] = 1 / zz[0]; }
   sy_tick(0ms);
-  if (!sy_ok() || sy_locked() || sy_ms() != 36000000 || sy_phase(7000) != 5000 || sy_phase(6000) != 0) { zz[0] = 1 / zz[0]; }
+  if (!sy_ok() || sy_locked() || sy_ms() != 28800000 || sy_phase(7000) != 2000 || sy_phase(6000) != 0) { zz[0] = 1 / zz[0]; }
   if (sy_index(2000, 3) != 0 || sy_t(4000) != 0) { zz[0] = 1 / zz[0]; }
   sy_offset(1000);
-  if (sy_phase(7000) != 6000 || sy_index(2000, 3) != 0) { zz[0] = 1 / zz[0]; }
+  if (sy_phase(7000) != 3000 || sy_index(2000, 3) != 0) { zz[0] = 1 / zz[0]; }
   sy_offset(-1000);
-  if (sy_phase(7000) != 4000 || sy_ms() != 35999000) { zz[0] = 1 / zz[0]; }
+  if (sy_phase(7000) != 1000 || sy_ms() != 28799000) { zz[0] = 1 / zz[0]; }
   sy_offset(0);
 }
 function update(dt: time) {

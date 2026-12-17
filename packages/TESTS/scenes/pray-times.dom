@@ -1,7 +1,7 @@
 <!-- dom 2.0 -->
 <!-- Test of lumix/pray: init() computes three days on the card's arithmetic and checks every time within 1 minute of
      the same formulas in floating point (Hà Nội MWL, Kuala Lumpur JAKIM, Makkah), then sets a timetable around the
-     fake clock (10:00:00 + frame time) and checks next / left / current / the adhan edge. On screen the six times with
+     fake clock of dpv_play (08:00:00 + frame time) and checks next / left / current / the adhan edge. On screen the six times with
      their names (language changes every 4 s: en, ms, vi, tr), the current one on a bar, and the time to the next. -->
 <description>
 template: {id: test-pray-times, version: 1.0.0, lang: "2.0", target: led}
@@ -32,14 +32,14 @@ function init() {
   pr_adjust(int(Pr.dhuhr), 2);
   if (!near(int(Pr.dhuhr), 750)) { zz[0] = 1 / zz[0]; }
   pr_adjust(int(Pr.dhuhr), 0);
-  pr_set(int(Pr.fajr), 600);
-  pr_set(int(Pr.sunrise), 640);
-  pr_set(int(Pr.dhuhr), 700);
-  pr_set(int(Pr.asr), 900);
-  pr_set(int(Pr.maghrib), 1036);
-  pr_set(int(Pr.isha), 1111);
+  pr_set(int(Pr.fajr), 480);
+  pr_set(int(Pr.sunrise), 520);
+  pr_set(int(Pr.dhuhr), 580);
+  pr_set(int(Pr.asr), 780);
+  pr_set(int(Pr.maghrib), 916);
+  pr_set(int(Pr.isha), 991);
   pr_tick();
-  if (!pr_ready() || pr_current() != 0 || pr_next() != 2 || pr_left() != 6000 || !pr_just() || pr_h(int(Pr.asr)) != 15 || pr_m(int(Pr.isha)) != 31) { zz[0] = 1 / zz[0]; }
+  if (!pr_ready() || pr_current() != 0 || pr_next() != 2 || pr_left() != 6000 || !pr_just() || pr_h(int(Pr.asr)) != 13 || pr_m(int(Pr.isha)) != 31) { zz[0] = 1 / zz[0]; }
 }
 function update(dt: time) {
   pr_tick();

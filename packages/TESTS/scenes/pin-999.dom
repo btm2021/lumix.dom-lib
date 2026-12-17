@@ -1,19 +1,19 @@
 <!-- dom 2.0 -->
-<!-- Version pinning: asks for fx/rain@9.9.9 while 1.0.0 is installed. Must be refused with a clear message. -->
+<!-- Version pinning: asks for bg/stars@9.9.9 while 2.0.0 is installed. Must be refused with a clear message. -->
 <description>
 template: {id: test-pin-999, version: 1.0.0, lang: "2.0", target: led}
 frames: [K3]
 license: "Lumix, test"
 packages:
-  fx/rain: {version: 9.9.9, sha256: "0000000000000000000000000000000000000000000000000000000000000000"}
+  bg/stars: {version: 9.9.9, sha256: "0000000000000000000000000000000000000000000000000000000000000000"}
 </description>
 <scene size="192x64">
-<use package="fx/rain@9.9.9"/>
+<use package="bg/stars@9.9.9"/>
 <div id="nen" rect="0,0,192,64"><canvas id="cv"></canvas></div>
 </scene>
 <script for="cv">
-import { setup, step, paint } from "fx/rain";
-function init() { setup(cv.w, cv.h, 32, #66aaff, 3); }
+import { setup, step, paint } from "bg/stars";
+function init() { setup(cv.w, cv.h, 24, 0, 1, -2); }
 function update(dt: time) { step(dt); }
 function draw() { clear(#000000); paint(); }
 </script>

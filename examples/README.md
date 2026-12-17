@@ -13,22 +13,18 @@ Bốn cảnh DOM 2 cho bảng 192x64, mỗi cảnh dùng ít nhất 3 lib của 
 ## Build
 
 ```sh
-python3 -I -B examples/build.py                 # mọi cảnh -> /private/tmp/claude-501/s/742001123062/scratchpad/scn
+python3 -I -B examples/build.py                 # mọi cảnh -> thư mục tạm mới (in ra đường dẫn)
 python3 -I -B examples/build.py --out DIR --check gia-vang
 ```
 
-`build.py` chép mọi gói thành `lab/<loại>-<tên>` (loader hiện chỉ nhận `lumix/` và `lab/`; như `packages/TESTS/run.py`),
-đổi import trong bản sao cảnh, dịch bằng `lumix.compiler-runtime/v2/compiler/dom2pdp.py` ra `<cảnh>.pdp/.dpv/.json`, rồi ghép
-`<cảnh>.bin` bằng `lumix.firmware-One/tools/dp/dpctl.py blob`. `--check` chạy mỗi cảnh 1000 khung (`--frames N`) hai lần trên
-runtime rt2 của `packages/TESTS/host/fxplay.c` (cảnh gọi `sys/` đi đường `.lsb`, giờ giả 10:00:00 ngày 2026-12-11;
-`<particles>` thay bằng `<div>` rỗng) và trên VM của card (`dpv_play` của firmware, `sys/` giả trả số native).
+`build.py` dịch bằng `lumix.compiler-runtime/v2/compiler/dom2pdp.py --embed` (`LUMIX_PACKAGES` = `packages/` của repo này, import tên thật) ra `<cảnh>.pdp/.dpv/.json`, rồi ghép `<cảnh>.bin` bằng `lumix.firmware-One/tools/dp/dpctl.py blob` (`LUMIX_FW` nếu repo firmware không nằm cạnh). `--check` chạy mỗi cảnh 1000 khung (`--frames N`) hai lần trên `lumix.compiler-runtime/v2/build/dpv_play` (dp + VM của card trên máy; `sys/` giả của `v2/web/natives.h`: giờ 08:00:00 ngày 2026-12-17, không mạng): script dừng, cắt ngân sách, hai lần phải ra cùng hash.
 
 Nạp card: `python3 -I tools/dp/dpctl.py scene <cảnh>.pdp <cảnh>.dpv` (repo firmware).
 
 ## Lưu ý khi viết cảnh cho card
 
 - Chữ sống (script ghi `.text`): sức chứa tính theo **byte UTF-8** của chữ ban đầu; chữ Việt dài hơn bị cắt, đặt `max="N"` (byte).
-- Card chỉ đổi alpha / màu / nội dung của `<text>`; rect đổi được x/y/alpha; `<particles>` đổi được alpha. Script không ẩn
-  được `<qr>` (dom2pdp bỏ qua `qr.alpha` / `qr.x`): `khai-truong` che mã bằng một rect đen.
+- Card chỉ đổi alpha / màu / nội dung của `<text>`; rect đổi được x/y/alpha; `<particles>` đổi được alpha. `qr.alpha` / `qr.x`
+  chỉ tới nền của `<qr>`, lớp mã thì không (lỗi compiler, đã báo): `khai-truong` che mã bằng một rect đen.
 - Canvas đục; màu của `fill()` phải là hằng lúc dịch; trong `draw()` mọi `fill` trước mọi `text`.
-- `fx/*` 1.0.0 (màu trong mảng) và các gói dùng handle (`clock/*`, `typo/*`) chưa dịch được ra card; dùng `<particles>`.
+- Hiệu ứng hạt: `<particles preset="...">` của runtime (gói `fx/*` vẽ hạt bằng script đã bỏ).

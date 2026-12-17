@@ -9,7 +9,8 @@
 Files of a package = every file under its directory except README.md, __pycache__, .DS_Store.
 Combined sha256 = sha256 of the text "<sha256>  <path>\n" per file (path relative to the package), sorted by path.
 A version that is already in HEAD's registry.json is released: its files must not change (raise the version instead).
-Versions that are in registry.json but no longer on disk are kept by --write (fetch them by tag <name>@<version>).
+Versions that are in registry.json but no longer on disk are kept by --write (fetch them by tag <name>@<version>); a
+package with no version left on disk gets "removed": true (not offered any more, old pins still resolve).
 """
 import hashlib
 import json
@@ -80,12 +81,14 @@ def scan(root):
 
 
 def merged(disk, old):
-    """disk wins for its versions; versions only in the old registry are kept."""
+    """disk wins for its versions; versions only in the old registry are kept; a package gone from disk is "removed"."""
     out = {}
     for n in sorted(set(disk) | set((old or {}).get("packages", {}))):
         vs = dict(((old or {}).get("packages", {}).get(n) or {}).get("versions", {}))
         vs.update(disk.get(n, {}).get("versions", {}))
         out[n] = {"versions": dict(sorted(vs.items(), key=lambda kv: vkey(kv[0]))), "latest": max(vs, key=vkey)}
+        if n not in disk:  # deleted from packages/: released versions stay listed (old pins), the store hides it
+            out[n]["removed"] = True
     return {"schema": 1, "packages": out}
 
 
@@ -157,6 +160,9 @@ def selftest():
         assert check(r, head) == [], check(r, head)
         cur = load(os.path.join(r, "registry.json"))
         assert cur["packages"]["fx/a"]["latest"] == "1.0.1" and "1.0.0" in cur["packages"]["fx/a"]["versions"]
+        assert "removed" not in cur["packages"]["fx/a"]
+        cur = merged({}, cur)                                     # package deleted from disk: kept, marked removed
+        assert cur["packages"]["fx/a"]["removed"] and "1.0.1" in cur["packages"]["fx/a"]["versions"]
         mk(r, {"packages/fx/b/lumix.json": json.dumps({"name": "fx/b", "version": "1.0"}), "packages/fx/b/index.djs": ""})
         e = check(r, head)
         assert any("not semver" in x for x in e) and any("'description'" in x for x in e) and any("'script'" in x for x in e), e
@@ -172,8 +178,9 @@ def main(a):
         if errs:
             sys.exit("\n".join(errs))
         p = os.path.join(ROOT, "registry.json")
+        text = dump(merged(disk, load(p)))  # read before open(p, "w") truncates it
         with open(p, "w", encoding="utf-8") as f:
-            f.write(dump(merged(disk, load(p))))
+            f.write(text)
         print(f"registry.json: {len(disk)} packages")
         return
     if a == ["--check"]:

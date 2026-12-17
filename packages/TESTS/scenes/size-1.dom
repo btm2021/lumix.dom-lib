@@ -1,5 +1,5 @@
 <!-- dom 2.0 -->
-<!-- Size check: one effect (fx/rain) through the same glue as size-5.dom. Baked only (run.py "only what is used"). -->
+<!-- Size check: one canvas package (bg/stars) through the same glue as size-5.dom (run.py "only what is used"). -->
 <description>
 template: {id: test-size-1, version: 1.0.0, lang: "2.0", target: led}
 frames: [K3]
@@ -9,8 +9,8 @@ license: "Lumix, test"
 <div id="nen" rect="0,0,192,64"><canvas id="cv"></canvas></div>
 </scene>
 <script for="cv" seed="3">
-import { rain_setup, rain_step, rain_paint } from "./glue_rain.djs";
-function init() { rain_setup(cv.w, cv.h, 16, #6688cc, 2); }
-function update(dt: time) { rain_step(dt); }
-function draw() { clear(#000010); rain_paint(); }
+import { stars_setup, stars_step, stars_paint } from "./glue_stars.djs";
+function init() { stars_setup(cv.w, cv.h, 24, 0, 1, -2); }
+function update(dt: time) { stars_step(dt); }
+function draw() { stars_paint(); }
 </script>
