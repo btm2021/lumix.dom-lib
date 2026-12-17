@@ -1,0 +1,38 @@
+{
+  "name": "typo/s4c-optical-double-weft",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A figure-eight difference waveform rotates glyph emphasis between two separately moving textile ridges.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tempo",
+      "type": "int",
+      "default": 4812,
+      "label": "Chu kỳ (ms)",
+      "min": 3200,
+      "max": 14000
+    },
+    {
+      "name": "depth",
+      "type": "int",
+      "default": 5,
+      "label": "Biên độ hiệu ứng",
+      "min": 2,
+      "max": 9
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4c-optical-double-weft",
+    "functions": [
+      "s4c_optical_double_weft_add",
+      "s4c_optical_double_weft_setup",
+      "s4c_optical_double_weft_step"
+    ],
+    "setup": "s4c_optical_double_weft_setup",
+    "step": "s4c_optical_double_weft_step"
+  },
+  "requires": {}
+}

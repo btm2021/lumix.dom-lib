@@ -1,0 +1,18 @@
+<!-- dom 2.0 -->
+<!-- marks: 47 163 359 -->
+<description>
+template: {id: test-border-s4e-frame-handrail-riser, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64"><canvas id="cv"></canvas></div>
+<div rect="0,19,192,13"><text id="hero" style="font-family: pixel8; text-align: center; color: #f5dfbe">VIỀN TAY VỊN BẬC</text></div>
+<div rect="0,33,192,13"><text id="caption" style="font-family: pixel8; text-align: center; color: #c5b4a4">LUMIX · VIỀN TRANG TRÍ</text></div>
+</scene>
+<script for="cv">
+import { setup, step, paint } from "border/s4e-frame-handrail-riser";
+function init() { setup(cv.w, cv.h, 5184); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>

@@ -1,0 +1,41 @@
+{
+  "name": "typo/s4e-alley-cross-sign",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "The inside of an alley word drifts out while the outer characters tilt toward the guide rail.",
+  "native": [],
+  "params": [
+    {
+      "name": "baseIn",
+      "type": "color",
+      "default": "#9da5c4",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "highlight",
+      "type": "color",
+      "default": "#c5e0bb",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "cycle",
+      "type": "time",
+      "default": 4610,
+      "label": "Chu kỳ (ms)",
+      "min": 1800,
+      "max": 10000
+    }
+  ],
+  "register": {
+    "name": "s4e-alley-cross-sign",
+    "kind": "text-effect",
+    "functions": [
+      "s4e_alley_cross_sign_add",
+      "s4e_alley_cross_sign_setup",
+      "s4e_alley_cross_sign_step"
+    ],
+    "step": "s4e_alley_cross_sign_step"
+  },
+  "requires": {}
+}

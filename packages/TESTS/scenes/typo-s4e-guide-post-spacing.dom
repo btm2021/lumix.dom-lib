@@ -1,0 +1,28 @@
+<!-- dom 2.0 -->
+<!-- marks: 47 163 359 -->
+<description>
+template: {id: test-typo-s4e-guide-post-spacing, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #28333d"></div>
+<div rect="7,7,178,1" style="background: #9cb9bb"></div>
+<div rect="7,56,178,1" style="background: #9cb9bb"></div>
+<div rect="0,44,192,13"><text id="caption" style="font-family: pixel8; text-align: center; color: #dec899">ĐI QUA SẢNH</text></div>
+<div rect="51,16,18,26"><text id="glyph0" style="font-family: pixel16; text-align: center; color: #9cb9bb">K</text></div>
+<div rect="69,16,18,26"><text id="glyph1" style="font-family: pixel16; text-align: center; color: #9cb9bb">H</text></div>
+<div rect="87,16,18,26"><text id="glyph2" style="font-family: pixel16; text-align: center; color: #9cb9bb">U</text></div>
+<div rect="123,16,18,26"><text id="glyph4" style="font-family: pixel16; text-align: center; color: #9cb9bb">B</text></div>
+</scene>
+<script>
+import { s4e_guide_post_spacing_add, s4e_guide_post_spacing_setup, s4e_guide_post_spacing_step } from "typo/s4e-guide-post-spacing";
+function init() {
+  s4e_guide_post_spacing_add(#glyph0);
+  s4e_guide_post_spacing_add(#glyph1);
+  s4e_guide_post_spacing_add(#glyph2);
+  s4e_guide_post_spacing_add(#glyph4);
+  s4e_guide_post_spacing_setup(#9cb9bb, #dec899, 4120ms);
+}
+function update(dt: time) { s4e_guide_post_spacing_step(dt); }
+</script>

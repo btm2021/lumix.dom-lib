@@ -1,0 +1,30 @@
+{
+  "name": "bg/s4e-silver-louver",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "Offset aluminum louvers reveal spare highlights while leaving the center unlit.",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 5184,
+      "label": "Chu kỳ (ms)",
+      "min": 1800,
+      "max": 10000
+    }
+  ],
+  "register": {
+    "name": "s4e-silver-louver",
+    "kind": "background",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

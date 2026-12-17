@@ -1,0 +1,30 @@
+{
+  "name": "border/s4b-lighthouse-pairs",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Short and long lighthouse pulses progress independently on fixed docks around an opaque LED border.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 11400,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "s4b-lighthouse-pairs",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

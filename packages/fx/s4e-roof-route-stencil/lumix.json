@@ -1,0 +1,30 @@
+{
+  "name": "fx/s4e-roof-route-stencil",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "A stepped arrow travels in three tile lengths between two fixed station marks.",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 3464,
+      "label": "Chu kỳ (ms)",
+      "min": 1800,
+      "max": 10000
+    }
+  ],
+  "register": {
+    "name": "s4e-roof-route-stencil",
+    "kind": "effect",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

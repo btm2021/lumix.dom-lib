@@ -1,0 +1,41 @@
+{
+  "name": "typo/s4e-parcel-launch",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "A robust caption briefly pops successive glyphs upward, leaving its pickup code readable.",
+  "native": [],
+  "params": [
+    {
+      "name": "baseIn",
+      "type": "color",
+      "default": "#c4abaa",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "highlight",
+      "type": "color",
+      "default": "#ffe0a7",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "cycle",
+      "type": "time",
+      "default": 3500,
+      "label": "Chu kỳ (ms)",
+      "min": 1800,
+      "max": 10000
+    }
+  ],
+  "register": {
+    "name": "s4e-parcel-launch",
+    "kind": "text-effect",
+    "functions": [
+      "s4e_parcel_launch_add",
+      "s4e_parcel_launch_setup",
+      "s4e_parcel_launch_step"
+    ],
+    "step": "s4e_parcel_launch_step"
+  },
+  "requires": {}
+}

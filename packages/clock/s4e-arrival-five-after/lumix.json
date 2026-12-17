@@ -1,0 +1,19 @@
+{
+  "name": "clock/s4e-arrival-five-after",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "A recurring countdown for a service window located at minute 05 of the clock hour.",
+  "native": [],
+  "params": [],
+  "register": {
+    "name": "s4e-arrival-five-after",
+    "kind": "clock",
+    "functions": [
+      "s4e_arrival_five_after_setup",
+      "s4e_arrival_five_after_tick"
+    ],
+    "step": "s4e_arrival_five_after_tick"
+  },
+  "requires": {}
+}

@@ -1,0 +1,45 @@
+{
+  "name": "bg/s4c-serge-listing",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A dark catalog texture changes a pair of coarse serge seams with deliberate, different offsets.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "palette",
+      "type": "enum",
+      "default": 3,
+      "label": "Bộ màu vật liệu",
+      "min": 0,
+      "max": 4,
+      "options": [
+        "mực chàm",
+        "đồng ấm",
+        "lụa tím",
+        "sợi ngọc",
+        "kính xanh"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 10000,
+      "label": "Chu kỳ (ms)",
+      "min": 4000,
+      "max": 15000
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "s4c-serge-listing",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

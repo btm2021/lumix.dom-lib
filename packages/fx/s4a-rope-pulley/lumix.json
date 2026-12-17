@@ -1,0 +1,43 @@
+{
+  "name": "fx/s4a-rope-pulley",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Two pulley wheels trade a moving belt whose markers show the direction of tension.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "palette",
+      "type": "enum",
+      "default": 0,
+      "label": "Tông màu",
+      "min": 0,
+      "max": 2,
+      "options": [
+        "gốc",
+        "xanh trời",
+        "đồng nung"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 8880,
+      "label": "Chu kỳ (ms)",
+      "min": 4000,
+      "max": 12000
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "s4a-rope-pulley",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

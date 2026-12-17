@@ -1,0 +1,30 @@
+{
+  "name": "fx/s4e-lockbox-courier-shift",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "A locker bank opens a narrow door, with a parcel rising in the announced bay.",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 4780,
+      "label": "Chu kỳ (ms)",
+      "min": 1800,
+      "max": 10000
+    }
+  ],
+  "register": {
+    "name": "s4e-lockbox-courier-shift",
+    "kind": "effect",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

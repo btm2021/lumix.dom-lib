@@ -1,0 +1,30 @@
+{
+  "name": "bg/s4b-tideline-braille",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Sparse raised map points emerge according to two moving tide fronts under a low-contrast display.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 16400,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "s4b-tideline-braille",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

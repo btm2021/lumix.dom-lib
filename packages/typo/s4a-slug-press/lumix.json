@@ -1,0 +1,38 @@
+{
+  "name": "typo/s4a-slug-press",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Press-type text has a soft central compression wave with a single rebound per cycle.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "base",
+      "type": "color",
+      "default": "#664e98",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "accent",
+      "type": "color",
+      "default": "#f3dcff",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 8560,
+      "label": "Chu kỳ (ms)",
+      "min": 4000,
+      "max": 12000
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4a-slug-press",
+    "add": "s4a_slug_press_add",
+    "setup": "s4a_slug_press_setup",
+    "step": "s4a_slug_press_step"
+  },
+  "requires": {}
+}

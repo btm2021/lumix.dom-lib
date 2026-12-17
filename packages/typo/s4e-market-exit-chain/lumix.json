@@ -1,0 +1,41 @@
+{
+  "name": "typo/s4e-market-exit-chain",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "An offset chain of letters emphasizes the two near-edge glyphs before catching the opposite end.",
+  "native": [],
+  "params": [
+    {
+      "name": "baseIn",
+      "type": "color",
+      "default": "#ababc6",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "highlight",
+      "type": "color",
+      "default": "#e8cd9a",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "cycle",
+      "type": "time",
+      "default": 4000,
+      "label": "Chu kỳ (ms)",
+      "min": 1800,
+      "max": 10000
+    }
+  ],
+  "register": {
+    "name": "s4e-market-exit-chain",
+    "kind": "text-effect",
+    "functions": [
+      "s4e_market_exit_chain_add",
+      "s4e_market_exit_chain_setup",
+      "s4e_market_exit_chain_step"
+    ],
+    "step": "s4e_market_exit_chain_step"
+  },
+  "requires": {}
+}

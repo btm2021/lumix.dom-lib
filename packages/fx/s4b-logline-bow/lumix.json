@@ -1,0 +1,30 @@
+{
+  "name": "fx/s4b-logline-bow",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Measuring log knots travel along a bowed line, with a clean bead count rather than random particles.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 11300,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "s4b-logline-bow",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

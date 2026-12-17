@@ -1,0 +1,43 @@
+{
+  "name": "fx/s4a-porthole-iris",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Eight radial shutters curl outward to a small centered opening.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "palette",
+      "type": "enum",
+      "default": 0,
+      "label": "Tông màu",
+      "min": 0,
+      "max": 2,
+      "options": [
+        "gốc",
+        "xanh trời",
+        "đồng nung"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 9410,
+      "label": "Chu kỳ (ms)",
+      "min": 4000,
+      "max": 12000
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "s4a-porthole-iris",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

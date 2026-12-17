@@ -1,0 +1,19 @@
+{
+  "name": "clock/s4e-display-west-minus-one",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "Shifts the clock one hour backward with a previous-day suffix after midnight.",
+  "native": [],
+  "params": [],
+  "register": {
+    "name": "s4e-display-west-minus-one",
+    "kind": "clock",
+    "functions": [
+      "s4e_display_west_minus_one_setup",
+      "s4e_display_west_minus_one_tick"
+    ],
+    "step": "s4e_display_west_minus_one_tick"
+  },
+  "requires": {}
+}

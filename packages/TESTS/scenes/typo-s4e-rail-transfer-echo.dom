@@ -1,0 +1,36 @@
+<!-- dom 2.0 -->
+<!-- marks: 47 163 359 -->
+<description>
+template: {id: test-typo-s4e-rail-transfer-echo, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #25324a"></div>
+<div rect="7,7,178,1" style="background: #a5aff0"></div>
+<div rect="7,56,178,1" style="background: #a5aff0"></div>
+<div rect="0,44,192,13"><text id="caption" style="font-family: pixel8; text-align: center; color: #f1d5ac">BẾN BÊN PHẢI</text></div>
+<div rect="24,16,16,26"><text id="glyph0" style="font-family: pixel16; text-align: center; color: #a5aff0">Đ</text></div>
+<div rect="40,16,16,26"><text id="glyph1" style="font-family: pixel16; text-align: center; color: #a5aff0">Ổ</text></div>
+<div rect="56,16,16,26"><text id="glyph2" style="font-family: pixel16; text-align: center; color: #a5aff0">I</text></div>
+<div rect="88,16,16,26"><text id="glyph4" style="font-family: pixel16; text-align: center; color: #a5aff0">T</text></div>
+<div rect="104,16,16,26"><text id="glyph5" style="font-family: pixel16; text-align: center; color: #a5aff0">U</text></div>
+<div rect="120,16,16,26"><text id="glyph6" style="font-family: pixel16; text-align: center; color: #a5aff0">Y</text></div>
+<div rect="136,16,16,26"><text id="glyph7" style="font-family: pixel16; text-align: center; color: #a5aff0">Ế</text></div>
+<div rect="152,16,16,26"><text id="glyph8" style="font-family: pixel16; text-align: center; color: #a5aff0">N</text></div>
+</scene>
+<script>
+import { s4e_rail_transfer_echo_add, s4e_rail_transfer_echo_setup, s4e_rail_transfer_echo_step } from "typo/s4e-rail-transfer-echo";
+function init() {
+  s4e_rail_transfer_echo_add(#glyph0);
+  s4e_rail_transfer_echo_add(#glyph1);
+  s4e_rail_transfer_echo_add(#glyph2);
+  s4e_rail_transfer_echo_add(#glyph4);
+  s4e_rail_transfer_echo_add(#glyph5);
+  s4e_rail_transfer_echo_add(#glyph6);
+  s4e_rail_transfer_echo_add(#glyph7);
+  s4e_rail_transfer_echo_add(#glyph8);
+  s4e_rail_transfer_echo_setup(#a5aff0, #f1d5ac, 4390ms);
+}
+function update(dt: time) { s4e_rail_transfer_echo_step(dt); }
+</script>

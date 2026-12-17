@@ -1,0 +1,38 @@
+{
+  "name": "typo/s4c-shuttle-turning",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Two counter-phased small glyph loops trace a flat shuttle path without actual rotation.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tempo",
+      "type": "int",
+      "default": 5721,
+      "label": "Chu kỳ (ms)",
+      "min": 3200,
+      "max": 14000
+    },
+    {
+      "name": "depth",
+      "type": "int",
+      "default": 4,
+      "label": "Biên độ hiệu ứng",
+      "min": 2,
+      "max": 9
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4c-shuttle-turning",
+    "functions": [
+      "s4c_shuttle_turning_add",
+      "s4c_shuttle_turning_setup",
+      "s4c_shuttle_turning_step"
+    ],
+    "setup": "s4c_shuttle_turning_setup",
+    "step": "s4c_shuttle_turning_step"
+  },
+  "requires": {}
+}

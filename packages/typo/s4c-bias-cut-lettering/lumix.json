@@ -1,0 +1,38 @@
+{
+  "name": "typo/s4c-bias-cut-lettering",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "An anchored diagonal text shear rises leftward and sinks rightward in a smooth bias-cut cycle.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tempo",
+      "type": "int",
+      "default": 7542,
+      "label": "Chu kỳ (ms)",
+      "min": 3200,
+      "max": 14000
+    },
+    {
+      "name": "depth",
+      "type": "int",
+      "default": 4,
+      "label": "Biên độ hiệu ứng",
+      "min": 2,
+      "max": 9
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4c-bias-cut-lettering",
+    "functions": [
+      "s4c_bias_cut_lettering_add",
+      "s4c_bias_cut_lettering_setup",
+      "s4c_bias_cut_lettering_step"
+    ],
+    "setup": "s4c_bias_cut_lettering_setup",
+    "step": "s4c_bias_cut_lettering_step"
+  },
+  "requires": {}
+}

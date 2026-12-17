@@ -1,0 +1,38 @@
+{
+  "name": "typo/s4c-raffia-tab-latch",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Alternating letter groups latch into two diagonal offsets, hold, and release in reverse reading order.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tempo",
+      "type": "int",
+      "default": 4205,
+      "label": "Chu kỳ (ms)",
+      "min": 3200,
+      "max": 14000
+    },
+    {
+      "name": "depth",
+      "type": "int",
+      "default": 4,
+      "label": "Biên độ hiệu ứng",
+      "min": 2,
+      "max": 9
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4c-raffia-tab-latch",
+    "functions": [
+      "s4c_raffia_tab_latch_add",
+      "s4c_raffia_tab_latch_setup",
+      "s4c_raffia_tab_latch_step"
+    ],
+    "setup": "s4c_raffia_tab_latch_setup",
+    "step": "s4c_raffia_tab_latch_step"
+  },
+  "requires": {}
+}

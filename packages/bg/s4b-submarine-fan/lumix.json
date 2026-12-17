@@ -1,0 +1,30 @@
+{
+  "name": "bg/s4b-submarine-fan",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A bottom-fan pattern spreads sediment lines asymmetrically with softening contour tips.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 18200,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "s4b-submarine-fan",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

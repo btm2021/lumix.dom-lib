@@ -1,0 +1,30 @@
+{
+  "name": "bg/s4b-transect-shadow",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Slow moving vertical transects cross a stable shear profile in the style of a hydrographic section.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 14800,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "s4b-transect-shadow",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

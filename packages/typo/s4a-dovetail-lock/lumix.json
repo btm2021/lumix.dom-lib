@@ -1,0 +1,38 @@
+{
+  "name": "typo/s4a-dovetail-lock",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Matched glyph pairs interlock vertically, with delayed color at the leading end.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "base",
+      "type": "color",
+      "default": "#426989",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "accent",
+      "type": "color",
+      "default": "#dbf3ff",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 6940,
+      "label": "Chu kỳ (ms)",
+      "min": 4000,
+      "max": 12000
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4a-dovetail-lock",
+    "add": "s4a_dovetail_lock_add",
+    "setup": "s4a_dovetail_lock_setup",
+    "step": "s4a_dovetail_lock_step"
+  },
+  "requires": {}
+}

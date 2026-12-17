@@ -1,0 +1,30 @@
+{
+  "name": "fx/s4b-fresnel-beacon",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Concentric Fresnel rings pass light through radial sectors rather than blinking as a single disk.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 12340,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "s4b-fresnel-beacon",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

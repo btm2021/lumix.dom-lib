@@ -1,0 +1,38 @@
+{
+  "name": "typo/s4c-poplin-wavefront",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A localized traveling wave reaches one glyph at a time with restrained warm after-color.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tempo",
+      "type": "int",
+      "default": 7998,
+      "label": "Chu kỳ (ms)",
+      "min": 3200,
+      "max": 14000
+    },
+    {
+      "name": "depth",
+      "type": "int",
+      "default": 6,
+      "label": "Biên độ hiệu ứng",
+      "min": 2,
+      "max": 9
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4c-poplin-wavefront",
+    "functions": [
+      "s4c_poplin_wavefront_add",
+      "s4c_poplin_wavefront_setup",
+      "s4c_poplin_wavefront_step"
+    ],
+    "setup": "s4c_poplin_wavefront_setup",
+    "step": "s4c_poplin_wavefront_step"
+  },
+  "requires": {}
+}

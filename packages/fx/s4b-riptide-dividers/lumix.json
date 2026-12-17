@@ -1,0 +1,30 @@
+{
+  "name": "fx/s4b-riptide-dividers",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Streams slide toward a narrow rip channel and depart from it in a distinctly changed direction.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 11200,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "s4b-riptide-dividers",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

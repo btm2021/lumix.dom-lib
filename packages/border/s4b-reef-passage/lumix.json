@@ -1,0 +1,30 @@
+{
+  "name": "border/s4b-reef-passage",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Gaps between staggered rectangular reefs travel around a dim frame as two offset tidal bands.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 15300,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "s4b-reef-passage",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

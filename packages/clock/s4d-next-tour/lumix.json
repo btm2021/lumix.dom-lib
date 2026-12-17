@@ -1,0 +1,29 @@
+{
+  "name": "clock/s4d-next-tour",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A tour countdown finds the next repeating guide start anchored at 00:15",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "spacingMin",
+      "type": "int",
+      "default": 75,
+      "min": 15,
+      "max": 90,
+      "label": "Khoảng tour (phút)"
+    }
+  ],
+  "register": {
+    "kind": "clock",
+    "name": "s4d-next-tour",
+    "functions": [
+      "s4d_next_tour_setup",
+      "s4d_next_tour_tick"
+    ],
+    "setup": "s4d_next_tour_setup",
+    "tick": "s4d_next_tour_tick"
+  },
+  "requires": {}
+}

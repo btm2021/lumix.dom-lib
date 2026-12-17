@@ -1,0 +1,23 @@
+<!-- dom 2.0 -->
+<!-- clock/s4d-exhibit-age | marks: 66 205 661 -->
+<description>
+template: {id: test-clock-s4d-exhibit-age, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #0c1815"></div>
+<div rect="10,3,172,12" style="background: #2d483c"></div>
+<div rect="16,50,11,2" style="background: #2d483c"></div>
+<div rect="165,50,11,2" style="background: #2d483c"></div>
+<div rect="16,51,6,4" style="background: #9bbf9f"></div>
+<div rect="170,51,6,4" style="background: #9bbf9f"></div>
+<div rect="13,2,166,13"><text id="badge" style="font-family: pixel8; text-align: center; color: #9bbf9f">C14  EXHIBIT AGE</text></div>
+<div rect="11,17,170,26"><text id="readout" max="24" style="font-family: pixel16; text-align: center; color: #e4efda">--:--:--</text></div>
+<div rect="16,46,160,13"><text id="subline" max="30" style="font-family: pixel8; text-align: center; color: #e4efda">OPEN SINCE</text></div>
+</scene>
+<script>
+import { s4d_exhibit_age_setup, s4d_exhibit_age_tick } from "clock/s4d-exhibit-age";
+function init() { s4d_exhibit_age_setup(#readout, #subline, 20261201); }
+function update(dt: time) { s4d_exhibit_age_tick(); }
+</script>

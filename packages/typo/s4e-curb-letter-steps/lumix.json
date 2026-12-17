@@ -1,0 +1,41 @@
+{
+  "name": "typo/s4e-curb-letter-steps",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "Offset glyphs settle onto a stair-stepped curb in order of distance from each endpoint.",
+  "native": [],
+  "params": [
+    {
+      "name": "baseIn",
+      "type": "color",
+      "default": "#b1bdc3",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "highlight",
+      "type": "color",
+      "default": "#e7b084",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "cycle",
+      "type": "time",
+      "default": 3970,
+      "label": "Chu kỳ (ms)",
+      "min": 1800,
+      "max": 10000
+    }
+  ],
+  "register": {
+    "name": "s4e-curb-letter-steps",
+    "kind": "text-effect",
+    "functions": [
+      "s4e_curb_letter_steps_add",
+      "s4e_curb_letter_steps_setup",
+      "s4e_curb_letter_steps_step"
+    ],
+    "step": "s4e_curb_letter_steps_step"
+  },
+  "requires": {}
+}

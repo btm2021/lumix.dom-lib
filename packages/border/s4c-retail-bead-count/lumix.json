@@ -1,0 +1,45 @@
+{
+  "name": "border/s4c-retail-bead-count",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Alternating 2-by-4 bead groups count shallow accents along a smooth boutique edge.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "palette",
+      "type": "enum",
+      "default": 1,
+      "label": "Bộ màu vật liệu",
+      "min": 0,
+      "max": 4,
+      "options": [
+        "mực chàm",
+        "đồng ấm",
+        "lụa tím",
+        "sợi ngọc",
+        "kính xanh"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 10700,
+      "label": "Chu kỳ (ms)",
+      "min": 4000,
+      "max": 15000
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "s4c-retail-bead-count",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

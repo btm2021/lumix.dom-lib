@@ -1,0 +1,28 @@
+{
+  "name": "bg/s4f-industrial-minimap",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Industrial Minimap draws a moving bg motif for industrial and transit displays with pixel-safe timing and opaque canvas.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 4800,
+      "label": "Chu kỳ (mili giây)"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "s4f-industrial-minimap",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

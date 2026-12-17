@@ -1,0 +1,19 @@
+{
+  "name": "clock/s4e-downtown-index-date",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "Local YYYY-MM-DD date with a seconds index that updates without inventing calendar data.",
+  "native": [],
+  "params": [],
+  "register": {
+    "name": "s4e-downtown-index-date",
+    "kind": "clock",
+    "functions": [
+      "s4e_downtown_index_date_setup",
+      "s4e_downtown_index_date_tick"
+    ],
+    "step": "s4e_downtown_index_date_tick"
+  },
+  "requires": {}
+}

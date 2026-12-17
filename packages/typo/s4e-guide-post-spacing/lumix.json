@@ -1,0 +1,41 @@
+{
+  "name": "typo/s4e-guide-post-spacing",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "Separate glyphs adopt a diamond-shaped spacing progression while the whole caption holds the central axis.",
+  "native": [],
+  "params": [
+    {
+      "name": "baseIn",
+      "type": "color",
+      "default": "#9cb9bb",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "highlight",
+      "type": "color",
+      "default": "#dec899",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "cycle",
+      "type": "time",
+      "default": 4120,
+      "label": "Chu kỳ (ms)",
+      "min": 1800,
+      "max": 10000
+    }
+  ],
+  "register": {
+    "name": "s4e-guide-post-spacing",
+    "kind": "text-effect",
+    "functions": [
+      "s4e_guide_post_spacing_add",
+      "s4e_guide_post_spacing_setup",
+      "s4e_guide_post_spacing_step"
+    ],
+    "step": "s4e_guide_post_spacing_step"
+  },
+  "requires": {}
+}

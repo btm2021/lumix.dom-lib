@@ -1,0 +1,20 @@
+{
+  "name": "clock/s4f-network-sync-civil",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Network Sync Civil reads the native venue clock and refreshes text only once for each distinct second.",
+  "script": "index.djs",
+  "native": [],
+  "params": [],
+  "register": {
+    "kind": "clock",
+    "name": "s4f-network-sync-civil",
+    "setup": "s4f_network_sync_civil_setup",
+    "step": "s4f_network_sync_civil_tick",
+    "functions": [
+      "s4f_network_sync_civil_setup",
+      "s4f_network_sync_civil_tick"
+    ]
+  },
+  "requires": {}
+}

@@ -1,0 +1,28 @@
+{
+  "name": "border/s4f-platform-safety",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Platform Safety draws a moving border motif for industrial and transit displays with pixel-safe timing and opaque canvas.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 4800,
+      "label": "Chu kỳ (mili giây)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "s4f-platform-safety",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

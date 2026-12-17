@@ -1,0 +1,19 @@
+{
+  "name": "clock/s4e-market-next-even-minute",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "Countdown to the next even local minute for time-slot instructions.",
+  "native": [],
+  "params": [],
+  "register": {
+    "name": "s4e-market-next-even-minute",
+    "kind": "clock",
+    "functions": [
+      "s4e_market_next_even_minute_setup",
+      "s4e_market_next_even_minute_tick"
+    ],
+    "step": "s4e_market_next_even_minute_tick"
+  },
+  "requires": {}
+}

@@ -1,0 +1,20 @@
+<!-- dom 2.0 -->
+<!-- marks: 47 163 359 -->
+<description>
+template: {id: test-clock-s4e-lane-weekday-short, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #282d42"></div>
+<div rect="10,11,1,42" style="background: #bcb1d5"></div>
+<div rect="181,11,1,42" style="background: #e1cba6"></div>
+<div rect="16,55,160,2" style="background: #bcb1d5"></div>
+<div rect="0,15,192,26"><text id="digital" max="18" style="font-family: pixel16; text-align: center; color: #bcb1d5">00:00:00</text></div>
+<div rect="0,38,192,13"><text id="caption" style="font-family: pixel8; text-align: center; color: #e1cba6">TUYẾN NGÀY · THỨ 2–CN</text></div>
+</scene>
+<script>
+import { s4e_lane_weekday_short_setup, s4e_lane_weekday_short_tick } from "clock/s4e-lane-weekday-short";
+function init() { s4e_lane_weekday_short_setup(#digital); }
+function update(dt: time) { s4e_lane_weekday_short_tick(); }
+</script>

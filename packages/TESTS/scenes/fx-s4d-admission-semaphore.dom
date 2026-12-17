@@ -1,0 +1,17 @@
+<!-- dom 2.0 -->
+<!-- fx/s4d-admission-semaphore | marks: 61 174 403 -->
+<description>
+template: {id: test-fx-s4d-admission-semaphore, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64"><canvas id="cv"></canvas></div>
+<div rect="8,4,174,13"><text id="paneltag" style="font-family: pixel8; text-align: left; color: #cbd7bb">F02  ADMISSION</text></div><div rect="9,51,175,13"><text id="paneltitle" style="font-family: pixel8; text-align: right; color: #e5dcc0">ENTRY SIGNAL</text></div>
+</scene>
+<script for="cv">
+import { setup, step, paint } from "fx/s4d-admission-semaphore";
+function init() { setup(cv.w, cv.h, 6500ms); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>

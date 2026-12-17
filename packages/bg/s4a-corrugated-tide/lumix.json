@@ -1,0 +1,43 @@
+{
+  "name": "bg/s4a-corrugated-tide",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Industrial panel seams catch shadows in repeated wide and narrow wave sections.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "palette",
+      "type": "enum",
+      "default": 0,
+      "label": "Tông màu",
+      "min": 0,
+      "max": 2,
+      "options": [
+        "gốc",
+        "xanh trời",
+        "đồng nung"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 8000,
+      "label": "Chu kỳ (ms)",
+      "min": 4000,
+      "max": 12000
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "s4a-corrugated-tide",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

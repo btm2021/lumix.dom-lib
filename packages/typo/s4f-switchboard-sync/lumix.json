@@ -1,0 +1,28 @@
+{
+  "name": "typo/s4f-switchboard-sync",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Switchboard Sync animates independent LED glyphs with broadcast timing and a readable resting phase.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 4200,
+      "label": "Chu kỳ (mili giây)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4f-switchboard-sync",
+    "setup": "s4f_switchboard_sync_setup",
+    "step": "s4f_switchboard_sync_step",
+    "functions": [
+      "s4f_switchboard_sync_add",
+      "s4f_switchboard_sync_setup",
+      "s4f_switchboard_sync_step"
+    ]
+  },
+  "requires": {}
+}

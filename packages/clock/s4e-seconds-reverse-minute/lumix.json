@@ -1,0 +1,19 @@
+{
+  "name": "clock/s4e-seconds-reverse-minute",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "An inverted seconds dial prints the remainder of the current minute beside local hour.",
+  "native": [],
+  "params": [],
+  "register": {
+    "name": "s4e-seconds-reverse-minute",
+    "kind": "clock",
+    "functions": [
+      "s4e_seconds_reverse_minute_setup",
+      "s4e_seconds_reverse_minute_tick"
+    ],
+    "step": "s4e_seconds_reverse_minute_tick"
+  },
+  "requires": {}
+}

@@ -1,0 +1,17 @@
+<!-- dom 2.0 -->
+<!-- fx/s4d-room-index-light | marks: 61 174 380 -->
+<description>
+template: {id: test-fx-s4d-room-index-light, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64"><canvas id="cv"></canvas></div>
+<div rect="8,4,174,13"><text id="paneltag" style="font-family: pixel8; text-align: left; color: #e6bc7f">F11  WAYFINDING</text></div><div rect="9,51,175,13"><text id="paneltitle" style="font-family: pixel8; text-align: right; color: #e5dcc0">ROOM INDEX</text></div>
+</scene>
+<script for="cv">
+import { setup, step, paint } from "fx/s4d-room-index-light";
+function init() { setup(cv.w, cv.h, 5600ms); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>

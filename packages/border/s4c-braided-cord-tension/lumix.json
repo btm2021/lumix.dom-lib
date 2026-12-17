@@ -1,0 +1,45 @@
+{
+  "name": "border/s4c-braided-cord-tension",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Three small braided cord runs tighten in opposing phases with consistent thin openings.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "palette",
+      "type": "enum",
+      "default": 1,
+      "label": "Bộ màu vật liệu",
+      "min": 0,
+      "max": 4,
+      "options": [
+        "mực chàm",
+        "đồng ấm",
+        "lụa tím",
+        "sợi ngọc",
+        "kính xanh"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 8800,
+      "label": "Chu kỳ (ms)",
+      "min": 4000,
+      "max": 15000
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "s4c-braided-cord-tension",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

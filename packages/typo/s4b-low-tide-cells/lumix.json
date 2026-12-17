@@ -1,0 +1,31 @@
+{
+  "name": "typo/s4b-low-tide-cells",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "At low tide sequential text cells dim but retain their layout and regain a trailing green highlight.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 11700,
+      "min": 2200,
+      "max": 14000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4b-low-tide-cells",
+    "add": "s4b_low_tide_cells_add",
+    "setup": "s4b_low_tide_cells_setup",
+    "step": "s4b_low_tide_cells_step",
+    "functions": [
+      "s4b_low_tide_cells_add",
+      "s4b_low_tide_cells_setup",
+      "s4b_low_tide_cells_step"
+    ]
+  },
+  "requires": {}
+}

@@ -1,0 +1,31 @@
+{
+  "name": "typo/s4b-crosswind-shelf",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A crosswind gradually leans alternate letters without moving their unperturbed neighbours.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 10400,
+      "min": 2200,
+      "max": 14000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4b-crosswind-shelf",
+    "add": "s4b_crosswind_shelf_add",
+    "setup": "s4b_crosswind_shelf_setup",
+    "step": "s4b_crosswind_shelf_step",
+    "functions": [
+      "s4b_crosswind_shelf_add",
+      "s4b_crosswind_shelf_setup",
+      "s4b_crosswind_shelf_step"
+    ]
+  },
+  "requires": {}
+}

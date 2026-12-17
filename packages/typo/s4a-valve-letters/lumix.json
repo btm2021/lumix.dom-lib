@@ -1,0 +1,38 @@
+{
+  "name": "typo/s4a-valve-letters",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Short turns on three valve stages move lettering in stepped horizontal pairs.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "base",
+      "type": "color",
+      "default": "#a05a46",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "accent",
+      "type": "color",
+      "default": "#fbe3a9",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 6940,
+      "label": "Chu kỳ (ms)",
+      "min": 4000,
+      "max": 12000
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4a-valve-letters",
+    "add": "s4a_valve_letters_add",
+    "setup": "s4a_valve_letters_setup",
+    "step": "s4a_valve_letters_step"
+  },
+  "requires": {}
+}

@@ -1,0 +1,30 @@
+{
+  "name": "fx/s4b-seiche-counterflow",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Two elongated troughs rock oppositely about a central basin like a stylised standing seiche.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 14500,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "s4b-seiche-counterflow",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

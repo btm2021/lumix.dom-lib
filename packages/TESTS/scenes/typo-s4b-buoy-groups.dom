@@ -1,0 +1,20 @@
+<!-- dom 2.0 -->
+<!-- marks: 61 361 953 -->
+<description>
+template: {id: test-typo-s4b-buoy-groups, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="10,5,172,13"><text id="lead" style="font-family:pixel8;color:#70bec6;text-align:center">Phao lên xuống</text></div>
+<div rect="24,54,144,1" style="background:#315360"></div>
+<div rect="56,24,16,26"><text id="w0" style="font-family:pixel16;color:#f5deab">P</text></div>
+<div rect="76,24,16,26"><text id="w1" style="font-family:pixel16;color:#f5deab">H</text></div>
+<div rect="96,24,16,26"><text id="w2" style="font-family:pixel16;color:#f5deab">A</text></div>
+<div rect="116,24,16,26"><text id="w3" style="font-family:pixel16;color:#f5deab">O</text></div>
+</scene>
+<script>
+import { s4b_buoy_groups_add, s4b_buoy_groups_setup, s4b_buoy_groups_step } from "typo/s4b-buoy-groups";
+function init() { s4b_buoy_groups_add(#w0); s4b_buoy_groups_add(#w1); s4b_buoy_groups_add(#w2); s4b_buoy_groups_add(#w3); s4b_buoy_groups_setup(8700); }
+function update(dt: time) { s4b_buoy_groups_step(dt); }
+</script>

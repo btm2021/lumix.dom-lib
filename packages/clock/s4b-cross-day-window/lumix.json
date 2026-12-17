@@ -1,0 +1,38 @@
+{
+  "name": "clock/s4b-cross-day-window",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Labels a scheduled night window across midnight using the native local clock rather than a simulation counter.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "opens",
+      "type": "int",
+      "default": 20,
+      "min": 0,
+      "max": 23,
+      "label": "Giờ bắt đầu"
+    },
+    {
+      "name": "closes",
+      "type": "int",
+      "default": 9,
+      "min": 0,
+      "max": 23,
+      "label": "Giờ kết thúc"
+    }
+  ],
+  "register": {
+    "kind": "clock",
+    "name": "s4b-cross-day-window",
+    "setup": "s4b_cross_day_window_setup",
+    "step": "s4b_cross_day_window_tick",
+    "functions": [
+      "s4b_cross_day_window_setup",
+      "s4b_cross_day_window_bind",
+      "s4b_cross_day_window_tick"
+    ]
+  },
+  "requires": {}
+}

@@ -1,0 +1,28 @@
+{
+  "name": "typo/s4f-inspection-underline",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Inspection Underline animates independent LED glyphs with broadcast timing and a readable resting phase.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 4200,
+      "label": "Chu kỳ (mili giây)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4f-inspection-underline",
+    "setup": "s4f_inspection_underline_setup",
+    "step": "s4f_inspection_underline_step",
+    "functions": [
+      "s4f_inspection_underline_add",
+      "s4f_inspection_underline_setup",
+      "s4f_inspection_underline_step"
+    ]
+  },
+  "requires": {}
+}

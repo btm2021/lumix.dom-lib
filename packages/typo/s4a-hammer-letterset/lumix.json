@@ -1,0 +1,38 @@
+{
+  "name": "typo/s4a-hammer-letterset",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A two-impact type effect produces a shallower follow-up stroke before the letters settle.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "base",
+      "type": "color",
+      "default": "#ad5149",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "accent",
+      "type": "color",
+      "default": "#ffdbbf",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 8020,
+      "label": "Chu kỳ (ms)",
+      "min": 4000,
+      "max": 12000
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4a-hammer-letterset",
+    "add": "s4a_hammer_letterset_add",
+    "setup": "s4a_hammer_letterset_setup",
+    "step": "s4a_hammer_letterset_step"
+  },
+  "requires": {}
+}

@@ -1,0 +1,35 @@
+{
+  "name": "bg/s4d-slide-on-glass",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Panoramic glass plates enter behind a fixed caption zone; dark opaque canvas under sign text.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 8400,
+      "min": 2400,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "s4d-slide-on-glass",
+    "functions": [
+      "setup",
+      "step",
+      "paint"
+    ],
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

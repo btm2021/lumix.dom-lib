@@ -1,0 +1,38 @@
+{
+  "name": "typo/s4a-edge-grind",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Cut-edge typography follows an asymmetric shaving front, leaving a restrained color edge.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "base",
+      "type": "color",
+      "default": "#426989",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "accent",
+      "type": "color",
+      "default": "#dbf3ff",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 6400,
+      "label": "Chu kỳ (ms)",
+      "min": 4000,
+      "max": 12000
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4a-edge-grind",
+    "add": "s4a_edge_grind_add",
+    "setup": "s4a_edge_grind_setup",
+    "step": "s4a_edge_grind_step"
+  },
+  "requires": {}
+}

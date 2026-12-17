@@ -1,0 +1,31 @@
+{
+  "name": "typo/s4b-buoy-groups",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Letters in alternating pairs lift from a shared anchor then pause at distinct buoyancy levels.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 8700,
+      "min": 2200,
+      "max": 14000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4b-buoy-groups",
+    "add": "s4b_buoy_groups_add",
+    "setup": "s4b_buoy_groups_setup",
+    "step": "s4b_buoy_groups_step",
+    "functions": [
+      "s4b_buoy_groups_add",
+      "s4b_buoy_groups_setup",
+      "s4b_buoy_groups_step"
+    ]
+  },
+  "requires": {}
+}

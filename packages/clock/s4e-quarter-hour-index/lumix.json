@@ -1,0 +1,19 @@
+{
+  "name": "clock/s4e-quarter-hour-index",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "A four-bucket local quarter index paired with the minute and second counters.",
+  "native": [],
+  "params": [],
+  "register": {
+    "name": "s4e-quarter-hour-index",
+    "kind": "clock",
+    "functions": [
+      "s4e_quarter_hour_index_setup",
+      "s4e_quarter_hour_index_tick"
+    ],
+    "step": "s4e_quarter_hour_index_tick"
+  },
+  "requires": {}
+}

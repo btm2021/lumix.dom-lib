@@ -1,0 +1,19 @@
+{
+  "name": "clock/s4e-display-east-relay",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "A labeled UTC-to-UTC-plus-seven relay for a card deliberately set to UTC.",
+  "native": [],
+  "params": [],
+  "register": {
+    "name": "s4e-display-east-relay",
+    "kind": "clock",
+    "functions": [
+      "s4e_display_east_relay_setup",
+      "s4e_display_east_relay_tick"
+    ],
+    "step": "s4e_display_east_relay_tick"
+  },
+  "requires": {}
+}

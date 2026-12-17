@@ -1,0 +1,30 @@
+{
+  "name": "bg/s4b-meridian-coast",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "An orthographic graticule passes beneath a fixed stepped coastline and changes meridian curvature.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 12900,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "s4b-meridian-coast",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

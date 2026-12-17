@@ -1,0 +1,19 @@
+{
+  "name": "clock/s4e-alternating-wayfinding-face",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "Alternates a short local-time label with a directional cue while preserving live seconds.",
+  "native": [],
+  "params": [],
+  "register": {
+    "name": "s4e-alternating-wayfinding-face",
+    "kind": "clock",
+    "functions": [
+      "s4e_alternating_wayfinding_face_setup",
+      "s4e_alternating_wayfinding_face_tick"
+    ],
+    "step": "s4e_alternating_wayfinding_face_tick"
+  },
+  "requires": {}
+}

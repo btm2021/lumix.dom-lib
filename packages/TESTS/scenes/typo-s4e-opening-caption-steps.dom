@@ -1,0 +1,36 @@
+<!-- dom 2.0 -->
+<!-- marks: 47 163 359 -->
+<description>
+template: {id: test-typo-s4e-opening-caption-steps, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #362a3d"></div>
+<div rect="7,7,178,1" style="background: #cfadb4"></div>
+<div rect="7,56,178,1" style="background: #cfadb4"></div>
+<div rect="0,44,192,13"><text id="caption" style="font-family: pixel8; text-align: center; color: #eec99f">SẢNH TRUNG TÂM</text></div>
+<div rect="24,16,16,26"><text id="glyph0" style="font-family: pixel16; text-align: center; color: #cfadb4">Đ</text></div>
+<div rect="40,16,16,26"><text id="glyph1" style="font-family: pixel16; text-align: center; color: #cfadb4">Ó</text></div>
+<div rect="56,16,16,26"><text id="glyph2" style="font-family: pixel16; text-align: center; color: #cfadb4">N</text></div>
+<div rect="88,16,16,26"><text id="glyph4" style="font-family: pixel16; text-align: center; color: #cfadb4">K</text></div>
+<div rect="104,16,16,26"><text id="glyph5" style="font-family: pixel16; text-align: center; color: #cfadb4">H</text></div>
+<div rect="120,16,16,26"><text id="glyph6" style="font-family: pixel16; text-align: center; color: #cfadb4">Á</text></div>
+<div rect="136,16,16,26"><text id="glyph7" style="font-family: pixel16; text-align: center; color: #cfadb4">C</text></div>
+<div rect="152,16,16,26"><text id="glyph8" style="font-family: pixel16; text-align: center; color: #cfadb4">H</text></div>
+</scene>
+<script>
+import { s4e_opening_caption_steps_add, s4e_opening_caption_steps_setup, s4e_opening_caption_steps_step } from "typo/s4e-opening-caption-steps";
+function init() {
+  s4e_opening_caption_steps_add(#glyph0);
+  s4e_opening_caption_steps_add(#glyph1);
+  s4e_opening_caption_steps_add(#glyph2);
+  s4e_opening_caption_steps_add(#glyph4);
+  s4e_opening_caption_steps_add(#glyph5);
+  s4e_opening_caption_steps_add(#glyph6);
+  s4e_opening_caption_steps_add(#glyph7);
+  s4e_opening_caption_steps_add(#glyph8);
+  s4e_opening_caption_steps_setup(#cfadb4, #eec99f, 5750ms);
+}
+function update(dt: time) { s4e_opening_caption_steps_step(dt); }
+</script>

@@ -1,0 +1,23 @@
+<!-- dom 2.0 -->
+<!-- clock/s4d-next-tour | marks: 66 205 661 -->
+<description>
+template: {id: test-clock-s4d-next-tour, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #151410"></div>
+<div rect="10,3,172,12" style="background: #493f2d"></div>
+<div rect="16,50,11,2" style="background: #493f2d"></div>
+<div rect="165,50,11,2" style="background: #493f2d"></div>
+<div rect="16,51,6,4" style="background: #d4bd84"></div>
+<div rect="170,51,6,4" style="background: #d4bd84"></div>
+<div rect="13,2,166,13"><text id="badge" style="font-family: pixel8; text-align: center; color: #d4bd84">C04  NEXT TOUR</text></div>
+<div rect="11,17,170,26"><text id="readout" max="24" style="font-family: pixel16; text-align: center; color: #f3e5be">--:--:--</text></div>
+<div rect="16,46,160,13"><text id="subline" max="30" style="font-family: pixel8; text-align: center; color: #f3e5be">GUIDE DISPATCH</text></div>
+</scene>
+<script>
+import { s4d_next_tour_setup, s4d_next_tour_tick } from "clock/s4d-next-tour";
+function init() { s4d_next_tour_setup(#readout, #subline, 75); }
+function update(dt: time) { s4d_next_tour_tick(); }
+</script>

@@ -1,0 +1,30 @@
+{
+  "name": "fx/s4b-phase-rose",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Two half-speed directional pointers cross a dark rose of fixed bearings.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 12200,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "s4b-phase-rose",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

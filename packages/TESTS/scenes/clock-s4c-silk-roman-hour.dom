@@ -1,0 +1,20 @@
+<!-- dom 2.0 -->
+<!-- marks: 37 218 632 -->
+<description>
+template: {id: test-clock-s4c-silk-roman-hour, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #20141b"></div>
+<div rect="11,10,24,2" style="background: #c58a9e"></div>
+<div rect="157,10,24,2" style="background: #c58a9e"></div>
+<div rect="24,4,144,13"><text style="font-family: pixel8; text-align: center; color: #c58a9e">SILK / ROMAN</text></div>
+<div rect="11,17,170,26"><text id="showclock" max="20" style="font-family: pixel16; text-align: center; color: #ffe2e5">--:--</text></div>
+<div rect="12,47,168,13"><text id="detailclock" max="34" style="font-family: pixel8; text-align: center; color: #c58a9e">CHUA CO GIO</text></div>
+</scene>
+<script>
+import { s4c_silk_roman_hour_setup, s4c_silk_roman_hour_tick } from "clock/s4c-silk-roman-hour";
+function init() { s4c_silk_roman_hour_setup(#showclock, #detailclock); }
+function update(dt: time) { s4c_silk_roman_hour_tick(); }
+</script>

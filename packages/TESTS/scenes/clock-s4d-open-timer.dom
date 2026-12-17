@@ -1,0 +1,23 @@
+<!-- dom 2.0 -->
+<!-- clock/s4d-open-timer | marks: 66 205 661 -->
+<description>
+template: {id: test-clock-s4d-open-timer, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #0d151a"></div>
+<div rect="10,3,172,12" style="background: #2b4450"></div>
+<div rect="16,50,11,2" style="background: #2b4450"></div>
+<div rect="165,50,11,2" style="background: #2b4450"></div>
+<div rect="16,51,6,4" style="background: #9abfc4"></div>
+<div rect="170,51,6,4" style="background: #9abfc4"></div>
+<div rect="13,2,166,13"><text id="badge" style="font-family: pixel8; text-align: center; color: #9abfc4">C09  OPEN TIMER</text></div>
+<div rect="11,17,170,26"><text id="readout" max="24" style="font-family: pixel16; text-align: center; color: #e3f0e9">--:--:--</text></div>
+<div rect="16,46,160,13"><text id="subline" max="30" style="font-family: pixel8; text-align: center; color: #e3f0e9">OPENING METER</text></div>
+</scene>
+<script>
+import { s4d_open_timer_setup, s4d_open_timer_tick } from "clock/s4d-open-timer";
+function init() { s4d_open_timer_setup(#readout, #subline); }
+function update(dt: time) { s4d_open_timer_tick(); }
+</script>

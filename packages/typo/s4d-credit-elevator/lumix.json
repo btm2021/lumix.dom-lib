@@ -1,0 +1,38 @@
+{
+  "name": "typo/s4d-credit-elevator",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A timed elevator lifts letters in paired alternating phases",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "min": 2600,
+      "max": 14000,
+      "default": 7400,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "strength",
+      "type": "int",
+      "min": 2,
+      "max": 10,
+      "default": 8,
+      "label": "Biên độ (px)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4d-credit-elevator",
+    "functions": [
+      "s4d_credit_elevator_add",
+      "s4d_credit_elevator_setup",
+      "s4d_credit_elevator_step"
+    ],
+    "setup": "s4d_credit_elevator_setup",
+    "step": "s4d_credit_elevator_step"
+  },
+  "requires": {}
+}

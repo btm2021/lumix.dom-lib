@@ -1,0 +1,41 @@
+{
+  "name": "typo/s4e-kiosk-tally",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "Small glyph groups gain emphasis after a position cue and drift two pixels to keep their index rhythm.",
+  "native": [],
+  "params": [
+    {
+      "name": "baseIn",
+      "type": "color",
+      "default": "#bc9eba",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "highlight",
+      "type": "color",
+      "default": "#e8be9a",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "cycle",
+      "type": "time",
+      "default": 3600,
+      "label": "Chu kỳ (ms)",
+      "min": 1800,
+      "max": 10000
+    }
+  ],
+  "register": {
+    "name": "s4e-kiosk-tally",
+    "kind": "text-effect",
+    "functions": [
+      "s4e_kiosk_tally_add",
+      "s4e_kiosk_tally_setup",
+      "s4e_kiosk_tally_step"
+    ],
+    "step": "s4e_kiosk_tally_step"
+  },
+  "requires": {}
+}

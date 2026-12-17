@@ -1,0 +1,41 @@
+{
+  "name": "typo/s4e-rail-transfer-echo",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "A repeatable travel pulse lifts center glyphs and relays alternating colors to the sides.",
+  "native": [],
+  "params": [
+    {
+      "name": "baseIn",
+      "type": "color",
+      "default": "#a5aff0",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "highlight",
+      "type": "color",
+      "default": "#f1d5ac",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "cycle",
+      "type": "time",
+      "default": 4390,
+      "label": "Chu kỳ (ms)",
+      "min": 1800,
+      "max": 10000
+    }
+  ],
+  "register": {
+    "name": "s4e-rail-transfer-echo",
+    "kind": "text-effect",
+    "functions": [
+      "s4e_rail_transfer_echo_add",
+      "s4e_rail_transfer_echo_setup",
+      "s4e_rail_transfer_echo_step"
+    ],
+    "step": "s4e_rail_transfer_echo_step"
+  },
+  "requires": {}
+}

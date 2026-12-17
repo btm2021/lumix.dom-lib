@@ -1,0 +1,23 @@
+<!-- dom 2.0 -->
+<!-- clock/s4d-weekday-guide | marks: 66 205 661 -->
+<description>
+template: {id: test-clock-s4d-weekday-guide, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #121321"></div>
+<div rect="6,5,180,2" style="background: #b0afd1"></div>
+<div rect="6,7,2,48" style="background: #353755"></div>
+<div rect="6,56,180,2" style="background: #b0afd1"></div>
+<div rect="172,13,8,29" style="background: #353755"></div>
+<div rect="173,37,6,4" style="background: #b0afd1"></div>
+<div rect="15,8,158,13"><text id="badge" style="font-family: pixel8; text-align: left; color: #b0afd1">C07  WEEKDAY GUIDE</text></div>
+<div rect="14,20,150,26"><text id="readout" max="24" style="font-family: pixel16; text-align: center; color: #e9e9f3">--:--:--</text></div>
+<div rect="14,44,155,13"><text id="subline" max="30" style="font-family: pixel8; text-align: center; color: #b0afd1">WEEKDAY READOUT</text></div>
+</scene>
+<script>
+import { s4d_weekday_guide_setup, s4d_weekday_guide_tick } from "clock/s4d-weekday-guide";
+function init() { s4d_weekday_guide_setup(#readout, #subline); }
+function update(dt: time) { s4d_weekday_guide_tick(); }
+</script>

@@ -1,0 +1,19 @@
+<!-- dom 2.0 -->
+<!-- marks: 61 361 953 -->
+<description>
+template: {id: test-clock-s4b-cross-day-window, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="12,0,168,2" style="background:#153448"></div>
+<div rect="10,4,172,13"><text id="caption" style="font-family:pixel8;color:#9acccc;text-align:center">Ca qua đêm</text></div>
+<div rect="6,17,180,26"><text id="result" max="24" style="font-family:pixel16;color:#b7bceb;text-align:center">00:00:00</text></div>
+<div rect="4,46,184,13"><text id="details" max="24" style="font-family:pixel8;color:#ecf5d8;text-align:center">DANG TRONG CA</text></div>
+<div rect="12,62,168,2" style="background:#153448"></div>
+</scene>
+<script>
+import { s4b_cross_day_window_setup, s4b_cross_day_window_bind, s4b_cross_day_window_tick } from "clock/s4b-cross-day-window";
+function init() { s4b_cross_day_window_setup(#result, 20, 9); s4b_cross_day_window_bind(#details); s4b_cross_day_window_tick(); }
+function update(dt: time) { s4b_cross_day_window_tick(); }
+</script>

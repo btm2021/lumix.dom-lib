@@ -1,0 +1,33 @@
+<!-- dom 2.0 -->
+<!-- typo/s4d-programme-shuffle | marks: 74 213 458 -->
+<description>
+template: {id: test-typo-s4d-programme-shuffle, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #080e15"></div>
+<div rect="10,5,19,2" style="background: #c1adc6"></div>
+<div rect="164,57,18,2" style="background: #c1adc6"></div>
+<div rect="35,3,150,13"><text id="tagline" style="font-family: pixel8; text-align: left; color: #c1adc6">T02  PROGRAMME TYPE</text></div>
+<div rect="12,51,149,13"><text id="tagfoot" style="font-family: pixel8; text-align: left; color: #c1adc6">LUMIX • GALLERY LAB</text></div>
+<div rect="48,21,16,27"><text id="l0" style="font-family: pixel16; text-align: center; color: #f5e6ed">C</text></div>
+<div rect="64,21,16,27"><text id="l1" style="font-family: pixel16; text-align: center; color: #f5e6ed">H</text></div>
+<div rect="80,21,16,27"><text id="l2" style="font-family: pixel16; text-align: center; color: #f5e6ed">Ư</text></div>
+<div rect="96,21,16,27"><text id="l3" style="font-family: pixel16; text-align: center; color: #f5e6ed">Ơ</text></div>
+<div rect="112,21,16,27"><text id="l4" style="font-family: pixel16; text-align: center; color: #f5e6ed">N</text></div>
+<div rect="128,21,16,27"><text id="l5" style="font-family: pixel16; text-align: center; color: #f5e6ed">G</text></div>
+</scene>
+<script>
+import { s4d_programme_shuffle_add, s4d_programme_shuffle_setup, s4d_programme_shuffle_step } from "typo/s4d-programme-shuffle";
+function init() {
+  s4d_programme_shuffle_add(#l0);
+  s4d_programme_shuffle_add(#l1);
+  s4d_programme_shuffle_add(#l2);
+  s4d_programme_shuffle_add(#l3);
+  s4d_programme_shuffle_add(#l4);
+  s4d_programme_shuffle_add(#l5);
+  s4d_programme_shuffle_setup(7200ms, 7);
+}
+function update(dt: time) { s4d_programme_shuffle_step(dt); }
+</script>

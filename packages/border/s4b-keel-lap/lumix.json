@@ -1,0 +1,30 @@
+{
+  "name": "border/s4b-keel-lap",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Parallel keel seam plates overlap in alternating directions along an opaque LED rim.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 10200,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "s4b-keel-lap",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

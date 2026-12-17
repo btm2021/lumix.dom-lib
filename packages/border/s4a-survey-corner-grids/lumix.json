@@ -1,0 +1,43 @@
+{
+  "name": "border/s4a-survey-corner-grids",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Four surveyed index corners have short tick blocks with alternative thresholds.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "palette",
+      "type": "enum",
+      "default": 0,
+      "label": "Tông màu",
+      "min": 0,
+      "max": 2,
+      "options": [
+        "gốc",
+        "xanh trời",
+        "đồng nung"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 9250,
+      "label": "Chu kỳ (ms)",
+      "min": 4000,
+      "max": 12000
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "s4a-survey-corner-grids",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

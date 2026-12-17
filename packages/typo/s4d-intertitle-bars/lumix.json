@@ -1,0 +1,38 @@
+{
+  "name": "typo/s4d-intertitle-bars",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Two phase lanes of caption glyphs rise against separate Letterbox baselines",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "min": 2600,
+      "max": 14000,
+      "default": 8100,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "strength",
+      "type": "int",
+      "min": 2,
+      "max": 10,
+      "default": 6,
+      "label": "Biên độ (px)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4d-intertitle-bars",
+    "functions": [
+      "s4d_intertitle_bars_add",
+      "s4d_intertitle_bars_setup",
+      "s4d_intertitle_bars_step"
+    ],
+    "setup": "s4d_intertitle_bars_setup",
+    "step": "s4d_intertitle_bars_step"
+  },
+  "requires": {}
+}

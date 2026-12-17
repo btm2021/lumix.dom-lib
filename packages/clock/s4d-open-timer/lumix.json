@@ -1,0 +1,20 @@
+{
+  "name": "clock/s4d-open-timer",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A counter records effective gallery time from opening until the 17:00 closing cap",
+  "script": "index.djs",
+  "native": [],
+  "params": [],
+  "register": {
+    "kind": "clock",
+    "name": "s4d-open-timer",
+    "functions": [
+      "s4d_open_timer_setup",
+      "s4d_open_timer_tick"
+    ],
+    "setup": "s4d_open_timer_setup",
+    "tick": "s4d_open_timer_tick"
+  },
+  "requires": {}
+}

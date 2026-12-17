@@ -1,0 +1,29 @@
+{
+  "name": "clock/s4d-gallery-hours",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A wall clock compares live local time with a recurring eight-hour gallery opening window",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "openAt",
+      "type": "int",
+      "default": 8,
+      "min": 0,
+      "max": 23,
+      "label": "Giờ mở cửa"
+    }
+  ],
+  "register": {
+    "kind": "clock",
+    "name": "s4d-gallery-hours",
+    "functions": [
+      "s4d_gallery_hours_setup",
+      "s4d_gallery_hours_tick"
+    ],
+    "setup": "s4d_gallery_hours_setup",
+    "tick": "s4d_gallery_hours_tick"
+  },
+  "requires": {}
+}

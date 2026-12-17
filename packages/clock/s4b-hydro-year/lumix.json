@@ -1,0 +1,30 @@
+{
+  "name": "clock/s4b-hydro-year",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Shows the year label of an adjustable water year alongside native seconds.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "monthbound",
+      "type": "int",
+      "default": 10,
+      "min": 1,
+      "max": 12,
+      "label": "Tháng mở năm"
+    }
+  ],
+  "register": {
+    "kind": "clock",
+    "name": "s4b-hydro-year",
+    "setup": "s4b_hydro_year_setup",
+    "step": "s4b_hydro_year_tick",
+    "functions": [
+      "s4b_hydro_year_setup",
+      "s4b_hydro_year_bind",
+      "s4b_hydro_year_tick"
+    ]
+  },
+  "requires": {}
+}

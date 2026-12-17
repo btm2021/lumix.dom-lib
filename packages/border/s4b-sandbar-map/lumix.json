@@ -1,0 +1,30 @@
+{
+  "name": "border/s4b-sandbar-map",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Sandbar tiles expose their near and far masks alternately along a dark chart-style perimeter.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 14600,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "s4b-sandbar-map",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

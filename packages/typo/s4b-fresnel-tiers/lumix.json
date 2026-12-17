@@ -1,0 +1,31 @@
+{
+  "name": "typo/s4b-fresnel-tiers",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Fresnel-like tiers switch staggered letter highlights and a narrowly delayed subsurface tint.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 10000,
+      "min": 2200,
+      "max": 14000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4b-fresnel-tiers",
+    "add": "s4b_fresnel_tiers_add",
+    "setup": "s4b_fresnel_tiers_setup",
+    "step": "s4b_fresnel_tiers_step",
+    "functions": [
+      "s4b_fresnel_tiers_add",
+      "s4b_fresnel_tiers_setup",
+      "s4b_fresnel_tiers_step"
+    ]
+  },
+  "requires": {}
+}

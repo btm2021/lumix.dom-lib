@@ -1,0 +1,20 @@
+<!-- dom 2.0 -->
+<!-- marks: 47 163 359 -->
+<description>
+template: {id: test-clock-s4e-display-west-minus-one, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #282e41"></div>
+<div rect="8,9,44,2" style="background: #b7bdde"></div>
+<div rect="140,9,44,2" style="background: #e0c79b"></div>
+<div rect="8,51,176,1" style="background: #b7bdde"></div>
+<div rect="0,15,192,26"><text id="digital" max="18" style="font-family: pixel16; text-align: center; color: #b7bdde">00:00:00</text></div>
+<div rect="0,38,192,13"><text id="caption" style="font-family: pixel8; text-align: center; color: #e0c79b">KHU BÊN · -1 GIỜ</text></div>
+</scene>
+<script>
+import { s4e_display_west_minus_one_setup, s4e_display_west_minus_one_tick } from "clock/s4e-display-west-minus-one";
+function init() { s4e_display_west_minus_one_setup(#digital); }
+function update(dt: time) { s4e_display_west_minus_one_tick(); }
+</script>

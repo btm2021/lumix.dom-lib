@@ -1,0 +1,41 @@
+{
+  "name": "typo/s4e-checkout-short-wave",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "A short flowing group change travels behind a readable cashier caption without changing the text.",
+  "native": [],
+  "params": [
+    {
+      "name": "baseIn",
+      "type": "color",
+      "default": "#b0afc3",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "highlight",
+      "type": "color",
+      "default": "#f1bf85",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "cycle",
+      "type": "time",
+      "default": 3910,
+      "label": "Chu kỳ (ms)",
+      "min": 1800,
+      "max": 10000
+    }
+  ],
+  "register": {
+    "name": "s4e-checkout-short-wave",
+    "kind": "text-effect",
+    "functions": [
+      "s4e_checkout_short_wave_add",
+      "s4e_checkout_short_wave_setup",
+      "s4e_checkout_short_wave_step"
+    ],
+    "step": "s4e_checkout_short_wave_step"
+  },
+  "requires": {}
+}

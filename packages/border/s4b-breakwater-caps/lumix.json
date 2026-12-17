@@ -1,0 +1,30 @@
+{
+  "name": "border/s4b-breakwater-caps",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Caps of stacked breakwater blocks rise and settle with a travelling wash on the frame perimeter.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 12800,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "s4b-breakwater-caps",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

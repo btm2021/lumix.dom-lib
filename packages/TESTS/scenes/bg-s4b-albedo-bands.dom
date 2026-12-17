@@ -1,0 +1,18 @@
+<!-- dom 2.0 -->
+<!-- marks: 61 361 953 -->
+<description>
+template: {id: test-bg-s4b-albedo-bands, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64"><canvas id="cv"></canvas></div>
+<div rect="15,17,162,26"><text id="title" style="font-family:pixel16; color:#ffffef; text-align:center">LUMIX</text></div>
+<div rect="15,44,162,13"><text id="tagline" style="font-family:pixel8; color:#dfe9f0; text-align:center">Thuỷ văn</text></div>
+</scene>
+<script for="cv">
+import { setup, step, paint } from "bg/s4b-albedo-bands";
+function init() { setup(cv.w, cv.h, 15200); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>

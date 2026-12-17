@@ -1,0 +1,29 @@
+{
+  "name": "clock/s4d-closing-deadline",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "An exhibition deadline shows calendar days and time remaining until 18:00 on a chosen date",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "endDate",
+      "type": "int",
+      "default": 20261231,
+      "min": 20000101,
+      "max": 20991231,
+      "label": "Ngày đóng YYYYMMDD"
+    }
+  ],
+  "register": {
+    "kind": "clock",
+    "name": "s4d-closing-deadline",
+    "functions": [
+      "s4d_closing_deadline_setup",
+      "s4d_closing_deadline_tick"
+    ],
+    "setup": "s4d_closing_deadline_setup",
+    "tick": "s4d_closing_deadline_tick"
+  },
+  "requires": {}
+}

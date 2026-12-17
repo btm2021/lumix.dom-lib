@@ -1,0 +1,19 @@
+{
+  "name": "clock/s4e-pickup-slot-90",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "A 90-second wall-clock slot timer with a convention of a zero boundary.",
+  "native": [],
+  "params": [],
+  "register": {
+    "name": "s4e-pickup-slot-90",
+    "kind": "clock",
+    "functions": [
+      "s4e_pickup_slot_90_setup",
+      "s4e_pickup_slot_90_tick"
+    ],
+    "step": "s4e_pickup_slot_90_tick"
+  },
+  "requires": {}
+}

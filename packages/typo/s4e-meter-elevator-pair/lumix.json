@@ -1,0 +1,41 @@
+{
+  "name": "typo/s4e-meter-elevator-pair",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "Numbers in a floor label rise against a restrained moving prefix with two distinct pacing rules.",
+  "native": [],
+  "params": [
+    {
+      "name": "baseIn",
+      "type": "color",
+      "default": "#a7afcd",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "highlight",
+      "type": "color",
+      "default": "#e7c5a8",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "cycle",
+      "type": "time",
+      "default": 4660,
+      "label": "Chu kỳ (ms)",
+      "min": 1800,
+      "max": 10000
+    }
+  ],
+  "register": {
+    "name": "s4e-meter-elevator-pair",
+    "kind": "text-effect",
+    "functions": [
+      "s4e_meter_elevator_pair_add",
+      "s4e_meter_elevator_pair_setup",
+      "s4e_meter_elevator_pair_step"
+    ],
+    "step": "s4e_meter_elevator_pair_step"
+  },
+  "requires": {}
+}

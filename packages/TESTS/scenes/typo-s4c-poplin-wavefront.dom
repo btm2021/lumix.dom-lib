@@ -1,0 +1,24 @@
+<!-- dom 2.0 -->
+<!-- marks: 37 218 632 -->
+<description>
+template: {id: test-typo-s4c-poplin-wavefront, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #171910"></div>
+<div rect="11,8,34,2" style="background: #a4bb78"></div>
+<div rect="147,8,34,2" style="background: #a4bb78"></div>
+<div rect="51,15,16,26"><text id="g0" style="font-family: pixel16; text-align: center; color: #ece7d2">P</text></div>
+<div rect="66,15,16,26"><text id="g1" style="font-family: pixel16; text-align: center; color: #ece7d2">O</text></div>
+<div rect="81,15,16,26"><text id="g2" style="font-family: pixel16; text-align: center; color: #ece7d2">P</text></div>
+<div rect="96,15,16,26"><text id="g3" style="font-family: pixel16; text-align: center; color: #ece7d2">L</text></div>
+<div rect="111,15,16,26"><text id="g4" style="font-family: pixel16; text-align: center; color: #ece7d2">I</text></div>
+<div rect="126,15,16,26"><text id="g5" style="font-family: pixel16; text-align: center; color: #ece7d2">N</text></div>
+<div rect="4,47,184,13"><text style="font-family: pixel8; text-align: center; color: #a4bb78">XUNG MỰC NHỎ</text></div>
+</scene>
+<script>
+import { s4c_poplin_wavefront_add, s4c_poplin_wavefront_setup, s4c_poplin_wavefront_step } from "typo/s4c-poplin-wavefront";
+function init() { s4c_poplin_wavefront_add(#g0); s4c_poplin_wavefront_add(#g1); s4c_poplin_wavefront_add(#g2); s4c_poplin_wavefront_add(#g3); s4c_poplin_wavefront_add(#g4); s4c_poplin_wavefront_add(#g5); s4c_poplin_wavefront_setup(7998, 6); }
+function update(dt: time) { s4c_poplin_wavefront_step(dt); }
+</script>

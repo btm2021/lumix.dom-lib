@@ -1,0 +1,28 @@
+<!-- dom 2.0 -->
+<!-- marks: 47 163 359 -->
+<description>
+template: {id: test-typo-s4e-curb-letter-steps, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #2c2e38"></div>
+<div rect="7,7,178,1" style="background: #b1bdc3"></div>
+<div rect="7,56,178,1" style="background: #b1bdc3"></div>
+<div rect="0,44,192,13"><text id="caption" style="font-family: pixel8; text-align: center; color: #e7b084">QUA PHỐ</text></div>
+<div rect="51,16,18,26"><text id="glyph0" style="font-family: pixel16; text-align: center; color: #b1bdc3">Đ</text></div>
+<div rect="69,16,18,26"><text id="glyph1" style="font-family: pixel16; text-align: center; color: #b1bdc3">I</text></div>
+<div rect="105,16,18,26"><text id="glyph3" style="font-family: pixel16; text-align: center; color: #b1bdc3">B</text></div>
+<div rect="123,16,18,26"><text id="glyph4" style="font-family: pixel16; text-align: center; color: #b1bdc3">Ộ</text></div>
+</scene>
+<script>
+import { s4e_curb_letter_steps_add, s4e_curb_letter_steps_setup, s4e_curb_letter_steps_step } from "typo/s4e-curb-letter-steps";
+function init() {
+  s4e_curb_letter_steps_add(#glyph0);
+  s4e_curb_letter_steps_add(#glyph1);
+  s4e_curb_letter_steps_add(#glyph3);
+  s4e_curb_letter_steps_add(#glyph4);
+  s4e_curb_letter_steps_setup(#b1bdc3, #e7b084, 3970ms);
+}
+function update(dt: time) { s4e_curb_letter_steps_step(dt); }
+</script>

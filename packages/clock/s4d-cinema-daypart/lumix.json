@@ -1,0 +1,20 @@
+{
+  "name": "clock/s4d-cinema-daypart",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A cinema clock labels the current locality as matinee, evening or overnight",
+  "script": "index.djs",
+  "native": [],
+  "params": [],
+  "register": {
+    "kind": "clock",
+    "name": "s4d-cinema-daypart",
+    "functions": [
+      "s4d_cinema_daypart_setup",
+      "s4d_cinema_daypart_tick"
+    ],
+    "setup": "s4d_cinema_daypart_setup",
+    "tick": "s4d_cinema_daypart_tick"
+  },
+  "requires": {}
+}

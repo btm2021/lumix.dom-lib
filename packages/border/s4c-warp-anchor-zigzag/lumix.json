@@ -1,0 +1,45 @@
+{
+  "name": "border/s4c-warp-anchor-zigzag",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Anchored z-bars shift in a two-layer perimeter pattern without extending into the sign interior.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "palette",
+      "type": "enum",
+      "default": 4,
+      "label": "Bộ màu vật liệu",
+      "min": 0,
+      "max": 4,
+      "options": [
+        "mực chàm",
+        "đồng ấm",
+        "lụa tím",
+        "sợi ngọc",
+        "kính xanh"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 10100,
+      "label": "Chu kỳ (ms)",
+      "min": 4000,
+      "max": 15000
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "s4c-warp-anchor-zigzag",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

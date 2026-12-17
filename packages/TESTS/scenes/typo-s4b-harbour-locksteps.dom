@@ -1,0 +1,22 @@
+<!-- dom 2.0 -->
+<!-- marks: 61 361 953 -->
+<description>
+template: {id: test-typo-s4b-harbour-locksteps, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="10,5,172,13"><text id="lead" style="font-family:pixel8;color:#70bec6;text-align:center">Khoá cửa bến</text></div>
+<div rect="24,54,144,1" style="background:#315360"></div>
+<div rect="33,24,16,26"><text id="w0" style="font-family:pixel16;color:#f5deab">C</text></div>
+<div rect="53,24,16,26"><text id="w1" style="font-family:pixel16;color:#f5deab">Ử</text></div>
+<div rect="73,24,16,26"><text id="w2" style="font-family:pixel16;color:#f5deab">A</text></div>
+<div rect="99,24,16,26"><text id="w3" style="font-family:pixel16;color:#f5deab">B</text></div>
+<div rect="119,24,16,26"><text id="w4" style="font-family:pixel16;color:#f5deab">Ế</text></div>
+<div rect="139,24,16,26"><text id="w5" style="font-family:pixel16;color:#f5deab">N</text></div>
+</scene>
+<script>
+import { s4b_harbour_locksteps_add, s4b_harbour_locksteps_setup, s4b_harbour_locksteps_step } from "typo/s4b-harbour-locksteps";
+function init() { s4b_harbour_locksteps_add(#w0); s4b_harbour_locksteps_add(#w1); s4b_harbour_locksteps_add(#w2); s4b_harbour_locksteps_add(#w3); s4b_harbour_locksteps_add(#w4); s4b_harbour_locksteps_add(#w5); s4b_harbour_locksteps_setup(13100); }
+function update(dt: time) { s4b_harbour_locksteps_step(dt); }
+</script>

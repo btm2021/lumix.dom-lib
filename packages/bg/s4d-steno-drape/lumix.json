@@ -1,0 +1,35 @@
+{
+  "name": "bg/s4d-steno-drape",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A sequence of velvet folds opens from the center at changing depth; dark opaque canvas under sign text.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 9200,
+      "min": 2400,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "s4d-steno-drape",
+    "functions": [
+      "setup",
+      "step",
+      "paint"
+    ],
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

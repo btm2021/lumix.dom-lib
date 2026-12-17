@@ -1,0 +1,29 @@
+{
+  "name": "clock/s4d-timed-entry",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A museum entry clock computes the next recurring slot from midnight",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "slotMin",
+      "type": "int",
+      "default": 20,
+      "min": 5,
+      "max": 45,
+      "label": "Khoảng lượt (phút)"
+    }
+  ],
+  "register": {
+    "kind": "clock",
+    "name": "s4d-timed-entry",
+    "functions": [
+      "s4d_timed_entry_setup",
+      "s4d_timed_entry_tick"
+    ],
+    "setup": "s4d_timed_entry_setup",
+    "tick": "s4d_timed_entry_tick"
+  },
+  "requires": {}
+}

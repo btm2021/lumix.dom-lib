@@ -1,0 +1,38 @@
+{
+  "name": "typo/s4a-lamp-aged-filament",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Each filament warms gradually and cools with a separate, slower time response.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "base",
+      "type": "color",
+      "default": "#a1873c",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "accent",
+      "type": "color",
+      "default": "#fff0bc",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 8560,
+      "label": "Chu kỳ (ms)",
+      "min": 4000,
+      "max": 12000
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4a-lamp-aged-filament",
+    "add": "s4a_lamp_aged_filament_add",
+    "setup": "s4a_lamp_aged_filament_setup",
+    "step": "s4a_lamp_aged_filament_step"
+  },
+  "requires": {}
+}

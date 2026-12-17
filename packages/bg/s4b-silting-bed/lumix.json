@@ -1,0 +1,30 @@
+{
+  "name": "bg/s4b-silting-bed",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Sediment stripes accumulate below a stationary river-bank shadow, then disperse in angled slabs.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 14600,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "s4b-silting-bed",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

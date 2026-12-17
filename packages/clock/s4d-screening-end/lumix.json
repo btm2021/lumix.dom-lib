@@ -1,0 +1,29 @@
+{
+  "name": "clock/s4d-screening-end",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A screening countdown starts at 08:00 local with a configurable film length",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "filmMins",
+      "type": "int",
+      "default": 92,
+      "min": 15,
+      "max": 150,
+      "label": "Thời lượng phim (phút)"
+    }
+  ],
+  "register": {
+    "kind": "clock",
+    "name": "s4d-screening-end",
+    "functions": [
+      "s4d_screening_end_setup",
+      "s4d_screening_end_tick"
+    ],
+    "setup": "s4d_screening_end_setup",
+    "tick": "s4d_screening_end_tick"
+  },
+  "requires": {}
+}

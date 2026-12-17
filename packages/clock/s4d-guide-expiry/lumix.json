@@ -1,0 +1,29 @@
+{
+  "name": "clock/s4d-guide-expiry",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A museum audio guide clock rounds out a new visitor’s estimated return time",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "guideMins",
+      "type": "int",
+      "default": 45,
+      "min": 5,
+      "max": 180,
+      "label": "Thời lượng thuê (phút)"
+    }
+  ],
+  "register": {
+    "kind": "clock",
+    "name": "s4d-guide-expiry",
+    "functions": [
+      "s4d_guide_expiry_setup",
+      "s4d_guide_expiry_tick"
+    ],
+    "setup": "s4d_guide_expiry_setup",
+    "tick": "s4d_guide_expiry_tick"
+  },
+  "requires": {}
+}

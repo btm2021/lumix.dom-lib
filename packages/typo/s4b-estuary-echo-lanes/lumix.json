@@ -1,0 +1,32 @@
+{
+  "name": "typo/s4b-estuary-echo-lanes",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Paired glyph ghosts stagger a second path below the primary text, moving in opposite directions between groups.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 11900,
+      "min": 2200,
+      "max": 14000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4b-estuary-echo-lanes",
+    "add": "s4b_estuary_echo_lanes_add",
+    "setup": "s4b_estuary_echo_lanes_setup",
+    "step": "s4b_estuary_echo_lanes_step",
+    "functions": [
+      "s4b_estuary_echo_lanes_add",
+      "s4b_estuary_echo_lanes_setup",
+      "s4b_estuary_echo_lanes_step",
+      "s4b_estuary_echo_lanes_ghost"
+    ]
+  },
+  "requires": {}
+}

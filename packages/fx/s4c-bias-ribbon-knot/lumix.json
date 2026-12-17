@@ -1,0 +1,45 @@
+{
+  "name": "fx/s4c-bias-ribbon-knot",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Wide diagonal ribbon sections cross on opposite halves with a brief confined color overlap.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "palette",
+      "type": "enum",
+      "default": 2,
+      "label": "Bộ màu vật liệu",
+      "min": 0,
+      "max": 4,
+      "options": [
+        "mực chàm",
+        "đồng ấm",
+        "lụa tím",
+        "sợi ngọc",
+        "kính xanh"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 9800,
+      "label": "Chu kỳ (ms)",
+      "min": 4000,
+      "max": 15000
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "s4c-bias-ribbon-knot",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

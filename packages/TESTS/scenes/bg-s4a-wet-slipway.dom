@@ -1,0 +1,17 @@
+<!-- dom 2.0 -->
+<!-- marks: 49 317 733 -->
+<description>
+template: {id: test-bg-s4a-wet-slipway, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64"><canvas id="cv"></canvas></div>
+<div rect="5,17,182,26"><text style="font-family: pixel16; text-align: center; color: #f3dcff">DỐC TRIỀU</text></div>
+<script for="cv">
+import { setup, step, paint } from "bg/s4a-wet-slipway";
+function init() { setup(cv.w, cv.h, 0, 9150ms); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>
+</scene>

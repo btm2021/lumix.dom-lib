@@ -1,0 +1,20 @@
+{
+  "name": "clock/s4f-weekday-metro-tag",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Weekday Metro Tag reads the native venue clock and refreshes text only once for each distinct second.",
+  "script": "index.djs",
+  "native": [],
+  "params": [],
+  "register": {
+    "kind": "clock",
+    "name": "s4f-weekday-metro-tag",
+    "setup": "s4f_weekday_metro_tag_setup",
+    "step": "s4f_weekday_metro_tag_tick",
+    "functions": [
+      "s4f_weekday_metro_tag_setup",
+      "s4f_weekday_metro_tag_tick"
+    ]
+  },
+  "requires": {}
+}

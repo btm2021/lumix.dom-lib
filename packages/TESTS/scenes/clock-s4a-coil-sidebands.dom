@@ -1,0 +1,37 @@
+<!-- dom 2.0 -->
+<!-- marks: 49 317 733 -->
+<description>
+template: {id: test-clock-s4a-coil-sidebands, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #051812"></div>
+<div rect="6,4,180,56" style="background: #133631"></div>
+<div rect="9,8,8,4" style="background: #498c6a"></div>
+<div rect="9,15,8,4" style="background: #498c6a"></div>
+<div rect="9,22,8,4" style="background: #498c6a"></div>
+<div rect="9,29,8,4" style="background: #498c6a"></div>
+<div rect="9,36,8,4" style="background: #498c6a"></div>
+<div rect="9,43,8,4" style="background: #498c6a"></div>
+<div rect="9,50,8,4" style="background: #498c6a"></div>
+<div rect="9,57,8,4" style="background: #498c6a"></div>
+<div rect="176,8,8,4" style="background: #498c6a"></div>
+<div rect="176,15,8,4" style="background: #498c6a"></div>
+<div rect="176,22,8,4" style="background: #498c6a"></div>
+<div rect="176,29,8,4" style="background: #498c6a"></div>
+<div rect="176,36,8,4" style="background: #498c6a"></div>
+<div rect="176,43,8,4" style="background: #498c6a"></div>
+<div rect="176,50,8,4" style="background: #498c6a"></div>
+<div rect="176,57,8,4" style="background: #498c6a"></div>
+<div id="a_pin" rect="9,30,7,4" style="background: #dcffcc"></div>
+<div id="b_pin" rect="176,30,7,4" style="background: #78dfb5"></div>
+<div rect="17,6,158,12"><text style="font-family: pixel8; text-align: center; color: #dcffcc">DẢI GIỜ CUỘN</text></div>
+<div rect="22,19,148,26"><text id="readout" style="font-family: pixel16; text-align: center; color: #dcffcc">88:88:88</text></div>
+<div rect="22,43,148,13"><text id="sidev" style="font-family: pixel8; text-align: center; color: #78dfb5">------------------</text></div>
+</scene>
+<script>
+import { s4a_coil_sidebands_setup, s4a_coil_sidebands_tick } from "clock/s4a-coil-sidebands";
+function init() { s4a_coil_sidebands_setup(#readout,#sidev,#a_pin,#b_pin); }
+function update(dt: time) { s4a_coil_sidebands_tick(); }
+</script>

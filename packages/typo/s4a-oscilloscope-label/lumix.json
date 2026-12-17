@@ -1,0 +1,38 @@
+{
+  "name": "typo/s4a-oscilloscope-label",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "The caption follows two mixed harmonics without flashing or covering adjacent letters.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "base",
+      "type": "color",
+      "default": "#664e98",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "accent",
+      "type": "color",
+      "default": "#f3dcff",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 9100,
+      "label": "Chu kỳ (ms)",
+      "min": 4000,
+      "max": 12000
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4a-oscilloscope-label",
+    "add": "s4a_oscilloscope_label_add",
+    "setup": "s4a_oscilloscope_label_setup",
+    "step": "s4a_oscilloscope_label_step"
+  },
+  "requires": {}
+}

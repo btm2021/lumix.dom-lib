@@ -1,0 +1,30 @@
+{
+  "name": "border/s4b-swing-circle",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Swinging anchor-chain arcs widen past their poles without crossing into the content area.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 13800,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "s4b-swing-circle",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

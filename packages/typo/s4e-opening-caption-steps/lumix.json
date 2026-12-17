@@ -1,0 +1,41 @@
+{
+  "name": "typo/s4e-opening-caption-steps",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "Character blocks open in pairs, pause on a stable title, then step aside before the next cycle.",
+  "native": [],
+  "params": [
+    {
+      "name": "baseIn",
+      "type": "color",
+      "default": "#cfadb4",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "highlight",
+      "type": "color",
+      "default": "#eec99f",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "cycle",
+      "type": "time",
+      "default": 5750,
+      "label": "Chu kỳ (ms)",
+      "min": 1800,
+      "max": 10000
+    }
+  ],
+  "register": {
+    "name": "s4e-opening-caption-steps",
+    "kind": "text-effect",
+    "functions": [
+      "s4e_opening_caption_steps_add",
+      "s4e_opening_caption_steps_setup",
+      "s4e_opening_caption_steps_step"
+    ],
+    "step": "s4e_opening_caption_steps_step"
+  },
+  "requires": {}
+}

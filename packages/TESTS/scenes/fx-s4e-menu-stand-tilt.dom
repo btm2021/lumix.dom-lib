@@ -1,0 +1,19 @@
+<!-- dom 2.0 -->
+<!-- marks: 47 163 359 -->
+<description>
+template: {id: test-fx-s4e-menu-stand-tilt, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64"><canvas id="cv"></canvas></div>
+
+<div rect="5,2,74,11" style="background: #201c20"></div>
+<div rect="5,2,74,11"><text id="caption" style="font-family: pixel8; text-align: center; color: #edcaa9">Bảng menu</text></div>
+</scene>
+<script for="cv">
+import { setup, step, paint } from "fx/s4e-menu-stand-tilt";
+function init() { setup(cv.w, cv.h, 4624); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>

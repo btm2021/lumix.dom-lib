@@ -1,0 +1,19 @@
+{
+  "name": "clock/s4e-display-night-plus-two",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "Adds two hours to device local time and wraps correctly across midnight.",
+  "native": [],
+  "params": [],
+  "register": {
+    "name": "s4e-display-night-plus-two",
+    "kind": "clock",
+    "functions": [
+      "s4e_display_night_plus_two_setup",
+      "s4e_display_night_plus_two_tick"
+    ],
+    "step": "s4e_display_night_plus_two_tick"
+  },
+  "requires": {}
+}

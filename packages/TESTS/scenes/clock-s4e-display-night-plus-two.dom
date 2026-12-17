@@ -1,0 +1,20 @@
+<!-- dom 2.0 -->
+<!-- marks: 47 163 359 -->
+<description>
+template: {id: test-clock-s4e-display-night-plus-two, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #2e2a44"></div>
+<div rect="30,8,132,1" style="background: #b9afd8"></div>
+<div rect="9,51,32,1" style="background: #d5bef7"></div>
+<div rect="151,51,32,1" style="background: #b9afd8"></div>
+<div rect="0,15,192,26"><text id="digital" max="18" style="font-family: pixel16; text-align: center; color: #b9afd8">00:00:00</text></div>
+<div rect="0,38,192,13"><text id="caption" style="font-family: pixel8; text-align: center; color: #d5bef7">ĐIỂM ĐẾN · +2 GIỜ</text></div>
+</scene>
+<script>
+import { s4e_display_night_plus_two_setup, s4e_display_night_plus_two_tick } from "clock/s4e-display-night-plus-two";
+function init() { s4e_display_night_plus_two_setup(#digital); }
+function update(dt: time) { s4e_display_night_plus_two_tick(); }
+</script>

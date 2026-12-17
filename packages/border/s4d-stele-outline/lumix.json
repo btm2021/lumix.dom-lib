@@ -1,0 +1,35 @@
+{
+  "name": "border/s4d-stele-outline",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A gallery stele carries stepped supports and a rising right-side index; keeps the opaque center clear for content above.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 7900,
+      "min": 2400,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "s4d-stele-outline",
+    "functions": [
+      "setup",
+      "step",
+      "paint"
+    ],
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

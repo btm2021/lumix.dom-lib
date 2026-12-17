@@ -1,0 +1,29 @@
+{
+  "name": "clock/s4d-exhibit-age",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A calendar clock measures completed days since a configured exhibition opening",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "openDate",
+      "type": "int",
+      "default": 20261201,
+      "min": 20000101,
+      "max": 20991231,
+      "label": "Ngày mở YYYYMMDD"
+    }
+  ],
+  "register": {
+    "kind": "clock",
+    "name": "s4d-exhibit-age",
+    "functions": [
+      "s4d_exhibit_age_setup",
+      "s4d_exhibit_age_tick"
+    ],
+    "setup": "s4d_exhibit_age_setup",
+    "tick": "s4d_exhibit_age_tick"
+  },
+  "requires": {}
+}

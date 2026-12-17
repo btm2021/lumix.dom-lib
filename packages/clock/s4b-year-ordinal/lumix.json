@@ -1,0 +1,21 @@
+{
+  "name": "clock/s4b-year-ordinal",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Native board time and exact one-based day of year with Gregorian leap-year handling.",
+  "script": "index.djs",
+  "native": [],
+  "params": [],
+  "register": {
+    "kind": "clock",
+    "name": "s4b-year-ordinal",
+    "setup": "s4b_year_ordinal_setup",
+    "step": "s4b_year_ordinal_tick",
+    "functions": [
+      "s4b_year_ordinal_setup",
+      "s4b_year_ordinal_bind",
+      "s4b_year_ordinal_tick"
+    ]
+  },
+  "requires": {}
+}

@@ -1,0 +1,31 @@
+{
+  "name": "typo/s4b-sediment-steps",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Alternating letter groups sink into discrete layers, then brighten on the reverse path.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 12000,
+      "min": 2200,
+      "max": 14000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4b-sediment-steps",
+    "add": "s4b_sediment_steps_add",
+    "setup": "s4b_sediment_steps_setup",
+    "step": "s4b_sediment_steps_step",
+    "functions": [
+      "s4b_sediment_steps_add",
+      "s4b_sediment_steps_setup",
+      "s4b_sediment_steps_step"
+    ]
+  },
+  "requires": {}
+}

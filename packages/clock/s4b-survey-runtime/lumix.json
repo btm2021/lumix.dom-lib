@@ -1,0 +1,30 @@
+{
+  "name": "clock/s4b-survey-runtime",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Exact elapsed time from a local start minute, clamped at zero before the start.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "surveymin",
+      "type": "int",
+      "default": 463,
+      "min": 0,
+      "max": 1439,
+      "label": "Phút bắt đầu"
+    }
+  ],
+  "register": {
+    "kind": "clock",
+    "name": "s4b-survey-runtime",
+    "setup": "s4b_survey_runtime_setup",
+    "step": "s4b_survey_runtime_tick",
+    "functions": [
+      "s4b_survey_runtime_setup",
+      "s4b_survey_runtime_bind",
+      "s4b_survey_runtime_tick"
+    ]
+  },
+  "requires": {}
+}

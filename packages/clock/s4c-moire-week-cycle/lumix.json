@@ -1,0 +1,21 @@
+{
+  "name": "clock/s4c-moire-week-cycle",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Weekday position is labeled in a row of seven while the live hour keeps the scene moving.",
+  "script": "index.djs",
+  "native": [],
+  "params": [],
+  "register": {
+    "kind": "clock",
+    "name": "s4c-moire-week-cycle",
+    "functions": [
+      "s4c_moire_week_cycle_setup",
+      "s4c_moire_week_cycle_tick",
+      "s4c_moire_week_cycle_test_sample"
+    ],
+    "setup": "s4c_moire_week_cycle_setup",
+    "step": "s4c_moire_week_cycle_tick"
+  },
+  "requires": {}
+}

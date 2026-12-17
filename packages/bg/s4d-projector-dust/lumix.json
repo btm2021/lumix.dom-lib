@@ -1,0 +1,35 @@
+{
+  "name": "bg/s4d-projector-dust",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Gentle clipped beams reveal deterministic dust strokes around a projector cone; dark opaque canvas under sign text.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 8600,
+      "min": 2400,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "s4d-projector-dust",
+    "functions": [
+      "setup",
+      "step",
+      "paint"
+    ],
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

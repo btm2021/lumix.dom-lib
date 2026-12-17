@@ -1,0 +1,38 @@
+{
+  "name": "typo/s4c-selvedge-brush",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Outer letters darken gently while the interior stays luminous, reading as a moving selvage.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tempo",
+      "type": "int",
+      "default": 8149,
+      "label": "Chu kỳ (ms)",
+      "min": 3200,
+      "max": 14000
+    },
+    {
+      "name": "depth",
+      "type": "int",
+      "default": 5,
+      "label": "Biên độ hiệu ứng",
+      "min": 2,
+      "max": 9
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4c-selvedge-brush",
+    "functions": [
+      "s4c_selvedge_brush_add",
+      "s4c_selvedge_brush_setup",
+      "s4c_selvedge_brush_step"
+    ],
+    "setup": "s4c_selvedge_brush_setup",
+    "step": "s4c_selvedge_brush_step"
+  },
+  "requires": {}
+}

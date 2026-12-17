@@ -1,0 +1,30 @@
+{
+  "name": "clock/s4b-watch-strikes",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Board-local clock with exact half-hour count within a configurable repeating four-hour watch interval.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "firsthour",
+      "type": "int",
+      "default": 0,
+      "min": 0,
+      "max": 23,
+      "label": "Giờ ca gốc"
+    }
+  ],
+  "register": {
+    "kind": "clock",
+    "name": "s4b-watch-strikes",
+    "setup": "s4b_watch_strikes_setup",
+    "step": "s4b_watch_strikes_tick",
+    "functions": [
+      "s4b_watch_strikes_setup",
+      "s4b_watch_strikes_bind",
+      "s4b_watch_strikes_tick"
+    ]
+  },
+  "requires": {}
+}

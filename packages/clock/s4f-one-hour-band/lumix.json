@@ -1,0 +1,20 @@
+{
+  "name": "clock/s4f-one-hour-band",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "One Hour Band reads the native venue clock and refreshes text only once for each distinct second.",
+  "script": "index.djs",
+  "native": [],
+  "params": [],
+  "register": {
+    "kind": "clock",
+    "name": "s4f-one-hour-band",
+    "setup": "s4f_one_hour_band_setup",
+    "step": "s4f_one_hour_band_tick",
+    "functions": [
+      "s4f_one_hour_band_setup",
+      "s4f_one_hour_band_tick"
+    ]
+  },
+  "requires": {}
+}

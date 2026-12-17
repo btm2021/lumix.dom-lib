@@ -1,0 +1,43 @@
+{
+  "name": "bg/s4a-sail-loft-lattice",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Thin rigging crosses a loft ceiling while masked light ladders shift through the lattice.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "palette",
+      "type": "enum",
+      "default": 0,
+      "label": "Tông màu",
+      "min": 0,
+      "max": 2,
+      "options": [
+        "gốc",
+        "xanh trời",
+        "đồng nung"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 9400,
+      "label": "Chu kỳ (ms)",
+      "min": 4000,
+      "max": 12000
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "s4a-sail-loft-lattice",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

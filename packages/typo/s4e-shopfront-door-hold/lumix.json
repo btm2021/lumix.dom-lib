@@ -1,0 +1,41 @@
+{
+  "name": "typo/s4e-shopfront-door-hold",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "A narrow low arc gathers the caption until door shutters stop moving.",
+  "native": [],
+  "params": [
+    {
+      "name": "baseIn",
+      "type": "color",
+      "default": "#d3a4b7",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "highlight",
+      "type": "color",
+      "default": "#f4cd9c",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "cycle",
+      "type": "time",
+      "default": 5170,
+      "label": "Chu kỳ (ms)",
+      "min": 1800,
+      "max": 10000
+    }
+  ],
+  "register": {
+    "name": "s4e-shopfront-door-hold",
+    "kind": "text-effect",
+    "functions": [
+      "s4e_shopfront_door_hold_add",
+      "s4e_shopfront_door_hold_setup",
+      "s4e_shopfront_door_hold_step"
+    ],
+    "step": "s4e_shopfront_door_hold_step"
+  },
+  "requires": {}
+}

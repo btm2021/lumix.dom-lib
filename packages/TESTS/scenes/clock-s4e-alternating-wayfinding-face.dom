@@ -1,0 +1,20 @@
+<!-- dom 2.0 -->
+<!-- marks: 47 163 359 -->
+<description>
+template: {id: test-clock-s4e-alternating-wayfinding-face, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #253344"></div>
+<div rect="30,8,132,1" style="background: #acc5de"></div>
+<div rect="9,51,32,1" style="background: #eac49a"></div>
+<div rect="151,51,32,1" style="background: #acc5de"></div>
+<div rect="0,15,192,26"><text id="digital" max="18" style="font-family: pixel16; text-align: center; color: #acc5de">00:00:00</text></div>
+<div rect="0,38,192,13"><text id="caption" style="font-family: pixel8; text-align: center; color: #eac49a">HƯỚNG ĐI · GIỜ TẠI CHỖ</text></div>
+</scene>
+<script>
+import { s4e_alternating_wayfinding_face_setup, s4e_alternating_wayfinding_face_tick } from "clock/s4e-alternating-wayfinding-face";
+function init() { s4e_alternating_wayfinding_face_setup(#digital); }
+function update(dt: time) { s4e_alternating_wayfinding_face_tick(); }
+</script>

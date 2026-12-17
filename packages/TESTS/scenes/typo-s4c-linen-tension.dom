@@ -1,0 +1,25 @@
+<!-- dom 2.0 -->
+<!-- marks: 37 218 791 -->
+<description>
+template: {id: test-typo-s4c-linen-tension, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #171910"></div>
+<div rect="11,8,28,2" style="background: #a4bb78"></div>
+<div rect="153,8,28,2" style="background: #a4bb78"></div>
+<div rect="39,15,16,26"><text id="g0" style="font-family: pixel16; text-align: center; color: #ece7d2">S</text></div>
+<div rect="54,15,16,26"><text id="g1" style="font-family: pixel16; text-align: center; color: #ece7d2">Ợ</text></div>
+<div rect="69,15,16,26"><text id="g2" style="font-family: pixel16; text-align: center; color: #ece7d2">I</text></div>
+<div rect="92,15,16,26"><text id="g3" style="font-family: pixel16; text-align: center; color: #ece7d2">L</text></div>
+<div rect="107,15,16,26"><text id="g4" style="font-family: pixel16; text-align: center; color: #ece7d2">A</text></div>
+<div rect="122,15,16,26"><text id="g5" style="font-family: pixel16; text-align: center; color: #ece7d2">N</text></div>
+<div rect="137,15,16,26"><text id="g6" style="font-family: pixel16; text-align: center; color: #ece7d2">H</text></div>
+<div rect="4,47,184,13"><text style="font-family: pixel8; text-align: center; color: #a4bb78">MÉP NEO CĂNG</text></div>
+</scene>
+<script>
+import { s4c_linen_tension_add, s4c_linen_tension_setup, s4c_linen_tension_step } from "typo/s4c-linen-tension";
+function init() { s4c_linen_tension_add(#g0); s4c_linen_tension_add(#g1); s4c_linen_tension_add(#g2); s4c_linen_tension_add(#g3); s4c_linen_tension_add(#g4); s4c_linen_tension_add(#g5); s4c_linen_tension_add(#g6); s4c_linen_tension_setup(5114, 6); }
+function update(dt: time) { s4c_linen_tension_step(dt); }
+</script>

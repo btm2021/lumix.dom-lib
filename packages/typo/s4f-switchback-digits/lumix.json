@@ -1,0 +1,28 @@
+{
+  "name": "typo/s4f-switchback-digits",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Switchback Digits animates independent LED glyphs with broadcast timing and a readable resting phase.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 4200,
+      "label": "Chu kỳ (mili giây)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4f-switchback-digits",
+    "setup": "s4f_switchback_digits_setup",
+    "step": "s4f_switchback_digits_step",
+    "functions": [
+      "s4f_switchback_digits_add",
+      "s4f_switchback_digits_setup",
+      "s4f_switchback_digits_step"
+    ]
+  },
+  "requires": {}
+}

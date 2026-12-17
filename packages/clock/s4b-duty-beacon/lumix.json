@@ -1,0 +1,38 @@
+{
+  "name": "clock/s4b-duty-beacon",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Uses exact native seconds for a configurable beacon duty phase with real board clock displayed.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "pulse",
+      "type": "int",
+      "default": 18,
+      "min": 1,
+      "max": 1800,
+      "label": "Chu kỳ (giây)"
+    },
+    {
+      "name": "lit",
+      "type": "int",
+      "default": 4,
+      "min": 1,
+      "max": 1799,
+      "label": "Sáng (giây)"
+    }
+  ],
+  "register": {
+    "kind": "clock",
+    "name": "s4b-duty-beacon",
+    "setup": "s4b_duty_beacon_setup",
+    "step": "s4b_duty_beacon_tick",
+    "functions": [
+      "s4b_duty_beacon_setup",
+      "s4b_duty_beacon_bind",
+      "s4b_duty_beacon_tick"
+    ]
+  },
+  "requires": {}
+}

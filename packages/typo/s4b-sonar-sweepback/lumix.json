@@ -1,0 +1,31 @@
+{
+  "name": "typo/s4b-sonar-sweepback",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A bright group scans left-to-right; a restrained reflected group returns in the opposite direction.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 9600,
+      "min": 2200,
+      "max": 14000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4b-sonar-sweepback",
+    "add": "s4b_sonar_sweepback_add",
+    "setup": "s4b_sonar_sweepback_setup",
+    "step": "s4b_sonar_sweepback_step",
+    "functions": [
+      "s4b_sonar_sweepback_add",
+      "s4b_sonar_sweepback_setup",
+      "s4b_sonar_sweepback_step"
+    ]
+  },
+  "requires": {}
+}

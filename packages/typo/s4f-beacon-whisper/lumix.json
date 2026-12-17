@@ -1,0 +1,28 @@
+{
+  "name": "typo/s4f-beacon-whisper",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Beacon Whisper animates independent LED glyphs with broadcast timing and a readable resting phase.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 4200,
+      "label": "Chu kỳ (mili giây)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4f-beacon-whisper",
+    "setup": "s4f_beacon_whisper_setup",
+    "step": "s4f_beacon_whisper_step",
+    "functions": [
+      "s4f_beacon_whisper_add",
+      "s4f_beacon_whisper_setup",
+      "s4f_beacon_whisper_step"
+    ]
+  },
+  "requires": {}
+}

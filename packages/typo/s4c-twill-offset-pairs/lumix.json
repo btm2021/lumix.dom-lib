@@ -1,0 +1,38 @@
+{
+  "name": "typo/s4c-twill-offset-pairs",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Neighbor pairs alternate opposite shifts with a discrete two-step return that preserves reading order.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tempo",
+      "type": "int",
+      "default": 6784,
+      "label": "Chu kỳ (ms)",
+      "min": 3200,
+      "max": 14000
+    },
+    {
+      "name": "depth",
+      "type": "int",
+      "default": 4,
+      "label": "Biên độ hiệu ứng",
+      "min": 2,
+      "max": 9
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4c-twill-offset-pairs",
+    "functions": [
+      "s4c_twill_offset_pairs_add",
+      "s4c_twill_offset_pairs_setup",
+      "s4c_twill_offset_pairs_step"
+    ],
+    "setup": "s4c_twill_offset_pairs_setup",
+    "step": "s4c_twill_offset_pairs_step"
+  },
+  "requires": {}
+}

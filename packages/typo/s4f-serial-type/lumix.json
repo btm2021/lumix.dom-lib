@@ -1,0 +1,28 @@
+{
+  "name": "typo/s4f-serial-type",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Serial Type animates independent LED glyphs with broadcast timing and a readable resting phase.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 4200,
+      "label": "Chu kỳ (mili giây)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4f-serial-type",
+    "setup": "s4f_serial_type_setup",
+    "step": "s4f_serial_type_step",
+    "functions": [
+      "s4f_serial_type_add",
+      "s4f_serial_type_setup",
+      "s4f_serial_type_step"
+    ]
+  },
+  "requires": {}
+}

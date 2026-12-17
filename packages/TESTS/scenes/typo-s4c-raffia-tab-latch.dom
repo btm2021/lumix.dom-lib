@@ -1,0 +1,24 @@
+<!-- dom 2.0 -->
+<!-- marks: 37 218 632 -->
+<description>
+template: {id: test-typo-s4c-raffia-tab-latch, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #121c19"></div>
+<div rect="11,8,22,2" style="background: #8db69f"></div>
+<div rect="159,8,22,2" style="background: #8db69f"></div>
+<div rect="47,15,16,26"><text id="g0" style="font-family: pixel16; text-align: center; color: #e6eee1">N</text></div>
+<div rect="62,15,16,26"><text id="g1" style="font-family: pixel16; text-align: center; color: #e6eee1">Ú</text></div>
+<div rect="77,15,16,26"><text id="g2" style="font-family: pixel16; text-align: center; color: #e6eee1">T</text></div>
+<div rect="100,15,16,26"><text id="g3" style="font-family: pixel16; text-align: center; color: #e6eee1">D</text></div>
+<div rect="115,15,16,26"><text id="g4" style="font-family: pixel16; text-align: center; color: #e6eee1">Ệ</text></div>
+<div rect="130,15,16,26"><text id="g5" style="font-family: pixel16; text-align: center; color: #e6eee1">T</text></div>
+<div rect="4,47,184,13"><text style="font-family: pixel8; text-align: center; color: #8db69f">CHỐT THEO THỨ TỰ</text></div>
+</scene>
+<script>
+import { s4c_raffia_tab_latch_add, s4c_raffia_tab_latch_setup, s4c_raffia_tab_latch_step } from "typo/s4c-raffia-tab-latch";
+function init() { s4c_raffia_tab_latch_add(#g0); s4c_raffia_tab_latch_add(#g1); s4c_raffia_tab_latch_add(#g2); s4c_raffia_tab_latch_add(#g3); s4c_raffia_tab_latch_add(#g4); s4c_raffia_tab_latch_add(#g5); s4c_raffia_tab_latch_setup(4205, 4); }
+function update(dt: time) { s4c_raffia_tab_latch_step(dt); }
+</script>

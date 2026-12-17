@@ -1,0 +1,41 @@
+{
+  "name": "typo/s4e-flap-ribbon-stops",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "Letter positions hold when a moving narrow flip front passes a station label.",
+  "native": [],
+  "params": [
+    {
+      "name": "baseIn",
+      "type": "color",
+      "default": "#b5b3ae",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "highlight",
+      "type": "color",
+      "default": "#d8b57e",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "cycle",
+      "type": "time",
+      "default": 4340,
+      "label": "Chu kỳ (ms)",
+      "min": 1800,
+      "max": 10000
+    }
+  ],
+  "register": {
+    "name": "s4e-flap-ribbon-stops",
+    "kind": "text-effect",
+    "functions": [
+      "s4e_flap_ribbon_stops_add",
+      "s4e_flap_ribbon_stops_setup",
+      "s4e_flap_ribbon_stops_step"
+    ],
+    "step": "s4e_flap_ribbon_stops_step"
+  },
+  "requires": {}
+}

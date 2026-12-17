@@ -1,0 +1,30 @@
+{
+  "name": "typo/s4c-felt-density-mark",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A soft density pass alternates heavier and lighter character faces while keeping the word fully readable.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tempo",
+      "type": "int",
+      "default": 5570,
+      "label": "Chu kỳ (ms)",
+      "min": 3200,
+      "max": 14000
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4c-felt-density-mark",
+    "functions": [
+      "s4c_felt_density_mark_add",
+      "s4c_felt_density_mark_setup",
+      "s4c_felt_density_mark_step"
+    ],
+    "setup": "s4c_felt_density_mark_setup",
+    "step": "s4c_felt_density_mark_step"
+  },
+  "requires": {}
+}

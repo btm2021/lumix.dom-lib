@@ -1,0 +1,35 @@
+{
+  "name": "border/s4d-serrated-entry",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Entrance stubs use a staggered serrated pattern that swaps emphasis edge to edge; keeps the opaque center clear for content above.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 7500,
+      "min": 2400,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "s4d-serrated-entry",
+    "functions": [
+      "setup",
+      "step",
+      "paint"
+    ],
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

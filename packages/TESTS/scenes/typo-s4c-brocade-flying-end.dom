@@ -1,0 +1,24 @@
+<!-- dom 2.0 -->
+<!-- marks: 37 218 632 -->
+<description>
+template: {id: test-typo-s4c-brocade-flying-end, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #101722"></div>
+<div rect="11,8,31,2" style="background: #80accc"></div>
+<div rect="150,8,31,2" style="background: #80accc"></div>
+<div rect="47,15,16,26"><text id="g0" style="font-family: pixel16; text-align: center; color: #e1edf1">M</text></div>
+<div rect="62,15,16,26"><text id="g1" style="font-family: pixel16; text-align: center; color: #e1edf1">É</text></div>
+<div rect="77,15,16,26"><text id="g2" style="font-family: pixel16; text-align: center; color: #e1edf1">P</text></div>
+<div rect="100,15,16,26"><text id="g3" style="font-family: pixel16; text-align: center; color: #e1edf1">G</text></div>
+<div rect="115,15,16,26"><text id="g4" style="font-family: pixel16; text-align: center; color: #e1edf1">Ấ</text></div>
+<div rect="130,15,16,26"><text id="g5" style="font-family: pixel16; text-align: center; color: #e1edf1">M</text></div>
+<div rect="4,47,184,13"><text style="font-family: pixel8; text-align: center; color: #80accc">GIỮ SƯỜN GIỮA</text></div>
+</scene>
+<script>
+import { s4c_brocade_flying_end_add, s4c_brocade_flying_end_setup, s4c_brocade_flying_end_step } from "typo/s4c-brocade-flying-end";
+function init() { s4c_brocade_flying_end_add(#g0); s4c_brocade_flying_end_add(#g1); s4c_brocade_flying_end_add(#g2); s4c_brocade_flying_end_add(#g3); s4c_brocade_flying_end_add(#g4); s4c_brocade_flying_end_add(#g5); s4c_brocade_flying_end_setup(7391, 5); }
+function update(dt: time) { s4c_brocade_flying_end_step(dt); }
+</script>

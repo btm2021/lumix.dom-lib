@@ -1,0 +1,18 @@
+<!-- dom 2.0 -->
+<!-- marks: 25 118 258 -->
+<description>
+template: {id: test-border-s4f-address-marker-frame, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64"><canvas id="cv"></canvas></div>
+<div rect="10,18,172,26"><text style="color: #eef3fe; font-family: pixel16; text-align: center">ADDRESS</text></div><div rect="10,43,172,13"><text style="color: #aed8ff; font-family: pixel8; text-align: center">NODE 13</text></div>
+<script for="cv">
+import { setup, step, paint } from "border/s4f-address-marker-frame";
+function init() { setup(cv.w, cv.h, 4800ms); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>
+</scene>
+

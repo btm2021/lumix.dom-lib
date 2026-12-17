@@ -1,0 +1,30 @@
+{
+  "name": "bg/s4b-mooring-field",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Offset arrays of berth slots create a moving light sequence on a muted harbour diagram.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 13500,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "s4b-mooring-field",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

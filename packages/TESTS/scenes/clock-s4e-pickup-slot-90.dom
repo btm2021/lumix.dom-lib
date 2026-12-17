@@ -1,0 +1,20 @@
+<!-- dom 2.0 -->
+<!-- marks: 47 163 359 -->
+<description>
+template: {id: test-clock-s4e-pickup-slot-90, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #2d2937"></div>
+<div rect="10,11,1,42" style="background: #ceabb8"></div>
+<div rect="181,11,1,42" style="background: #edbb88"></div>
+<div rect="16,55,160,2" style="background: #ceabb8"></div>
+<div rect="0,15,192,26"><text id="digital" max="18" style="font-family: pixel16; text-align: center; color: #ceabb8">00:00:00</text></div>
+<div rect="0,38,192,13"><text id="caption" style="font-family: pixel8; text-align: center; color: #edbb88">KHE NHẬN · 90 GIÂY</text></div>
+</scene>
+<script>
+import { s4e_pickup_slot_90_setup, s4e_pickup_slot_90_tick } from "clock/s4e-pickup-slot-90";
+function init() { s4e_pickup_slot_90_setup(#digital); }
+function update(dt: time) { s4e_pickup_slot_90_tick(); }
+</script>

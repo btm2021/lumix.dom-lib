@@ -1,0 +1,32 @@
+<!-- dom 2.0 -->
+<!-- marks: 29 142 244 -->
+<description>
+template: {id: test-typo-s4e-pedestrian-backflow, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #283041"></div>
+<div rect="7,7,178,1" style="background: #9cb8c6"></div>
+<div rect="7,56,178,1" style="background: #9cb8c6"></div>
+<div rect="0,44,192,13"><text id="caption" style="font-family: pixel8; text-align: center; color: #f0d390">LỐI CHUNG</text></div>
+<div rect="33,16,18,26"><text id="glyph0" style="font-family: pixel16; text-align: center; color: #9cb8c6">Đ</text></div>
+<div rect="51,16,18,26"><text id="glyph1" style="font-family: pixel16; text-align: center; color: #9cb8c6">I</text></div>
+<div rect="87,16,18,26"><text id="glyph3" style="font-family: pixel16; text-align: center; color: #9cb8c6">C</text></div>
+<div rect="105,16,18,26"><text id="glyph4" style="font-family: pixel16; text-align: center; color: #9cb8c6">H</text></div>
+<div rect="123,16,18,26"><text id="glyph5" style="font-family: pixel16; text-align: center; color: #9cb8c6">Ậ</text></div>
+<div rect="141,16,18,26"><text id="glyph6" style="font-family: pixel16; text-align: center; color: #9cb8c6">M</text></div>
+</scene>
+<script>
+import { s4e_pedestrian_backflow_add, s4e_pedestrian_backflow_setup, s4e_pedestrian_backflow_step } from "typo/s4e-pedestrian-backflow";
+function init() {
+  s4e_pedestrian_backflow_add(#glyph0);
+  s4e_pedestrian_backflow_add(#glyph1);
+  s4e_pedestrian_backflow_add(#glyph3);
+  s4e_pedestrian_backflow_add(#glyph4);
+  s4e_pedestrian_backflow_add(#glyph5);
+  s4e_pedestrian_backflow_add(#glyph6);
+  s4e_pedestrian_backflow_setup(#9cb8c6, #f0d390, 4940ms);
+}
+function update(dt: time) { s4e_pedestrian_backflow_step(dt); }
+</script>

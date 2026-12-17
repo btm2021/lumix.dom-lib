@@ -1,0 +1,38 @@
+{
+  "name": "typo/s4c-pile-rake",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A directional velvet rake darkens the leading edge as its bright reverse travels back across the title.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tempo",
+      "type": "int",
+      "default": 6177,
+      "label": "Chu kỳ (ms)",
+      "min": 3200,
+      "max": 14000
+    },
+    {
+      "name": "depth",
+      "type": "int",
+      "default": 6,
+      "label": "Biên độ hiệu ứng",
+      "min": 2,
+      "max": 9
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4c-pile-rake",
+    "functions": [
+      "s4c_pile_rake_add",
+      "s4c_pile_rake_setup",
+      "s4c_pile_rake_step"
+    ],
+    "setup": "s4c_pile_rake_setup",
+    "step": "s4c_pile_rake_step"
+  },
+  "requires": {}
+}

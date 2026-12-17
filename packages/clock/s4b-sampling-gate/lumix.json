@@ -1,0 +1,30 @@
+{
+  "name": "clock/s4b-sampling-gate",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Next sample countdown from exact native epoch seconds and a configurable repeating minute interval.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "slotmin",
+      "type": "int",
+      "default": 15,
+      "min": 1,
+      "max": 120,
+      "label": "Khoảng (phút)"
+    }
+  ],
+  "register": {
+    "kind": "clock",
+    "name": "s4b-sampling-gate",
+    "setup": "s4b_sampling_gate_setup",
+    "step": "s4b_sampling_gate_tick",
+    "functions": [
+      "s4b_sampling_gate_setup",
+      "s4b_sampling_gate_bind",
+      "s4b_sampling_gate_tick"
+    ]
+  },
+  "requires": {}
+}

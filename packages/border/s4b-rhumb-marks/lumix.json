@@ -1,0 +1,30 @@
+{
+  "name": "border/s4b-rhumb-marks",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Paired slanting rhumb marks change orientation between fixed corner anchors on the opaque canvas.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 9750,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "s4b-rhumb-marks",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

@@ -1,0 +1,38 @@
+{
+  "name": "clock/s4b-berth-roster",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Indexes one of up to eight rotating roster groups from the exact local Gregorian day and a daily starting roster.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "teams",
+      "type": "int",
+      "default": 5,
+      "min": 2,
+      "max": 8,
+      "label": "Số nhóm"
+    },
+    {
+      "name": "bias",
+      "type": "int",
+      "default": 0,
+      "min": 0,
+      "max": 7,
+      "label": "Bù nhóm"
+    }
+  ],
+  "register": {
+    "kind": "clock",
+    "name": "s4b-berth-roster",
+    "setup": "s4b_berth_roster_setup",
+    "step": "s4b_berth_roster_tick",
+    "functions": [
+      "s4b_berth_roster_setup",
+      "s4b_berth_roster_bind",
+      "s4b_berth_roster_tick"
+    ]
+  },
+  "requires": {}
+}

@@ -1,0 +1,38 @@
+{
+  "name": "typo/s4c-sateen-float",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Three neighboring glyphs lift as a broad satin float, with restrained contrast at both ends.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tempo",
+      "type": "int",
+      "default": 6328,
+      "label": "Chu kỳ (ms)",
+      "min": 3200,
+      "max": 14000
+    },
+    {
+      "name": "depth",
+      "type": "int",
+      "default": 5,
+      "label": "Biên độ hiệu ứng",
+      "min": 2,
+      "max": 9
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4c-sateen-float",
+    "functions": [
+      "s4c_sateen_float_add",
+      "s4c_sateen_float_setup",
+      "s4c_sateen_float_step"
+    ],
+    "setup": "s4c_sateen_float_setup",
+    "step": "s4c_sateen_float_step"
+  },
+  "requires": {}
+}

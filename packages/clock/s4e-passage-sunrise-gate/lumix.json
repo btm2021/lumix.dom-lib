@@ -1,0 +1,19 @@
+{
+  "name": "clock/s4e-passage-sunrise-gate",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "Before 06:00 shows time until access; afterward shows elapsed access window.",
+  "native": [],
+  "params": [],
+  "register": {
+    "name": "s4e-passage-sunrise-gate",
+    "kind": "clock",
+    "functions": [
+      "s4e_passage_sunrise_gate_setup",
+      "s4e_passage_sunrise_gate_tick"
+    ],
+    "step": "s4e_passage_sunrise_gate_tick"
+  },
+  "requires": {}
+}

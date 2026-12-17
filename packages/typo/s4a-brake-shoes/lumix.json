@@ -1,0 +1,38 @@
+{
+  "name": "typo/s4a-brake-shoes",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Opposite rows decelerate toward the stop when the friction phase starts.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "base",
+      "type": "color",
+      "default": "#ad5149",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "accent",
+      "type": "color",
+      "default": "#ffdbbf",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 8020,
+      "label": "Chu kỳ (ms)",
+      "min": 4000,
+      "max": 12000
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4a-brake-shoes",
+    "add": "s4a_brake_shoes_add",
+    "setup": "s4a_brake_shoes_setup",
+    "step": "s4a_brake_shoes_step"
+  },
+  "requires": {}
+}

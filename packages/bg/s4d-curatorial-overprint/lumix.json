@@ -1,0 +1,35 @@
+{
+  "name": "bg/s4d-curatorial-overprint",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Layered printing plates drift only at the margins with restrained tint steps; dark opaque canvas under sign text.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 8900,
+      "min": 2400,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "s4d-curatorial-overprint",
+    "functions": [
+      "setup",
+      "step",
+      "paint"
+    ],
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

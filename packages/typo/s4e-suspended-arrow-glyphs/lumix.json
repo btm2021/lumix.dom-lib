@@ -1,0 +1,41 @@
+{
+  "name": "typo/s4e-suspended-arrow-glyphs",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "Alternating glyphs hang from short delayed intervals and share a stable direction label.",
+  "native": [],
+  "params": [
+    {
+      "name": "baseIn",
+      "type": "color",
+      "default": "#88b5be",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "highlight",
+      "type": "color",
+      "default": "#f4c89d",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "cycle",
+      "type": "time",
+      "default": 4820,
+      "label": "Chu kỳ (ms)",
+      "min": 1800,
+      "max": 10000
+    }
+  ],
+  "register": {
+    "name": "s4e-suspended-arrow-glyphs",
+    "kind": "text-effect",
+    "functions": [
+      "s4e_suspended_arrow_glyphs_add",
+      "s4e_suspended_arrow_glyphs_setup",
+      "s4e_suspended_arrow_glyphs_step"
+    ],
+    "step": "s4e_suspended_arrow_glyphs_step"
+  },
+  "requires": {}
+}

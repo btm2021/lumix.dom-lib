@@ -1,0 +1,35 @@
+{
+  "name": "bg/s4d-mezzanine-depth",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Three architectural mezzanine planes expand in opposite architectural perspectives; dark opaque canvas under sign text.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 10800,
+      "min": 2400,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "s4d-mezzanine-depth",
+    "functions": [
+      "setup",
+      "step",
+      "paint"
+    ],
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

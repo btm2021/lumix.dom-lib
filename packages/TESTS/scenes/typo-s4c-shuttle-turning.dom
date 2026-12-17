@@ -1,0 +1,25 @@
+<!-- dom 2.0 -->
+<!-- marks: 37 218 632 -->
+<description>
+template: {id: test-typo-s4c-shuttle-turning, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #121c19"></div>
+<div rect="11,8,31,2" style="background: #8db69f"></div>
+<div rect="150,8,31,2" style="background: #8db69f"></div>
+<div rect="39,15,16,26"><text id="g0" style="font-family: pixel16; text-align: center; color: #e6eee1">C</text></div>
+<div rect="54,15,16,26"><text id="g1" style="font-family: pixel16; text-align: center; color: #e6eee1">O</text></div>
+<div rect="69,15,16,26"><text id="g2" style="font-family: pixel16; text-align: center; color: #e6eee1">N</text></div>
+<div rect="92,15,16,26"><text id="g3" style="font-family: pixel16; text-align: center; color: #e6eee1">T</text></div>
+<div rect="107,15,16,26"><text id="g4" style="font-family: pixel16; text-align: center; color: #e6eee1">H</text></div>
+<div rect="122,15,16,26"><text id="g5" style="font-family: pixel16; text-align: center; color: #e6eee1">O</text></div>
+<div rect="137,15,16,26"><text id="g6" style="font-family: pixel16; text-align: center; color: #e6eee1">I</text></div>
+<div rect="4,47,184,13"><text style="font-family: pixel8; text-align: center; color: #8db69f">VÒNG SỢI NGANG</text></div>
+</scene>
+<script>
+import { s4c_shuttle_turning_add, s4c_shuttle_turning_setup, s4c_shuttle_turning_step } from "typo/s4c-shuttle-turning";
+function init() { s4c_shuttle_turning_add(#g0); s4c_shuttle_turning_add(#g1); s4c_shuttle_turning_add(#g2); s4c_shuttle_turning_add(#g3); s4c_shuttle_turning_add(#g4); s4c_shuttle_turning_add(#g5); s4c_shuttle_turning_add(#g6); s4c_shuttle_turning_setup(5721, 4); }
+function update(dt: time) { s4c_shuttle_turning_step(dt); }
+</script>

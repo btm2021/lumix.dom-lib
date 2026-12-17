@@ -1,0 +1,30 @@
+{
+  "name": "clock/s4b-dawn-offset",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Shows signed minutes relative to an entered local dawn reference, with changing exact local seconds.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "dawnmin",
+      "type": "int",
+      "default": 390,
+      "min": 0,
+      "max": 1439,
+      "label": "Phút từ đầu ngày"
+    }
+  ],
+  "register": {
+    "kind": "clock",
+    "name": "s4b-dawn-offset",
+    "setup": "s4b_dawn_offset_setup",
+    "step": "s4b_dawn_offset_tick",
+    "functions": [
+      "s4b_dawn_offset_setup",
+      "s4b_dawn_offset_bind",
+      "s4b_dawn_offset_tick"
+    ]
+  },
+  "requires": {}
+}

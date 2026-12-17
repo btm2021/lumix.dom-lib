@@ -1,0 +1,20 @@
+<!-- dom 2.0 -->
+<!-- marks: 47 163 359 -->
+<description>
+template: {id: test-clock-s4e-display-east-relay, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #2a2e43"></div>
+<div rect="8,30,9,2" style="background: #c2b0d2"></div>
+<div rect="175,30,9,2" style="background: #eac499"></div>
+<div rect="17,54,158,1" style="background: #c2b0d2"></div>
+<div rect="0,15,192,26"><text id="digital" max="18" style="font-family: pixel16; text-align: center; color: #c2b0d2">00:00:00</text></div>
+<div rect="0,38,192,13"><text id="caption" style="font-family: pixel8; text-align: center; color: #eac499">CARD UTC · XEM UTC+7</text></div>
+</scene>
+<script>
+import { s4e_display_east_relay_setup, s4e_display_east_relay_tick } from "clock/s4e-display-east-relay";
+function init() { s4e_display_east_relay_setup(#digital); }
+function update(dt: time) { s4e_display_east_relay_tick(); }
+</script>

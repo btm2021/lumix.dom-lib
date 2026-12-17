@@ -1,0 +1,30 @@
+{
+  "name": "fx/s4b-current-vectors",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A small grid of arrows rotates independently according to a slow model current field.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 14400,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "s4b-current-vectors",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

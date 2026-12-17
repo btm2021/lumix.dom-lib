@@ -1,0 +1,31 @@
+{
+  "name": "typo/s4b-frontier-waypoints",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Two active waypoint glyphs trade leading and trailing poses through a series of fixed stops.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 11400,
+      "min": 2200,
+      "max": 14000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4b-frontier-waypoints",
+    "add": "s4b_frontier_waypoints_add",
+    "setup": "s4b_frontier_waypoints_setup",
+    "step": "s4b_frontier_waypoints_step",
+    "functions": [
+      "s4b_frontier_waypoints_add",
+      "s4b_frontier_waypoints_setup",
+      "s4b_frontier_waypoints_step"
+    ]
+  },
+  "requires": {}
+}

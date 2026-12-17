@@ -1,0 +1,41 @@
+{
+  "name": "typo/s4e-neon-lane-merge",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "Letter groups alternate merges from diagonal guide lanes with a fixed resting baseline.",
+  "native": [],
+  "params": [
+    {
+      "name": "baseIn",
+      "type": "color",
+      "default": "#9daed2",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "highlight",
+      "type": "color",
+      "default": "#f0c28e",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "cycle",
+      "type": "time",
+      "default": 3770,
+      "label": "Chu kỳ (ms)",
+      "min": 1800,
+      "max": 10000
+    }
+  ],
+  "register": {
+    "name": "s4e-neon-lane-merge",
+    "kind": "text-effect",
+    "functions": [
+      "s4e_neon_lane_merge_add",
+      "s4e_neon_lane_merge_setup",
+      "s4e_neon_lane_merge_step"
+    ],
+    "step": "s4e_neon_lane_merge_step"
+  },
+  "requires": {}
+}

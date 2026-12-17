@@ -1,0 +1,41 @@
+{
+  "name": "typo/s4e-glass-corner-squeeze",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "Each half of a word alternates its spacing around a glass corner ripple.",
+  "native": [],
+  "params": [
+    {
+      "name": "baseIn",
+      "type": "color",
+      "default": "#93bdb6",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "highlight",
+      "type": "color",
+      "default": "#e5c593",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "cycle",
+      "type": "time",
+      "default": 4570,
+      "label": "Chu kỳ (ms)",
+      "min": 1800,
+      "max": 10000
+    }
+  ],
+  "register": {
+    "name": "s4e-glass-corner-squeeze",
+    "kind": "text-effect",
+    "functions": [
+      "s4e_glass_corner_squeeze_add",
+      "s4e_glass_corner_squeeze_setup",
+      "s4e_glass_corner_squeeze_step"
+    ],
+    "step": "s4e_glass_corner_squeeze_step"
+  },
+  "requires": {}
+}

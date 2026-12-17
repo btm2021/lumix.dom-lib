@@ -1,0 +1,30 @@
+{
+  "name": "fx/s4b-sluice-surge",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Paired control gates release a segmented surge one gate at a time across the canvas.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 9400,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "s4b-sluice-surge",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

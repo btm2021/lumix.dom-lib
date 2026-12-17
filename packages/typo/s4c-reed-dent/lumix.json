@@ -1,0 +1,38 @@
+{
+  "name": "typo/s4c-reed-dent",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A sharpening comb preserves the outline and drops only alternate glyphs during the return half-cycle.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tempo",
+      "type": "int",
+      "default": 6935,
+      "label": "Chu kỳ (ms)",
+      "min": 3200,
+      "max": 14000
+    },
+    {
+      "name": "depth",
+      "type": "int",
+      "default": 6,
+      "label": "Biên độ hiệu ứng",
+      "min": 2,
+      "max": 9
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4c-reed-dent",
+    "functions": [
+      "s4c_reed_dent_add",
+      "s4c_reed_dent_setup",
+      "s4c_reed_dent_step"
+    ],
+    "setup": "s4c_reed_dent_setup",
+    "step": "s4c_reed_dent_step"
+  },
+  "requires": {}
+}

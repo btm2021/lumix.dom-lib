@@ -1,0 +1,38 @@
+{
+  "name": "typo/s4d-reading-beacon",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A stationary reading line carries a highlight beacon with weighted neighboring glyphs",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "min": 2600,
+      "max": 14000,
+      "default": 6700,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "strength",
+      "type": "int",
+      "min": 2,
+      "max": 10,
+      "default": 5,
+      "label": "Biên độ (px)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4d-reading-beacon",
+    "functions": [
+      "s4d_reading_beacon_add",
+      "s4d_reading_beacon_setup",
+      "s4d_reading_beacon_step"
+    ],
+    "setup": "s4d_reading_beacon_setup",
+    "step": "s4d_reading_beacon_step"
+  },
+  "requires": {}
+}

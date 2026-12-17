@@ -1,0 +1,19 @@
+{
+  "name": "clock/s4e-street-midnight-window",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "Time left to the next midnight, in three fields with a silent last-minute color shift.",
+  "native": [],
+  "params": [],
+  "register": {
+    "name": "s4e-street-midnight-window",
+    "kind": "clock",
+    "functions": [
+      "s4e_street_midnight_window_setup",
+      "s4e_street_midnight_window_tick"
+    ],
+    "step": "s4e_street_midnight_window_tick"
+  },
+  "requires": {}
+}

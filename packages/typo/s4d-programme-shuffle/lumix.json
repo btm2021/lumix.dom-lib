@@ -1,0 +1,38 @@
+{
+  "name": "typo/s4d-programme-shuffle",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Groups of programme letters shift their typography layers at distinct timings",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "min": 2600,
+      "max": 14000,
+      "default": 7200,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "strength",
+      "type": "int",
+      "min": 2,
+      "max": 10,
+      "default": 7,
+      "label": "Biên độ (px)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4d-programme-shuffle",
+    "functions": [
+      "s4d_programme_shuffle_add",
+      "s4d_programme_shuffle_setup",
+      "s4d_programme_shuffle_step"
+    ],
+    "setup": "s4d_programme_shuffle_setup",
+    "step": "s4d_programme_shuffle_step"
+  },
+  "requires": {}
+}

@@ -1,0 +1,28 @@
+{
+  "name": "fx/s4f-sorter-diverter",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Sorter Diverter draws a moving fx motif for industrial and transit displays with pixel-safe timing and opaque canvas.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 4800,
+      "label": "Chu kỳ (mili giây)"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "s4f-sorter-diverter",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

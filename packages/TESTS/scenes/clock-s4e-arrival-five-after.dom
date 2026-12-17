@@ -1,0 +1,20 @@
+<!-- dom 2.0 -->
+<!-- marks: 47 163 359 -->
+<description>
+template: {id: test-clock-s4e-arrival-five-after, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #273645"></div>
+<div rect="17,6,158,1" style="background: #a7c5d2"></div>
+<div rect="17,56,39,2" style="background: #edc48e"></div>
+<div rect="136,56,39,2" style="background: #a7c5d2"></div>
+<div rect="0,15,192,26"><text id="digital" max="18" style="font-family: pixel16; text-align: center; color: #a7c5d2">00:00:00</text></div>
+<div rect="0,38,192,13"><text id="caption" style="font-family: pixel8; text-align: center; color: #edc48e">ĐIỂM HẸN · MỖI GIỜ :05</text></div>
+</scene>
+<script>
+import { s4e_arrival_five_after_setup, s4e_arrival_five_after_tick } from "clock/s4e-arrival-five-after";
+function init() { s4e_arrival_five_after_setup(#digital); }
+function update(dt: time) { s4e_arrival_five_after_tick(); }
+</script>

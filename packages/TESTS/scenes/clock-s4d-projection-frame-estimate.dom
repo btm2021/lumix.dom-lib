@@ -1,0 +1,22 @@
+<!-- dom 2.0 -->
+<!-- clock/s4d-projection-frame-estimate | marks: 66 205 661 -->
+<description>
+template: {id: test-clock-s4d-projection-frame-estimate, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #15101e"></div>
+<div rect="8,17,176,30" style="background: #3a2e49"></div>
+<div rect="10,19,172,26" style="background: #15101e"></div>
+<div rect="13,6,18,3" style="background: #c4a8d4"></div>
+<div rect="159,52,20,3" style="background: #c4a8d4"></div>
+<div rect="37,3,150,13"><text id="badge" style="font-family: pixel8; text-align: left; color: #c4a8d4">C11  PROJECTOR COUNTER</text></div>
+<div rect="14,20,164,26"><text id="readout" max="24" style="font-family: pixel16; text-align: center; color: #efe1e6">--:--:--</text></div>
+<div rect="12,49,146,13"><text id="subline" max="30" style="font-family: pixel8; text-align: left; color: #c4a8d4">NOMINAL 24 FPS</text></div>
+</scene>
+<script>
+import { s4d_projection_frame_estimate_setup, s4d_projection_frame_estimate_tick } from "clock/s4d-projection-frame-estimate";
+function init() { s4d_projection_frame_estimate_setup(#readout, #subline); }
+function update(dt: time) { s4d_projection_frame_estimate_tick(); }
+</script>

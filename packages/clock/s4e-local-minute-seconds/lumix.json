@@ -1,0 +1,19 @@
+{
+  "name": "clock/s4e-local-minute-seconds",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "A counter prints the number of local elapsed seconds since midnight.",
+  "native": [],
+  "params": [],
+  "register": {
+    "name": "s4e-local-minute-seconds",
+    "kind": "clock",
+    "functions": [
+      "s4e_local_minute_seconds_setup",
+      "s4e_local_minute_seconds_tick"
+    ],
+    "step": "s4e_local_minute_seconds_tick"
+  },
+  "requires": {}
+}

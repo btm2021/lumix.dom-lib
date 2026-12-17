@@ -1,0 +1,30 @@
+<!-- dom 2.0 -->
+<!-- marks: 47 163 359 -->
+<description>
+template: {id: test-typo-s4e-glass-corner-squeeze, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #233840"></div>
+<div rect="7,7,178,1" style="background: #93bdb6"></div>
+<div rect="7,56,178,1" style="background: #93bdb6"></div>
+<div rect="0,44,192,13"><text id="caption" style="font-family: pixel8; text-align: center; color: #e5c593">LỐI BÊN PHẢI</text></div>
+<div rect="42,16,18,26"><text id="glyph0" style="font-family: pixel16; text-align: center; color: #93bdb6">S</text></div>
+<div rect="60,16,18,26"><text id="glyph1" style="font-family: pixel16; text-align: center; color: #93bdb6">Ả</text></div>
+<div rect="78,16,18,26"><text id="glyph2" style="font-family: pixel16; text-align: center; color: #93bdb6">N</text></div>
+<div rect="96,16,18,26"><text id="glyph3" style="font-family: pixel16; text-align: center; color: #93bdb6">H</text></div>
+<div rect="132,16,18,26"><text id="glyph5" style="font-family: pixel16; text-align: center; color: #93bdb6">A</text></div>
+</scene>
+<script>
+import { s4e_glass_corner_squeeze_add, s4e_glass_corner_squeeze_setup, s4e_glass_corner_squeeze_step } from "typo/s4e-glass-corner-squeeze";
+function init() {
+  s4e_glass_corner_squeeze_add(#glyph0);
+  s4e_glass_corner_squeeze_add(#glyph1);
+  s4e_glass_corner_squeeze_add(#glyph2);
+  s4e_glass_corner_squeeze_add(#glyph3);
+  s4e_glass_corner_squeeze_add(#glyph5);
+  s4e_glass_corner_squeeze_setup(#93bdb6, #e5c593, 4570ms);
+}
+function update(dt: time) { s4e_glass_corner_squeeze_step(dt); }
+</script>

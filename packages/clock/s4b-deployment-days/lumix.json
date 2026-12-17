@@ -1,0 +1,30 @@
+{
+  "name": "clock/s4b-deployment-days",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Gregorian dates give exact elapsed calendar days since a user-entered deployment anchor.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "anchordate",
+      "type": "int",
+      "default": 20261201,
+      "min": 19000101,
+      "max": 20991231,
+      "label": "Ngày gốc YYYYMMDD"
+    }
+  ],
+  "register": {
+    "kind": "clock",
+    "name": "s4b-deployment-days",
+    "setup": "s4b_deployment_days_setup",
+    "step": "s4b_deployment_days_tick",
+    "functions": [
+      "s4b_deployment_days_setup",
+      "s4b_deployment_days_bind",
+      "s4b_deployment_days_tick"
+    ]
+  },
+  "requires": {}
+}

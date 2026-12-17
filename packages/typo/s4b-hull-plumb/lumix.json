@@ -1,0 +1,31 @@
+{
+  "name": "typo/s4b-hull-plumb",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Independent letter groups rotate implied plumb by reversing their horizontal and vertical vectors in sequence.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 10800,
+      "min": 2200,
+      "max": 14000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4b-hull-plumb",
+    "add": "s4b_hull_plumb_add",
+    "setup": "s4b_hull_plumb_setup",
+    "step": "s4b_hull_plumb_step",
+    "functions": [
+      "s4b_hull_plumb_add",
+      "s4b_hull_plumb_setup",
+      "s4b_hull_plumb_step"
+    ]
+  },
+  "requires": {}
+}

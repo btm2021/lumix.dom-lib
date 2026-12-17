@@ -1,0 +1,31 @@
+{
+  "name": "typo/s4b-river-joins",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Leading and trailing groups approach at different y levels, then travel together horizontally through the joined phase.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 9800,
+      "min": 2200,
+      "max": 14000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4b-river-joins",
+    "add": "s4b_river_joins_add",
+    "setup": "s4b_river_joins_setup",
+    "step": "s4b_river_joins_step",
+    "functions": [
+      "s4b_river_joins_add",
+      "s4b_river_joins_setup",
+      "s4b_river_joins_step"
+    ]
+  },
+  "requires": {}
+}

@@ -1,0 +1,30 @@
+{
+  "name": "border/s4b-ferry-wakes",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Short paired ferry wakes broaden towards the fixed dock ticks around an opaque frame.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 11000,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "s4b-ferry-wakes",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

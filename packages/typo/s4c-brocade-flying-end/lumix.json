@@ -1,0 +1,38 @@
+{
+  "name": "typo/s4c-brocade-flying-end",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Two separated endpoint glyphs move on a different cubic-like envelope than the anchored interior.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tempo",
+      "type": "int",
+      "default": 7391,
+      "label": "Chu kỳ (ms)",
+      "min": 3200,
+      "max": 14000
+    },
+    {
+      "name": "depth",
+      "type": "int",
+      "default": 5,
+      "label": "Biên độ hiệu ứng",
+      "min": 2,
+      "max": 9
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4c-brocade-flying-end",
+    "functions": [
+      "s4c_brocade_flying_end_add",
+      "s4c_brocade_flying_end_setup",
+      "s4c_brocade_flying_end_step"
+    ],
+    "setup": "s4c_brocade_flying_end_setup",
+    "step": "s4c_brocade_flying_end_step"
+  },
+  "requires": {}
+}

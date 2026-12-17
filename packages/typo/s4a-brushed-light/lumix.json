@@ -1,0 +1,38 @@
+{
+  "name": "typo/s4a-brushed-light",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A broad diffuse band slides over text like light on brushed aluminum.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "base",
+      "type": "color",
+      "default": "#498c6a",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "accent",
+      "type": "color",
+      "default": "#dcffcc",
+      "label": "Màu nhấn"
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 7480,
+      "label": "Chu kỳ (ms)",
+      "min": 4000,
+      "max": 12000
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4a-brushed-light",
+    "add": "s4a_brushed_light_add",
+    "setup": "s4a_brushed_light_setup",
+    "step": "s4a_brushed_light_step"
+  },
+  "requires": {}
+}

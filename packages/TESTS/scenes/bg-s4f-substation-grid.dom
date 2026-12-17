@@ -1,0 +1,18 @@
+<!-- dom 2.0 -->
+<!-- marks: 25 118 258 -->
+<description>
+template: {id: test-bg-s4f-substation-grid, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64"><canvas id="cv"></canvas></div>
+<div rect="16,25,160,16" style="background: #0a0e18"></div><div rect="20,27,110,13"><text style="color: #dff6ff; font-family: pixel8; text-align: left">GRID</text></div><div rect="143,29,2,7" style="background: #8ef2b7"></div><div rect="152,27,24,13"><text style="color: #8ef2b7; font-family: pixel8; text-align: left">04</text></div>
+<script for="cv">
+import { setup, step, paint } from "bg/s4f-substation-grid";
+function init() { setup(cv.w, cv.h, 4800ms); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>
+</scene>
+

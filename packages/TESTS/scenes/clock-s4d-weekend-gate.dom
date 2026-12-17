@@ -1,0 +1,23 @@
+<!-- dom 2.0 -->
+<!-- clock/s4d-weekend-gate | marks: 66 205 661 -->
+<description>
+template: {id: test-clock-s4d-weekend-gate, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #14131c"></div>
+<div rect="5,6,6,52" style="background: #3b364f"></div>
+<div rect="181,6,6,52" style="background: #3b364f"></div>
+<div rect="6,8,4,10" style="background: #bfb2cd"></div>
+<div rect="182,47,4,8" style="background: #bfb2cd"></div>
+<div rect="17,43,158,2" style="background: #3b364f"></div>
+<div rect="13,4,166,13"><text id="badge" style="font-family: pixel8; text-align: center; color: #bfb2cd">C15  WEEKEND GATE</text></div>
+<div rect="12,17,168,26"><text id="readout" max="24" style="font-family: pixel16; text-align: center; color: #f1e9e7">--:--:--</text></div>
+<div rect="12,46,168,13"><text id="subline" max="30" style="font-family: pixel8; text-align: center; color: #bfb2cd">WEEKEND INDEX</text></div>
+</scene>
+<script>
+import { s4d_weekend_gate_setup, s4d_weekend_gate_tick } from "clock/s4d-weekend-gate";
+function init() { s4d_weekend_gate_setup(#readout, #subline); }
+function update(dt: time) { s4d_weekend_gate_tick(); }
+</script>

@@ -1,0 +1,28 @@
+{
+  "name": "border/s4f-guard-rail-chase",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Guard Rail Chase draws a moving border motif for industrial and transit displays with pixel-safe timing and opaque canvas.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 4800,
+      "label": "Chu kỳ (mili giây)"
+    }
+  ],
+  "register": {
+    "kind": "border",
+    "name": "s4f-guard-rail-chase",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

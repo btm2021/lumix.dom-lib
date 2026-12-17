@@ -1,0 +1,17 @@
+<!-- dom 2.0 -->
+<!-- marks: 37 218 632 -->
+<description>
+template: {id: test-bg-s4c-woven-orbits, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64"><canvas id="cv"></canvas></div>
+<script for="cv">
+import { setup, step, paint } from "bg/s4c-woven-orbits";
+function init() { setup(cv.w, cv.h, 2, 10500); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>
+<div rect="12,21,168,26"><text style="font-family: pixel16; text-align: center; color: #f3e8d4">VẢI MỘC</text></div>
+</scene>

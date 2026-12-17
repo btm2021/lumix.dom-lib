@@ -1,0 +1,18 @@
+<!-- dom 2.0 -->
+<!-- marks: 49 317 733 -->
+<description>
+template: {id: test-border-s4a-slip-combs, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64"><canvas id="cv"></canvas></div>
+<div rect="5,17,182,26"><text style="font-family: pixel16; text-align: center; color: #dcffcc">NẸP RĂNG</text></div>
+<div rect="5,42,182,13"><text style="font-family: pixel8; text-align: center; color: #78dfb5">ĐÈN VEN CẢNG</text></div>
+<script for="cv">
+import { setup, step, paint } from "border/s4a-slip-combs";
+function init() { setup(cv.w, cv.h, 0, 8400ms); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>
+</scene>

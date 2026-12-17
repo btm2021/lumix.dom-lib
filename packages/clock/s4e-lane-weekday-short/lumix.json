@@ -1,0 +1,19 @@
+{
+  "name": "clock/s4e-lane-weekday-short",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "A numeric weekday marker follows the system Monday-zero convention and carries real seconds.",
+  "native": [],
+  "params": [],
+  "register": {
+    "name": "s4e-lane-weekday-short",
+    "kind": "clock",
+    "functions": [
+      "s4e_lane_weekday_short_setup",
+      "s4e_lane_weekday_short_tick"
+    ],
+    "step": "s4e_lane_weekday_short_tick"
+  },
+  "requires": {}
+}

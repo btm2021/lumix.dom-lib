@@ -1,0 +1,19 @@
+{
+  "name": "clock/s4e-platform-halfminute",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "Seconds to the next wall-clock half-minute with a visible zero boundary.",
+  "native": [],
+  "params": [],
+  "register": {
+    "name": "s4e-platform-halfminute",
+    "kind": "clock",
+    "functions": [
+      "s4e_platform_halfminute_setup",
+      "s4e_platform_halfminute_tick"
+    ],
+    "step": "s4e_platform_halfminute_tick"
+  },
+  "requires": {}
+}

@@ -1,0 +1,38 @@
+{
+  "name": "typo/s4c-jacquard-register",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A repeating jacquard lattice assigns three contrast states to each glyph and moves only the lifted cells.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tempo",
+      "type": "int",
+      "default": 4356,
+      "label": "Chu kỳ (ms)",
+      "min": 3200,
+      "max": 14000
+    },
+    {
+      "name": "depth",
+      "type": "int",
+      "default": 6,
+      "label": "Biên độ hiệu ứng",
+      "min": 2,
+      "max": 9
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4c-jacquard-register",
+    "functions": [
+      "s4c_jacquard_register_add",
+      "s4c_jacquard_register_setup",
+      "s4c_jacquard_register_step"
+    ],
+    "setup": "s4c_jacquard_register_setup",
+    "step": "s4c_jacquard_register_step"
+  },
+  "requires": {}
+}

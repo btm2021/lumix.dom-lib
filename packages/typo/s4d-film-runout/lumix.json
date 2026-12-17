@@ -1,0 +1,38 @@
+{
+  "name": "typo/s4d-film-runout",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A film runout settles on each following glyph with a small return offset",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "min": 2600,
+      "max": 14000,
+      "default": 7800,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "strength",
+      "type": "int",
+      "min": 2,
+      "max": 10,
+      "default": 7,
+      "label": "Biên độ (px)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4d-film-runout",
+    "functions": [
+      "s4d_film_runout_add",
+      "s4d_film_runout_setup",
+      "s4d_film_runout_step"
+    ],
+    "setup": "s4d_film_runout_setup",
+    "step": "s4d_film_runout_step"
+  },
+  "requires": {}
+}

@@ -1,0 +1,35 @@
+{
+  "name": "fx/s4d-reel-tension",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A flexible tracking bridge moves between two fixed spools; opaque canvas tuned for low-resolution LED panels.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 7300,
+      "min": 2400,
+      "max": 12000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "s4d-reel-tension",
+    "functions": [
+      "setup",
+      "step",
+      "paint"
+    ],
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

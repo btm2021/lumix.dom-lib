@@ -1,0 +1,23 @@
+<!-- dom 2.0 -->
+<!-- clock/s4d-closing-deadline | marks: 66 205 661 -->
+<description>
+template: {id: test-clock-s4d-closing-deadline, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #150f1a"></div>
+<div rect="6,5,180,2" style="background: #c3a0c3"></div>
+<div rect="6,7,2,48" style="background: #3e2b45"></div>
+<div rect="6,56,180,2" style="background: #c3a0c3"></div>
+<div rect="172,13,8,29" style="background: #3e2b45"></div>
+<div rect="173,37,6,4" style="background: #c3a0c3"></div>
+<div rect="15,8,158,13"><text id="badge" style="font-family: pixel8; text-align: left; color: #c3a0c3">C17  CLOSING DATE</text></div>
+<div rect="14,20,150,26"><text id="readout" max="24" style="font-family: pixel16; text-align: center; color: #f4e3ed">--:--:--</text></div>
+<div rect="14,44,155,13"><text id="subline" max="30" style="font-family: pixel8; text-align: center; color: #c3a0c3">LAST EXHIBIT DAY</text></div>
+</scene>
+<script>
+import { s4d_closing_deadline_setup, s4d_closing_deadline_tick } from "clock/s4d-closing-deadline";
+function init() { s4d_closing_deadline_setup(#readout, #subline, 20261231); }
+function update(dt: time) { s4d_closing_deadline_tick(); }
+</script>

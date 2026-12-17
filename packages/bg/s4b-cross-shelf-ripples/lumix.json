@@ -1,0 +1,30 @@
+{
+  "name": "bg/s4b-cross-shelf-ripples",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Long shelf waves cross short reflections, exposing quiet bright alternate cells in a dark background.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 12700,
+      "min": 3600,
+      "max": 24000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "s4b-cross-shelf-ripples",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "requires": {}
+}

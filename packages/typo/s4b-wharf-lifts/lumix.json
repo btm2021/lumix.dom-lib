@@ -1,0 +1,31 @@
+{
+  "name": "typo/s4b-wharf-lifts",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Step lifts rise in pairs and stop on alternating ledges with different return paths.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "int",
+      "default": 11100,
+      "min": 2200,
+      "max": 14000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "s4b-wharf-lifts",
+    "add": "s4b_wharf_lifts_add",
+    "setup": "s4b_wharf_lifts_setup",
+    "step": "s4b_wharf_lifts_step",
+    "functions": [
+      "s4b_wharf_lifts_add",
+      "s4b_wharf_lifts_setup",
+      "s4b_wharf_lifts_step"
+    ]
+  },
+  "requires": {}
+}

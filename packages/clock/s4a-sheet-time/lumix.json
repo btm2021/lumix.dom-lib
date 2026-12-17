@@ -1,0 +1,21 @@
+{
+  "name": "clock/s4a-sheet-time",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A time face with a rolling sheet edge and a minute label at the measuring stop.",
+  "script": "index.djs",
+  "native": [],
+  "params": [],
+  "register": {
+    "kind": "clock",
+    "name": "s4a-sheet-time",
+    "setup": "s4a_sheet_time_setup",
+    "tick": "s4a_sheet_time_tick",
+    "step": "s4a_sheet_time_tick",
+    "functions": [
+      "s4a_sheet_time_setup",
+      "s4a_sheet_time_tick"
+    ]
+  },
+  "requires": {}
+}

@@ -1,0 +1,24 @@
+# Mở dòng tàu đến
+`typo/s4f-arrivals-unmask@0.1.0` · DOM Script 2.0
+
+Tên tàu xuất hiện theo hướng đọc rồi giữ ở dòng giữa. Gọi `_add` cho từng chữ theo thứ tự đọc, tối đa 12 ô chữ. Giữ khoảng trống dịch chuyển quanh hộp.
+
+## API
+- `s4f_arrivals_unmask_add(e: el)`
+- `s4f_arrivals_unmask_setup(period: time)`, 2.400–12.000 ms; mặc định 4.200 ms.
+- `s4f_arrivals_unmask_step(dt: time)` mỗi khung.
+
+## Ví dụ 192 × 64
+```html
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #112232"></div><div rect="12,12,168,2" style="background: #8bcfff"></div><div rect="12,52,168,2" style="background: #8bcfff"></div><div rect="18,1,100,13"><text style="color: #8bcfff; font-family: pixel8; text-align: left">SIGNAL</text></div><div rect="146,1,34,13"><text style="color: #8bcfff; font-family: pixel8; text-align: left">LIVE</text></div><div rect="39,19,19,26"><text id="w0" max="30" style="color: #f4faff; font-family: pixel16; text-align: center">A</text></div><div rect="58,19,19,26"><text id="w1" max="30" style="color: #f4faff; font-family: pixel16; text-align: center">R</text></div><div rect="77,19,19,26"><text id="w2" max="30" style="color: #f4faff; font-family: pixel16; text-align: center">R</text></div><div rect="96,19,19,26"><text id="w3" max="30" style="color: #f4faff; font-family: pixel16; text-align: center">I</text></div><div rect="115,19,19,26"><text id="w4" max="30" style="color: #f4faff; font-family: pixel16; text-align: center">V</text></div><div rect="134,19,19,26"><text id="w5" max="30" style="color: #f4faff; font-family: pixel16; text-align: center">E</text></div>
+</scene>
+<script>
+import { s4f_arrivals_unmask_add, s4f_arrivals_unmask_setup, s4f_arrivals_unmask_step } from "typo/s4f-arrivals-unmask";
+function init() { s4f_arrivals_unmask_add(#w0); s4f_arrivals_unmask_add(#w1); s4f_arrivals_unmask_add(#w2); s4f_arrivals_unmask_add(#w3); s4f_arrivals_unmask_add(#w4); s4f_arrivals_unmask_add(#w5); s4f_arrivals_unmask_setup(4200ms); }
+function update(dt: time) { s4f_arrivals_unmask_step(dt); }
+</script>
+```
+
+## Kiểm tra
+Cảnh gốc: `packages/TESTS/scenes/typo-s4f-arrivals-unmask.dom`. Ảnh được chụp từ đúng cảnh này bằng compiler và runtime của devkit, không phải ảnh chụp card thật.

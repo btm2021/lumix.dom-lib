@@ -1,0 +1,19 @@
+{
+  "name": "clock/s4e-night-grille-close",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "script": "index.djs",
+  "description": "Daily countdown to 22:00 with a closed-state clock after the boundary.",
+  "native": [],
+  "params": [],
+  "register": {
+    "name": "s4e-night-grille-close",
+    "kind": "clock",
+    "functions": [
+      "s4e_night_grille_close_setup",
+      "s4e_night_grille_close_tick"
+    ],
+    "step": "s4e_night_grille_close_tick"
+  },
+  "requires": {}
+}

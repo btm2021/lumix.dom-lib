@@ -1,0 +1,17 @@
+<!-- dom 2.0 -->
+<!-- bg/s4d-metadata-bands | marks: 61 174 419 -->
+<description>
+template: {id: test-bg-s4d-metadata-bands, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64"><canvas id="cv"></canvas></div>
+<div rect="11,6,175,13"><text id="paneltag" style="font-family: pixel8; text-align: left; color: #9db6cc">M12  METADATA</text></div><div rect="10,22,171,26"><text id="paneltitle" style="font-family: pixel16; text-align: left; color: #f4e8ca">INDEX BANDS</text></div><div rect="11,52,20,2" style="background: #9db6cc"></div>
+</scene>
+<script for="cv">
+import { setup, step, paint } from "bg/s4d-metadata-bands";
+function init() { setup(cv.w, cv.h, 7000ms); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>
