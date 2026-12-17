@@ -1,7 +1,7 @@
 <!-- dom 2.0 -->
 <!-- Test of lumix/clock (1/2): init() checks the time parts, 12-hour form, digit picks, the edge; on screen an analog dial
      (64x64 canvas) with a sweeping second hand and a text clock HH:MM:SS written only when the second changes.
-     Fake clock 10:00:00 + frame time. -->
+     Fake clock of dpv_play 08:00:00 + frame time. -->
 <description>
 template: {id: test-clock-analog, version: 1.0.0, lang: "2.0", target: led}
 frames: [K3]
@@ -18,12 +18,12 @@ import { clk_tick, clk_ok, clk_changed, clk_sec, clk_prev, clk_h, clk_m, clk_s, 
 let zz: int[1];
 function init() {
   clk_tick(0ms);
-  if (!clk_ok() || clk_sec() != 36000 || clk_h() != 10 || clk_m() != 0 || clk_s() != 0 || clk_ms() != 0) { zz[0] = 1 / zz[0]; }
-  if (clk_h12() != 10 || clk_pm() || !clk_blink() || !clk_changed() || clk_prev() != -1) { zz[0] = 1 / zz[0]; }
+  if (!clk_ok() || clk_sec() != 28800 || clk_h() != 8 || clk_m() != 0 || clk_s() != 0 || clk_ms() != 0) { zz[0] = 1 / zz[0]; }
+  if (clk_h12() != 8 || clk_pm() || !clk_blink() || !clk_changed() || clk_prev() != -1) { zz[0] = 1 / zz[0]; }
   if (clk_digit(45296, 0) != 1 || clk_digit(45296, 1) != 2 || clk_digit(45296, 2) != 3 || clk_digit(45296, 3) != 4) { zz[0] = 1 / zz[0]; }
   if (clk_digit(45296, 4) != 5 || clk_digit(45296, 5) != 6 || clk_flip_p(400) != 1000) { zz[0] = 1 / zz[0]; }
   clk_tick(16ms);
-  if (clk_changed() || clk_sec() != 36000) { zz[0] = 1 / zz[0]; }
+  if (clk_changed() || clk_sec() != 28800) { zz[0] = 1 / zz[0]; }
 }
 function update(dt: time) {
   clk_tick(dt);

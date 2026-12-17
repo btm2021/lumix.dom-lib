@@ -1,6 +1,6 @@
 {
   "name": "lumix/countdown",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "lang": "2.0",
   "description": "Up to 4 countdowns: to a date and time, to a time of day (daily) or for a duration; days/hours/minutes/seconds, done edge, progress bar",
   "script": "index.djs",

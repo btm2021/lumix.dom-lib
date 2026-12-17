@@ -1,6 +1,6 @@
 <!-- dom 2.0 -->
-<!-- Test of lumix/calendar (2/2): a desk-calendar page (tờ lịch) 64x64 with the lunar date (the test host's fake
-     lunar() is 3/11) next to a text line built from the date parts. Fake date 2026-12-11 (Friday). -->
+<!-- Test of lumix/calendar (2/2): a desk-calendar page (tờ lịch) 64x64 with the lunar date (dpv_play has no lunar
+     table: "AL --") next to a text line built from the date parts. Fake date 2026-12-17 (Thursday). -->
 <description>
 template: {id: test-calendar-sheet, version: 1.0.0, lang: "2.0", target: led}
 frames: [K3]

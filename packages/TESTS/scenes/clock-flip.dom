@@ -1,6 +1,6 @@
 <!-- dom 2.0 -->
-<!-- Test of lumix/clock (4/4): flip digits for the seconds (400 ms flip) on a 40x32 canvas; frame 625 (10:00:10.00)
-     is the double flip 09 -> 10 (the most expensive frame), 637 is past its middle. Fake clock 10:00:00 + frame time.
+<!-- Test of lumix/clock (4/4): flip digits for the seconds (400 ms flip) on a 40x32 canvas; frame 625 (08:00:10.00)
+     is the double flip 09 -> 10 (the most expensive frame), 637 is past its middle. Fake clock of dpv_play 08:00:00 + frame time.
      marks: 100 630 637 -->
 <description>
 template: {id: test-clock-flip, version: 1.0.0, lang: "2.0", target: led}

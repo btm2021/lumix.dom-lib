@@ -1,0 +1,24 @@
+<!-- dom 2.0 -->
+<!-- Size check: four canvas packages in one script (bg/stars, bg/starfield, border/chase, border/lights). -->
+<description>
+template: {id: test-size-5, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="nen" rect="0,0,192,64"><canvas id="cv"></canvas></div>
+</scene>
+<script for="cv" seed="3" budget="6000">
+import { stars_setup, stars_step, stars_paint } from "./glue_stars.djs";
+import { starfield_setup, starfield_step, starfield_paint } from "./glue_starfield.djs";
+import { chase_setup, chase_step, chase_paint } from "./glue_chase.djs";
+import { lights_setup, lights_step, lights_paint } from "./glue_lights.djs";
+function init() {
+  stars_setup(cv.w, cv.h, 24, 0, 1, -2);
+  starfield_setup(cv.w, cv.h, 24, 6, 0);
+  chase_setup(cv.w, cv.h, 0, 1, 6, 8);
+  lights_setup(cv.w, cv.h, 0, 2, 8, 150, false);
+}
+function update(dt: time) { stars_step(dt); starfield_step(dt); chase_step(dt); lights_step(dt); }
+function draw() { stars_paint(); starfield_paint(); chase_paint(); lights_paint(); }
+</script>

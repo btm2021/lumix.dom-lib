@@ -1,6 +1,6 @@
 <!-- dom 2.0 -->
 <!-- Test of lumix/clock (3/3): retro dot-matrix HH:MM:SS (3x5 cells of 4 px, 1 px gap) with blinking colons on a 128x64
-     canvas; draw() runs once a second (it reads the second and the blink). Fake clock 10:00:00 + frame time. -->
+     canvas; draw() runs once a second (it reads the second and the blink). Fake clock of dpv_play 08:00:00 + frame time. -->
 <description>
 template: {id: test-clock-retro, version: 1.0.0, lang: "2.0", target: led}
 frames: [K3]

@@ -1,19 +1,20 @@
 <!-- dom 2.0 -->
-<!-- Version pinning, control: asks for the installed fx/rain@1.0.0 (pin with a dummy sha256). Should bake. -->
+<!-- Version pinning: asks for the installed bg/stars@2.0.0 with a dummy sha256: must be refused (hash). run.py also pins a
+     copy with prepare.py --lock (the real sha256), which must bake. -->
 <description>
 template: {id: test-pin-100, version: 1.0.0, lang: "2.0", target: led}
 frames: [K3]
 license: "Lumix, test"
 packages:
-  fx/rain: {version: 1.0.0, sha256: "0000000000000000000000000000000000000000000000000000000000000000"}
+  bg/stars: {version: 2.0.0, sha256: "0000000000000000000000000000000000000000000000000000000000000000"}
 </description>
 <scene size="192x64">
-<use package="fx/rain@1.0.0"/>
+<use package="bg/stars@2.0.0"/>
 <div id="nen" rect="0,0,192,64"><canvas id="cv"></canvas></div>
 </scene>
 <script for="cv">
-import { setup, step, paint } from "fx/rain";
-function init() { setup(cv.w, cv.h, 32, #66aaff, 3); }
+import { setup, step, paint } from "bg/stars";
+function init() { setup(cv.w, cv.h, 24, 0, 1, -2); }
 function update(dt: time) { step(dt); }
 function draw() { clear(#000000); paint(); }
 </script>

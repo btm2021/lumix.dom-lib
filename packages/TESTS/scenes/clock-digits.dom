@@ -1,5 +1,5 @@
 <!-- dom 2.0 -->
-<!-- Test of lumix/clock (2/4): 7-segment HH:MM:SS with blinking colons on a 160x32 canvas. Fake clock 10:00:00 + frame time. -->
+<!-- Test of lumix/clock (2/4): 7-segment HH:MM:SS with blinking colons on a 160x32 canvas. Fake clock of dpv_play 08:00:00 + frame time. -->
 <description>
 template: {id: test-clock-digits, version: 1.0.0, lang: "2.0", target: led}
 frames: [K3]

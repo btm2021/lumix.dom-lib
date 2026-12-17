@@ -1,4 +1,4 @@
-# lumix/text 0.1.0
+# lumix/text 0.1.1
 
 Chữ động. Hai loại: (1) chữ trên canvas tách từng chữ: vào từng chữ (drop, rise, slide, fade, bounce, type), lặp (wave, jump, rainbow, breathe, gradient), ra (fall, up, fadeout, untype), con trỏ gõ phím; (2) chữ dữ liệu sống (phần tử `text`): card chỉ cho đổi alpha/màu/nội dung nên chỉ có nhịp thở (`tx_breathe_a`), đổi màu (`tx_hue`, `tx_blend`), đếm số nhảy (`tx_count`, kết hợp `vnd()`); không xoay, không scale, không dời chữ (card chưa dời được text).
 

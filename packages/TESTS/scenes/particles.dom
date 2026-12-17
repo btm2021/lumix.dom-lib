@@ -1,0 +1,14 @@
+<!-- dom 2.0 -->
+<!-- The runtime's own particles (<particles preset=...>, ADR-0157) that replace the old script-drawn fx/* packages:
+     rain, snow, sparkles, embers, one in each quarter. No package, no script. -->
+<description>
+template: {id: test-particles, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<particles id="p1" preset="rain" rect="0,0,96,32" seed="1"/>
+<particles id="p2" preset="snow" rect="96,0,96,32" seed="2"/>
+<particles id="p3" preset="sparkles" rect="0,32,96,32" seed="3"/>
+<particles id="p4" preset="embers" rect="96,32,96,32" seed="4"/>
+</scene>

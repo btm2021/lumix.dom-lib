@@ -1,8 +1,9 @@
 <!-- dom 2.0 -->
-<!-- Test of lumix/data: three fetch jobs on the deterministic fake sys/net of the test copy (one request at a time,
-     bucket 4 + 1 / 5 s; request k ends after 300 ms with 200, 503, timeout after 10 s, 200, ... in turn). The scene
-     faults (divide by zero, status stop:...@line N) if a get() is ever refused for rate (-3) or busy (-4), if a status
-     is outside what the fake gives, or if the jobs did not run as planned by the end. marks: 100 500 999 -->
+<!-- Test of lumix/data: three fetch jobs (A every 3 s, 3 tries; B every 4 s, 2 tries; C once, 2 tries) on dpv_play,
+     which has no uplink: every get() / post() answers E_NONET (-5) at once (CR v2/web/natives.h). The scene faults
+     (divide by zero, script stopped) if a get() is ever refused for rate (-3) or busy (-4), if a status is not E_NONET,
+     or if by 15.8 s the lib did not try exactly 4 + 3 times (its bucket: 4, one more each 5.2 s) and give up as
+     planned (A 3 failures, B 2, C 2, nothing in flight). marks: 100 500 999 -->
 <description>
 template: {id: test-data-fetch, version: 1.0.0, lang: "2.0", target: led}
 frames: [K3]
@@ -19,7 +20,7 @@ license: "Lumix, test"
 import { get, post, add, pick } from "sys/net";
 import { subscribe, age } from "sys/data";
 import { dt_job, dt_step, dt_due, dt_sent, dt_done, dt_ok, dt_status, dt_fails, dt_age, dt_fresh, dt_busy, dt_running, dt_kick,
-         dt_isnan, dt_or, dt_check, DT_NAN, DT_E_TIMEOUT } from "lumix/data";
+         dt_isnan, dt_or, dt_check, DT_NAN, DT_E_NONET } from "lumix/data";
 param url_gia: str(96) = "https://example.com/gold.json#sjc.ban" "URL giá vàng";
 data gia: int = -2147483648 stale 10min;
 data mua: int = -2147483648;
@@ -31,6 +32,7 @@ let jc = -1;
 let zero = 0;
 let bad = 0;
 let sent = 0;
+let tries = 0;
 let dones = 0;
 let fa = 0;
 let checked = false;
@@ -50,17 +52,16 @@ function update(dt: time) {
   if (dt_due(jc)) { rc = get(tiet, "https://example.com/w#now.desc"); dt_sent(jc, rc); }
   if (rc == -3 || rc == -4) { bad = 1 / zero; }
   if (rc == 0) { sent = sent + 1; }
+  if (rc != 1) { tries = tries + 1; }
   if (dt_done(ja)) { dones = dones + 1; pick(mua, "sjc.mua"); }
   if (dt_done(jb) || dt_done(jc)) { dones = dones + 1; }
   let s = dt_status(jb);
-  if (s != DT_NAN && s != 200 && s != 503 && s != DT_E_TIMEOUT) { bad = 1 / zero; }
+  if (s != DT_NAN && s != DT_E_NONET) { bad = 1 / zero; }
   fa = max(fa, dt_fails(jb));
   if (!checked && now() >= 15800) {
     checked = true;
-    // A 200 at 0.3 s; B 503; C times out (10 s, A and B wait: one request at a time); B 200, A 200 at ~11 s,
-    // C 503 (second try: gives up, one-shot job); A sent again at ~14 s (request 7: times out later)
-    if (sent != 7 || dones != 3 || !dt_ok(ja) || !dt_fresh(ja, 6s) || fa != 1 || dt_fails(jc) != 2) { bad = 1 / zero; }
-    if (!dt_running(ja) || !dt_busy() || dt_status(jb) != 200 || dt_status(jc) != 503) { bad = 1 / zero; }
+    if (sent != 0 || tries != 7 || dones != 0 || dt_ok(ja) || fa != 2 || dt_fails(ja) != 3 || dt_fails(jc) != 2) { bad = 1 / zero; }
+    if (dt_running(ja) || dt_busy() || dt_status(ja) != DT_E_NONET || dt_status(jb) != DT_E_NONET || dt_status(jc) != DT_E_NONET) { bad = 1 / zero; }
   }
   ta.text = "A " + str(dt_status(ja)) + " ok" + str(dt_ok(ja) ? 1 : 0) + " age" + str(int(dt_age(ja)) / 1000);
   tb.text = "B " + str(dt_status(jb)) + " f" + str(dt_fails(jb));

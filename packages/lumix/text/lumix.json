@@ -1,6 +1,6 @@
 {
   "name": "lumix/text",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "lang": "2.0",
   "description": "Text effects for the card: per-letter in / loop / out on a canvas (drop, rise, slide, fade, bounce, typewriter; wave, jump, rainbow, breathe, running gradient; fall, up, fade, untype), whole-element alpha / colour for live data text, number count with ease",
   "script": "index.djs",

@@ -1,4 +1,4 @@
-# lumix/countdown 0.1.0
+# lumix/countdown 0.1.1
 
 Đếm ngược tới một ngày giờ, tới một giờ trong ngày (lặp mỗi ngày), hoặc một khoảng thời gian. Tối đa 4 bộ đếm (slot). Giờ từ `sys/clock` (`clock()`, `date()`); ngày được đổi thành số ngày bằng phép tính lịch số nguyên nên số ngày còn lại đúng qua tháng, năm nhuận. Khoảng thời gian (`cd_in`) chạy bằng `dt` của `update()`, không cần giờ. Mốc có thể đến từ dữ liệu: `cd_set(s, num(ngay), num(gio))` trong `on("data:…")` (field đẩy về, cache board, hay `sys/net` get).
 
@@ -38,7 +38,7 @@ function draw() { cd_bar(0, 2, 192, 4, tet, #00cc44, #202020); }
 | `cd_restart(s: int, ms: int)` | Restarts a duration slot with ms milliseconds. |
 | `cd_tick(dt: time)` | Advances every slot. Call once per frame from update(dt) (~30 steps a slot, 2 native calls). |
 | `cd_left(s: int): int` | Seconds left on slot s, rounded up (0 once reached; -1 while the card has no time or s is not a slot). |
-| `cd_left_ms(s: int): int` | Milliseconds left of a duration slot (cd_in), else cd_left(s) * 1000. |
+| `cd_left_ms(s: int): int` | Milliseconds left of a duration slot (cd_in), else cd_left(s) * 1000, at most 2147483000 (24.8 days: int32). |
 | `cd_days(s: int): int` | Parts of the time left: whole days, hours 0..23, minutes 0..59, seconds 0..59 (0 without time). |
 | `cd_hours(s: int): int` | (như trên) |
 | `cd_mins(s: int): int` | (như trên) |

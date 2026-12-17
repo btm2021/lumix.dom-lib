@@ -1,4 +1,4 @@
-// lumix/text 0.1.0: text effects for the card. Two kinds:
+// lumix/text 0.1.1: text effects for the card. Two kinds:
 //  1. Per letter, drawn on a canvas: the scene keeps the string (a library cannot take a string on the card) and
 //     draws each letter with text(); this module computes, per letter index, an offset (tx_dx, tx_dy), whether it is
 //     shown (tx_on) and its colour (tx_col). Letters come in (drop, rise, slide, fade, bounce, typewriter), loop
@@ -172,7 +172,7 @@ function in_dy(q: int): int {
 function loop_dy(i: int): int {
   let lt = tm - (n - 1) * stag - din;
   if (lp == TX_WAVE) {
-    let a = fix(lt % per) * 360 / per;
+    let a = fix(lt % per * 360 / per);              // whole degrees: fix(x) * 360 passes int32 from x = 91
     let s = sin(a - fix(i * 40));
     return int(s * amp);
   }
@@ -210,7 +210,7 @@ function loop_col(i: int, ca: color, cb: color): color {
   let ph = lt % per;
   if (lp == TX_RAINBOW) { return hue(ph * 768 / per + i * 64); }
   if (lp == TX_BREATHE) {
-    let s = sin(fix(ph) * 360 / per);
+    let s = sin(fix(ph * 360 / per));
     let lo = mix(#000000, ca, 0.25);
     return mix(lo, ca, (1.0 + s) / 2);
   }
@@ -246,7 +246,7 @@ export function tx_cursor_on(): bool {
 /** Breathing alpha (lo..255) on the loop clock: element.alpha = tx_breathe_a(80). */
 export function tx_breathe_a(lo: int): int {
   let l = clamp(lo, 0, 255);
-  let s = sin(fix(tm % per) * 360 / per);
+  let s = sin(fix(tm % per * 360 / per));
   return l + int((1.0 + s) * (255 - l) / 2);
 }
 
