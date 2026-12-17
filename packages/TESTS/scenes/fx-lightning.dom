@@ -1,0 +1,17 @@
+<!-- dom 2.0 -->
+<!-- Test of fx/lightning at its defaults on a full 192x64 canvas. -->
+<!-- marks: 55 455 745 -->
+<description>
+template: {id: test-fx-lightning, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="nen" rect="0,0,192,64"><canvas id="cv"></canvas></div>
+</scene>
+<script for="cv" seed="7" budget="8000">
+import { setup, step, paint } from "fx/lightning";
+function init() { setup(cv.w, cv.h, 4000, 0, 48); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>

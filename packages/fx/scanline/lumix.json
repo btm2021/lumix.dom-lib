@@ -1,0 +1,81 @@
+{
+  "name": "fx/scanline",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A bright scan line moving over the canvas with a fading trail, like a radar or CRT (opaque canvas, runs on the card)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tint",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Màu",
+      "options": [
+        "green",
+        "cyan",
+        "amber"
+      ]
+    },
+    {
+      "name": "trail",
+      "type": "int",
+      "default": 6,
+      "min": 1,
+      "max": 12,
+      "label": "Đuôi (dòng)"
+    },
+    {
+      "name": "speedv",
+      "type": "int",
+      "default": 4,
+      "min": -10,
+      "max": 10,
+      "label": "Tốc độ"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "scanline",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "tint",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Màu",
+        "options": [
+          "green",
+          "cyan",
+          "amber"
+        ]
+      },
+      {
+        "name": "trail",
+        "type": "int",
+        "default": 6,
+        "min": 1,
+        "max": 12,
+        "label": "Đuôi (dòng)"
+      },
+      {
+        "name": "speedv",
+        "type": "int",
+        "default": 4,
+        "min": -10,
+        "max": 10,
+        "label": "Tốc độ"
+      }
+    ]
+  }
+}

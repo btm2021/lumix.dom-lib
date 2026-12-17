@@ -1,0 +1,97 @@
+{
+  "name": "fx/ripple",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Water ripples: flat elliptical rings spreading from random spots and fading out (opaque canvas, runs on the card)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "count",
+      "type": "int",
+      "default": 2,
+      "min": 1,
+      "max": 4,
+      "label": "Số gợn sóng"
+    },
+    {
+      "name": "tint",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Màu",
+      "options": [
+        "aqua",
+        "white",
+        "gold"
+      ]
+    },
+    {
+      "name": "size",
+      "type": "int",
+      "default": 24,
+      "min": 8,
+      "max": 30,
+      "label": "Bán kính tối đa (px)"
+    },
+    {
+      "name": "speedv",
+      "type": "int",
+      "default": 3,
+      "min": 1,
+      "max": 10,
+      "label": "Tốc độ"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "ripple",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "count",
+        "type": "int",
+        "default": 2,
+        "min": 1,
+        "max": 4,
+        "label": "Số gợn sóng"
+      },
+      {
+        "name": "tint",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Màu",
+        "options": [
+          "aqua",
+          "white",
+          "gold"
+        ]
+      },
+      {
+        "name": "size",
+        "type": "int",
+        "default": 24,
+        "min": 8,
+        "max": 30,
+        "label": "Bán kính tối đa (px)"
+      },
+      {
+        "name": "speedv",
+        "type": "int",
+        "default": 3,
+        "min": 1,
+        "max": 10,
+        "label": "Tốc độ"
+      }
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "name": "fx/snow",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Snowflakes drifting down with a gentle sine sway, three depth layers, optional wind (opaque canvas, runs on the card)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "count",
+      "type": "int",
+      "default": 36,
+      "min": 1,
+      "max": 48,
+      "label": "Số bông"
+    },
+    {
+      "name": "tint",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Màu bông",
+      "options": [
+        "white",
+        "ice",
+        "warm"
+      ]
+    },
+    {
+      "name": "windv",
+      "type": "int",
+      "default": 0,
+      "min": -10,
+      "max": 10,
+      "label": "Gió ngang"
+    },
+    {
+      "name": "speedv",
+      "type": "int",
+      "default": 2,
+      "min": 1,
+      "max": 10,
+      "label": "Tốc độ rơi"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "snow",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "count",
+        "type": "int",
+        "default": 36,
+        "min": 1,
+        "max": 48,
+        "label": "Số bông"
+      },
+      {
+        "name": "tint",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Màu bông",
+        "options": [
+          "white",
+          "ice",
+          "warm"
+        ]
+      },
+      {
+        "name": "windv",
+        "type": "int",
+        "default": 0,
+        "min": -10,
+        "max": 10,
+        "label": "Gió ngang"
+      },
+      {
+        "name": "speedv",
+        "type": "int",
+        "default": 2,
+        "min": 1,
+        "max": 10,
+        "label": "Tốc độ rơi"
+      }
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "name": "fx/sweep",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A soft vertical bar of light sweeping across, then a pause (opaque canvas, runs on the card)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "widthv",
+      "type": "int",
+      "default": 9,
+      "min": 3,
+      "max": 21,
+      "label": "Bề rộng (px)"
+    },
+    {
+      "name": "tint",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Màu",
+      "options": [
+        "white",
+        "gold",
+        "cyan"
+      ]
+    },
+    {
+      "name": "speedv",
+      "type": "int",
+      "default": 4,
+      "min": 1,
+      "max": 10,
+      "label": "Tốc độ"
+    },
+    {
+      "name": "pause",
+      "type": "int",
+      "default": 1500,
+      "min": 0,
+      "max": 10000,
+      "label": "Nghỉ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "sweep",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "widthv",
+        "type": "int",
+        "default": 9,
+        "min": 3,
+        "max": 21,
+        "label": "Bề rộng (px)"
+      },
+      {
+        "name": "tint",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Màu",
+        "options": [
+          "white",
+          "gold",
+          "cyan"
+        ]
+      },
+      {
+        "name": "speedv",
+        "type": "int",
+        "default": 4,
+        "min": 1,
+        "max": 10,
+        "label": "Tốc độ"
+      },
+      {
+        "name": "pause",
+        "type": "int",
+        "default": 1500,
+        "min": 0,
+        "max": 10000,
+        "label": "Nghỉ (ms)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "name": "fx/dust",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Slow golden dust motes drifting upward with a faint sparkle (opaque canvas, runs on the card)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "count",
+      "type": "int",
+      "default": 32,
+      "min": 1,
+      "max": 48,
+      "label": "Số hạt"
+    },
+    {
+      "name": "tint",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Màu",
+      "options": [
+        "gold",
+        "silver",
+        "rose"
+      ]
+    },
+    {
+      "name": "speedv",
+      "type": "int",
+      "default": 1,
+      "min": 1,
+      "max": 10,
+      "label": "Tốc độ trôi"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "dust",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "count",
+        "type": "int",
+        "default": 32,
+        "min": 1,
+        "max": 48,
+        "label": "Số hạt"
+      },
+      {
+        "name": "tint",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Màu",
+        "options": [
+          "gold",
+          "silver",
+          "rose"
+        ]
+      },
+      {
+        "name": "speedv",
+        "type": "int",
+        "default": 1,
+        "min": 1,
+        "max": 10,
+        "label": "Tốc độ trôi"
+      }
+    ]
+  }
+}

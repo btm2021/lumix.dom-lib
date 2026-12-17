@@ -1,0 +1,81 @@
+{
+  "name": "fx/embers",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Glowing embers rising and cooling from hot yellow to dark red as they climb (opaque canvas, runs on the card)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "count",
+      "type": "int",
+      "default": 36,
+      "min": 1,
+      "max": 40,
+      "label": "Số tàn lửa"
+    },
+    {
+      "name": "tint",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Màu",
+      "options": [
+        "fire",
+        "green",
+        "blue"
+      ]
+    },
+    {
+      "name": "speedv",
+      "type": "int",
+      "default": 2,
+      "min": 1,
+      "max": 10,
+      "label": "Tốc độ bay"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "embers",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "count",
+        "type": "int",
+        "default": 36,
+        "min": 1,
+        "max": 40,
+        "label": "Số tàn lửa"
+      },
+      {
+        "name": "tint",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Màu",
+        "options": [
+          "fire",
+          "green",
+          "blue"
+        ]
+      },
+      {
+        "name": "speedv",
+        "type": "int",
+        "default": 2,
+        "min": 1,
+        "max": 10,
+        "label": "Tốc độ bay"
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "name": "fx/fireflies",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Fireflies wandering on slow loops and pulsing softly (opaque canvas, runs on the card)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "count",
+      "type": "int",
+      "default": 16,
+      "min": 1,
+      "max": 24,
+      "label": "Số đom đóm"
+    },
+    {
+      "name": "tint",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Màu",
+      "options": [
+        "lime",
+        "amber",
+        "blue"
+      ]
+    },
+    {
+      "name": "speedv",
+      "type": "int",
+      "default": 2,
+      "min": 1,
+      "max": 10,
+      "label": "Tốc độ"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "fireflies",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "count",
+        "type": "int",
+        "default": 16,
+        "min": 1,
+        "max": 24,
+        "label": "Số đom đóm"
+      },
+      {
+        "name": "tint",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Màu",
+        "options": [
+          "lime",
+          "amber",
+          "blue"
+        ]
+      },
+      {
+        "name": "speedv",
+        "type": "int",
+        "default": 2,
+        "min": 1,
+        "max": 10,
+        "label": "Tốc độ"
+      }
+    ]
+  }
+}

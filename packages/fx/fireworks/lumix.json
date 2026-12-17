@@ -1,0 +1,97 @@
+{
+  "name": "fx/fireworks",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Small fireworks: rings of sparks bursting, sagging and fading in turn at random spots (opaque canvas, runs on the card)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "count",
+      "type": "int",
+      "default": 2,
+      "min": 1,
+      "max": 4,
+      "label": "Số quả cùng lúc"
+    },
+    {
+      "name": "tint",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Bộ màu",
+      "options": [
+        "festive",
+        "warm",
+        "cool"
+      ]
+    },
+    {
+      "name": "size",
+      "type": "int",
+      "default": 18,
+      "min": 8,
+      "max": 28,
+      "label": "Bán kính (px)"
+    },
+    {
+      "name": "speedv",
+      "type": "int",
+      "default": 3,
+      "min": 1,
+      "max": 10,
+      "label": "Tốc độ"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "fireworks",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "count",
+        "type": "int",
+        "default": 2,
+        "min": 1,
+        "max": 4,
+        "label": "Số quả cùng lúc"
+      },
+      {
+        "name": "tint",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Bộ màu",
+        "options": [
+          "festive",
+          "warm",
+          "cool"
+        ]
+      },
+      {
+        "name": "size",
+        "type": "int",
+        "default": 18,
+        "min": 8,
+        "max": 28,
+        "label": "Bán kính (px)"
+      },
+      {
+        "name": "speedv",
+        "type": "int",
+        "default": 3,
+        "min": 1,
+        "max": 10,
+        "label": "Tốc độ"
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "name": "fx/spotlight",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A soft round spotlight gliding left and right with a slight bob (opaque canvas, runs on the card)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "radius",
+      "type": "int",
+      "default": 14,
+      "min": 6,
+      "max": 30,
+      "label": "Bán kính (px)"
+    },
+    {
+      "name": "tint",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Màu",
+      "options": [
+        "white",
+        "warm",
+        "cyan"
+      ]
+    },
+    {
+      "name": "speedv",
+      "type": "int",
+      "default": 3,
+      "min": 1,
+      "max": 10,
+      "label": "Tốc độ"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "spotlight",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "radius",
+        "type": "int",
+        "default": 14,
+        "min": 6,
+        "max": 30,
+        "label": "Bán kính (px)"
+      },
+      {
+        "name": "tint",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Màu",
+        "options": [
+          "white",
+          "warm",
+          "cyan"
+        ]
+      },
+      {
+        "name": "speedv",
+        "type": "int",
+        "default": 3,
+        "min": 1,
+        "max": 10,
+        "label": "Tốc độ"
+      }
+    ]
+  }
+}

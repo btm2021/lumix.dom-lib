@@ -1,0 +1,81 @@
+{
+  "name": "fx/twinkle",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Sparkles fading in and out at random spots, peaking as a small plus (opaque canvas, runs on the card)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "count",
+      "type": "int",
+      "default": 24,
+      "min": 1,
+      "max": 32,
+      "label": "Số điểm"
+    },
+    {
+      "name": "tint",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Màu",
+      "options": [
+        "white",
+        "gold",
+        "cyan"
+      ]
+    },
+    {
+      "name": "speedv",
+      "type": "int",
+      "default": 3,
+      "min": 1,
+      "max": 10,
+      "label": "Nhịp"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "twinkle",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "count",
+        "type": "int",
+        "default": 24,
+        "min": 1,
+        "max": 32,
+        "label": "Số điểm"
+      },
+      {
+        "name": "tint",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Màu",
+        "options": [
+          "white",
+          "gold",
+          "cyan"
+        ]
+      },
+      {
+        "name": "speedv",
+        "type": "int",
+        "default": 3,
+        "min": 1,
+        "max": 10,
+        "label": "Nhịp"
+      }
+    ]
+  }
+}
