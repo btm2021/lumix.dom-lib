@@ -1,0 +1,38 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/bounce-in: Letters drop in from above with a small bounce on landing, hold, fade out, loop.
+     marks: 50 193 299 -->
+<description>
+template: {id: test-typo-bounce-in, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="c0" rect="53,22,6,8"><text id="w0" style="color: #ffd040">K</text></div>
+<div id="c1" rect="61,22,6,8"><text id="w1" style="color: #ffd040">H</text></div>
+<div id="c2" rect="69,22,6,8"><text id="w2" style="color: #ffd040">A</text></div>
+<div id="c3" rect="77,22,6,8"><text id="w3" style="color: #ffd040">I</text></div>
+<div id="c5" rect="93,22,6,8"><text id="w5" style="color: #ffd040">T</text></div>
+<div id="c6" rect="101,22,6,8"><text id="w6" style="color: #ffd040">R</text></div>
+<div id="c7" rect="109,22,6,8"><text id="w7" style="color: #ffd040">U</text></div>
+<div id="c8" rect="117,22,6,8"><text id="w8" style="color: #ffd040">O</text></div>
+<div id="c9" rect="125,22,6,8"><text id="w9" style="color: #ffd040">N</text></div>
+<div id="c10" rect="133,22,6,8"><text id="w10" style="color: #ffd040">G</text></div>
+<div id="cap" rect="0,46,192,8"><text id="cp" style="color: #3a5a7a; text-align: center">typo/bounce-in</text></div>
+</scene>
+<script>
+import { bouncein_add, bouncein_setup, bouncein_step } from "typo/bounce-in";
+function init() {
+  bouncein_add(#w0);
+  bouncein_add(#w1);
+  bouncein_add(#w2);
+  bouncein_add(#w3);
+  bouncein_add(#w5);
+  bouncein_add(#w6);
+  bouncein_add(#w7);
+  bouncein_add(#w8);
+  bouncein_add(#w9);
+  bouncein_add(#w10);
+  bouncein_setup(110ms, 600ms, 3s, 14);
+}
+function update(dt: time) { bouncein_step(dt); }
+</script>

@@ -1,0 +1,24 @@
+{
+  "name": "typo/fall-out",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Letters hold, then fall away one by one fading out, then reappear all at once, loop",
+  "script": "index.djs",
+  "native": [],
+  "register": {
+    "kind": "text-effect",
+    "name": "fall-out",
+    "functions": [
+      "fallout_add",
+      "fallout_setup",
+      "fallout_step"
+    ],
+    "step": "fallout_step"
+  },
+  "cost": {
+    "card_vm_steps_max": 8,
+    "scene_pdp_bytes": 2096,
+    "scene_dpv_bytes": 1624,
+    "measured": "packages/TESTS/run.py 2026-12-17, dpv_play (card dp + script VM on the host), 1000 frames, typo-fall-out.dom"
+  }
+}

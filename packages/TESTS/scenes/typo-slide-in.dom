@@ -1,0 +1,40 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/slide-in: Letters slide in from left, right, top or bottom while fading in, hold, fade out, loop.
+     marks: 44 181 288 -->
+<description>
+template: {id: test-typo-slide-in, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="c0" rect="45,22,6,8"><text id="w0" style="color: #ffd040">X</text></div>
+<div id="c1" rect="53,22,6,8"><text id="w1" style="color: #ffd040">I</text></div>
+<div id="c2" rect="61,22,6,8"><text id="w2" style="color: #ffd040">N</text></div>
+<div id="c4" rect="77,22,6,8"><text id="w4" style="color: #ffd040">C</text></div>
+<div id="c5" rect="85,22,6,8"><text id="w5" style="color: #ffd040">H</text></div>
+<div id="c6" rect="93,22,6,8"><text id="w6" style="color: #ffd040">A</text></div>
+<div id="c7" rect="101,22,6,8"><text id="w7" style="color: #ffd040">O</text></div>
+<div id="c9" rect="117,22,6,8"><text id="w9" style="color: #ffd040">2</text></div>
+<div id="c10" rect="125,22,6,8"><text id="w10" style="color: #ffd040">0</text></div>
+<div id="c11" rect="133,22,6,8"><text id="w11" style="color: #ffd040">2</text></div>
+<div id="c12" rect="141,22,6,8"><text id="w12" style="color: #ffd040">6</text></div>
+<div id="cap" rect="0,46,192,8"><text id="cp" style="color: #3a5a7a; text-align: center">typo/slide-in</text></div>
+</scene>
+<script>
+import { slidein_add, slidein_setup, slidein_step } from "typo/slide-in";
+function init() {
+  slidein_add(#w0);
+  slidein_add(#w1);
+  slidein_add(#w2);
+  slidein_add(#w4);
+  slidein_add(#w5);
+  slidein_add(#w6);
+  slidein_add(#w7);
+  slidein_add(#w9);
+  slidein_add(#w10);
+  slidein_add(#w11);
+  slidein_add(#w12);
+  slidein_setup(90ms, 500ms, 3s, 0, 24);
+}
+function update(dt: time) { slidein_step(dt); }
+</script>

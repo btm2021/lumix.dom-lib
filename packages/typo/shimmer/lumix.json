@@ -1,0 +1,24 @@
+{
+  "name": "typo/shimmer",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A band of light sweeps across letters (base colour to highlight colour), then rests, loop",
+  "script": "index.djs",
+  "native": [],
+  "register": {
+    "kind": "text-effect",
+    "name": "shimmer",
+    "functions": [
+      "shimmer_add",
+      "shimmer_setup",
+      "shimmer_step"
+    ],
+    "step": "shimmer_step"
+  },
+  "cost": {
+    "card_vm_steps_max": 16,
+    "scene_pdp_bytes": 1888,
+    "scene_dpv_bytes": 1236,
+    "measured": "packages/TESTS/run.py 2026-12-17, dpv_play (card dp + script VM on the host), 1000 frames, typo-shimmer.dom"
+  }
+}

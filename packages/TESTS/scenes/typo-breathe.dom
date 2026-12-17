@@ -1,0 +1,32 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/breathe: Letters breathe: smooth brightness up and down, optional phase lag between letters; also fits one live text element.
+     marks: 60 180 260 -->
+<description>
+template: {id: test-typo-breathe, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="c0" rect="65,22,6,8"><text id="w0" style="color: #7fd8ff">L</text></div>
+<div id="c1" rect="73,22,6,8"><text id="w1" style="color: #7fd8ff">U</text></div>
+<div id="c2" rect="81,22,6,8"><text id="w2" style="color: #7fd8ff">M</text></div>
+<div id="c3" rect="89,22,6,8"><text id="w3" style="color: #7fd8ff">I</text></div>
+<div id="c4" rect="97,22,6,8"><text id="w4" style="color: #7fd8ff">X</text></div>
+<div id="c6" rect="113,22,6,8"><text id="w6" style="color: #7fd8ff">V</text></div>
+<div id="c7" rect="121,22,6,8"><text id="w7" style="color: #7fd8ff">N</text></div>
+<div id="cap" rect="0,46,192,8"><text id="cp" style="color: #3a5a7a; text-align: center">typo/breathe</text></div>
+</scene>
+<script>
+import { breathe_add, breathe_setup, breathe_step } from "typo/breathe";
+function init() {
+  breathe_add(#w0);
+  breathe_add(#w1);
+  breathe_add(#w2);
+  breathe_add(#w3);
+  breathe_add(#w4);
+  breathe_add(#w6);
+  breathe_add(#w7);
+  breathe_setup(70, 2400ms, 18);
+}
+function update(dt: time) { breathe_step(dt); }
+</script>

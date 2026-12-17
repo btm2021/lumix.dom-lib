@@ -1,0 +1,38 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/spread: The whole line opens up from its centre (letters spread to their places while fading in), hold, fade out, loop.
+     marks: 28 150 256 -->
+<description>
+template: {id: test-typo-spread, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="c0" rect="49,22,6,8"><text id="w0" style="color: #ffd040">G</text></div>
+<div id="c1" rect="57,22,6,8"><text id="w1" style="color: #ffd040">I</text></div>
+<div id="c2" rect="65,22,6,8"><text id="w2" style="color: #ffd040">A</text></div>
+<div id="c3" rect="73,22,6,8"><text id="w3" style="color: #ffd040">M</text></div>
+<div id="c5" rect="89,22,6,8"><text id="w5" style="color: #ffd040">G</text></div>
+<div id="c6" rect="97,22,6,8"><text id="w6" style="color: #ffd040">I</text></div>
+<div id="c7" rect="105,22,6,8"><text id="w7" style="color: #ffd040">A</text></div>
+<div id="c9" rect="121,22,6,8"><text id="w9" style="color: #ffd040">5</text></div>
+<div id="c10" rect="129,22,6,8"><text id="w10" style="color: #ffd040">0</text></div>
+<div id="c11" rect="137,22,6,8"><text id="w11" style="color: #ffd040">%</text></div>
+<div id="cap" rect="0,46,192,8"><text id="cp" style="color: #3a5a7a; text-align: center">typo/spread</text></div>
+</scene>
+<script>
+import { spread_add, spread_setup, spread_step } from "typo/spread";
+function init() {
+  spread_add(#w0);
+  spread_add(#w1);
+  spread_add(#w2);
+  spread_add(#w3);
+  spread_add(#w5);
+  spread_add(#w6);
+  spread_add(#w7);
+  spread_add(#w9);
+  spread_add(#w10);
+  spread_add(#w11);
+  spread_setup(0ms, 900ms, 3s);
+}
+function update(dt: time) { spread_step(dt); }
+</script>

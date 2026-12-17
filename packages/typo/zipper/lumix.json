@@ -1,0 +1,24 @@
+{
+  "name": "typo/zipper",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Letters slide in alternately from above and below like a zipper, hold, fade out, loop",
+  "script": "index.djs",
+  "native": [],
+  "register": {
+    "kind": "text-effect",
+    "name": "zipper",
+    "functions": [
+      "zipper_add",
+      "zipper_setup",
+      "zipper_step"
+    ],
+    "step": "zipper_step"
+  },
+  "cost": {
+    "card_vm_steps_max": 8,
+    "scene_pdp_bytes": 2112,
+    "scene_dpv_bytes": 1528,
+    "measured": "packages/TESTS/run.py 2026-12-17, dpv_play (card dp + script VM on the host), 1000 frames, typo-zipper.dom"
+  }
+}

@@ -1393,6 +1393,66 @@
         }
       }
     },
+    "typo/blink": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "b152bc3c42949faa030655d586a4dc6d0115df481d6f061c0602fb27395b4c85",
+            "lumix.json": "2df76f52c2ab21618c4f51831492f0e54788213b42d0573b1350d8aca8c9e01f",
+            "preview.png": "6d2758f43a99e1ca2170223f74cc690da914033b1eac1aff482c20f3af7b57c9"
+          },
+          "path": "packages/typo/blink",
+          "sha256": "de60bf0333a9b908e60dceccc8701552f0a3e30fb6fcdd0315fe450936d990f9",
+          "tag": "typo/blink@0.1.0"
+        }
+      }
+    },
+    "typo/bounce-in": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "7657604fb19eda3f6713a6d90d3f8366ad08e449e2f94d106ad511c72aa352f6",
+            "lumix.json": "af204c035908f7d7eb47d3a27990e6c8cce15ef3fc9455fe0c9bf7cd656c22fb",
+            "preview.png": "6e14b7bdb128512b2012a619e834b7b13965a180284a099c768cbab95c0af9d5"
+          },
+          "path": "packages/typo/bounce-in",
+          "sha256": "be9473cb9baa449cc1d8fa7fb2660def6258af08d25a2d5ab24600c58925d1ce",
+          "tag": "typo/bounce-in@0.1.0"
+        }
+      }
+    },
+    "typo/breathe": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "5e1dead4f253006fbe29626331eaa6ec5257ce289ca08769bdc5875753f0fb3b",
+            "lumix.json": "0109580e5301fb5c93a372c11dcb086c95412e3b362d0e34a55cb2e2a7730da0",
+            "preview.png": "75ee92f4c9ae3f162b2b9625281b035fa48aa3357b0be1897a30c0cd127e99a5"
+          },
+          "path": "packages/typo/breathe",
+          "sha256": "7ef2c7675e8af2809e60eba321d11dcc39b2acb474fcc9c351a327849a1d4ff4",
+          "tag": "typo/breathe@0.1.0"
+        }
+      }
+    },
+    "typo/caret": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "3e1128d454c682b16436979e49aac83f21e5351e1899a37ab6e7f89d3792b8f8",
+            "lumix.json": "a3a0d71da546db791bc9b981d68a6a0638f24dcf84e7336b93e5da07bc1f851e",
+            "preview.png": "0d7f0e82933a29b6c333cc0b935ed414e927bde38b0ae57a73ccc75eaf850a53"
+          },
+          "path": "packages/typo/caret",
+          "sha256": "e302ea2244068428d40591de16f69f7174c9f89bbd8859ff71d89940c2bc214c",
+          "tag": "typo/caret@0.1.0"
+        }
+      }
+    },
     "typo/count-up": {
       "latest": "1.0.0",
       "versions": {
@@ -1404,6 +1464,201 @@
           "path": "packages/typo/count-up",
           "sha256": "188ab7e11e971ba9014cfa67b9d1ee0cde1574f3ed55d8482d9b90db8215a93c",
           "tag": "typo/count-up@1.0.0"
+        }
+      }
+    },
+    "typo/fade-in": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "b55816319d9841b762701c5efdc8abc08802f0b3e92eb69b907c51b02106430d",
+            "lumix.json": "13a0851ce476775655387f94d93c2f5db7bd0caad5fd90445d80ee95358c476f",
+            "preview.png": "73d9a1c9b1bdd3f2a11ce10bd58f8cd5a1a4224f0336492671d7ce925360e843"
+          },
+          "path": "packages/typo/fade-in",
+          "sha256": "e0b39a12e8342aada7e258a4e1acf272540773ff7b8dc8ee082abfe845c599f5",
+          "tag": "typo/fade-in@0.1.0"
+        }
+      }
+    },
+    "typo/fall-out": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "143fe11a7a0a7c829fb12bde7da5eea2b800b753df8fc9185eff81865cb5dcee",
+            "lumix.json": "1aeb78f5c2bb8a577e13b558a343d842b01835840684a617b5077e02b5e93fc6",
+            "preview.png": "ca620b4c2fa22c48a4f42b163b44106f18350fe86bab2f0fa54e65a4670b0a2a"
+          },
+          "path": "packages/typo/fall-out",
+          "sha256": "d3f040c02f7def129751defaf678f906ec6373e1e194296b398539621d2be60f",
+          "tag": "typo/fall-out@0.1.0"
+        }
+      }
+    },
+    "typo/glitch": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "c9aed0a73b5ee6b538c063a3fe05fc9bbcb628f48a9bf152f7e41f01fc48075b",
+            "lumix.json": "54b46908da86905dbedb458fd302c52a3654227c3d2ebc5a220d095a55a16749",
+            "preview.png": "a5e713355fc6230efc3f03809fbddde6d5f7c8383d631789c94e31b4b61abcf9"
+          },
+          "path": "packages/typo/glitch",
+          "sha256": "801c0714f2d032c0f152129bb5f9b243bf50f1f7c56cf009d32fd7a2838c44ea",
+          "tag": "typo/glitch@0.1.0"
+        }
+      }
+    },
+    "typo/gradient-flow": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "020857cca6a67574c8cb7ffc4c982821dd45894d2537951f85e24c4a5030fb18",
+            "lumix.json": "8455aeb4c022ffee4f4c3ae1a118a12cf78c0ae1825add68ca439e35cf100ad7",
+            "preview.png": "79098fe07390354a3e5c050377c757b5508953a8effc7dc91d0684801d75aaf5"
+          },
+          "path": "packages/typo/gradient-flow",
+          "sha256": "522988bda3649fd43bb11b38225e39189b2429410076410bf9f976da630ff845",
+          "tag": "typo/gradient-flow@0.1.0"
+        }
+      }
+    },
+    "typo/hop-color": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "942ecc684338be0db1c7504e6c85054bab3ca5b8b8ba15b14739b57d0cd25684",
+            "lumix.json": "1adc88d27585123f1cf517c4cbcafa8367864fe532e53eddb448cf61cab873ed",
+            "preview.png": "c84e4bc8e57ee2047a95892f446aec0e075156a988bcff5dd273854166436acc"
+          },
+          "path": "packages/typo/hop-color",
+          "sha256": "6c2611079ce107146ef3ae46d00255924f03620ebe2422293e2f735902d426b0",
+          "tag": "typo/hop-color@0.1.0"
+        }
+      }
+    },
+    "typo/rainbow": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "23afa6e38a46b3c7dc7c8e3fcd9b46ad62ab0fbc6a41895531866c79d7d39b14",
+            "lumix.json": "45ccc065318adf0930f31cd2a78991d80155553b13bea88293286f30c816251d",
+            "preview.png": "e13c8623835930228f470860de59e370d4337bbc21253adf56cc2e32f78ba73f"
+          },
+          "path": "packages/typo/rainbow",
+          "sha256": "66e486142b215c28321b8ade54d3e515c359230047aef476817cb7b8304a9b81",
+          "tag": "typo/rainbow@0.1.0"
+        }
+      }
+    },
+    "typo/scan-bar": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "87ea1d947931f8d3403422bf259630b667faeb488b5b582afcff5bcc307af13b",
+            "lumix.json": "50946fe332f0346187e12db0e252ca3db80a64fa8c0c0b456689ad5761c2437a",
+            "preview.png": "4ff8ad35d0467c9d8ec8624bd08da0667cd743a372b943a9b1c3d46eef5a2b9e"
+          },
+          "path": "packages/typo/scan-bar",
+          "sha256": "f160594456e72bc2a80656027bdc87ef1b844e68fc8587e77d3729e50425374b",
+          "tag": "typo/scan-bar@0.1.0"
+        }
+      }
+    },
+    "typo/shimmer": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "49d76707371c8b76368a222ccdd354f04a7c8d03f96ef9a43ec85696390892d0",
+            "lumix.json": "7a95013303ffb0bc4fbe81a3d4a8d0b428f5bbda8c1fb5ec377f11f5993f20b3",
+            "preview.png": "060aa7dde6d7388d4eef6cb805371b39e55dd718ff643333499de449b27c3506"
+          },
+          "path": "packages/typo/shimmer",
+          "sha256": "e942cccd9bd21238662dddb3bd6b97aea2c9592e30e7bacd5a44392031e9003c",
+          "tag": "typo/shimmer@0.1.0"
+        }
+      }
+    },
+    "typo/slide-in": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "54aee3304f36262669726c627bf39a8fc90ae5badbcbe6b1f43742d5c4778860",
+            "lumix.json": "8046356f9d4a681571a97cdea8a6935e3150b0fd39bd7c4d277a184fa496e2bb",
+            "preview.png": "1035a94a56490b672227ff5449ad867f3a8f6649479aeefb2201e08c4a6e93ef"
+          },
+          "path": "packages/typo/slide-in",
+          "sha256": "ef71c6d589bfa2d49fecce0a7b061fcc8d149fd5faf7e8c25b18ed288c847bdd",
+          "tag": "typo/slide-in@0.1.0"
+        }
+      }
+    },
+    "typo/slot-digits": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "301070daf4fa56afb861ef8fdf3e9f5b2f56b74b30f84d9a962a38941dc8c304",
+            "lumix.json": "a08d03a63ab73ed31d8f97501f9ead7df8a706c82173ed0456e78a5ab1acf8d9",
+            "preview.png": "5c4afff4de40403555cb31c6db520904b1b17402b62377a848ca1aca50a468d4"
+          },
+          "path": "packages/typo/slot-digits",
+          "sha256": "0d9844f6dbfe8cb05f85528c0403efba33d32ec5da0f8b9135583d3169eab376",
+          "tag": "typo/slot-digits@0.1.0"
+        }
+      }
+    },
+    "typo/spread": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "b793d438e66ac8b46c92e28f510b9825d79c448ebec46440016a8bf270255293",
+            "lumix.json": "0be41bb204f044fadb0c86f4b34dc5d46d48504fef1faed66bd78ae7bee71e69",
+            "preview.png": "2e9c7fe2de42300092c3022f532ff09ccefe19f7a04d756af7294d7eda649798"
+          },
+          "path": "packages/typo/spread",
+          "sha256": "01a484cfa2a7a7ec1a48625f6508edf303760a44c5c5b4eb5c651e56ae9eb5c4",
+          "tag": "typo/spread@0.1.0"
+        }
+      }
+    },
+    "typo/sway": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "a48196c7be11e02112a8d2213a3f2fae4ba961a8e41ae19d439bff9726ff9dd3",
+            "lumix.json": "9b5ae1804d89b6109321f95afde4c6a375f7ffe3b706ec5c0936eb4f95fc2e0d",
+            "preview.png": "d9badda0c1c215273d198863cad57337a0e341f7ffd798700e220adcce46f76b"
+          },
+          "path": "packages/typo/sway",
+          "sha256": "f240abfa396d33ae9629add58b99e9a5209c01e80ba623fe8d18cdb573be56a7",
+          "tag": "typo/sway@0.1.0"
+        }
+      }
+    },
+    "typo/twinkle": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "9e90df8c80c0cf2441affa2e534466c994b2e2aae444b7ba58dad5c15617ebf8",
+            "lumix.json": "23c927e5641e4ebc53d8d53b75a819f612ae2d33e3ce6010cfb060f1f0fd863e",
+            "preview.png": "81605cd6f879c15609745d1e3f25816811b2425d5d844a6ee52c1bb256853ff0"
+          },
+          "path": "packages/typo/twinkle",
+          "sha256": "d5b7d6cb65d530f5aa87ed224e5552aefaec7e60fd4bce1cf4824743f31c3f98",
+          "tag": "typo/twinkle@0.1.0"
         }
       }
     },
@@ -1422,6 +1677,36 @@
         }
       }
     },
+    "typo/typing": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "1a27414318ff80f580a9d52b994a8275c8da64a2f74d2ce909e1df44adddc601",
+            "lumix.json": "047f77e1f406d76ce960cb02701bb486b1c38a2024e639d14a4d6e3ff2587ee5",
+            "preview.png": "09fdc432dcffb83026bd8c950c3388197aef4234be4f056791444c0648a6ca18"
+          },
+          "path": "packages/typo/typing",
+          "sha256": "15872713f6ff829877692132ae9f5ecc38336d717a2e4d315c5a271279f33ee7",
+          "tag": "typo/typing@0.1.0"
+        }
+      }
+    },
+    "typo/underline": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "26e8ecda19a619df00944815a0d422c6cad19b1c6ce08d037d5da10638147627",
+            "lumix.json": "0b23f5e5bbf5cdead766dacbc80530b188bb2a804f71655ead78b4bcef024753",
+            "preview.png": "a10fc4862816fcead73ddaa65048d3e2865694c6d146f5688e407e0f3ec498df"
+          },
+          "path": "packages/typo/underline",
+          "sha256": "d6438e889109807ac09d7bc3941ea8e7a3568e27aa579a2fae86b455f294043a",
+          "tag": "typo/underline@0.1.0"
+        }
+      }
+    },
     "typo/wave": {
       "latest": "1.0.0",
       "versions": {
@@ -1433,6 +1718,21 @@
           "path": "packages/typo/wave",
           "sha256": "5e173408afc23db1d6c8867e41c4aedaa54516694de2186541ef44595bb75c9f",
           "tag": "typo/wave@1.0.0"
+        }
+      }
+    },
+    "typo/zipper": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "027a6bf9e31119d2f4a50024d6452bc51aa5096280ae0e29180a189826acc4be",
+            "lumix.json": "53ec155d4c3e8e6d045fe3d9aa0d3b33c8cb87b1d5da9249c94ff10250460a78",
+            "preview.png": "3a22447e4a7d88b900b60b4f2074556b72cf8541e5319cf991c90e0a59dc0ed8"
+          },
+          "path": "packages/typo/zipper",
+          "sha256": "647c2a995a846e84e2aa44a7b3debe14559c7e494cb98d7abeacf1edd30eab87",
+          "tag": "typo/zipper@0.1.0"
         }
       }
     }

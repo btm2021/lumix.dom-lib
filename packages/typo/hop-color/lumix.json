@@ -1,0 +1,24 @@
+{
+  "name": "typo/hop-color",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Letters take an accent colour one at a time along the line, the one just passed fading back",
+  "script": "index.djs",
+  "native": [],
+  "register": {
+    "kind": "text-effect",
+    "name": "hop-color",
+    "functions": [
+      "hopcolor_add",
+      "hopcolor_setup",
+      "hopcolor_step"
+    ],
+    "step": "hopcolor_step"
+  },
+  "cost": {
+    "card_vm_steps_max": 8,
+    "scene_pdp_bytes": 1968,
+    "scene_dpv_bytes": 1276,
+    "measured": "packages/TESTS/run.py 2026-12-17, dpv_play (card dp + script VM on the host), 1000 frames, typo-hop-color.dom"
+  }
+}

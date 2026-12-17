@@ -1,0 +1,32 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/zipper: Letters slide in alternately from above and below like a zipper, hold, fade out, loop.
+     marks: 29 151 258 -->
+<description>
+template: {id: test-typo-zipper, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="c0" rect="61,22,6,8"><text id="w0" style="color: #ffd040">M</text></div>
+<div id="c1" rect="69,22,6,8"><text id="w1" style="color: #ffd040">O</text></div>
+<div id="c3" rect="85,22,6,8"><text id="w3" style="color: #ffd040">C</text></div>
+<div id="c4" rect="93,22,6,8"><text id="w4" style="color: #ffd040">U</text></div>
+<div id="c5" rect="101,22,6,8"><text id="w5" style="color: #ffd040">A</text></div>
+<div id="c7" rect="117,22,6,8"><text id="w7" style="color: #ffd040">7</text></div>
+<div id="c8" rect="125,22,6,8"><text id="w8" style="color: #ffd040">H</text></div>
+<div id="cap" rect="0,46,192,8"><text id="cp" style="color: #3a5a7a; text-align: center">typo/zipper</text></div>
+</scene>
+<script>
+import { zipper_add, zipper_setup, zipper_step } from "typo/zipper";
+function init() {
+  zipper_add(#w0);
+  zipper_add(#w1);
+  zipper_add(#w3);
+  zipper_add(#w4);
+  zipper_add(#w5);
+  zipper_add(#w7);
+  zipper_add(#w8);
+  zipper_setup(70ms, 500ms, 3s, 16);
+}
+function update(dt: time) { zipper_step(dt); }
+</script>

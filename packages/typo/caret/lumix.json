@@ -1,0 +1,24 @@
+{
+  "name": "typo/caret",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A blinking text caret (a bar element) with soft ramps; caret_move(x) repositions it",
+  "script": "index.djs",
+  "native": [],
+  "register": {
+    "kind": "text-effect",
+    "name": "caret",
+    "functions": [
+      "caret_setup",
+      "caret_step",
+      "caret_move"
+    ],
+    "step": "caret_step"
+  },
+  "cost": {
+    "card_vm_steps_max": 0,
+    "scene_pdp_bytes": 1088,
+    "scene_dpv_bytes": 492,
+    "measured": "packages/TESTS/run.py 2026-12-17, dpv_play (card dp + script VM on the host), 1000 frames, typo-caret.dom"
+  }
+}

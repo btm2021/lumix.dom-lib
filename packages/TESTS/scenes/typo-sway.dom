@@ -1,0 +1,28 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/sway: Letters sway sideways in a travelling sine wave (horizontal counterpart of typo/wave).
+     marks: 30 100 300 -->
+<description>
+template: {id: test-typo-sway, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="c0" rect="73,22,6,8"><text id="w0" style="color: #a0ff80">L</text></div>
+<div id="c1" rect="81,22,6,8"><text id="w1" style="color: #a0ff80">A</text></div>
+<div id="c2" rect="89,22,6,8"><text id="w2" style="color: #a0ff80">C</text></div>
+<div id="c4" rect="105,22,6,8"><text id="w4" style="color: #a0ff80">L</text></div>
+<div id="c5" rect="113,22,6,8"><text id="w5" style="color: #a0ff80">U</text></div>
+<div id="cap" rect="0,46,192,8"><text id="cp" style="color: #3a5a7a; text-align: center">typo/sway</text></div>
+</scene>
+<script>
+import { sway_add, sway_setup, sway_step } from "typo/sway";
+function init() {
+  sway_add(#w0);
+  sway_add(#w1);
+  sway_add(#w2);
+  sway_add(#w4);
+  sway_add(#w5);
+  sway_setup(3, 1800ms, 45);
+}
+function update(dt: time) { sway_step(dt); }
+</script>
