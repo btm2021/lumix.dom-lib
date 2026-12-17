@@ -1,0 +1,66 @@
+<!-- dom 2.0 -->
+<!-- Đếm ngược Tết Đinh Mùi 2027 (mùng 1 = 2027-02-06 00:00) 192x64. Số ngày : giờ : phút : giây 7 đoạn trên canvas
+     (lumix/countdown cd_date, cd_days; giờ:phút:giây tách bằng lumix/format fmt_cd_*, vẽ bằng clk_seg2 của lumix/clock);
+     tiêu đề thở sáng và đổi màu vàng-đỏ (lumix/text tx_breathe_a / tx_blend); tới giờ: số tắt, hiện "Chúc Mừng Năm Mới".
+     Hạt "fireworks" nổ phía sau, "lixi" rơi hai bên. -->
+<description>
+template: {id: example-dem-nguoc-tet, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, example"
+</description>
+<scene size="192x64">
+<particles id="phao" preset="fireworks" rect="0,0,192,64" seed="5"/>
+<div id="r0" rect="0,0,192,13"><text id="tieude" style="font-family: pixel8; color: #ffd040; text-align: center">TẾT ĐINH MÙI 2027</text></div>
+<div id="so" rect="22,14,148,24"><canvas id="cv"></canvas></div>
+<div id="n1" rect="22,38,29,13"><text id="lb1" style="font-family: pixel8; color: #ff8060; text-align: center">Ngày</text></div>
+<div id="n2" rect="61,38,29,13"><text id="lb2" style="font-family: pixel8; color: #ff8060; text-align: center">Giờ</text></div>
+<div id="n3" rect="100,38,29,13"><text id="lb3" style="font-family: pixel8; color: #ff8060; text-align: center">Phút</text></div>
+<div id="n4" rect="139,38,31,13"><text id="lb4" style="font-family: pixel8; color: #ff8060; text-align: center">Giây</text></div>
+<div id="r5" rect="0,51,192,13"><text id="ngay" style="font-family: pixel8; color: #c0c0c0; text-align: center">Mùng 1 Tết: 06/02/2027</text></div>
+<div id="r6" rect="0,20,192,13"><text id="chuc" style="font-family: pixel8; color: #ffd040; text-align: center; opacity: 0">Chúc Mừng Năm Mới!</text></div>
+<particles id="lx1" preset="lixi" rect="0,14,22,50" count="5" seed="21"/>
+<particles id="lx2" preset="lixi" rect="170,14,22,50" count="5" seed="22"/>
+<script for="cv">
+import { cd_date, cd_tick, cd_left, cd_days, cd_done } from "lumix/countdown";
+import { fmt_cd_hours, fmt_cd_mins, fmt_cd_secs } from "lumix/format";
+import { clk_seg2, clk_colon } from "lumix/clock";
+let tet = 0;
+let dd = 0;
+let left = 0;
+let xong = false;
+function init() { tet = cd_date(20270206, 0); }
+function update(dt: time) {
+  cd_tick(dt);
+  dd = cd_days(tet);
+  left = max(0, cd_left(tet)) % 86400 * 1000;   // cd_left_ms() = giây x 1000 tràn int sau 24,8 ngày
+  xong = cd_done(tet);
+}
+function draw() {
+  clear(#000000);
+  if (xong) { return; }
+  clk_seg2(0, 0, min(99, dd), 13, 22, 3, 3, #ff4040);
+  clk_seg2(39, 0, fmt_cd_hours(left), 13, 22, 3, 3, #ffd040);
+  clk_colon(71, 0, 3, 22, #ffd040);
+  clk_seg2(78, 0, fmt_cd_mins(left), 13, 22, 3, 3, #ffd040);
+  clk_colon(110, 0, 3, 22, #ffd040);
+  clk_seg2(117, 0, fmt_cd_secs(left), 13, 22, 3, 3, #ffffff);
+}
+</script>
+</scene>
+<script>
+import { tx_start, tx_step, tx_breathe_a, tx_blend, TX_NONE, TX_BREATHE } from "lumix/text";
+import { cd_date, cd_tick, cd_done, cd_just_done } from "lumix/countdown";
+let tet = 0;
+function init() { tx_start(1, TX_NONE, TX_BREATHE, 0ms, 50ms); tet = cd_date(20270206, 0); }
+function update(dt: time) {
+  tx_step(dt);
+  cd_tick(dt);
+  #tieude.alpha = tx_breathe_a(90);
+  #tieude.color = tx_blend(#ffd040, #ff3030);
+  if (cd_done(tet)) {
+    #chuc.alpha = tx_breathe_a(140);
+    #chuc.color = tx_blend(#ffd040, #ff3030);
+    if (cd_just_done(tet)) { #lb1.alpha = 0; #lb2.alpha = 0; #lb3.alpha = 0; #lb4.alpha = 0; }
+  }
+}
+</script>

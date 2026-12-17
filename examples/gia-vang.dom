@@ -1,0 +1,80 @@
+<!-- dom 2.0 -->
+<!-- Bảng giá vàng 192x64. Viền vàng chạy (border/rainbow, Wheel.gold); tiêu đề "GIA VANG SJC" nảy vào từng chữ rồi
+     chạy gradient vàng (lumix/text trên canvas, font 5x7 ASCII); giá Mua vào / Bán ra đếm nhảy định dạng VND (tx_count + vnd()),
+     mỗi 6 s đổi theo bảng biến động có sẵn, mũi tên tăng/giảm (lumix/icon, màu Ink của lumix/shape) và màu giá theo chiều;
+     hạt "coins" rơi ở góc phải dưới. Chữ tiếng Việt chỉ ở phần tử <text> (pixel8). -->
+<description>
+template: {id: example-gia-vang, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, example"
+</description>
+<scene size="192x64">
+<div id="khung" rect="0,0,192,64"><canvas id="bd"></canvas></div>
+<div id="tieude" rect="3,3,186,10"><canvas id="tt"></canvas></div>
+<div id="l1" rect="6,15,56,13"><text id="lmua" style="font-family: pixel8; color: #c0c0c0">Mua vào</text></div>
+<div id="v1" rect="64,15,100,13"><text id="mua" style="font-family: pixel8; color: #ffd040">00.000.000</text></div>
+<div id="l2" rect="6,29,56,13"><text id="lban" style="font-family: pixel8; color: #c0c0c0">Bán ra</text></div>
+<div id="v2" rect="64,29,100,13"><text id="ban" style="font-family: pixel8; color: #ffd040">00.000.000</text></div>
+<div id="mt" rect="170,17,12,26"><canvas id="ar"></canvas></div>
+<div id="l3" rect="6,46,116,13"><text id="dvt" style="font-family: pixel8; color: #808080">đồng / lượng</text></div>
+<particles id="xu" preset="coins" rect="124,44,64,17" count="10" seed="7"/>
+<script for="bd">
+import { setup, step, paint, Wheel } from "border/rainbow";
+function init() { setup(bd.w, bd.h, 2, 24, 4000, int(Wheel.gold)); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>
+<script for="tt" budget="12000">
+import { tx_start, tx_shape, tx_step, tx_on, tx_dx, tx_dy, tx_col, TX_BOUNCE, TX_GRADIENT } from "lumix/text";
+let s: str(16) = "GIA VANG SJC";
+function init() { tx_shape(8, 2, 1500ms); tx_start(len(s), TX_BOUNCE, TX_GRADIENT, 70ms, 500ms); }
+function update(dt: time) { tx_step(dt); }
+function draw() {
+  clear(#000000);
+  let x = 57;
+  for (i in 0..16) {
+    if (i >= len(s)) { break; }
+    if (tx_on(i)) { text(x + tx_dx(i), 1 + tx_dy(i), sub(s, i, 1), tx_col(i, #ffe060, #ff8000)); }
+    x += text_width(sub(s, i, 1));
+  }
+}
+</script>
+<script for="ar">
+import { tx_count_start, tx_count, tx_step, tx_count_done } from "lumix/text";
+import { Icon, icon8 } from "lumix/icon";
+import { Ink } from "lumix/shape";
+const SPREAD = 1500000;
+let delta: int[8] = [300000, -200000, 500000, 150000, -450000, -100000, 250000, -350000];
+let gia = 84500000;
+let k = 0;
+let t = 0;
+let dir = 0;
+function init() { tx_count_start(0, gia, 2500ms); }
+function update(dt: time) {
+  t += int(dt);
+  if (t >= 6000) {
+    t -= 6000;
+    let old = gia;
+    gia += delta[k];
+    k = (k + 1) % 8;
+    dir = gia > old ? 1 : -1;
+    tx_count_start(old, gia, 800ms);
+    #ban.color = dir > 0 ? #40ff60 : #ff4040;
+    #mua.color = dir > 0 ? #40ff60 : #ff4040;
+  }
+  tx_step(dt);
+  #ban.text = vnd(tx_count());
+  #mua.text = vnd(max(0, tx_count() - SPREAD));
+  if (tx_count_done() && t > 3000 && dir != 0) {
+    dir = 0;
+    #ban.color = #ffd040;
+    #mua.color = #ffd040;
+  }
+}
+function draw() {
+  clear(#000000);
+  if (dir > 0) { icon8(2, 2, Icon.up, Ink.green, Ink.green); icon8(2, 16, Icon.up, Ink.green, Ink.green); }
+  if (dir < 0) { icon8(2, 2, Icon.down, Ink.red, Ink.red); icon8(2, 16, Icon.down, Ink.red, Ink.red); }
+}
+</script>
+</scene>

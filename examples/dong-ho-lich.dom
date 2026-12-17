@@ -1,0 +1,85 @@
+<!-- dom 2.0 -->
+<!-- Đồng hồ lịch 192x64. Trái: giờ:phút số lật (lumix/clock clk_flip, lật 400 ms; giờ và phút hai canvas để mỗi script dưới 3000 bước rt2),
+     dấu hai chấm nhấp nháy, giây 7 đoạn nhỏ.
+     Phải: icon thời tiết 16 px (lumix/icon; chưa có nguồn thời tiết: nắng 6-18 h, mây ban đêm), nhiệt độ card
+     (lumix/device dev_temp(), "--" khi card không đo được), thứ; dưới: ngày dương và âm lịch (lumix/calendar).
+     Nền: hạt "stars" nhấp nháy (đứng sau mọi thứ; canvas đục che phần của nó). -->
+<description>
+template: {id: example-dong-ho-lich, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, example"
+</description>
+<scene size="192x64">
+<particles id="sao" preset="stars" rect="0,0,192,64" count="40" seed="11"/>
+<div id="dh" rect="4,4,43,38"><canvas id="gh"></canvas></div>
+<div id="dm" rect="47,4,69,38"><canvas id="gm"></canvas></div>
+<div id="tq" rect="122,5,16,16"><canvas id="ic"></canvas></div>
+<div id="r1" rect="142,6,48,13"><text id="nd" max="10" style="font-family: pixel8; color: #80d0ff">--°C</text></div>
+<div id="r2" rect="122,26,68,13"><text id="thu" max="16" style="font-family: pixel8; color: #ffffff">Thứ Hai</text></div>
+<div id="r3" rect="4,48,84,13"><text id="duong" style="font-family: pixel8; color: #ffd040">00/00/0000</text></div>
+<div id="r4" rect="96,48,94,13"><text id="am" max="24" style="font-family: pixel8; color: #ff8060">Âm lịch 00/00</text></div>
+<script for="gh" budget="6000">
+import { clk_tick, clk_flip } from "lumix/clock";
+function update(dt: time) { clk_tick(dt); }
+function draw() {
+  clear(#000000);
+  clk_flip(0, 0, 20, 38, 0, 400, #ffffff, #202838);
+  clk_flip(23, 0, 20, 38, 1, 400, #ffffff, #202838);
+}
+</script>
+<script for="gm" budget="6000">
+import { clk_tick, clk_flip, clk_colon, clk_blink, clk_s, clk_seg2 } from "lumix/clock";
+function update(dt: time) { clk_tick(dt); }
+function draw() {
+  clear(#000000);
+  if (clk_blink()) { clk_colon(2, 0, 4, 38, #ffd040); }
+  clk_flip(9, 0, 20, 38, 2, 400, #ffffff, #202838);
+  clk_flip(32, 0, 20, 38, 3, 400, #ffffff, #202838);
+  clk_seg2(56, 25, clk_s(), 6, 13, 1, 1, #ffd040);
+}
+</script>
+<script for="ic">
+import { Icon, icon16 } from "lumix/icon";
+import { Ink } from "lumix/shape";
+import { dev_hour } from "lumix/device";
+let ngay = true;
+function update(dt: time) { let h = dev_hour(); ngay = h < 0 || (h >= 6 && h < 18); }
+function draw() {
+  clear(#000000);
+  if (ngay) { icon16(0, 0, Icon.sun, Ink.yellow, Ink.orange); } else { icon16(0, 0, Icon.cloud, Ink.white, Ink.gray); }
+}
+</script>
+</scene>
+<script>
+import { cal_tick, cal_changed, cal_ok, cal_y, cal_m, cal_d, cal_wd, cal_ld, cal_lm, cal_leap } from "lumix/calendar";
+import { dev_temp, dev_ok } from "lumix/device";
+let ms = 1000;
+function update(dt: time) {
+  cal_tick();
+  if (cal_changed()) {
+    if (cal_ok()) {
+      switch (cal_wd()) {
+        case 0: #thu.text = "Thứ Hai";
+        case 1: #thu.text = "Thứ Ba";
+        case 2: #thu.text = "Thứ Tư";
+        case 3: #thu.text = "Thứ Năm";
+        case 4: #thu.text = "Thứ Sáu";
+        case 5: #thu.text = "Thứ Bảy";
+        default: #thu.text = "Chủ Nhật";
+      }
+      #duong.text = pad(cal_d(), 2) + "/" + pad(cal_m(), 2) + "/" + str(cal_y());
+      #am.text = cal_lm() > 0 ? "Âm lịch " + pad(cal_ld(), 2) + "/" + pad(cal_lm(), 2) + (cal_leap() ? "N" : "") : "Âm lịch --";
+    } else {
+      #thu.text = "--";
+      #duong.text = "--/--/----";
+      #am.text = "Âm lịch --";
+    }
+  }
+  ms += int(dt);
+  if (ms >= 1000) {
+    ms -= 1000;
+    let t = dev_temp();
+    #nd.text = dev_ok(t) ? str(t) + "°C" : "--°C";
+  }
+}
+</script>
