@@ -3074,6 +3074,3956 @@
    "tag": "border/art-deco@0.1.0"
   },
   {
+   "name": "border/b2-geo-accordion-gates",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Accordion grille segments pivot to meet in a lattice, then retract unevenly around an opaque LED rim.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 11500,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-geo-accordion-gates/preview.png",
+   "tag": "border/b2-geo-accordion-gates@0.1.0"
+  },
+  {
+   "name": "border/b2-geo-barrel-vaults",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Overlapping rib arcs alternately grow out of paired piers on an opaque LED frame.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 11500,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-geo-barrel-vaults/preview.png",
+   "tag": "border/b2-geo-barrel-vaults@0.1.0"
+  },
+  {
+   "name": "border/b2-geo-bone-joints",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Interlocking dog-bone paving joints widen in waves without moving the fixed paving stones on an opaque LED rim.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 11200,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-geo-bone-joints/preview.png",
+   "tag": "border/b2-geo-bone-joints@0.1.0"
+  },
+  {
+   "name": "border/b2-geo-cantilever-braces",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Stepped cantilever brackets lean out over their anchors and withdraw along an opaque LED canvas border.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8100,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-geo-cantilever-braces/preview.png",
+   "tag": "border/b2-geo-cantilever-braces@0.1.0"
+  },
+  {
+   "name": "border/b2-geo-clerestory-panels",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Transom panes illuminate from different mullions as light shifts across a frosted opaque canvas frame.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 9700,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-geo-clerestory-panels/preview.png",
+   "tag": "border/b2-geo-clerestory-panels@0.1.0"
+  },
+  {
+   "name": "border/b2-geo-concave-miter",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Recessed mitre joints shift paired diagonals across the four corners of an opaque LED canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 10200,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-geo-concave-miter/preview.png",
+   "tag": "border/b2-geo-concave-miter@0.1.0"
+  },
+  {
+   "name": "border/b2-geo-coved-corners",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Layered concave channels round towards each corner of an opaque LED frame and brighten in staggered sweeps.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 6600,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-geo-coved-corners/preview.png",
+   "tag": "border/b2-geo-coved-corners@0.1.0"
+  },
+  {
+   "name": "border/b2-geo-cross-vault",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Intersecting ribs on an opaque LED border exchange foreground and background as their junctions travel.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8700,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-geo-cross-vault/preview.png",
+   "tag": "border/b2-geo-cross-vault@0.1.0"
+  },
+  {
+   "name": "border/b2-geo-extruded-diamonds",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Extruded diamond profiles rise with a short asymmetric shadow on an opaque LED rim.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 9100,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-geo-extruded-diamonds/preview.png",
+   "tag": "border/b2-geo-extruded-diamonds@0.1.0"
+  },
+  {
+   "name": "border/b2-geo-fluted-piers",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Fluted columns carry thin travelling highlights across alternating convex grooves at the sides of an opaque LED frame.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8300,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-geo-fluted-piers/preview.png",
+   "tag": "border/b2-geo-fluted-piers@0.1.0"
+  },
+  {
+   "name": "border/b2-geo-folded-awning",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Pleated awning stripes extend from a dry canopy rail on an opaque LED border.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 9700,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-geo-folded-awning/preview.png",
+   "tag": "border/b2-geo-folded-awning@0.1.0"
+  },
+  {
+   "name": "border/b2-geo-folding-shutters",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Panel shutters on an opaque LED frame fold inward and reveal alternating recessed tiles.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 9600,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-geo-folding-shutters/preview.png",
+   "tag": "border/b2-geo-folding-shutters@0.1.0"
+  },
+  {
+   "name": "border/b2-geo-keystone-lintels",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Block lintels compress inward while lit keystones lock each segmented arch on an opaque LED rim.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7600,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-geo-keystone-lintels/preview.png",
+   "tag": "border/b2-geo-keystone-lintels@0.1.0"
+  },
+  {
+   "name": "border/b2-geo-nested-lozenges",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Nested lozenges expand against staggered facets and then pass one inside the other on an opaque LED frame.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8600,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-geo-nested-lozenges/preview.png",
+   "tag": "border/b2-geo-nested-lozenges@0.1.0"
+  },
+  {
+   "name": "border/b2-geo-offset-pediments",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Asymmetric two-part pediments meet over their support marks on an opaque LED border.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 10200,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-geo-offset-pediments/preview.png",
+   "tag": "border/b2-geo-offset-pediments@0.1.0"
+  },
+  {
+   "name": "border/b2-geo-ogee-inlay",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "A double curved moulding inlay changes which portions of each S-curve catch light on an opaque LED rim.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 10100,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-geo-ogee-inlay/preview.png",
+   "tag": "border/b2-geo-ogee-inlay@0.1.0"
+  },
+  {
+   "name": "border/b2-geo-pleated-cornice",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Repeated sloped cornices open their narrow fold marks top-to-bottom along an opaque LED border.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7300,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-geo-pleated-cornice/preview.png",
+   "tag": "border/b2-geo-pleated-cornice@0.1.0"
+  },
+  {
+   "name": "border/b2-geo-purlin-web",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Alternating diagonal web members hand light from one roof beam to the next on an opaque LED border.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8100,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-geo-purlin-web/preview.png",
+   "tag": "border/b2-geo-purlin-web@0.1.0"
+  },
+  {
+   "name": "border/b2-geo-rowhouse-silhouettes",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Tiny house profiles swap lighting between paired doors and roofs on an opaque LED border.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 12200,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-geo-rowhouse-silhouettes/preview.png",
+   "tag": "border/b2-geo-rowhouse-silhouettes@0.1.0"
+  },
+  {
+   "name": "border/b2-geo-slot-labels",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Shop shelf label shapes tuck into sprung slots, with stops that move between slots on an opaque LED border.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 9800,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-geo-slot-labels/preview.png",
+   "tag": "border/b2-geo-slot-labels@0.1.0"
+  },
+  {
+   "name": "border/b2-geo-stacked-plinths",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Flat plinth mouldings extend and retract around fixed bases on an opaque LED frame.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7500,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-geo-stacked-plinths/preview.png",
+   "tag": "border/b2-geo-stacked-plinths@0.1.0"
+  },
+  {
+   "name": "border/b2-geo-stone-ashlar",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Offset stone tiles shift their inset face on alternate courses along an opaque LED frame.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8600,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-geo-stone-ashlar/preview.png",
+   "tag": "border/b2-geo-stone-ashlar@0.1.0"
+  },
+  {
+   "name": "border/b2-geo-terrace-rails",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Orthogonal terrace steps exchange inner and outer rail highlights along an opaque LED border.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7300,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-geo-terrace-rails/preview.png",
+   "tag": "border/b2-geo-terrace-rails@0.1.0"
+  },
+  {
+   "name": "border/b2-geo-threefold-balusters",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Three baluster silhouettes widen in alternating order along an opaque LED frame.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 9300,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-geo-threefold-balusters/preview.png",
+   "tag": "border/b2-geo-threefold-balusters@0.1.0"
+  },
+  {
+   "name": "border/b2-geo-wedge-trim",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Alternating wedge extrusions slide into shallow pockets, then retract from the opaque LED frame edge.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7800,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-geo-wedge-trim/preview.png",
+   "tag": "border/b2-geo-wedge-trim@0.1.0"
+  },
+  {
+   "name": "border/b2-nature-anemone-sweep",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Small anemones curl their fingers inward then sweep outward across an opaque LED border.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 6700,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-nature-anemone-sweep/preview.png",
+   "tag": "border/b2-nature-anemone-sweep@0.1.0"
+  },
+  {
+   "name": "border/b2-nature-aurora-folds",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Hinged aurora folds unfurl from the top and close from the bottom of an opaque LED frame.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8200,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-nature-aurora-folds/preview.png",
+   "tag": "border/b2-nature-aurora-folds@0.1.0"
+  },
+  {
+   "name": "border/b2-nature-autumn-imprints",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Amber leaf silhouettes settle into a band and reveal their darker veins before lifting on an opaque LED frame.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 11800,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-nature-autumn-imprints/preview.png",
+   "tag": "border/b2-nature-autumn-imprints@0.1.0"
+  },
+  {
+   "name": "border/b2-nature-drizzle-runoff",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Paired raindrop beads merge down side channels and feed ripples at the foot of an opaque LED frame.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8200,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-nature-drizzle-runoff/preview.png",
+   "tag": "border/b2-nature-drizzle-runoff@0.1.0"
+  },
+  {
+   "name": "border/b2-nature-dust-eddies",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Wind eddies spiral before shedding a thin tail that slides along an opaque LED border.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 9800,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-nature-dust-eddies/preview.png",
+   "tag": "border/b2-nature-dust-eddies@0.1.0"
+  },
+  {
+   "name": "border/b2-nature-fiddlehead-release",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Curled young fern tips extend from short stems and unfold in opposite pairs on an opaque LED border.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 10400,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-nature-fiddlehead-release/preview.png",
+   "tag": "border/b2-nature-fiddlehead-release@0.1.0"
+  },
+  {
+   "name": "border/b2-nature-frost-ferns",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Frost branches grow in stages from seeded points, then recede in place on an opaque LED frame.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 13200,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-nature-frost-ferns/preview.png",
+   "tag": "border/b2-nature-frost-ferns@0.1.0"
+  },
+  {
+   "name": "border/b2-nature-germination",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Seeds sprout paired leaves in a moving sequence of growth and rest on an opaque LED border.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 9600,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-nature-germination/preview.png",
+   "tag": "border/b2-nature-germination@0.1.0"
+  },
+  {
+   "name": "border/b2-nature-glacial-cracks",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Glacial blue seams split and refreeze in overlapping tiles on the rim of an opaque LED canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 11600,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-nature-glacial-cracks/preview.png",
+   "tag": "border/b2-nature-glacial-cracks@0.1.0"
+  },
+  {
+   "name": "border/b2-nature-harvest-wheat",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Paired kernels sway on staggered wheat stalks bending with a travelling gust on an opaque LED canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7600,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-nature-harvest-wheat/preview.png",
+   "tag": "border/b2-nature-harvest-wheat@0.1.0"
+  },
+  {
+   "name": "border/b2-nature-heat-refraction",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Heat haze displaces edge dashes and their mirage reflections in opposite directions on an opaque LED canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8800,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-nature-heat-refraction/preview.png",
+   "tag": "border/b2-nature-heat-refraction@0.1.0"
+  },
+  {
+   "name": "border/b2-nature-horizon-dawn",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "A sun climbs above the lower border and warms stepped horizon strips on an opaque LED canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 10400,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-nature-horizon-dawn/preview.png",
+   "tag": "border/b2-nature-horizon-dawn@0.1.0"
+  },
+  {
+   "name": "border/b2-nature-lunar-phases",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Eight moons wax and wane against sparse crescent reflections along the edges of an opaque LED canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 10100,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-nature-lunar-phases/preview.png",
+   "tag": "border/b2-nature-lunar-phases@0.1.0"
+  },
+  {
+   "name": "border/b2-nature-mangrove-tides",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Stilt roots appear and disappear through a rising grid of tidewater on an opaque LED border.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 14000,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-nature-mangrove-tides/preview.png",
+   "tag": "border/b2-nature-mangrove-tides@0.1.0"
+  },
+  {
+   "name": "border/b2-nature-petal-unfurl",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Five petals open from each edge bud, then rotate into a folded silhouette on an opaque LED canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 9100,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-nature-petal-unfurl/preview.png",
+   "tag": "border/b2-nature-petal-unfurl@0.1.0"
+  },
+  {
+   "name": "border/b2-nature-sand-drift",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Low wind-shaped ridges shed bright grains across the rim of an opaque LED canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 9400,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-nature-sand-drift/preview.png",
+   "tag": "border/b2-nature-sand-drift@0.1.0"
+  },
+  {
+   "name": "border/b2-nature-seismic-strata",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Stacked geological strata slide across short fault lines at different speeds on an opaque LED rim.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7500,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-nature-seismic-strata/preview.png",
+   "tag": "border/b2-nature-seismic-strata@0.1.0"
+  },
+  {
+   "name": "border/b2-nature-shell-ribs",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Closely spaced shell ribs brighten from each hinge as the shell opens in profile on an opaque LED frame.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 12000,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-nature-shell-ribs/preview.png",
+   "tag": "border/b2-nature-shell-ribs@0.1.0"
+  },
+  {
+   "name": "border/b2-nature-shoal-turn",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Three small fish shoals turn as a group, fork their tails and regroup around an opaque LED frame.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 10200,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-nature-shoal-turn/preview.png",
+   "tag": "border/b2-nature-shoal-turn@0.1.0"
+  },
+  {
+   "name": "border/b2-nature-solar-prominence",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Fiery arc pairs rise and collapse around fixed sunspots on an opaque LED frame.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 6800,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-nature-solar-prominence/preview.png",
+   "tag": "border/b2-nature-solar-prominence@0.1.0"
+  },
+  {
+   "name": "border/b2-nature-spillway-veils",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "A fall divides into ribbons down both sides, then fans into two shallow basins on an opaque LED frame.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 6600,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-nature-spillway-veils/preview.png",
+   "tag": "border/b2-nature-spillway-veils@0.1.0"
+  },
+  {
+   "name": "border/b2-nature-stone-skips",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Pebbles skip in three small arcs, leaving widening dimples along the foot of an opaque LED canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 9800,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-nature-stone-skips/preview.png",
+   "tag": "border/b2-nature-stone-skips@0.1.0"
+  },
+  {
+   "name": "border/b2-nature-swell-foam",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Breaking swells curl into scattered foam cells and retreat along the bottom of an opaque LED border.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 11200,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-nature-swell-foam/preview.png",
+   "tag": "border/b2-nature-swell-foam@0.1.0"
+  },
+  {
+   "name": "border/b2-nature-vine-tendrils",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Climbing vine hooks coil in alternate directions past small fixed nodes on an opaque LED rim.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 10800,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-nature-vine-tendrils/preview.png",
+   "tag": "border/b2-nature-vine-tendrils@0.1.0"
+  },
+  {
+   "name": "border/b2-nature-wind-rosettes",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Small vane rosettes tilt in gusts travelling around the rim of an opaque LED canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 9000,
+     "min": 3600,
+     "max": 18000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "theme",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bảng màu",
+     "options": [
+      "signature",
+      "amber",
+      "ice"
+     ]
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, period: int, theme: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-nature-wind-rosettes/preview.png",
+   "tag": "border/b2-nature-wind-rosettes@0.1.0"
+  },
+  {
+   "name": "border/b2-orn-arabesque-key",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Handed key ornaments weave out-of-phase along two fine rules, like shallow embossed filigree.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "gilt-paper",
+      "wine-velvet",
+      "ivory-sage",
+      "lavender-silver"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8500,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-orn-arabesque-key/preview.png",
+   "tag": "border/b2-orn-arabesque-key@0.1.0"
+  },
+  {
+   "name": "border/b2-orn-bead-and-reel",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Stately bead-and-reel links alternate short pearls and tiny reels with an independent traveling highlight.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "gilt-paper",
+      "wine-velvet",
+      "ivory-sage",
+      "lavender-silver"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7100,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-orn-bead-and-reel/preview.png",
+   "tag": "border/b2-orn-bead-and-reel@0.1.0"
+  },
+  {
+   "name": "border/b2-orn-brass-champagne",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "A precious brass loop opens and closes across selected cells while two outer rules stay softly lit.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "gilt-paper",
+      "wine-velvet",
+      "ivory-sage",
+      "lavender-silver"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7100,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-orn-brass-champagne/preview.png",
+   "tag": "border/b2-orn-brass-champagne@0.1.0"
+  },
+  {
+   "name": "border/b2-orn-cameo-brocade",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Small cameo medallions take turns revealing a thin inner outline beneath a heavier brocade edge.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "gilt-paper",
+      "wine-velvet",
+      "ivory-sage",
+      "lavender-silver"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 9100,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-orn-cameo-brocade/preview.png",
+   "tag": "border/b2-orn-cameo-brocade@0.1.0"
+  },
+  {
+   "name": "border/b2-orn-ceramic-slip",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Uneven ceramic segments brighten by rank, leaving grout gaps and a taller centre piece in every group.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 3,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "gilt-paper",
+      "wine-velvet",
+      "ivory-sage",
+      "lavender-silver"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8300,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-orn-ceramic-slip/preview.png",
+   "tag": "border/b2-orn-ceramic-slip@0.1.0"
+  },
+  {
+   "name": "border/b2-orn-damask-scroll",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "A dim damask stripe gathers light into mirrored curls without covering the sign interior.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "gilt-paper",
+      "wine-velvet",
+      "ivory-sage",
+      "lavender-silver"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7400,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-orn-damask-scroll/preview.png",
+   "tag": "border/b2-orn-damask-scroll@0.1.0"
+  },
+  {
+   "name": "border/b2-orn-embroidered-dots",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "A sewn pattern keeps fine parallel threads while alternating rows of knot dots drift past one another.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 2,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "gilt-paper",
+      "wine-velvet",
+      "ivory-sage",
+      "lavender-silver"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7000,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-orn-embroidered-dots/preview.png",
+   "tag": "border/b2-orn-embroidered-dots@0.1.0"
+  },
+  {
+   "name": "border/b2-orn-gilt-brackets",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Gilt corner brackets breathe in length while their shadows and a slim middle rule remain stable.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "gilt-paper",
+      "wine-velvet",
+      "ivory-sage",
+      "lavender-silver"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8200,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-orn-gilt-brackets/preview.png",
+   "tag": "border/b2-orn-gilt-brackets@0.1.0"
+  },
+  {
+   "name": "border/b2-orn-gold-leaf-deckle",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Irregular brass flakes crowd a shifting deckled edge while the rest of the canvas stays unmarked.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "gilt-paper",
+      "wine-velvet",
+      "ivory-sage",
+      "lavender-silver"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7200,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-orn-gold-leaf-deckle/preview.png",
+   "tag": "border/b2-orn-gold-leaf-deckle@0.1.0"
+  },
+  {
+   "name": "border/b2-orn-guilloche-paper",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Two narrow serpentine ribbons cross on a paper-like edge, varying intensity at the point of crossing.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 3,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "gilt-paper",
+      "wine-velvet",
+      "ivory-sage",
+      "lavender-silver"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7800,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-orn-guilloche-paper/preview.png",
+   "tag": "border/b2-orn-guilloche-paper@0.1.0"
+  },
+  {
+   "name": "border/b2-orn-heirloom-jewel",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Small jewellery settings take turns revealing their inner cuts, keeping an open band for the sign copy.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 3,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "gilt-paper",
+      "wine-velvet",
+      "ivory-sage",
+      "lavender-silver"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 9300,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-orn-heirloom-jewel/preview.png",
+   "tag": "border/b2-orn-heirloom-jewel@0.1.0"
+  },
+  {
+   "name": "border/b2-orn-jharokha-arch",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Repeated shallow carved balconies shift inset light behind bold, stationary jambs along the edge.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 3,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "gilt-paper",
+      "wine-velvet",
+      "ivory-sage",
+      "lavender-silver"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8400,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-orn-jharokha-arch/preview.png",
+   "tag": "border/b2-orn-jharokha-arch@0.1.0"
+  },
+  {
+   "name": "border/b2-orn-kintsugi-join",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "A broken ceramic frame pulses at stepped gilt repair seams instead of highlighting the whole surface.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "gilt-paper",
+      "wine-velvet",
+      "ivory-sage",
+      "lavender-silver"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 9300,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-orn-kintsugi-join/preview.png",
+   "tag": "border/b2-orn-kintsugi-join@0.1.0"
+  },
+  {
+   "name": "border/b2-orn-lace-knots",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Paired half knots tighten and loosen, trading a single pearl accent between upper and lower stitches.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 2,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "gilt-paper",
+      "wine-velvet",
+      "ivory-sage",
+      "lavender-silver"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8300,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-orn-lace-knots/preview.png",
+   "tag": "border/b2-orn-lace-knots@0.1.0"
+  },
+  {
+   "name": "border/b2-orn-marquetry-facets",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Wood-inlay facets change one face at a time in a row of narrow geometric lozenges.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "gilt-paper",
+      "wine-velvet",
+      "ivory-sage",
+      "lavender-silver"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 9200,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-orn-marquetry-facets/preview.png",
+   "tag": "border/b2-orn-marquetry-facets@0.1.0"
+  },
+  {
+   "name": "border/b2-orn-opera-cartouche",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Four corner blocks fold inward around a fine central cartouche with a slowly trading gold inlay.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "gilt-paper",
+      "wine-velvet",
+      "ivory-sage",
+      "lavender-silver"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 6500,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-orn-opera-cartouche/preview.png",
+   "tag": "border/b2-orn-opera-cartouche@0.1.0"
+  },
+  {
+   "name": "border/b2-orn-paper-emboss",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Two thin pressed-paper rules meet raised, changing lozenges and keep the wider field free of decoration.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 2,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "gilt-paper",
+      "wine-velvet",
+      "ivory-sage",
+      "lavender-silver"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 9100,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-orn-paper-emboss/preview.png",
+   "tag": "border/b2-orn-paper-emboss@0.1.0"
+  },
+  {
+   "name": "border/b2-orn-pearl-string",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Pearls of offset sizes hang on a thin strand and catch one moving glint at a time.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 2,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "gilt-paper",
+      "wine-velvet",
+      "ivory-sage",
+      "lavender-silver"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8400,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-orn-pearl-string/preview.png",
+   "tag": "border/b2-orn-pearl-string@0.1.0"
+  },
+  {
+   "name": "border/b2-orn-ribbon-rosettes",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "A woven ceremonial rosette opens in two heights with a small moving highlight on each flat ribbon end.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "gilt-paper",
+      "wine-velvet",
+      "ivory-sage",
+      "lavender-silver"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8300,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-orn-ribbon-rosettes/preview.png",
+   "tag": "border/b2-orn-ribbon-rosettes@0.1.0"
+  },
+  {
+   "name": "border/b2-orn-shell-inlay",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Alternating slivers of shell advance through a quiet stepped inlay in muted pearl tones.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 2,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "gilt-paper",
+      "wine-velvet",
+      "ivory-sage",
+      "lavender-silver"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7300,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-orn-shell-inlay/preview.png",
+   "tag": "border/b2-orn-shell-inlay@0.1.0"
+  },
+  {
+   "name": "border/b2-orn-silk-ribbon-weave",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Thin flat ribbon strips turn over one after another and reverse highlight colour as they pass behind the seam.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "gilt-paper",
+      "wine-velvet",
+      "ivory-sage",
+      "lavender-silver"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 6500,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-orn-silk-ribbon-weave/preview.png",
+   "tag": "border/b2-orn-silk-ribbon-weave@0.1.0"
+  },
+  {
+   "name": "border/b2-orn-tailor-frogs",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Braided frog closures join and part at soft knots laid along a quiet ceremonial textile border.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 2,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "gilt-paper",
+      "wine-velvet",
+      "ivory-sage",
+      "lavender-silver"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8300,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-orn-tailor-frogs/preview.png",
+   "tag": "border/b2-orn-tailor-frogs@0.1.0"
+  },
+  {
+   "name": "border/b2-orn-tassel-drape",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "A tiny chandelier fringe sways from alternating knots with depth kept to an eight-pixel band.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "gilt-paper",
+      "wine-velvet",
+      "ivory-sage",
+      "lavender-silver"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8600,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-orn-tassel-drape/preview.png",
+   "tag": "border/b2-orn-tassel-drape@0.1.0"
+  },
+  {
+   "name": "border/b2-orn-velvet-piping",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "A subdued fabric cord holds a moving warm sheen, with separate seam marks along the side rails.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "gilt-paper",
+      "wine-velvet",
+      "ivory-sage",
+      "lavender-silver"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 9200,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-orn-velvet-piping/preview.png",
+   "tag": "border/b2-orn-velvet-piping@0.1.0"
+  },
+  {
+   "name": "border/b2-orn-wax-ring",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Four wax corners carry inner stamp marks around a set of faint, imperfect seals along the long edges.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "gilt-paper",
+      "wine-velvet",
+      "ivory-sage",
+      "lavender-silver"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 9900,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-orn-wax-ring/preview.png",
+   "tag": "border/b2-orn-wax-ring@0.1.0"
+  },
+  {
+   "name": "border/b2-tech-answer-reel",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Little tape reels reel dots in opposite directions; their square windows alternate while the tape turns.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 3,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "antenna-blue",
+      "amber-signal",
+      "green-phosphor",
+      "night-violet"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 6000,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-tech-answer-reel/preview.png",
+   "tag": "border/b2-tech-answer-reel@0.1.0"
+  },
+  {
+   "name": "border/b2-tech-aperture-cal",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Asymmetric masks open off-center apertures and add a tiny scale index before smoothly closing again.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 3,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "antenna-blue",
+      "amber-signal",
+      "green-phosphor",
+      "night-violet"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7900,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-tech-aperture-cal/preview.png",
+   "tag": "border/b2-tech-aperture-cal@0.1.0"
+  },
+  {
+   "name": "border/b2-tech-comparator-rail",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "A field of paired threshold cells compares two drifting signals with a tiny persistent reference rule.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "antenna-blue",
+      "amber-signal",
+      "green-phosphor",
+      "night-violet"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7900,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-tech-comparator-rail/preview.png",
+   "tag": "border/b2-tech-comparator-rail@0.1.0"
+  },
+  {
+   "name": "border/b2-tech-copper-index",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Alternating copper-pad lengths and green edges inch around a fine reference stripe like indexed contacts.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 2,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "antenna-blue",
+      "amber-signal",
+      "green-phosphor",
+      "night-violet"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8100,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-tech-copper-index/preview.png",
+   "tag": "border/b2-tech-copper-index@0.1.0"
+  },
+  {
+   "name": "border/b2-tech-elevator-call",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Sequence indicators travel up the side posts while paired header indicators advance through numbered stops.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "antenna-blue",
+      "amber-signal",
+      "green-phosphor",
+      "night-violet"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7600,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-tech-elevator-call/preview.png",
+   "tag": "border/b2-tech-elevator-call@0.1.0"
+  },
+  {
+   "name": "border/b2-tech-hex-bus",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "A binary bus highlights groups of four staggered contacts and propagates a carry bit along each rail.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 2,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "antenna-blue",
+      "amber-signal",
+      "green-phosphor",
+      "night-violet"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 6300,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-tech-hex-bus/preview.png",
+   "tag": "border/b2-tech-hex-bus@0.1.0"
+  },
+  {
+   "name": "border/b2-tech-magnetic-lock",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Pairs of graphic magnets slide together and split again, leaving pad-shaped outlines at the sign perimeter.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 2,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "antenna-blue",
+      "amber-signal",
+      "green-phosphor",
+      "night-violet"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 5700,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-tech-magnetic-lock/preview.png",
+   "tag": "border/b2-tech-magnetic-lock@0.1.0"
+  },
+  {
+   "name": "border/b2-tech-modem-preamble",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Arriving sync blocks lead runs of short dashes and sparse stop bits, like a packet on a small terminal.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 2,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "antenna-blue",
+      "amber-signal",
+      "green-phosphor",
+      "night-violet"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 5800,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-tech-modem-preamble/preview.png",
+   "tag": "border/b2-tech-modem-preamble@0.1.0"
+  },
+  {
+   "name": "border/b2-tech-patch-panel",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "A jack panel alternates broad violet sockets and blue jumper runs; a selected connector mark hops between sockets.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 3,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "antenna-blue",
+      "amber-signal",
+      "green-phosphor",
+      "night-violet"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7200,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-tech-patch-panel/preview.png",
+   "tag": "border/b2-tech-patch-panel@0.1.0"
+  },
+  {
+   "name": "border/b2-tech-photo-eye",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "A calibrated inspection lane lights split rectangular tracks like slowly sampling photoelectric eyes.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "antenna-blue",
+      "amber-signal",
+      "green-phosphor",
+      "night-violet"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 6400,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-tech-photo-eye/preview.png",
+   "tag": "border/b2-tech-photo-eye@0.1.0"
+  },
+  {
+   "name": "border/b2-tech-pilot-latch",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Staggered double indicators in bezel boxes trace the order of a latching industrial control panel.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "antenna-blue",
+      "amber-signal",
+      "green-phosphor",
+      "night-violet"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8200,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-tech-pilot-latch/preview.png",
+   "tag": "border/b2-tech-pilot-latch@0.1.0"
+  },
+  {
+   "name": "border/b2-tech-pocket-meter",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "A pair of springy segmented peak meters responds at different rates and remembers its last peak.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "antenna-blue",
+      "amber-signal",
+      "green-phosphor",
+      "night-violet"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 9000,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-tech-pocket-meter/preview.png",
+   "tag": "border/b2-tech-pocket-meter@0.1.0"
+  },
+  {
+   "name": "border/b2-tech-polar-beam",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Wide offset light combs pass above and below each other, leaving sharp black notches in the bright rails.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 2,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "antenna-blue",
+      "amber-signal",
+      "green-phosphor",
+      "night-violet"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 5300,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-tech-polar-beam/preview.png",
+   "tag": "border/b2-tech-polar-beam@0.1.0"
+  },
+  {
+   "name": "border/b2-tech-punch-clock",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "A small stamp carriage retracts at each card station, leaving alternating square patterns along both edges.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "antenna-blue",
+      "amber-signal",
+      "green-phosphor",
+      "night-violet"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8800,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-tech-punch-clock/preview.png",
+   "tag": "border/b2-tech-punch-clock@0.1.0"
+  },
+  {
+   "name": "border/b2-tech-rack-vent",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Offset slotted louvers sweep softly through the vents of a blue rack bezel, keeping a large open center.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "antenna-blue",
+      "amber-signal",
+      "green-phosphor",
+      "night-violet"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 6800,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-tech-rack-vent/preview.png",
+   "tag": "border/b2-tech-rack-vent@0.1.0"
+  },
+  {
+   "name": "border/b2-tech-scan-cradle",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Compact guide rails hold slowly rocking scanner heads; blue and amber heads run out of phase.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "antenna-blue",
+      "amber-signal",
+      "green-phosphor",
+      "night-violet"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 4700,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-tech-scan-cradle/preview.png",
+   "tag": "border/b2-tech-scan-cradle@0.1.0"
+  },
+  {
+   "name": "border/b2-tech-scope-trigger",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Opposed oscilloscope traces show a stepped pulse and a held peak marker, with a free interior on an opaque canvas.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "antenna-blue",
+      "amber-signal",
+      "green-phosphor",
+      "night-violet"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 5400,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-tech-scope-trigger/preview.png",
+   "tag": "border/b2-tech-scope-trigger@0.1.0"
+  },
+  {
+   "name": "border/b2-tech-shunt-yard",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Angular switch plates take turns diverting a highlighted path closer to or farther from the edge.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 2,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "antenna-blue",
+      "amber-signal",
+      "green-phosphor",
+      "night-violet"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8700,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-tech-shunt-yard/preview.png",
+   "tag": "border/b2-tech-shunt-yard@0.1.0"
+  },
+  {
+   "name": "border/b2-tech-sluice-register",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Opposing rows of narrowly spaced shutters snap through stepped heights with muted fixed stops.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 3,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "antenna-blue",
+      "amber-signal",
+      "green-phosphor",
+      "night-violet"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7800,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-tech-sluice-register/preview.png",
+   "tag": "border/b2-tech-sluice-register@0.1.0"
+  },
+  {
+   "name": "border/b2-tech-teleprinter",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Rows of holes feed behind periodically stepping print blocks, recalling a warm electromechanical teleprinter.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "antenna-blue",
+      "amber-signal",
+      "green-phosphor",
+      "night-violet"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 6400,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-tech-teleprinter/preview.png",
+   "tag": "border/b2-tech-teleprinter@0.1.0"
+  },
+  {
+   "name": "border/b2-tech-theremin-bars",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Uneven blocks sway sideways in pairs like touchless synthesizer gates, without filling the sign's center.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 3,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "antenna-blue",
+      "amber-signal",
+      "green-phosphor",
+      "night-violet"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 5700,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-tech-theremin-bars/preview.png",
+   "tag": "border/b2-tech-theremin-bars@0.1.0"
+  },
+  {
+   "name": "border/b2-tech-ticket-expiry",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "A clip-notch ticket strip rolls beneath fixed punching heads; the sharp dark joints stay inside the rim.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 3,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "antenna-blue",
+      "amber-signal",
+      "green-phosphor",
+      "night-violet"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 4900,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-tech-ticket-expiry/preview.png",
+   "tag": "border/b2-tech-ticket-expiry@0.1.0"
+  },
+  {
+   "name": "border/b2-tech-tube-clock",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Slow segment states in amber display tubes recall a bench clock without drawing actual time or covering content.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "antenna-blue",
+      "amber-signal",
+      "green-phosphor",
+      "night-violet"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8000,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-tech-tube-clock/preview.png",
+   "tag": "border/b2-tech-tube-clock@0.1.0"
+  },
+  {
+   "name": "border/b2-tech-vector-vane",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Staggered three-step vanes slide between open and closed silhouettes, evoking a compact workshop airflow meter.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "antenna-blue",
+      "amber-signal",
+      "green-phosphor",
+      "night-violet"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 6200,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-tech-vector-vane/preview.png",
+   "tag": "border/b2-tech-vector-vane@0.1.0"
+  },
+  {
+   "name": "border/b2-tech-voltage-drop",
+   "kind": "border",
+   "version": "0.1.0",
+   "description": "Staggered rising stacks climb a steady reference line, then peel away at different points.",
+   "register": "border",
+   "params": [
+    {
+     "name": "palette",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Bộ màu",
+     "options": [
+      "antenna-blue",
+      "amber-signal",
+      "green-phosphor",
+      "night-violet"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 8500,
+     "min": 2800,
+     "max": 12000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function setup(w: int, h: int, palette: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/border/b2-tech-voltage-drop/preview.png",
+   "tag": "border/b2-tech-voltage-drop@0.1.0"
+  },
+  {
    "name": "border/bamboo-poles",
    "kind": "border",
    "version": "0.1.0",
