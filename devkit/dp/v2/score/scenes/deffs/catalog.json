@@ -1,0 +1,1448 @@
+{
+ "abi": 1,
+ "effects": [
+  {
+   "name": "background/aurora",
+   "version": "1.0.0",
+   "kind": "background",
+   "layer": "under",
+   "flags": [
+    "OPAQUE"
+   ],
+   "update_hz": 15,
+   "state_size": 96,
+   "state_per_px": 4,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "6274c66a5978f45de11a3c46138476af768eec391aba95dfb0641a22c35912d5",
+   "sizes": {
+    "x86_64.so": 9200,
+    "wasm32.wasm": 3216
+   },
+   "host_us": {
+    "192x64": {
+     "median": 31.5,
+     "max": 68.9
+    },
+    "64x32": {
+     "median": 5.4,
+     "max": 5.6
+    }
+   }
+  },
+  {
+   "name": "background/bubbles",
+   "version": "1.0.0",
+   "kind": "background",
+   "layer": "under",
+   "flags": [
+    "OPAQUE"
+   ],
+   "update_hz": 20,
+   "state_size": 64,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "d1db7f7a8fed70eacb792ef899fc3477560d0e6bf19680ac58c27d67e4129dd2",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 2598
+   },
+   "host_us": {
+    "192x64": {
+     "median": 21.5,
+     "max": 39.8
+    },
+    "64x32": {
+     "median": 3.0,
+     "max": 3.2
+    }
+   }
+  },
+  {
+   "name": "background/color-cycle",
+   "version": "1.0.0",
+   "kind": "background",
+   "layer": "under",
+   "flags": [
+    "OPAQUE"
+   ],
+   "update_hz": 10,
+   "state_size": 32,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "5bb31fe7381dd8e3f980352bc942c0cf12eaed6553c710b97b44dfb9d1b4cbe7",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 879
+   },
+   "host_us": {
+    "192x64": {
+     "median": 10.2,
+     "max": 37.7
+    },
+    "64x32": {
+     "median": 1.6,
+     "max": 1.7
+    }
+   }
+  },
+  {
+   "name": "background/fire",
+   "version": "1.0.0",
+   "kind": "background",
+   "layer": "under",
+   "flags": [
+    "OPAQUE"
+   ],
+   "update_hz": 30,
+   "state_size": 1088,
+   "state_per_px": 2,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "1d17c2176dfa3eb1cf62a5772c218b7f69cdbe139aa385409887a3bf58b1671a",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 1919
+   },
+   "host_us": {
+    "192x64": {
+     "median": 71.5,
+     "max": 100.5
+    },
+    "64x32": {
+     "median": 63.0,
+     "max": 107.6
+    }
+   }
+  },
+  {
+   "name": "background/gradient-flow",
+   "version": "1.0.0",
+   "kind": "background",
+   "layer": "under",
+   "flags": [
+    "OPAQUE"
+   ],
+   "update_hz": 20,
+   "state_size": 4144,
+   "state_per_px": 4,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "5f0c5f05aa7b00ad5f4280f5d59229d44c60b99602a5ee3cc03b00e45202fa53",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 1187
+   },
+   "host_us": {
+    "192x64": {
+     "median": 10.6,
+     "max": 24.0
+    },
+    "64x32": {
+     "median": 1.9,
+     "max": 1.9
+    }
+   }
+  },
+  {
+   "name": "background/grid-scan",
+   "version": "1.0.0",
+   "kind": "background",
+   "layer": "under",
+   "flags": [
+    "OPAQUE"
+   ],
+   "update_hz": 0,
+   "state_size": 48,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "7098b25d199ab547ab2e11e326f4badc1907049ccc17f4a1345cff63f5794f47",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 1201
+   },
+   "host_us": {
+    "192x64": {
+     "median": 45.7,
+     "max": 65.0
+    },
+    "64x32": {
+     "median": 7.7,
+     "max": 8.1
+    }
+   }
+  },
+  {
+   "name": "background/matrix",
+   "version": "1.0.0",
+   "kind": "background",
+   "layer": "under",
+   "flags": [
+    "OPAQUE"
+   ],
+   "update_hz": 20,
+   "state_size": 48,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "72d089dbda1b366dcd8725f46336c6c9e7081104588a233ecc1037af2b825c7f",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 1239
+   },
+   "host_us": {
+    "192x64": {
+     "median": 22.9,
+     "max": 36.1
+    },
+    "64x32": {
+     "median": 5.0,
+     "max": 5.1
+    }
+   }
+  },
+  {
+   "name": "background/particles",
+   "version": "1.0.0",
+   "kind": "background",
+   "layer": "under",
+   "flags": [
+    "OPAQUE"
+   ],
+   "update_hz": 15,
+   "state_size": 64,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "c0ebcb705a6d3b9163feebd3f314655840ebdb3835a96a14bb9d47103fd5488d",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 2283
+   },
+   "host_us": {
+    "192x64": {
+     "median": 18.5,
+     "max": 31.7
+    },
+    "64x32": {
+     "median": 3.1,
+     "max": 22.5
+    }
+   }
+  },
+  {
+   "name": "background/plasma",
+   "version": "1.0.0",
+   "kind": "background",
+   "layer": "under",
+   "flags": [
+    "OPAQUE"
+   ],
+   "update_hz": 20,
+   "state_size": 4176,
+   "state_per_px": 4,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "829515eeec68eb4c53f64141a947a2fe0911bbbb0402995a73cb699ae2932b67",
+   "sizes": {
+    "x86_64.so": 9200,
+    "wasm32.wasm": 3252
+   },
+   "host_us": {
+    "192x64": {
+     "median": 19.8,
+     "max": 31.6
+    },
+    "64x32": {
+     "median": 3.5,
+     "max": 3.7
+    }
+   }
+  },
+  {
+   "name": "background/rainbow",
+   "version": "1.0.0",
+   "kind": "background",
+   "layer": "under",
+   "flags": [
+    "OPAQUE"
+   ],
+   "update_hz": 20,
+   "state_size": 6192,
+   "state_per_px": 4,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "441b7e7e59a68a795bf160e3958d9153c8d38717720c6a4538338c6cee0c0600",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 1152
+   },
+   "host_us": {
+    "192x64": {
+     "median": 11.9,
+     "max": 25.3
+    },
+    "64x32": {
+     "median": 2.2,
+     "max": 2.2
+    }
+   }
+  },
+  {
+   "name": "background/stars",
+   "version": "1.0.0",
+   "kind": "background",
+   "layer": "under",
+   "flags": [
+    "OPAQUE"
+   ],
+   "update_hz": 15,
+   "state_size": 64,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "abc15289ea44bdf71b3cbdbc995946352cbca6ba63a685e8a396ccd2b4be176e",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 1717
+   },
+   "host_us": {
+    "192x64": {
+     "median": 13.5,
+     "max": 26.9
+    },
+    "64x32": {
+     "median": 2.3,
+     "max": 2.5
+    }
+   }
+  },
+  {
+   "name": "background/waves",
+   "version": "1.0.0",
+   "kind": "background",
+   "layer": "under",
+   "flags": [
+    "OPAQUE"
+   ],
+   "update_hz": 25,
+   "state_size": 80,
+   "state_per_px": 4,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "aaad90c7fa124c6f4cb5ed3a877fb9df085093a487ac9feebe0e30c3c93ce4bf",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 2356
+   },
+   "host_us": {
+    "192x64": {
+     "median": 33.8,
+     "max": 57.6
+    },
+    "64x32": {
+     "median": 4.1,
+     "max": 5.4
+    }
+   }
+  },
+  {
+   "name": "border/blink",
+   "version": "1.0.0",
+   "kind": "border",
+   "layer": "over",
+   "flags": [],
+   "update_hz": 10,
+   "state_size": 32,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "67a9c58007477e63c6b6fc8a2a07799c4caf99dc15200f00ff791af792403bb3",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 696
+   },
+   "host_us": {
+    "192x64": {
+     "median": 0.7,
+     "max": 1.0
+    },
+    "64x32": {
+     "median": 0.3,
+     "max": 0.3
+    }
+   }
+  },
+  {
+   "name": "border/chase",
+   "version": "1.0.0",
+   "kind": "border",
+   "layer": "over",
+   "flags": [],
+   "update_hz": 16,
+   "state_size": 32,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "caf8d5c0cbdaa84f021df56caaa04c37c34db3a7b8c3fe0531dfa7dbe4e4378a",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 1014
+   },
+   "host_us": {
+    "192x64": {
+     "median": 1.6,
+     "max": 2.2
+    },
+    "64x32": {
+     "median": 0.7,
+     "max": 0.9
+    }
+   }
+  },
+  {
+   "name": "border/dashed",
+   "version": "1.0.0",
+   "kind": "border",
+   "layer": "over",
+   "flags": [],
+   "update_hz": 1,
+   "state_size": 32,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "e1e7814bedd95a192ebf73e603335194fae31b035772f39a6d6e278b6384ec83",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 847
+   },
+   "host_us": {
+    "192x64": {
+     "median": 1.6,
+     "max": 2.3
+    },
+    "64x32": {
+     "median": 0.6,
+     "max": 0.9
+    }
+   }
+  },
+  {
+   "name": "border/dotted",
+   "version": "1.0.0",
+   "kind": "border",
+   "layer": "over",
+   "flags": [],
+   "update_hz": 1,
+   "state_size": 32,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "b24f69b8a3011582628f7b75d40e59bda482904b7f1ccbefbf660dd192054ba4",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 834
+   },
+   "host_us": {
+    "192x64": {
+     "median": 1.6,
+     "max": 2.0
+    },
+    "64x32": {
+     "median": 0.6,
+     "max": 0.6
+    }
+   }
+  },
+  {
+   "name": "border/double",
+   "version": "1.0.0",
+   "kind": "border",
+   "layer": "over",
+   "flags": [],
+   "update_hz": 1,
+   "state_size": 32,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "af4c0f8f5e2de6b452b73fcf103cd87c81134dac85e611c7a4bbe1dcd35b7eca",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 801
+   },
+   "host_us": {
+    "192x64": {
+     "median": 2.2,
+     "max": 2.8
+    },
+    "64x32": {
+     "median": 0.9,
+     "max": 0.9
+    }
+   }
+  },
+  {
+   "name": "border/glow",
+   "version": "1.0.0",
+   "kind": "border",
+   "layer": "over",
+   "flags": [],
+   "update_hz": 15,
+   "state_size": 32,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "765540383bc5b6b2e5cf0a4bb41771b60a1ef292ee31bd70be827237f239d693",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 1056
+   },
+   "host_us": {
+    "192x64": {
+     "median": 3.7,
+     "max": 18.3
+    },
+    "64x32": {
+     "median": 1.3,
+     "max": 1.3
+    }
+   }
+  },
+  {
+   "name": "border/gradient",
+   "version": "1.0.0",
+   "kind": "border",
+   "layer": "over",
+   "flags": [],
+   "update_hz": 0,
+   "state_size": 32,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "683250be4ecf855ed0b3b1526e79597c21411cca5e7e70a9579145c3f0c56be8",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 1180
+   },
+   "host_us": {
+    "192x64": {
+     "median": 4.4,
+     "max": 4.7
+    },
+    "64x32": {
+     "median": 1.7,
+     "max": 1.7
+    }
+   }
+  },
+  {
+   "name": "border/pattern",
+   "version": "1.0.0",
+   "kind": "border",
+   "layer": "over",
+   "flags": [],
+   "update_hz": 0,
+   "state_size": 32,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "1a944ef53e61c30f6994764a0d33e36041028fb6df2f0db4c1aeb6e5a92150c7",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 941
+   },
+   "host_us": {
+    "192x64": {
+     "median": 2.4,
+     "max": 3.3
+    },
+    "64x32": {
+     "median": 1.0,
+     "max": 14.0
+    }
+   }
+  },
+  {
+   "name": "border/rainbow",
+   "version": "1.0.0",
+   "kind": "border",
+   "layer": "over",
+   "flags": [],
+   "update_hz": 0,
+   "state_size": 32,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "f3cfd15c2e3f10d7999a5fddd722046891c5f10648b98883d9d41d1f976b675b",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 1294
+   },
+   "host_us": {
+    "192x64": {
+     "median": 4.3,
+     "max": 4.6
+    },
+    "64x32": {
+     "median": 1.6,
+     "max": 1.7
+    }
+   }
+  },
+  {
+   "name": "border/run",
+   "version": "1.0.0",
+   "kind": "border",
+   "layer": "over",
+   "flags": [],
+   "update_hz": 0,
+   "state_size": 32,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "5a9b5e05f1c65bc1f959484e1ca02e20db2742450a169dc858552b2bb750f87c",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 885
+   },
+   "host_us": {
+    "192x64": {
+     "median": 2.7,
+     "max": 3.5
+    },
+    "64x32": {
+     "median": 1.1,
+     "max": 1.2
+    }
+   }
+  },
+  {
+   "name": "border/solid",
+   "version": "1.0.0",
+   "kind": "border",
+   "layer": "over",
+   "flags": [],
+   "update_hz": 1,
+   "state_size": 32,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "83c382df9bcc6281ee155ab49a19d82733bd2ed861416284be20034f989450b3",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 677
+   },
+   "host_us": {
+    "192x64": {
+     "median": 0.9,
+     "max": 1.0
+    },
+    "64x32": {
+     "median": 0.2,
+     "max": 13.3
+    }
+   }
+  },
+  {
+   "name": "effect/confetti",
+   "version": "1.0.0",
+   "kind": "effect",
+   "layer": "over",
+   "flags": [],
+   "update_hz": 25,
+   "state_size": 64,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "f5ef660a132b43f1faa24a7646a805c1ebbd9fa213df88b057df77eee0831bc1",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 1887
+   },
+   "host_us": {
+    "192x64": {
+     "median": 2.4,
+     "max": 3.2
+    },
+    "64x32": {
+     "median": 0.5,
+     "max": 0.7
+    }
+   }
+  },
+  {
+   "name": "effect/cutout",
+   "version": "1.0.0",
+   "kind": "effect",
+   "layer": "over",
+   "flags": [],
+   "update_hz": 0,
+   "state_size": 32,
+   "state_per_px": 0,
+   "n_inputs": 2,
+   "input_kind": [
+    "RGB",
+    "MASK8"
+   ],
+   "content_id": "97e9688c84522985375bb32155e8c6e595ed8953ff9911785be2ddebd643fe1b",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 864
+   },
+   "host_us": {
+    "192x64": {
+     "median": 0.0,
+     "max": 0.1
+    },
+    "64x32": {
+     "median": 0.0,
+     "max": 0.0
+    }
+   }
+  },
+  {
+   "name": "effect/fireworks",
+   "version": "1.0.0",
+   "kind": "effect",
+   "layer": "over",
+   "flags": [
+    "ADD"
+   ],
+   "update_hz": 0,
+   "state_size": 64,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "a278d153daa374b2fdd7384be09b48e5d5562a47fceb0ca569402e3412f20d24",
+   "sizes": {
+    "x86_64.so": 9200,
+    "wasm32.wasm": 3895
+   },
+   "host_us": {
+    "192x64": {
+     "median": 2.3,
+     "max": 4.6
+    },
+    "64x32": {
+     "median": 1.2,
+     "max": 2.2
+    }
+   }
+  },
+  {
+   "name": "effect/fog",
+   "version": "1.0.0",
+   "kind": "effect",
+   "layer": "over",
+   "flags": [],
+   "update_hz": 10,
+   "state_size": 1072,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "8e5f31a4e5e5be6d12cc4acc7e70a2040122ff1aaa92b0526ab01311f3998806",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 1901
+   },
+   "host_us": {
+    "192x64": {
+     "median": 75.5,
+     "max": 107.4
+    },
+    "64x32": {
+     "median": 12.8,
+     "max": 25.0
+    }
+   }
+  },
+  {
+   "name": "effect/hearts",
+   "version": "1.0.0",
+   "kind": "effect",
+   "layer": "over",
+   "flags": [],
+   "update_hz": 10,
+   "state_size": 64,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "76915c18a69f0a7dba8b083c73174209f59578796261dc21148c1c7c59919e7a",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 2739
+   },
+   "host_us": {
+    "192x64": {
+     "median": 1.2,
+     "max": 2.5
+    },
+    "64x32": {
+     "median": 0.5,
+     "max": 0.9
+    }
+   }
+  },
+  {
+   "name": "effect/lanterns",
+   "version": "1.0.0",
+   "kind": "effect",
+   "layer": "over",
+   "flags": [],
+   "update_hz": 10,
+   "state_size": 64,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "d5725f79ae49b6c981e35cfa1212f82dd50fc06656788a5c1f89f4f98a8cc52e",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 2912
+   },
+   "host_us": {
+    "192x64": {
+     "median": 5.3,
+     "max": 6.5
+    },
+    "64x32": {
+     "median": 1.0,
+     "max": 1.3
+    }
+   }
+  },
+  {
+   "name": "effect/lanterns-body",
+   "version": "1.0.0",
+   "kind": "effect",
+   "layer": "over",
+   "flags": [],
+   "update_hz": 10,
+   "state_size": 64,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "dcedc5c906521084ec5779c707455140a9bf4f20c7cef1a99e105dcdc2c32689",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 2660
+   },
+   "host_us": {
+    "192x64": {
+     "median": 1.8,
+     "max": 3.2
+    },
+    "64x32": {
+     "median": 1.0,
+     "max": 26.0
+    }
+   }
+  },
+  {
+   "name": "effect/lanterns-glow",
+   "version": "1.0.0",
+   "kind": "effect",
+   "layer": "over",
+   "flags": [
+    "ADD"
+   ],
+   "update_hz": 10,
+   "state_size": 64,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "31655d2758bfa4186c4b186bf1477c3de552e4d9a26288dea101273e9b99c045",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 2213
+   },
+   "host_us": {
+    "192x64": {
+     "median": 2.3,
+     "max": 20.3
+    },
+    "64x32": {
+     "median": 0.5,
+     "max": 1.2
+    }
+   }
+  },
+  {
+   "name": "effect/leaves",
+   "version": "1.0.0",
+   "kind": "effect",
+   "layer": "over",
+   "flags": [],
+   "update_hz": 15,
+   "state_size": 64,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "4959ecf5dfc6420a81edc54d462ad55732f1ea382e60cfef85bfb55feacf76a2",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 2139
+   },
+   "host_us": {
+    "192x64": {
+     "median": 1.6,
+     "max": 2.3
+    },
+    "64x32": {
+     "median": 0.4,
+     "max": 0.6
+    }
+   }
+  },
+  {
+   "name": "effect/lightning",
+   "version": "1.0.0",
+   "kind": "effect",
+   "layer": "over",
+   "flags": [],
+   "update_hz": 0,
+   "state_size": 64,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "967c70f579a0f32450a415f6a746848cb2bac66a1b975627f95dbb8e435c0993",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 2111
+   },
+   "host_us": {
+    "192x64": {
+     "median": 3.8,
+     "max": 3.8
+    },
+    "64x32": {
+     "median": 0.9,
+     "max": 14.0
+    }
+   }
+  },
+  {
+   "name": "effect/petals",
+   "version": "1.0.0",
+   "kind": "effect",
+   "layer": "over",
+   "flags": [],
+   "update_hz": 10,
+   "state_size": 64,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "15ad72b8e8d935586210f6565b5477c6976f1b62b5a49e4de9d9f5734c7e3554",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 2665
+   },
+   "host_us": {
+    "192x64": {
+     "median": 1.3,
+     "max": 2.3
+    },
+    "64x32": {
+     "median": 0.4,
+     "max": 0.6
+    }
+   }
+  },
+  {
+   "name": "effect/rain",
+   "version": "1.0.0",
+   "kind": "effect",
+   "layer": "over",
+   "flags": [],
+   "update_hz": 0,
+   "state_size": 64,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "5ca65f0dd075767610d9ae3b3780634a727c6b789b2a445328742fe25fa556eb",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 1703
+   },
+   "host_us": {
+    "192x64": {
+     "median": 4.6,
+     "max": 5.0
+    },
+    "64x32": {
+     "median": 0.8,
+     "max": 1.0
+    }
+   }
+  },
+  {
+   "name": "effect/rain-heavy",
+   "version": "1.0.0",
+   "kind": "effect",
+   "layer": "over",
+   "flags": [],
+   "update_hz": 0,
+   "state_size": 64,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "069451595b190e2d4a005b9642ba61296de71fa4c741edd581ceee89d84d3ca9",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 1709
+   },
+   "host_us": {
+    "192x64": {
+     "median": 9.4,
+     "max": 10.6
+    },
+    "64x32": {
+     "median": 1.7,
+     "max": 1.8
+    }
+   }
+  },
+  {
+   "name": "effect/snow",
+   "version": "1.0.0",
+   "kind": "effect",
+   "layer": "over",
+   "flags": [],
+   "update_hz": 20,
+   "state_size": 64,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "25e3f26f973e5f4ab739a13cae4bde7d60903fa03bab4c772950bb627d6d32b8",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 1983
+   },
+   "host_us": {
+    "192x64": {
+     "median": 2.4,
+     "max": 15.8
+    },
+    "64x32": {
+     "median": 0.5,
+     "max": 0.7
+    }
+   }
+  },
+  {
+   "name": "effect/snow-heavy",
+   "version": "1.0.0",
+   "kind": "effect",
+   "layer": "over",
+   "flags": [],
+   "update_hz": 25,
+   "state_size": 64,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "2fa849d6d422a3072ef6ca097cb4603e7263ce34887e22ae53feca69fccfddc8",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 1989
+   },
+   "host_us": {
+    "192x64": {
+     "median": 4.7,
+     "max": 5.4
+    },
+    "64x32": {
+     "median": 0.9,
+     "max": 1.1
+    }
+   }
+  },
+  {
+   "name": "effect/sparkles",
+   "version": "1.0.0",
+   "kind": "effect",
+   "layer": "over",
+   "flags": [
+    "ADD"
+   ],
+   "update_hz": 20,
+   "state_size": 48,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "fa5ba47892185740ec81ab314df75cf7f8d2deed03ad0d0e164c3606809818a3",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 3290
+   },
+   "host_us": {
+    "192x64": {
+     "median": 3.1,
+     "max": 3.8
+    },
+    "64x32": {
+     "median": 0.6,
+     "max": 0.8
+    }
+   }
+  },
+  {
+   "name": "effect/sunrays",
+   "version": "1.0.0",
+   "kind": "effect",
+   "layer": "over",
+   "flags": [
+    "ADD"
+   ],
+   "update_hz": 10,
+   "state_size": 1408,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "5b8219a5b6b8d7bcda196206a72b53fe7adfcb5787fbc6215e30f5b3486bcf8d",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 1508
+   },
+   "host_us": {
+    "192x64": {
+     "median": 49.3,
+     "max": 186.6
+    },
+    "64x32": {
+     "median": 9.0,
+     "max": 52.5
+    }
+   }
+  },
+  {
+   "name": "text/flash",
+   "version": "1.0.0",
+   "kind": "text",
+   "layer": "filter",
+   "flags": [],
+   "update_hz": 0,
+   "state_size": 32,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "a5ee70d4a904f7c49d7d64bc73e6513b191555a16e714470367a7cca95124bd2",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 1469
+   },
+   "host_us": {
+    "192x64": {
+     "median": 5.7,
+     "max": 31.8
+    },
+    "64x32": {
+     "median": 1.0,
+     "max": 15.0
+    }
+   }
+  },
+  {
+   "name": "text/glitter",
+   "version": "1.0.0",
+   "kind": "text",
+   "layer": "filter",
+   "flags": [],
+   "update_hz": 25,
+   "state_size": 32,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "2e323e8b03e8d10ade1cb4fea74e8917569d2b1f7b1b69dc3b3dba17bd049826",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 1726
+   },
+   "host_us": {
+    "192x64": {
+     "median": 10.8,
+     "max": 11.8
+    },
+    "64x32": {
+     "median": 1.7,
+     "max": 1.9
+    }
+   }
+  },
+  {
+   "name": "text/glow",
+   "version": "1.0.0",
+   "kind": "text",
+   "layer": "filter",
+   "flags": [],
+   "update_hz": 10,
+   "state_size": 2032,
+   "state_per_px": 1,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "47abca1fe819eece4dfcdac710fef2e4ed9230c057660ef396270fbd893419d3",
+   "sizes": {
+    "x86_64.so": 9200,
+    "wasm32.wasm": 3441
+   },
+   "host_us": {
+    "192x64": {
+     "median": 66.9,
+     "max": 92.5
+    },
+    "64x32": {
+     "median": 13.9,
+     "max": 24.1
+    }
+   }
+  },
+  {
+   "name": "text/neon",
+   "version": "1.0.0",
+   "kind": "text",
+   "layer": "filter",
+   "flags": [],
+   "update_hz": 15,
+   "state_size": 2048,
+   "state_per_px": 1,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "64c26ffa80099a03b4a0d3d0ce9774cec0a48f5769934970b58c7910e975109b",
+   "sizes": {
+    "x86_64.so": 9200,
+    "wasm32.wasm": 3810
+   },
+   "host_us": {
+    "192x64": {
+     "median": 62.3,
+     "max": 103.7
+    },
+    "64x32": {
+     "median": 12.6,
+     "max": 29.6
+    }
+   }
+  },
+  {
+   "name": "text/pulse",
+   "version": "1.0.0",
+   "kind": "text",
+   "layer": "filter",
+   "flags": [],
+   "update_hz": 20,
+   "state_size": 32,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "268a587b8131d937ffed8c1ecd7c00295bfbb0e584b408604736c6eb22e9e277",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 1646
+   },
+   "host_us": {
+    "192x64": {
+     "median": 6.8,
+     "max": 22.4
+    },
+    "64x32": {
+     "median": 1.3,
+     "max": 1.9
+    }
+   }
+  },
+  {
+   "name": "text/rainbow-text",
+   "version": "1.0.0",
+   "kind": "text",
+   "layer": "filter",
+   "flags": [],
+   "update_hz": 25,
+   "state_size": 48,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "32568ba6fe682de29d6402e97c76245b612567a26edc05e265fb3f327111d8f3",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 1600
+   },
+   "host_us": {
+    "192x64": {
+     "median": 8.9,
+     "max": 38.7
+    },
+    "64x32": {
+     "median": 1.6,
+     "max": 15.7
+    }
+   }
+  },
+  {
+   "name": "text/shake",
+   "version": "1.0.0",
+   "kind": "text",
+   "layer": "filter",
+   "flags": [],
+   "update_hz": 20,
+   "state_size": 32,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "6a114c112fbd46797855dfe367dabaa77a21c75665358cf133bee2c1d7beee91",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 1177
+   },
+   "host_us": {
+    "192x64": {
+     "median": 25.6,
+     "max": 38.1
+    },
+    "64x32": {
+     "median": 4.6,
+     "max": 4.6
+    }
+   }
+  },
+  {
+   "name": "text/shine",
+   "version": "1.0.0",
+   "kind": "text",
+   "layer": "filter",
+   "flags": [],
+   "update_hz": 0,
+   "state_size": 32,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "bd4131ff179225508fc7d2b81b4b95a1d6c9e9e428e962d26ee9fcd07edc4606",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 1571
+   },
+   "host_us": {
+    "192x64": {
+     "median": 7.4,
+     "max": 20.4
+    },
+    "64x32": {
+     "median": 1.2,
+     "max": 1.9
+    }
+   }
+  },
+  {
+   "name": "text/shine-mask",
+   "version": "1.0.0",
+   "kind": "text",
+   "layer": "filter",
+   "flags": [],
+   "update_hz": 0,
+   "state_size": 48,
+   "state_per_px": 0,
+   "n_inputs": 1,
+   "input_kind": [
+    "MASK8"
+   ],
+   "content_id": "90a3fcbd516b75d4d5d9d8edf7dc0c45a86a14f40b2d9957d67b4a5c28a98e30",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 1668
+   },
+   "host_us": {
+    "192x64": {
+     "median": 7.1,
+     "max": 8.8
+    },
+    "64x32": {
+     "median": 1.2,
+     "max": 38.8
+    }
+   }
+  },
+  {
+   "name": "text/spotlight",
+   "version": "1.0.0",
+   "kind": "text",
+   "layer": "filter",
+   "flags": [],
+   "update_hz": 15,
+   "state_size": 560,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "61a3f0384b637e395aa0cc39f37323870c7ce163754f0124eeb5b4f2f8bd5e04",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 2243
+   },
+   "host_us": {
+    "192x64": {
+     "median": 8.9,
+     "max": 10.2
+    },
+    "64x32": {
+     "median": 1.6,
+     "max": 2.4
+    }
+   }
+  },
+  {
+   "name": "text/spotlight-mask",
+   "version": "1.0.0",
+   "kind": "text",
+   "layer": "filter",
+   "flags": [],
+   "update_hz": 15,
+   "state_size": 576,
+   "state_per_px": 0,
+   "n_inputs": 1,
+   "input_kind": [
+    "MASK8"
+   ],
+   "content_id": "c39e8ed753fe60bfe0275d95fd170c162596d922e19e273f2fae373fb3784f04",
+   "sizes": {
+    "x86_64.so": 9200,
+    "wasm32.wasm": 2849
+   },
+   "host_us": {
+    "192x64": {
+     "median": 9.0,
+     "max": 28.6
+    },
+    "64x32": {
+     "median": 1.6,
+     "max": 14.1
+    }
+   }
+  },
+  {
+   "name": "text/wave-text",
+   "version": "1.0.0",
+   "kind": "text",
+   "layer": "filter",
+   "flags": [],
+   "update_hz": 15,
+   "state_size": 48,
+   "state_per_px": 0,
+   "n_inputs": 0,
+   "input_kind": [],
+   "content_id": "9c91898ad0baa02f66ff725e13633731309c533f0150e230bee391db09b435e0",
+   "sizes": {
+    "x86_64.so": 5104,
+    "wasm32.wasm": 1313
+   },
+   "host_us": {
+    "192x64": {
+     "median": 28.5,
+     "max": 42.0
+    },
+    "64x32": {
+     "median": 4.9,
+     "max": 4.9
+    }
+   }
+  }
+ ]
+}
