@@ -1,0 +1,108 @@
+{
+  "name": "bg/chevron",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Chevrons (V shapes) sliding down in palette colours (paints every pixel; runs on the card) (imports bg/field)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "pal",
+      "type": "enum",
+      "default": 2,
+      "min": 0,
+      "max": 5,
+      "label": "Bảng màu",
+      "options": [
+        "neon",
+        "ocean",
+        "fire",
+        "rainbow",
+        "gold",
+        "sunset"
+      ]
+    },
+    {
+      "name": "turn",
+      "type": "int",
+      "default": 48,
+      "min": 16,
+      "max": 128,
+      "label": "Px mỗi vòng màu"
+    },
+    {
+      "name": "slope",
+      "type": "int",
+      "default": 2,
+      "min": 1,
+      "max": 4,
+      "label": "Độ dốc"
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 5000,
+      "min": 0,
+      "max": 60000,
+      "label": "Chu kỳ (ms, 0 = đứng)"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "chevron",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "pal",
+        "type": "enum",
+        "default": 2,
+        "min": 0,
+        "max": 5,
+        "label": "Bảng màu",
+        "options": [
+          "neon",
+          "ocean",
+          "fire",
+          "rainbow",
+          "gold",
+          "sunset"
+        ]
+      },
+      {
+        "name": "turn",
+        "type": "int",
+        "default": 48,
+        "min": 16,
+        "max": 128,
+        "label": "Px mỗi vòng màu"
+      },
+      {
+        "name": "slope",
+        "type": "int",
+        "default": 2,
+        "min": 1,
+        "max": 4,
+        "label": "Độ dốc"
+      },
+      {
+        "name": "period",
+        "type": "int",
+        "default": 5000,
+        "min": 0,
+        "max": 60000,
+        "label": "Chu kỳ (ms, 0 = đứng)"
+      }
+    ]
+  },
+  "cost": {
+    "card_vm_steps_max": 1536,
+    "us_avg": 24.7,
+    "measured": "bg-chevron.dom 2026-12-17: dpv_play (card dp + script VM on the host), 1000 frames of 16 ms"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "name": "bg/grid",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Thin grid of lines with bright crossings, drifting slowly; cyan, magenta or green (runs on the card)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tone",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Tông màu",
+      "options": [
+        "cyan",
+        "magenta",
+        "green"
+      ]
+    },
+    {
+      "name": "gap",
+      "type": "int",
+      "default": 16,
+      "min": 8,
+      "max": 32,
+      "label": "Ô lưới (px)"
+    },
+    {
+      "name": "speed",
+      "type": "int",
+      "default": 3,
+      "min": -10,
+      "max": 10,
+      "label": "Tốc độ trôi (âm = ngược)"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "grid",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "tone",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Tông màu",
+        "options": [
+          "cyan",
+          "magenta",
+          "green"
+        ]
+      },
+      {
+        "name": "gap",
+        "type": "int",
+        "default": 16,
+        "min": 8,
+        "max": 32,
+        "label": "Ô lưới (px)"
+      },
+      {
+        "name": "speed",
+        "type": "int",
+        "default": 3,
+        "min": -10,
+        "max": 10,
+        "label": "Tốc độ trôi (âm = ngược)"
+      }
+    ]
+  },
+  "cost": {
+    "card_vm_steps_max": 224,
+    "us_avg": 6.6,
+    "measured": "bg-grid.dom 2026-12-17: dpv_play (card dp + script VM on the host), 1000 frames of 16 ms"
+  }
+}

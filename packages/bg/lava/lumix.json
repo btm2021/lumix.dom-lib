@@ -1,0 +1,102 @@
+{
+  "name": "bg/lava",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Lava-lamp blobs rising and sinking slowly with a bright core; lava, aqua or pink (runs on the card)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "count",
+      "type": "int",
+      "default": 4,
+      "min": 2,
+      "max": 6,
+      "label": "Số khối"
+    },
+    {
+      "name": "tone",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Tông màu",
+      "options": [
+        "lava",
+        "aqua",
+        "pink"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 24000,
+      "min": 8000,
+      "max": 60000,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "size",
+      "type": "int",
+      "default": 18,
+      "min": 8,
+      "max": 24,
+      "label": "Cỡ khối (px)"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "lava",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "count",
+        "type": "int",
+        "default": 4,
+        "min": 2,
+        "max": 6,
+        "label": "Số khối"
+      },
+      {
+        "name": "tone",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Tông màu",
+        "options": [
+          "lava",
+          "aqua",
+          "pink"
+        ]
+      },
+      {
+        "name": "period",
+        "type": "int",
+        "default": 24000,
+        "min": 8000,
+        "max": 60000,
+        "label": "Chu kỳ (ms)"
+      },
+      {
+        "name": "size",
+        "type": "int",
+        "default": 18,
+        "min": 8,
+        "max": 24,
+        "label": "Cỡ khối (px)"
+      }
+    ]
+  },
+  "cost": {
+    "card_vm_steps_max": 344,
+    "us_avg": 58.4,
+    "measured": "bg-lava.dom 2026-12-17: dpv_play (card dp + script VM on the host), 1000 frames of 16 ms"
+  }
+}

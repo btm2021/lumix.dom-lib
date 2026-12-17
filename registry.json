@@ -1,5 +1,95 @@
 {
   "packages": {
+    "bg/aurora": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "a0eff767923542058f50757c70ad56109708d265fc4c2e4d571dd8e9cc4c6ce7",
+            "lumix.json": "50bfa966c60dce40e8ea0c4cf943fd8ed5135c99ad6133b68ff7877bc938b4e7",
+            "preview.png": "26abf6668960c697058128a8477828c07fbb4d5ac750cf632236baa981185e2d"
+          },
+          "path": "packages/bg/aurora",
+          "sha256": "970c8384d9767c3e2afed154d95b4ef35ac15540c9394ab612e3c51c682e98ac",
+          "tag": "bg/aurora@0.1.0"
+        }
+      }
+    },
+    "bg/bokeh": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "044f88291885aac7e88cf4f8f684468735044c17c77692fe538256dccd10d541",
+            "lumix.json": "5be7b056bf2ec45467cc2803e5732aa55571ec2b76cd9cc65053340174912620",
+            "preview.png": "f78acf327631fb2b05c5cf0efe2de1761e8bb4800a1a539c87a1d92d225db0fe"
+          },
+          "path": "packages/bg/bokeh",
+          "sha256": "0f3b2d0a5fc19ef70dac803fe657a96a755e41998e3c62837ca99f332cc54b67",
+          "tag": "bg/bokeh@0.1.0"
+        }
+      }
+    },
+    "bg/breathe": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "9430998a2a3e202d027dfcd206272bd949802231625860813c656ae4a2d4c2fe",
+            "lumix.json": "6fe317ce63019fc940b30b05642f793b70931742be3ed197f94edd4fd54f7444",
+            "preview.png": "fcb9fec92f71be392e8daa9b9db48b5b3f8317858e0a6f758496409bc676af8e"
+          },
+          "path": "packages/bg/breathe",
+          "sha256": "19c14ddc2d5d9691cc7d6b62eaafee6fdb1c33ca0cd83300a2234281c91292c4",
+          "tag": "bg/breathe@0.1.0"
+        }
+      }
+    },
+    "bg/checker": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "df345517db9d9de59c747fbc126374fb1535b8cefdfece8a7d5251ccb4c27529",
+            "lumix.json": "5b91db03ae74c3bb992d80954c716c4cfe718726af716b80e0f3d68ceb6a83f5",
+            "preview.png": "3895bd14ff57fd69485bcc546ceb3d5b1bf441c5cbe775069607cd40efef6d18"
+          },
+          "path": "packages/bg/checker",
+          "sha256": "28eff45cf62e761dd4418d2d41832adbcaf2caeda3c4a69c5788d1970f7b46d2",
+          "tag": "bg/checker@0.1.0"
+        }
+      }
+    },
+    "bg/chevron": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "07201999f4676dbab2be32838c6123779416494855647cc6ff597b9ab230fae4",
+            "lumix.json": "a630acd805f2cedff87664e2e37ba3423279d2fce9842361162a994a8a76c53b",
+            "preview.png": "55b0a4c7936623f29b7111ab6796d5120d256e0c9fb5b1d58bca6aa37c0bc2a7"
+          },
+          "path": "packages/bg/chevron",
+          "sha256": "35b1475f9fcabf69706c0c14287b837c5edf4d8ed42fe0b241af7bc7c7592428",
+          "tag": "bg/chevron@0.1.0"
+        }
+      }
+    },
+    "bg/clouds": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "6cab7931ab190f557790fda6fa34d6e2c8936a3c90fa9dc7b7d9d374edb11137",
+            "lumix.json": "0fc184edf22d534e95be4efb9711d780b316137380ac868defed90159f6d5846",
+            "preview.png": "8f29aea7b14b8c716ab80107f024a75f112eed24faeeb9bfa71d5cd5ba4cbcb3"
+          },
+          "path": "packages/bg/clouds",
+          "sha256": "f2be07c8ce2b76e234805129372c70ad5d101ac043ffa3801886674cb0685ee5",
+          "tag": "bg/clouds@0.1.0"
+        }
+      }
+    },
     "bg/field": {
       "latest": "0.1.0",
       "versions": {
@@ -28,6 +118,36 @@
         }
       }
     },
+    "bg/fireflies": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "d20314d8ec5f8893367bc6268b7a5c6dc9ebf921f8c0647ebefcfa965fe57e56",
+            "lumix.json": "8e74bc2e583390972ce28f124cff2a1cc15608a2ac6eeb0e835502470ab6427b",
+            "preview.png": "09cc89a6cc105909e98fa7218ea070543d0a5718a37adfa690359810a6bc6826"
+          },
+          "path": "packages/bg/fireflies",
+          "sha256": "764a41d68cfa6e5251e9923f4b9bf765264e3145d4c839273e962a327322b7c5",
+          "tag": "bg/fireflies@0.1.0"
+        }
+      }
+    },
+    "bg/glow": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "a3bca7b569fad809be6237acc20d73d3d004c1a8126464c811a371cf1267dac1",
+            "lumix.json": "a429bed18ebf286727ab984ce76a5cf9fa7a7e6f80e9bda30fbd2f5832667a5d",
+            "preview.png": "43d3bbb187ffb2e27b68e403380829410d666ed53df61742ac4aee7735a49abb"
+          },
+          "path": "packages/bg/glow",
+          "sha256": "d7027dabeef716d57243e35095ab9cf6b38ce16a7f0fed304b9c28b679bd320d",
+          "tag": "bg/glow@0.1.0"
+        }
+      }
+    },
     "bg/gradient-shift": {
       "latest": "2.0.0",
       "versions": {
@@ -39,6 +159,36 @@
           "path": "packages/bg/gradient-shift",
           "sha256": "81fdfc0e2d3136305038e2554255fd4e71dd8d8fc47c6e32f5eabd7896a5751c",
           "tag": "bg/gradient-shift@2.0.0"
+        }
+      }
+    },
+    "bg/grid": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "71d1136a572626bab61ae84447111bb28bc42dd2fa53ccc4ddea4ef1627abdbd",
+            "lumix.json": "6d65d66ccba2da1803f4d6ec9313ea3f24315fa20c844ce349d5a7cbb82a3667",
+            "preview.png": "ecea72c442e44c3e5c674ea5f172d5c935b53de8e1ec76583318a6e3e837a066"
+          },
+          "path": "packages/bg/grid",
+          "sha256": "301d6e9a678c32f23226063d226b53d8efb491b23766448b876b832e382cc286",
+          "tag": "bg/grid@0.1.0"
+        }
+      }
+    },
+    "bg/lava": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "153aa2a1ed91a836ddb2fba799cc344db888b920ffb4567ed15a311cec18e4c3",
+            "lumix.json": "abc99ed919e9aef47c5d86c3580ac2b81e374d681dcbc7d31cd50e64ac4b498e",
+            "preview.png": "5c8e6a303117a82c7578ca4ec052db69cfd7378e93ec33f3533f4b9243f1565a"
+          },
+          "path": "packages/bg/lava",
+          "sha256": "75fedc2d7078f8132f2cbdb565cf6e41bf5c7a8766746b507d4f2adacef5a289",
+          "tag": "bg/lava@0.1.0"
         }
       }
     },
@@ -56,6 +206,66 @@
         }
       }
     },
+    "bg/meteor": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "bbce3b478bd9a3db367b207b39d0596a67171776da7f818de605a6d96b6b5ed8",
+            "lumix.json": "d461209a7e0df6d4d2f9a8ec9e723f6566087c798c5dfb09e29427501a55239c",
+            "preview.png": "234b3d1dd5d596f3a04b1a98b0a270397ee1dc8bdd85797f76dfb6f620eade98"
+          },
+          "path": "packages/bg/meteor",
+          "sha256": "bf616534e8da5b703d6a5edfe46e3b43a86e724a5a93b2fe7c46a5e1f839c261",
+          "tag": "bg/meteor@0.1.0"
+        }
+      }
+    },
+    "bg/moon": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "6cf2e6a6bd097a45469b6d0bea3fe0bb33a32cb0a4abc42d7615de4fbd3ad495",
+            "lumix.json": "1fd5f1f3ad74db23ddb0ed85a283b2a4b26796fa9188c7f15d26cfd8f8f9aca7",
+            "preview.png": "1481356b0ba6836ac46afb5fe8108c9fd999ad0c71fe40064491c0de22adf770"
+          },
+          "path": "packages/bg/moon",
+          "sha256": "736712049af09c09058b6b2334f75084fca0e1e81e3e3c045ef4799cc6bd1aa3",
+          "tag": "bg/moon@0.1.0"
+        }
+      }
+    },
+    "bg/mosaic": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "a93a3af4e97a10083011ebe755008f26813b26de8d63663005ccb79044ed1bb1",
+            "lumix.json": "9b1cbb9d1bf49b42e074faf90f6a3a81d8167bb4351794c354cf90cbe5c14ecb",
+            "preview.png": "fbc64b95a20d352ee0edb3bd756c0c50445dd3495961e79e58330766d062a982"
+          },
+          "path": "packages/bg/mosaic",
+          "sha256": "1afdbd26bc9e6a6ec4f48b8c9e5a01285ded140521c78e4470c2723084b5af73",
+          "tag": "bg/mosaic@0.1.0"
+        }
+      }
+    },
+    "bg/plaid": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "3b7280e54365cf0fb2d71f7485961c3fde703c660790493fe2bd94fa12af8b15",
+            "lumix.json": "f567eabbd120e8497b32f17806fcbe0e3b33bbbbeb9249dca3ce9f6fe5412ffb",
+            "preview.png": "38c7ac5fe22c77b6cecc9f37901380950adfc4a5c21743fea509a82b39b7c636"
+          },
+          "path": "packages/bg/plaid",
+          "sha256": "95e12e2409a7aa65b911e4bb87ddaebb20efc7131d8ba1a23c39d8154fad2e6e",
+          "tag": "bg/plaid@0.1.0"
+        }
+      }
+    },
     "bg/plasma": {
       "latest": "0.1.0",
       "versions": {
@@ -67,6 +277,51 @@
           "path": "packages/bg/plasma",
           "sha256": "f9d90f1f8008011e72b5c8d275c1bad45c4792025a32335cd6a957adc97d4aa3",
           "tag": "bg/plasma@0.1.0"
+        }
+      }
+    },
+    "bg/pond": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "ca1e65e8ab233a63c9f12fcbc5e7a9bfd2692976546a5858eb533e8643b75db8",
+            "lumix.json": "c640dd1a77186ce652d63e59f9757914c53d21bd9faf6400b4c36507447303d8",
+            "preview.png": "eaf737055739c60e20383eca483cac7230574a2d8e6c25008cc47309f0d17dc3"
+          },
+          "path": "packages/bg/pond",
+          "sha256": "c3e4fa8bf0af5b5c3b3a4e5ec5615be982eab5a2987bdfe6e2e6482a786f6f67",
+          "tag": "bg/pond@0.1.0"
+        }
+      }
+    },
+    "bg/ripple": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "f4693aadf4ffc02f80820cd41d0e9ea4dfec191c9b89e45193d1382a7737f5fd",
+            "lumix.json": "d331b1c5d42e1cde205f8be9399928febe252a601af30168e5ef244fabc202e2",
+            "preview.png": "7d3db26fd5e6dae2a6f18d8119341fc823ccd57195a9f347ded022514c9a55ec"
+          },
+          "path": "packages/bg/ripple",
+          "sha256": "9a88e809a7f81d4b252c748273bafa7c323e0be3cbe80fdff11c90e358383ae9",
+          "tag": "bg/ripple@0.1.0"
+        }
+      }
+    },
+    "bg/skyline": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "efa6631d43880612363b5e42c578f47e4d37fac5d9959e9d8314f4255cd51989",
+            "lumix.json": "7f28f230d431b37b08fefee2598e2076347347b9e37ecb8aea9f7975a4ab83bb",
+            "preview.png": "ec8fa1b72d6a58b3df92b7f9dcb048534b91669f8efd364fcffedbe7e54d7280"
+          },
+          "path": "packages/bg/skyline",
+          "sha256": "d5a1030a394cf59dfbb630b8283132982b1d40799ecd6dddcd16e0899a6a9549",
+          "tag": "bg/skyline@0.1.0"
         }
       }
     },
@@ -95,6 +350,51 @@
           "path": "packages/bg/stars",
           "sha256": "bda2ab6031dabe0e6db9b81a3ba5618fa75d8d6999451fdeb19150f0059ec93a",
           "tag": "bg/stars@2.0.0"
+        }
+      }
+    },
+    "bg/stripes": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "0483b05c9b8b3fe687fda97ed66e4d0f792d06c59fea7e13e3a493eb82571dd8",
+            "lumix.json": "6339b7fc1b3aa86195c774540f4b6e62445612e33ce3d4afb0ad2afd00d1e56d",
+            "preview.png": "4b185959b9727cd213831a91e3da84f415bfba064053d1a1c357cc351064933b"
+          },
+          "path": "packages/bg/stripes",
+          "sha256": "43f662cf3656cd99016c4d2bcc738d730a68e0d5c56cdccf1263b17854889361",
+          "tag": "bg/stripes@0.1.0"
+        }
+      }
+    },
+    "bg/sunset": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "84162739e189462fe6d8924c8cee4d9e5b59de7f52319fcb356b3817d7166f0e",
+            "lumix.json": "a2ff7dd3828952c375b7453ede7b3cb1414669deaa3e53b8f6aa9f0d63c4943d",
+            "preview.png": "5dbdb5360b9016b00186fbdd5f4b55e25f5982ec4e7d1e4355123d45e38f2d11"
+          },
+          "path": "packages/bg/sunset",
+          "sha256": "9ab42498549553fd3b3053cc5bb14efbaf6434cfc96d89d494b64ee19b512c22",
+          "tag": "bg/sunset@0.1.0"
+        }
+      }
+    },
+    "bg/sweep": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "b2a3fe1ad186e70123c8564f20d27668ca1cb7369d6fb8518f646aba072c75ea",
+            "lumix.json": "727fccadcca0c62d04e4da922e28f03e8946caf8bbc4ff052dd6122661530eca",
+            "preview.png": "959f7fbc3045cc3b219f3cda6a2b33eacaac7294cb88dbebc6d789f6e96768a9"
+          },
+          "path": "packages/bg/sweep",
+          "sha256": "cbd4f57454d419d64ebb50e50a967348fbe4c921dae738e8a03e95f5f12ee261",
+          "tag": "bg/sweep@0.1.0"
         }
       }
     },

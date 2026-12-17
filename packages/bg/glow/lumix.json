@@ -1,0 +1,86 @@
+{
+  "name": "bg/glow",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A soft coloured glow in the middle of the canvas, breathing in and out; warm, pink or blue (runs on the card)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tone",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Tông màu",
+      "options": [
+        "warm",
+        "pink",
+        "blue"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 5000,
+      "min": 2000,
+      "max": 12000,
+      "label": "Chu kỳ thở (ms)"
+    },
+    {
+      "name": "size",
+      "type": "int",
+      "default": 60,
+      "min": 30,
+      "max": 100,
+      "label": "Cỡ tối đa (% khung)"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "glow",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "tone",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Tông màu",
+        "options": [
+          "warm",
+          "pink",
+          "blue"
+        ]
+      },
+      {
+        "name": "period",
+        "type": "int",
+        "default": 5000,
+        "min": 2000,
+        "max": 12000,
+        "label": "Chu kỳ thở (ms)"
+      },
+      {
+        "name": "size",
+        "type": "int",
+        "default": 60,
+        "min": 30,
+        "max": 100,
+        "label": "Cỡ tối đa (% khung)"
+      }
+    ]
+  },
+  "cost": {
+    "card_vm_steps_max": 1256,
+    "us_avg": 3.3,
+    "measured": "bg-glow.dom 2026-12-17: dpv_play (card dp + script VM on the host), 1000 frames of 16 ms"
+  }
+}

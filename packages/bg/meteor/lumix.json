@@ -1,0 +1,86 @@
+{
+  "name": "bg/meteor",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Shooting stars with fading tails across a faint starry sky, now and then; ice, gold or green (runs on the card)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tone",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Tông màu",
+      "options": [
+        "ice",
+        "gold",
+        "green"
+      ]
+    },
+    {
+      "name": "freq",
+      "type": "int",
+      "default": 4,
+      "min": 1,
+      "max": 10,
+      "label": "Tần suất sao băng"
+    },
+    {
+      "name": "stars",
+      "type": "int",
+      "default": 20,
+      "min": 0,
+      "max": 40,
+      "label": "Số sao nền"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "meteor",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "tone",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Tông màu",
+        "options": [
+          "ice",
+          "gold",
+          "green"
+        ]
+      },
+      {
+        "name": "freq",
+        "type": "int",
+        "default": 4,
+        "min": 1,
+        "max": 10,
+        "label": "Tần suất sao băng"
+      },
+      {
+        "name": "stars",
+        "type": "int",
+        "default": 20,
+        "min": 0,
+        "max": 40,
+        "label": "Số sao nền"
+      }
+    ]
+  },
+  "cost": {
+    "card_vm_steps_max": 78,
+    "us_avg": 16.7,
+    "measured": "bg-meteor.dom 2026-12-17: dpv_play (card dp + script VM on the host), 1000 frames of 16 ms"
+  }
+}

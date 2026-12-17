@@ -1,0 +1,102 @@
+{
+  "name": "bg/moon",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Moonlit night: a moon crossing the sky in a slow arc with a soft glow, a few twinkling stars (runs on the card)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tone",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Tông màu",
+      "options": [
+        "silver",
+        "gold",
+        "teal"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 90000,
+      "min": 20000,
+      "max": 300000,
+      "label": "Chu kỳ qua trời (ms)"
+    },
+    {
+      "name": "radius",
+      "type": "int",
+      "default": 8,
+      "min": 4,
+      "max": 12,
+      "label": "Bán kính trăng (px)"
+    },
+    {
+      "name": "stars",
+      "type": "int",
+      "default": 14,
+      "min": 0,
+      "max": 24,
+      "label": "Số sao"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "moon",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "tone",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Tông màu",
+        "options": [
+          "silver",
+          "gold",
+          "teal"
+        ]
+      },
+      {
+        "name": "period",
+        "type": "int",
+        "default": 90000,
+        "min": 20000,
+        "max": 300000,
+        "label": "Chu kỳ qua trời (ms)"
+      },
+      {
+        "name": "radius",
+        "type": "int",
+        "default": 8,
+        "min": 4,
+        "max": 12,
+        "label": "Bán kính trăng (px)"
+      },
+      {
+        "name": "stars",
+        "type": "int",
+        "default": 14,
+        "min": 0,
+        "max": 24,
+        "label": "Số sao"
+      }
+    ]
+  },
+  "cost": {
+    "card_vm_steps_max": 222,
+    "us_avg": 4.3,
+    "measured": "bg-moon.dom 2026-12-17: dpv_play (card dp + script VM on the host), 1000 frames of 16 ms"
+  }
+}

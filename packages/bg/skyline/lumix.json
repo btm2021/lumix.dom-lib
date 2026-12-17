@@ -1,0 +1,86 @@
+{
+  "name": "bg/skyline",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Night city skyline: dark towers against a banded sky, windows lighting and going out, a red beacon (runs on the card)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tone",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Tông màu",
+      "options": [
+        "navy",
+        "dusk",
+        "teal"
+      ]
+    },
+    {
+      "name": "lit",
+      "type": "int",
+      "default": 40,
+      "min": 10,
+      "max": 70,
+      "label": "Tỉ lệ cửa sổ sáng (%)"
+    },
+    {
+      "name": "life",
+      "type": "int",
+      "default": 1000,
+      "min": 300,
+      "max": 5000,
+      "label": "Nhịp bật tắt (ms)"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "skyline",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "tone",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Tông màu",
+        "options": [
+          "navy",
+          "dusk",
+          "teal"
+        ]
+      },
+      {
+        "name": "lit",
+        "type": "int",
+        "default": 40,
+        "min": 10,
+        "max": 70,
+        "label": "Tỉ lệ cửa sổ sáng (%)"
+      },
+      {
+        "name": "life",
+        "type": "int",
+        "default": 1000,
+        "min": 300,
+        "max": 5000,
+        "label": "Nhịp bật tắt (ms)"
+      }
+    ]
+  },
+  "cost": {
+    "card_vm_steps_max": 1470,
+    "us_avg": 2.8,
+    "measured": "bg-skyline.dom 2026-12-17: dpv_play (card dp + script VM on the host), 1000 frames of 16 ms"
+  }
+}

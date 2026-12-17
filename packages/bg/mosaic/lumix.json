@@ -1,0 +1,108 @@
+{
+  "name": "bg/mosaic",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Mosaic of coloured tiles, a slow gradient with seeded noise, turning through a palette (paints every pixel; runs on the card) (imports bg/field)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "pal",
+      "type": "enum",
+      "default": 1,
+      "min": 0,
+      "max": 5,
+      "label": "Bảng màu",
+      "options": [
+        "neon",
+        "ocean",
+        "fire",
+        "rainbow",
+        "gold",
+        "sunset"
+      ]
+    },
+    {
+      "name": "cell",
+      "type": "int",
+      "default": 8,
+      "min": 4,
+      "max": 32,
+      "label": "Cỡ ô (px)"
+    },
+    {
+      "name": "spread",
+      "type": "int",
+      "default": 64,
+      "min": 0,
+      "max": 255,
+      "label": "Độ nhiễu"
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 8000,
+      "min": 0,
+      "max": 60000,
+      "label": "Chu kỳ (ms, 0 = đứng)"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "mosaic",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "pal",
+        "type": "enum",
+        "default": 1,
+        "min": 0,
+        "max": 5,
+        "label": "Bảng màu",
+        "options": [
+          "neon",
+          "ocean",
+          "fire",
+          "rainbow",
+          "gold",
+          "sunset"
+        ]
+      },
+      {
+        "name": "cell",
+        "type": "int",
+        "default": 8,
+        "min": 4,
+        "max": 32,
+        "label": "Cỡ ô (px)"
+      },
+      {
+        "name": "spread",
+        "type": "int",
+        "default": 64,
+        "min": 0,
+        "max": 255,
+        "label": "Độ nhiễu"
+      },
+      {
+        "name": "period",
+        "type": "int",
+        "default": 8000,
+        "min": 0,
+        "max": 60000,
+        "label": "Chu kỳ (ms, 0 = đứng)"
+      }
+    ]
+  },
+  "cost": {
+    "card_vm_steps_max": 1121,
+    "us_avg": 51.9,
+    "measured": "bg-mosaic.dom 2026-12-17: dpv_play (card dp + script VM on the host), 1000 frames of 16 ms"
+  }
+}

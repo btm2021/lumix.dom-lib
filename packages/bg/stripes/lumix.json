@@ -1,0 +1,108 @@
+{
+  "name": "bg/stripes",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Diagonal stripes of a palette running across the canvas (paints every pixel; runs on the card) (imports bg/field)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "pal",
+      "type": "enum",
+      "default": 5,
+      "min": 0,
+      "max": 5,
+      "label": "Bảng màu",
+      "options": [
+        "neon",
+        "ocean",
+        "fire",
+        "rainbow",
+        "gold",
+        "sunset"
+      ]
+    },
+    {
+      "name": "turn",
+      "type": "int",
+      "default": 64,
+      "min": 16,
+      "max": 192,
+      "label": "Px mỗi vòng màu"
+    },
+    {
+      "name": "slant",
+      "type": "int",
+      "default": 6,
+      "min": -16,
+      "max": 16,
+      "label": "Độ nghiêng (px / 4 hàng)"
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 6000,
+      "min": 0,
+      "max": 60000,
+      "label": "Chu kỳ (ms, 0 = đứng)"
+    }
+  ],
+  "register": {
+    "kind": "background",
+    "name": "stripes",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "pal",
+        "type": "enum",
+        "default": 5,
+        "min": 0,
+        "max": 5,
+        "label": "Bảng màu",
+        "options": [
+          "neon",
+          "ocean",
+          "fire",
+          "rainbow",
+          "gold",
+          "sunset"
+        ]
+      },
+      {
+        "name": "turn",
+        "type": "int",
+        "default": 64,
+        "min": 16,
+        "max": 192,
+        "label": "Px mỗi vòng màu"
+      },
+      {
+        "name": "slant",
+        "type": "int",
+        "default": 6,
+        "min": -16,
+        "max": 16,
+        "label": "Độ nghiêng (px / 4 hàng)"
+      },
+      {
+        "name": "period",
+        "type": "int",
+        "default": 6000,
+        "min": 0,
+        "max": 60000,
+        "label": "Chu kỳ (ms, 0 = đứng)"
+      }
+    ]
+  },
+  "cost": {
+    "card_vm_steps_max": 1536,
+    "us_avg": 27,
+    "measured": "bg-stripes.dom 2026-12-17: dpv_play (card dp + script VM on the host), 1000 frames of 16 ms"
+  }
+}
