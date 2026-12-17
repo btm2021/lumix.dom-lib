@@ -1,0 +1,18 @@
+<!-- dom 2.0 -->
+<!-- Chữ chạy: text-overflow: scroll trên chữ TĨNH. Card chạy chữ sang trái, 32 px/s, chỉ khi chữ dài hơn hộp
+     (font nào cũng được: 5x7, pixel8, pixel16, TTF). scroll-direction right/up/down và scroll-gap bị từ chối khi dịch.
+     Chữ do script ghi (.text) không chạy được: một dòng, cắt ở mép hộp. -->
+<description>
+template: {id: cookbook-marquee, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, example"
+</description>
+<style>
+.mq  { font-family: pixel8; color: #80ff80; text-overflow: scroll; }
+.mq2 { font-family: 5x7; color: #ffb060; text-overflow: scroll; }
+</style>
+<scene size="192x64">
+<div id="bar" rect="0,0,192,16" style="background: #003020"></div>
+<div id="d1" rect="0,2,192,13"><text id="t1" class="mq">Khuyến mãi khai trương: giảm 30% mọi món, tặng nước cho khách đến sớm</text></div>
+<div id="d2" rect="0,40,192,8"><text id="t2" class="mq2">LED 192x64 - 6 bit - flux 1.7.4 - LUMIX - LED 192x64 - 6 bit</text></div>
+</scene>

@@ -1,0 +1,34 @@
+<!-- dom 2.0 -->
+<!-- Tham số: param kiểu int, color, str(n), bool, enum; app sửa sau khi nướng, không cần dịch lại.
+     Script chỉ đọc param; on("param:tên", f) chạy khi app đổi giá trị. Màu param gán được cho phần tử (.color),
+     nhưng không vẽ được vào canvas (canvas chỉ nhận màu hằng lúc dịch). -->
+<description>
+template: {id: cookbook-params, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, example"
+</description>
+<style>
+.ten { font-family: pixel8; text-align: center; }
+.gia { font-family: pixel16; text-align: center; }
+</style>
+<scene size="192x64">
+<div id="d1" rect="0,4,192,13"><text id="ten" class="ten" max="48">-</text></div>
+<div id="d2" rect="0,24,192,26"><text id="gia" class="gia" max="24">-</text></div>
+</scene>
+<script>
+param ten_tiem: str(24) = "KIM THÀNH" "Tên tiệm";
+param gia_vang: int = 7700000 in 0..999000000 "Giá (đ)";
+param mau: color = #ffcc00 "Màu nhấn";
+param hien_gia: bool = true "Hiện giá";
+function ve() {
+  #ten.text = ten_tiem;
+  #gia.text = vnd(gia_vang);
+  #gia.color = mau;
+  #gia.alpha = hien_gia ? 255 : 0;
+}
+function init() { ve(); }
+on("param:ten_tiem", ve);
+on("param:gia_vang", ve);
+on("param:mau", ve);
+on("param:hien_gia", ve);
+</script>

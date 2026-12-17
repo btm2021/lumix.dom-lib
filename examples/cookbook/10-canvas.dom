@@ -1,0 +1,32 @@
+<!-- dom 2.0 -->
+<!-- Canvas: mặt vẽ của script. <script for="id"> vẽ trong draw() bằng clear, fill, pixel, text (5x7 ASCII).
+     Luật card: canvas đục (đen) che phần tử nằm dưới nó, nên đặt canvas TRƯỚC nội dung (vẽ dưới cùng); màu vẽ phải biết lúc
+     dịch (hằng, ?:, hàm trả hằng; tối đa 255 màu mỗi canvas); trong draw() vẽ theo thứ tự clear/fill/pixel rồi text;
+     draw() chỉ chạy lại khi biến nó đọc đổi; số lần gọi trong vòng lặp phải là hằng (for (i in 0..N)). -->
+<description>
+template: {id: cookbook-canvas, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, example"
+</description>
+<style>
+.t { font-family: pixel8; color: #ffffff; text-align: center; }
+</style>
+<scene size="192x64">
+<div id="nen" rect="0,0,192,64"><canvas id="cv"></canvas></div>
+<div id="d1" rect="0,2,192,13"><text id="t1" class="t">Canvas nằm dưới chữ</text></div>
+</scene>
+<script for="cv">
+let ph = 0;
+// bảng màu là hàm trả hằng: hợp lệ trên card
+function cot(i: int): color { return i % 3 == 0 ? #ff4060 : (i % 3 == 1 ? #40c0ff : #ffd040); }
+function update(dt: time) { ph = (ph + int(dt)) % 2400; }
+function draw() {
+  clear(#000000);
+  for (i in 0..12) {
+    let h = 8 + (ph / 50 + i * 7) % 30;
+    fill(8 + i * 15, 62 - h, 10, h, cot(i));
+  }
+  pixel(ph * 192 / 2400, 18, #ffffff);
+  text(150, 20, "BAR", #80ff80);
+}
+</script>

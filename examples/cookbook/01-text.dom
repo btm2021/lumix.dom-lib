@@ -1,0 +1,22 @@
+<!-- dom 2.0 -->
+<!-- Chữ tĩnh: ba font có sẵn (5x7, pixel8 cao 13 px, pixel16 cao 26 px), màu, canh lề, nền của div.
+     Mọi phần tử đặt bằng rect="x,y,w,h" trên div (toạ độ điểm ảnh của tấm 192x64). Không script: 0 bước VM. -->
+<description>
+template: {id: cookbook-text, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, example"
+</description>
+<style>
+.title { font-family: pixel16; color: #ffd040; text-align: center; }
+.sub   { font-family: pixel8; color: #ffffff; text-align: center; }
+.tiny  { font-family: 5x7; color: #80c0ff; text-align: right; }
+</style>
+<scene size="192x64">
+<!-- nền: một div có background, không có con -->
+<div id="nen" rect="0,0,192,64" style="background: #101830"></div>
+<div id="vach" rect="0,40,192,1" style="background: #ffd040"></div>
+<!-- chữ luôn nằm trong một div: div cho hộp, text cho chữ -->
+<div id="d1" rect="0,4,192,26"><text id="t1" class="title">LUMIX</text></div>
+<div id="d2" rect="0,44,192,13"><text id="t2" class="sub">Chữ Việt có dấu</text></div>
+<div id="d3" rect="0,56,190,8"><text id="t3" class="tiny">5x7 ASCII</text></div>
+</scene>

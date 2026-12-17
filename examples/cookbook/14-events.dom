@@ -1,0 +1,25 @@
+<!-- dom 2.0 -->
+<!-- Sự kiện và hẹn giờ: every(T, f) (mức ngoài cùng), after(T, f) (gọi trong hàm, ≤ 8 đang chờ),
+     on("data:tên", f) khi dữ liệu sống đổi (app/mạng đẩy vào), on("param:tên", f). f không có tham số. -->
+<description>
+template: {id: cookbook-events, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, example"
+</description>
+<style>
+.t { font-family: pixel8; color: #ffffff; }
+</style>
+<scene size="192x64">
+<div id="d1" rect="4,4,188,13"><text id="tin" class="t" max="96">Đang chờ tin...</text></div>
+<div id="den" rect="4,30,10,10" style="background: #ff4040"></div>
+</scene>
+<script>
+data tin_moi: str(96) = "";
+let sang = false;
+every(500ms, nhay);
+function nhay() { sang = !sang; den.alpha = sang ? 255 : 60; }
+function tat() { den.color = #40ff40; }
+function init() { after(3s, tat); }
+function co_tin() { #tin.text = tin_moi; }
+on("data:tin_moi", co_tin);
+</script>

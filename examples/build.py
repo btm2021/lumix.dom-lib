@@ -2,7 +2,7 @@
 """build.py: dịch các cảnh mẫu examples/*.dom thành blob nạp card (.pdp + .dpv -> .bin), kiểm trên host nếu cần.
 Chỉ thư viện chuẩn; dùng lại compile_scene / play / build_player của packages/TESTS/run.py.
 
-    python3 -I -B examples/build.py [--out DIR] [--check] [--frames N] [cảnh ...]
+    python3 -I -B examples/build.py [--dir DIR] [--out DIR] [--check] [--frames N] [cảnh ...]
 
 1. CR v2/compiler/dom2pdp.py --embed, LUMIX_PACKAGES = packages/ của repo này (import tên thật, không staging)
    -> <out>/<cảnh>.pdp, .dpv, .json
@@ -10,7 +10,7 @@ Chỉ thư viện chuẩn; dùng lại compile_scene / play / build_player của
 --check: mỗi cảnh hai lần N khung 16 ms (mặc định 1000) trên CR v2/build/dpv_play (dp + VM của card trên host; sys/
    giả của CR v2/web/natives.h): script dừng, bước VM tối đa, cắt ngân sách, hash 3 mốc; lỗi khi script dừng, có cắt,
    hai lần khác nhau.
-Không --out: thư mục tạm mới mỗi lần chạy (in ra đường dẫn).
+--dir: thư mục cảnh (mặc định examples/; examples/cookbook cho sổ tay kỹ thuật). Không --out: thư mục tạm mới mỗi lần chạy.
 Biến môi trường: LUMIX_CR (mặc định ../lumix.compiler-runtime), LUMIX_FW (mặc định ../lumix.firmware-One)."""
 import os
 import subprocess
@@ -25,11 +25,12 @@ FW = os.environ.get("LUMIX_FW", os.path.join(run.ROOT, "lumix.firmware-One"))
 
 
 def main(argv):
+    src = os.path.abspath(argv[argv.index("--dir") + 1]) if "--dir" in argv else HERE
     out = argv[argv.index("--out") + 1] if "--out" in argv else tempfile.mkdtemp(prefix="dom-lib-examples-")
     frames = int(argv[argv.index("--frames") + 1]) if "--frames" in argv else 1000
-    names = [a for a in argv if a.endswith(".dom") or (not a.startswith("-") and os.path.isfile(os.path.join(HERE, a + ".dom")))]
+    names = [a for a in argv if a.endswith(".dom") or (not a.startswith("-") and os.path.isfile(os.path.join(src, a + ".dom")))]
     names = [os.path.basename(a)[:-4] if a.endswith(".dom") else a for a in names] or sorted(
-        f[:-4] for f in os.listdir(HERE) if f.endswith(".dom"))
+        f[:-4] for f in os.listdir(src) if f.endswith(".dom"))
     os.makedirs(out, exist_ok=True)
     print("out:", out)
     if "--check" in argv:
@@ -37,7 +38,7 @@ def main(argv):
     bad = 0
     for name in names:
         base = os.path.join(out, name)
-        ok, msg = run.compile_scene(os.path.join(HERE, name + ".dom"), base, out, ("--embed",))
+        ok, msg = run.compile_scene(os.path.join(src, name + ".dom"), base, out, ("--embed",))
         if not ok:
             print(f"{name}: dom2pdp FAILED: {run.first_error(msg)}")
             bad += 1

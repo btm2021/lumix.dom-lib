@@ -1,0 +1,26 @@
+<!-- dom 2.0 -->
+<!-- Ảnh: <img src="assets/tên" width height>: file assets/tên.bin = RGB phẳng (w*h byte R, rồi G, rồi B),
+     card hiện 6 bit. Muốn dời ảnh bằng script thì hộp (div) phải đúng cỡ ảnh (ảnh không bị cắt bởi hộp); phần ra ngoài tấm
+     tự mất. Ở đây ảnh 100x80 lia dọc chậm (Ken Burns). Ảnh thật cần nguồn và giấy phép (CC0, xem README.md). -->
+<description>
+template: {id: cookbook-image, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, example"
+</description>
+<style>
+.t { font-family: pixel8; color: #ffd040; }
+</style>
+<scene size="192x64">
+<div id="k" rect="0,0,100,80"><img id="anh" src="assets/combo" width="100" height="80"/></div>
+<div id="che" rect="100,0,92,64" style="background: #000000"></div>
+<div id="d1" rect="106,8,86,13"><text id="t1" class="t">COMBO</text></div>
+<div id="d2" rect="106,26,86,13"><text id="t2" class="t" style="color: #ffffff">399K</text></div>
+</scene>
+<script>
+let t = 0;
+function update(dt: time) {
+  t = (t + int(dt)) % 8000;
+  let q = t < 4000 ? t : 8000 - t;   // đi rồi về
+  anh.y = 0 - q * 16 / 4000;          // lia 16 px trong 4 s
+}
+</script>

@@ -1,0 +1,29 @@
+<!-- dom 2.0 -->
+<!-- Tay nắm phần tử: #id là hằng kiểu el; all(".lớp") là mảng el theo thứ tự tài liệu; for (e, i in all(...))
+     lặp số vòng biết lúc dịch. Lớp dùng trong all() phải có luật CSS (rỗng cũng được). Nhóm (div có con) chỉ đổi alpha/visible, không dời. -->
+<description>
+template: {id: cookbook-handles, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, example"
+</description>
+<style>
+.o { background: #40c0ff; }
+</style>
+<scene size="192x64">
+<div id="o0" class="o" rect="16,28,12,12"></div>
+<div id="o1" class="o" rect="48,28,12,12"></div>
+<div id="o2" class="o" rect="80,28,12,12"></div>
+<div id="o3" class="o" rect="112,28,12,12"></div>
+<div id="o4" class="o" rect="144,28,12,12"></div>
+</scene>
+<script>
+let t = 0;
+function update(dt: time) {
+  t = (t + int(dt)) % 1000;
+  // so le: mỗi ô lệch pha 200 ms, nhún bằng sin (độ, kết quả fix -1..1)
+  for (e, i in all(".o")) {
+    let a = (t + i * 200) * 360 / 1000;
+    e.y = 28 + int(sin(fix(a)) * 10);
+  }
+}
+</script>

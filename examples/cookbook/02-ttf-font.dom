@@ -1,0 +1,26 @@
+<!-- dom 2.0 -->
+<!-- Font TTF (Google Fonts, OFL) bằng @font-face. Compiler nướng glyph (khử răng cưa) vào atlas 8 bit của .pdp.
+     unicode-range giới hạn ký tự nướng: chữ tĩnh luôn có đủ; chữ động (script ghi .text) chỉ có ký tự trong unicode-range
+     (mặc định ASCII + chữ Việt), nên khai hẹp để .pdp nhỏ (font đầy đủ thêm ~90 KB). -->
+<description>
+template: {id: cookbook-ttf-font, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, example"
+</description>
+<style>
+@font-face { font-family: "BVP"; src: url("assets/fonts/BeVietnamPro-Bold.ttf"); }
+@font-face { font-family: "BVPSo"; src: url("assets/fonts/BeVietnamPro-Bold.ttf"); unicode-range: U+0020, U+002E, U+0030-0039, U+0111; }
+.name { font-family: BVP; font-size: 12px; color: #ffffff; }
+.gia  { font-family: BVPSo; font-size: 22px; color: #ffd040; text-align: right; }
+</style>
+<scene size="192x64">
+<div id="d1" rect="4,2,184,16"><text id="t1" class="name">Cà phê sữa đá</text></div>
+<!-- max="16": sức chứa (byte UTF-8) của chữ động; thiếu max thì bằng độ dài chữ ban đầu -->
+<div id="d2" rect="4,24,184,30"><text id="gia" class="gia" max="16">29.000đ</text></div>
+</scene>
+<script>
+let k = 0;
+every(2s, doi);
+// chữ động: chỉ dùng ký tự có trong unicode-range của BVPSo (số, dấu chấm, khoảng trắng, đ)
+function doi() { k = (k + 1) % 3; #gia.text = vnd(29000 + k * 3000) + "đ"; }
+</script>

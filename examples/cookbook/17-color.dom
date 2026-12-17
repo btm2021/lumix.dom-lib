@@ -1,0 +1,30 @@
+<!-- dom 2.0 -->
+<!-- Màu tính lúc chạy cho phần tử: rgb(r, g, b), mix(c1, c2, t) (t kiểu fix 0..1). Card 6 bit mỗi kênh:
+     tránh dải màu quá gần nhau (bước < 4 trên 255 không thấy). -->
+<description>
+template: {id: cookbook-color, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, example"
+</description>
+<style>
+.h { font-family: pixel16; text-align: center; color: #ffffff; }
+</style>
+<scene size="192x64">
+<div id="nen" rect="0,0,192,64" style="background: #000000"></div>
+<div id="d1" rect="0,18,192,26"><text id="t1" class="h">RAINBOW</text></div>
+</scene>
+<script>
+let t = 0;
+function hue(h: int): color {
+  let s = h % 120;
+  let u = s * 255 / 120;
+  if (h < 120) { return rgb(255 - u, u, 0); }
+  if (h < 240) { return rgb(0, 255 - u, u); }
+  return rgb(u, 0, 255 - u);
+}
+function update(dt: time) {
+  t = (t + int(dt)) % 3600;
+  #t1.color = hue(t / 10);
+  nen.color = mix(#000010, #102040, fix(t % 1800) / 1800);
+}
+</script>
