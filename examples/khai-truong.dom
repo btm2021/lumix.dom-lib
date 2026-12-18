@@ -11,7 +11,7 @@ license: "Lumix, example"
 </description>
 <scene size="192x64">
 <div id="nen" rect="0,0,192,64"><canvas id="cv"></canvas></div>
-<div id="ma" rect="132,5,54,54"><qr id="qr" value="HTTPS://LUMIX.VN" style="color: #000000; background: #ffffff"/></div>
+<div id="ma" rect="132,5,54,54"><qr id="qr" action="text" value="HTTPS://LUMIX.VN" option='{"color": {"dark": "#000000", "light": "#ffffff"}}' /></div>
 <div id="nap" rect="132,5,54,54" style="background: #000000"></div>
 <particles id="giay" preset="confetti" rect="2,2,188,58" count="40" seed="9"/>
 <div id="pa1" rect="0,5,192,26"><text id="a1" style="font-family: pixel16; color: #ffd040; text-align: center">KHAI TRƯƠNG</text></div>

@@ -10,7 +10,7 @@ license: "Lumix, test"
 </description>
 <scene size="192x64">
 <div id="nen" rect="0,0,80,64"><canvas id="cv"></canvas></div>
-<div id="ma" rect="12,4,56,56"><qr id="qr" value="HTTPS://LUMIX.VN" style="color: #000000; background: #ffffff" /></div>
+<div id="ma" rect="12,4,56,56"><qr id="qr" action="text" value="HTTPS://LUMIX.VN" option='{"color": {"dark": "#000000", "light": "#ffffff"}}' /></div>
 <div id="line" rect="12,4,56,1" style="background: #ff2020"></div>
 <div id="r1" rect="90,26,100,10"><text id="nhan">QUET MA</text></div>
 </scene>

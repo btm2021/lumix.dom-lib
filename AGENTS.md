@@ -183,7 +183,7 @@ Mọi thứ đặt tuyệt đối bằng `rect="x,y,w,h"` trên `div` (điểm �
 | `<canvas id>` | mặt vẽ của script (mục 8) | **đục**: che mọi thứ nằm dưới nó |
 | `<particles preset … />` | hạt do runtime vẽ, 0 bước script | mục 5.3 |
 | `<img src="assets/tên" width height/>` | ảnh | `assets/tên.bin` = RGB phẳng (w·h byte R, rồi G, rồi B), card hiện 6 bit. Script dời được ảnh chỉ khi hộp đúng cỡ ảnh. Gói **không** mang ảnh (chỉ cảnh/mẫu) |
-| `<qr value>` | mã QR nướng lúc dịch | `style="color; background"`; ≥ 40 px |
+| `<qr action value option>` | mã QR nướng lúc dịch | action `text`/`wifi`/`vietqr` (thô) hoặc `page`/`link`/… (URL server); `option` kiểu (`neon`, `gold`, `pulse`, `chase`) hoặc JSON {code, color, frame, anim}; ≥ 40 px; docs 08 mục 7b |
 | `<program id dur>` | trang của cảnh, chạy lần lượt rồi lặp | `go(id)` nhảy trang; `on("enter:id")` chưa có trên card |
 
 Thuộc tính chung: `id` (`[a-z][a-z0-9_]*`, bắt buộc khi script nhắc tới), `class`, `style`, `hidden`.

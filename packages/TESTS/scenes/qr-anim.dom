@@ -1,0 +1,31 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/qr 0.2.0: <qr option=…> with anim / a running frame / onscan makes the compiler add a scene script on
+     this package (qr_tick, qr_k, qr_run, qr_hit, qr_col) that recolours the parts of the code (#<id>_f0.., _d0.., _fr0..).
+     Three codes: chase preset (finders + running frame), wave with a flash on scan, sparkle + dots frame with a burst.
+     init() of the scene's own script checks the numbers of the new functions. marks: 30 100 170 -->
+<description>
+template: {id: test-qr-anim, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="nen" rect="0,0,192,64" style="background: #000010"></div>
+<div id="a" rect="0,0,64,64"><qr id="qa" option="chase" /></div>
+<div id="b" rect="64,0,64,64"><qr id="qb" action="text" value="LUMIX" option='{"preset": "pulse", "anim": {"style": "wave", "onscan": "flash", "speed": 900, "still": 1500}}' /></div>
+<div id="c" rect="128,0,64,64"><qr id="qc" action="wifi" value='{"ssid": "Lumix", "pass": "12345678"}' option='{"frame": {"style": "dots", "color": "#ffcc00", "label": "WIFI"}, "anim": {"style": "sparkle", "onscan": "burst", "color": "#c00000"}}' /></div>
+</scene>
+<script>
+import { qr_tick, qr_k, qr_run, qr_hit, qr_col, qr_scanned, qr_reset } from "lumix/qr";
+let zz: int[1];
+function init() {
+  if (qr_k(1, 0, 3, 1000, 1000) != 0 || qr_run(0, 8) != 255 || qr_run(7, 8) != 96 || qr_hit(1, 0, 1) != 0) { zz[0] = 1 / zz[0]; }
+  if (qr_col(#000000, #ff0000, 0) != #000000) { zz[0] = 1 / zz[0]; }
+  qr_tick(500ms);
+  if (qr_k(1, 0, 3, 1000, 1000) != 254 || qr_k(2, 1, 3, 1000, 1000) != 255 || qr_k(5, 0, 4, 1000, 1000) != 0) { zz[0] = 1 / zz[0]; }
+  qr_tick(600ms);
+  if (qr_k(1, 0, 3, 1000, 1000) != 0 || qr_k(3, 2, 4, 1000, 1000) != 0) { zz[0] = 1 / zz[0]; }
+  qr_scanned();
+  if (qr_hit(1, 0, 1) != 255 || qr_hit(2, 0, 8) != 255 || qr_hit(2, 1, 8) != 0) { zz[0] = 1 / zz[0]; }
+  qr_reset();
+}
+</script>

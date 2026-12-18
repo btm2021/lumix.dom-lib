@@ -1,9 +1,9 @@
-// lumix/qr 0.1.0: life around a QR code. The code itself is the compiler's static <qr value="…"> (baked into rects at
-// compile time, colours by CSS: docs 08 section 7b); this package draws on a canvas placed BEHIND it (the canvas is
-// opaque, the QR element comes later in the scene and sits on top): breathing corner brackets, a light chasing round the
-// code, a burst when it was scanned; and numbers for elements over it (a scan line, a pulsing "QUÉT MÃ" label).
-// States: idle, scanned (qr_scanned(): from on("command:…") today; from sys/qr when the card gets it). A QR that changes
-// at run time needs sys/qr (not in flux 1.7.4): see README.
+// lumix/qr 0.2.0: life of a QR code. The code is the compiler's <qr action= value= option=> (baked into rects at compile
+// time, docs 08 section 7b). option.anim / frame chase / anim.onscan: the compiler adds a scene script on this package
+// that recolours the code's parts (#<id>_f0..f2 finders, _d0.._d3 bands of rows, _fr0.._fr7 frame) every frame:
+// qr_k (anim styles, with a still time each cycle), qr_run (a running frame), qr_hit (answer to a scan), qr_col.
+// The 0.1.0 helpers stay for scenes that draw around a code on a canvas placed behind it (qr_frame, qr_chase, qr_burst)
+// and for elements over it (qr_alpha, qr_scan_y). States: idle, scanned (qr_scanned(): command "qr_scan" today).
 
 /** States. */
 export enum Qs { idle, scanned }
@@ -105,4 +105,44 @@ export function qr_burst(x: int, y: int, s: int, c: color) {
     let a = fix(i * 30);
     fill(cx + int(sin(a) * r), cy - int(cos(a) * r), 2, 2, c);
   }
+}
+
+// 0..254..0 over q = 0..255
+function tri8(q: int): int { return q < 128 ? q * 2 : (255 - q) * 2; }
+
+/** Colour between a (k = 0) and b (k = 255). */
+export function qr_col(a: color, b: color, k: int): color { return mix(a, b, fix(clamp(k, 0, 255)) / 255); }
+
+/**
+ * Mix 0..255 of part i of n for anim style (1 pulse, 2 chase, 3 wave, 4 sparkle, 5 scan): each cycle is speed ms of
+ * effect then still ms at 0 (the code in its own colours, scannable).
+ */
+export function qr_k(style: int, i: int, n: int, speed: int, still: int): int {
+  let p = tt % (speed + still);
+  if (p >= speed) { return 0; }
+  let q = muldiv(p, 256, speed);
+  let m = max(n, 1);
+  if (style == 1) { return tri8(q); }
+  if (style == 2 || style == 5) { return q * m / 256 == i ? 255 : 0; }
+  if (style == 3) {
+    let w = 512 / (m + 1);
+    let d = q - i * 256 / (m + 1);
+    return d < 0 || d >= w ? 0 : tri8(d * 256 / w);
+  }
+  if (style == 4) { return (clamp(i, 0, 255) * 7919 + clamp(p / 120, 0, 10000) * 104729) % 97 < 24 ? 255 : 0; }
+  return 0;
+}
+
+/** Mix 0..255 of part i of n of a running frame: one lap every 1.6 s, a bright part and a dim tail. */
+export function qr_run(i: int, n: int): int {
+  let m = max(n, 1);
+  let k = muldiv(tt % 1600, m, 1600);
+  return k == i ? 255 : (k + m - 1) % m == i ? 96 : 0;
+}
+
+/** Mix 0..255 of part i of n in the first 1.5 s after a scan: mode 1 flash (all blink), 2 burst (a light runs round). */
+export function qr_hit(mode: int, i: int, n: int): int {
+  if (st != 1 || ts >= 1500) { return 0; }
+  if (mode == 1) { return ts / 150 % 2 == 0 ? 255 : 0; }
+  return ts * max(n, 1) / 300 % max(n, 1) == i ? 255 : 0;
 }

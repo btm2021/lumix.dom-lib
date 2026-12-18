@@ -1,5 +1,5 @@
 <!-- dom 2.0 -->
-<!-- Mã QR: <qr value="..."> nướng thành ảnh lúc dịch (đổi value thì dịch lại). Nên để mã ≥ 40 px, viền trắng. -->
+<!-- Mã QR: <qr action="text" value="..."> nướng thành ảnh lúc dịch (đổi value thì dịch lại). Nên để mã ≥ 40 px, viền trắng. -->
 <description>
 template: {id: cookbook-qr, version: 1.0.0, lang: "2.0", target: led}
 frames: [K3]
@@ -9,7 +9,7 @@ license: "Lumix, example"
 .t { font-family: pixel8; color: #ffffff; }
 </style>
 <scene size="192x64">
-<div id="ma" rect="4,4,56,56"><qr id="q" value="https://lumix.vn" style="color: #000000; background: #ffffff"/></div>
+<div id="ma" rect="4,4,56,56"><qr id="q" action="text" value="https://lumix.vn" option='{"color": {"dark": "#000000", "light": "#ffffff"}}' /></div>
 <div id="d1" rect="68,12,124,13"><text id="t1" class="t">Quét mã</text></div>
 <div id="d2" rect="68,30,124,13"><text id="t2" class="t" style="color: #80ff80">lumix.vn</text></div>
 </scene>

@@ -32737,8 +32737,8 @@
   {
    "name": "lumix/qr",
    "kind": "lumix",
-   "version": "0.1.0",
-   "description": "Life around a static QR code: breathing corner brackets, chasing lights, scan burst, scan-line and label numbers; states idle/scanned",
+   "version": "0.2.0",
+   "description": "QR code life: colour anims of the code parts (pulse, chase, wave, sparkle, scan) with a still time, running frame, scan answer; canvas brackets, chase lights, scan line",
    "register": null,
    "params": [],
    "requires": {},
@@ -32756,16 +32756,20 @@
     "function qr_scan_y(h: int): int",
     "function qr_frame(x: int, y: int, s: int, gap: int, c: color, c2: color)",
     "function qr_chase(x: int, y: int, s: int, gap: int, n: int, c: color)",
-    "function qr_burst(x: int, y: int, s: int, c: color)"
+    "function qr_burst(x: int, y: int, s: int, c: color)",
+    "function qr_col(a: color, b: color, k: int): color",
+    "function qr_k(style: int, i: int, n: int, speed: int, still: int): int",
+    "function qr_run(i: int, n: int): int",
+    "function qr_hit(mode: int, i: int, n: int): int"
    ],
    "cost": {
     "steps_per_frame_avg": 916,
-    "steps_per_frame_max": 1217,
+    "steps_per_frame_max": 395,
     "pdom_bytes_added": 15066,
-    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (one step per tree node), 1000 frames, 192x64, qr-styled.dom; avg of qr-styled.dom, max over the scenes; bytes = qr-styled.pdom minus an empty canvas scene (548 B), test code included"
+    "measured": "packages/TESTS/run.py 2026-12-18, dpv_play (card VM), 1000 frames, 192x64: steps max 44 for qr-anim.dom (3 codes, compiler script: anim + running frame + onscan), 395 for qr-styled.dom (canvas helpers); avg and bytes of 0.1.0 (qr-styled.dom, tree runtime 2026-12-17)"
    },
-   "preview": null,
-   "tag": "lumix/qr@0.1.0"
+   "preview": "packages/lumix/qr/preview.png",
+   "tag": "lumix/qr@0.2.0"
   },
   {
    "name": "lumix/random",

@@ -15269,7 +15269,7 @@
       }
     },
     "lumix/qr": {
-      "latest": "0.1.0",
+      "latest": "0.2.0",
       "versions": {
         "0.1.0": {
           "files": {
@@ -15279,6 +15279,16 @@
           "path": "packages/lumix/qr",
           "sha256": "3ff75d1bc356685b65e0034f5f2926b71c1d01ab09e548487ba47794742399d6",
           "tag": "lumix/qr@0.1.0"
+        },
+        "0.2.0": {
+          "files": {
+            "index.djs": "59ec592e5a01b5eb91a165bfbec3f5cf127c90ecdde7f027b4c3a8868e52fedc",
+            "lumix.json": "2f998e59ead9cde0cb6ed14a26b39babbe6498132236a2552e8df36c1398f52b",
+            "preview.png": "3b8b44a19b0f4b7b478ecf2848b71bbe38e6d2e3f8d1000173cb1129920fbd42"
+          },
+          "path": "packages/lumix/qr",
+          "sha256": "8378269f3a7ff24306d94f2fb4981404396fd5bd2dec67b7d42a8854e5984ea9",
+          "tag": "lumix/qr@0.2.0"
         }
       }
     },
