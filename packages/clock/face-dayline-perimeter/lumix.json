@@ -1,0 +1,30 @@
+{
+  "name": "clock/face-dayline-perimeter",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A top progress strip measures elapsed civil-day time independently of the large analog dial.",
+  "script": "index.djs",
+  "native": [],
+  "params": [],
+  "register": {
+    "kind": "clock",
+    "name": "face-dayline-perimeter",
+    "functions": [
+      "face_dayline_perimeter_setup",
+      "face_dayline_perimeter_tick"
+    ],
+    "setup": "face_dayline_perimeter_setup",
+    "step": "face_dayline_perimeter_tick",
+    "canvas": {
+      "setup": "face_dayline_perimeter_face_setup",
+      "step": "face_dayline_perimeter_face_tick",
+      "paint": "face_dayline_perimeter_face_paint",
+      "canvas_args": [
+        "w",
+        "h"
+      ],
+      "preview_scene": "packages/TESTS/scenes/clock-face-dayline-perimeter.dom"
+    }
+  },
+  "requires": {}
+}

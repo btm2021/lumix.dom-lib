@@ -1,0 +1,21 @@
+<!-- dom 2.0 -->
+<!-- marks: 37 218 632 -->
+<description>
+template: {id: test-clock-face-split-orbit-transit, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #171b13"></div>
+<div rect="9,16,46,2" style="background: #bdc788"></div>
+<div rect="7,23,50,14"><text style="font-family: pixel8; text-align: center; color: #e9eac7">GATE</text></div>
+<div rect="136,45,48,2" style="background: #dc6b59"></div>
+<div rect="136,19,48,16"><text style="font-family: pixel8; text-align: center; color: #bdc788">TRANS</text></div>
+<div rect="64,0,64,64"><canvas id="cv"></canvas></div>
+<script for="cv">
+import { face_split_orbit_transit_face_setup, face_split_orbit_transit_face_tick, face_split_orbit_transit_face_paint } from "clock/face-split-orbit-transit";
+function init() { face_split_orbit_transit_face_setup(cv.w,cv.h); }
+function update(dt: time) { face_split_orbit_transit_face_tick(); }
+function draw() { face_split_orbit_transit_face_paint(); }
+</script>
+</scene>

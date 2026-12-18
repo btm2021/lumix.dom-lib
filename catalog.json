@@ -20673,6 +20673,1006 @@
    "tag": "clock/digital@1.0.0"
   },
   {
+   "name": "clock/face-arcade-pillars",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "Square pillars support a short arcade arch behind the correctly aligned hour markers.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_arcade_pillars_setup(e: el)",
+    "function face_arcade_pillars_tick()",
+    "function face_arcade_pillars_face_setup(w: int,h: int)",
+    "function face_arcade_pillars_face_sample(s: int)",
+    "function face_arcade_pillars_face_tick()",
+    "function face_arcade_pillars_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-arcade-pillars/preview.png",
+   "tag": "clock/face-arcade-pillars@0.1.0"
+  },
+  {
+   "name": "clock/face-artdeco-triple-step",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "Three stepped shoulders frame prominent vertical indices in an Art Deco composition.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_artdeco_triple_step_setup(e: el)",
+    "function face_artdeco_triple_step_tick()",
+    "function face_artdeco_triple_step_face_setup(w: int,h: int)",
+    "function face_artdeco_triple_step_face_sample(s: int)",
+    "function face_artdeco_triple_step_face_tick()",
+    "function face_artdeco_triple_step_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-artdeco-triple-step/preview.png",
+   "tag": "clock/face-artdeco-triple-step@0.1.0"
+  },
+  {
+   "name": "clock/face-beaded-orbits",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "Three distinct orbital pegs emphasize tips without replacing the hour, minute, and second lines.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_beaded_orbits_setup(e: el)",
+    "function face_beaded_orbits_tick()",
+    "function face_beaded_orbits_face_setup(w: int,h: int)",
+    "function face_beaded_orbits_face_sample(s: int)",
+    "function face_beaded_orbits_face_tick()",
+    "function face_beaded_orbits_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-beaded-orbits/preview.png",
+   "tag": "clock/face-beaded-orbits@0.1.0"
+  },
+  {
+   "name": "clock/face-bench-clamp",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "Clamp-like brackets distinguish the cardinal indices of a technical workbench clock.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_bench_clamp_setup(e: el)",
+    "function face_bench_clamp_tick()",
+    "function face_bench_clamp_face_setup(w: int,h: int)",
+    "function face_bench_clamp_face_sample(s: int)",
+    "function face_bench_clamp_face_tick()",
+    "function face_bench_clamp_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-bench-clamp/preview.png",
+   "tag": "clock/face-bench-clamp@0.1.0"
+  },
+  {
+   "name": "clock/face-block-signal",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "Cardinal signal stacks on a railway face separate approach marks from hour marks.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_block_signal_setup(e: el)",
+    "function face_block_signal_tick()",
+    "function face_block_signal_face_setup(w: int,h: int)",
+    "function face_block_signal_face_sample(s: int)",
+    "function face_block_signal_face_tick()",
+    "function face_block_signal_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-block-signal/preview.png",
+   "tag": "clock/face-block-signal@0.1.0"
+  },
+  {
+   "name": "clock/face-blueprint-window",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "Diagonal blueprint construction lines and punched hour indicators define a square window.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_blueprint_window_setup(e: el)",
+    "function face_blueprint_window_tick()",
+    "function face_blueprint_window_face_setup(w: int,h: int)",
+    "function face_blueprint_window_face_sample(s: int)",
+    "function face_blueprint_window_face_tick()",
+    "function face_blueprint_window_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-blueprint-window/preview.png",
+   "tag": "clock/face-blueprint-window@0.1.0"
+  },
+  {
+   "name": "clock/face-brutalist-square",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "A thick square Brutalist cavity encloses strong crossing hour and minute geometry.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_brutalist_square_setup(e: el)",
+    "function face_brutalist_square_tick()",
+    "function face_brutalist_square_face_setup(w: int,h: int)",
+    "function face_brutalist_square_face_sample(s: int)",
+    "function face_brutalist_square_face_tick()",
+    "function face_brutalist_square_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-brutalist-square/preview.png",
+   "tag": "clock/face-brutalist-square@0.1.0"
+  },
+  {
+   "name": "clock/face-bulkhead-dial",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "A square cabin casing surrounds diagonal navigation points and strong cardinal tabs.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_bulkhead_dial_setup(e: el)",
+    "function face_bulkhead_dial_tick()",
+    "function face_bulkhead_dial_face_setup(w: int,h: int)",
+    "function face_bulkhead_dial_face_sample(s: int)",
+    "function face_bulkhead_dial_face_tick()",
+    "function face_bulkhead_dial_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-bulkhead-dial/preview.png",
+   "tag": "clock/face-bulkhead-dial@0.1.0"
+  },
+  {
+   "name": "clock/face-caliper-stud",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "Vintage calibration stems end in short crossbars around four quarter positions.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_caliper_stud_setup(e: el)",
+    "function face_caliper_stud_tick()",
+    "function face_caliper_stud_face_setup(w: int,h: int)",
+    "function face_caliper_stud_face_sample(s: int)",
+    "function face_caliper_stud_face_tick()",
+    "function face_caliper_stud_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-caliper-stud/preview.png",
+   "tag": "clock/face-caliper-stud@0.1.0"
+  },
+  {
+   "name": "clock/face-catenary-cable",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "Suspended upper and lower catenary bars hold minute reference markers around a clear railway face.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_catenary_cable_setup(e: el)",
+    "function face_catenary_cable_tick()",
+    "function face_catenary_cable_face_setup(w: int,h: int)",
+    "function face_catenary_cable_face_sample(s: int)",
+    "function face_catenary_cable_face_tick()",
+    "function face_catenary_cable_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-catenary-cable/preview.png",
+   "tag": "clock/face-catenary-cable@0.1.0"
+  },
+  {
+   "name": "clock/face-crown-baton",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "A high crown at twelve breaks a split-baton perimeter while the hands remain centered.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_crown_baton_setup(e: el)",
+    "function face_crown_baton_tick()",
+    "function face_crown_baton_face_setup(w: int,h: int)",
+    "function face_crown_baton_face_sample(s: int)",
+    "function face_crown_baton_face_tick()",
+    "function face_crown_baton_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-crown-baton/preview.png",
+   "tag": "clock/face-crown-baton@0.1.0"
+  },
+  {
+   "name": "clock/face-dayline-perimeter",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "A top progress strip measures elapsed civil-day time independently of the large analog dial.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_dayline_perimeter_setup(e: el)",
+    "function face_dayline_perimeter_tick()",
+    "function face_dayline_perimeter_face_setup(w: int,h: int)",
+    "function face_dayline_perimeter_face_sample(s: int)",
+    "function face_dayline_perimeter_face_tick()",
+    "function face_dayline_perimeter_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-dayline-perimeter/preview.png",
+   "tag": "clock/face-dayline-perimeter@0.1.0"
+  },
+  {
+   "name": "clock/face-dual-rail-elapsed",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "Two independent scales show elapsed hour and minute progress beside the analog face.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_dual_rail_elapsed_setup(e: el)",
+    "function face_dual_rail_elapsed_tick()",
+    "function face_dual_rail_elapsed_face_setup(w: int,h: int)",
+    "function face_dual_rail_elapsed_face_sample(s: int)",
+    "function face_dual_rail_elapsed_face_tick()",
+    "function face_dual_rail_elapsed_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-dual-rail-elapsed/preview.png",
+   "tag": "clock/face-dual-rail-elapsed@0.1.0"
+  },
+  {
+   "name": "clock/face-enamel-arch",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "Split porcelain eyebrows sit above the true quarter positions on a classic ivory dial.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_enamel_arch_setup(e: el)",
+    "function face_enamel_arch_tick()",
+    "function face_enamel_arch_face_setup(w: int,h: int)",
+    "function face_enamel_arch_face_sample(s: int)",
+    "function face_enamel_arch_face_tick()",
+    "function face_enamel_arch_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-enamel-arch/preview.png",
+   "tag": "clock/face-enamel-arch@0.1.0"
+  },
+  {
+   "name": "clock/face-facade-balconies",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "Two stacked side balconies frame prominent quarter hour markers on a facade-inspired dial.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_facade_balconies_setup(e: el)",
+    "function face_facade_balconies_tick()",
+    "function face_facade_balconies_face_setup(w: int,h: int)",
+    "function face_facade_balconies_face_sample(s: int)",
+    "function face_facade_balconies_face_tick()",
+    "function face_facade_balconies_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-facade-balconies/preview.png",
+   "tag": "clock/face-facade-balconies@0.1.0"
+  },
+  {
+   "name": "clock/face-field-chronometer",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "High-contrast quarter anchors and a pointed minute arrow make a field clock legible at a distance.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_field_chronometer_setup(e: el)",
+    "function face_field_chronometer_tick()",
+    "function face_field_chronometer_face_setup(w: int,h: int)",
+    "function face_field_chronometer_face_sample(s: int)",
+    "function face_field_chronometer_face_tick()",
+    "function face_field_chronometer_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-field-chronometer/preview.png",
+   "tag": "clock/face-field-chronometer@0.1.0"
+  },
+  {
+   "name": "clock/face-foyer-keystone",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "A stone keystone crowns a circular twelve-point foyer display with a lower lintel stud.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_foyer_keystone_setup(e: el)",
+    "function face_foyer_keystone_tick()",
+    "function face_foyer_keystone_face_setup(w: int,h: int)",
+    "function face_foyer_keystone_face_sample(s: int)",
+    "function face_foyer_keystone_face_tick()",
+    "function face_foyer_keystone_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-foyer-keystone/preview.png",
+   "tag": "clock/face-foyer-keystone@0.1.0"
+  },
+  {
+   "name": "clock/face-gauge-six-stage",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "Six paired instrument stages alternate hollow rings and long scale needles behind the clock hands.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_gauge_six_stage_setup(e: el)",
+    "function face_gauge_six_stage_tick()",
+    "function face_gauge_six_stage_face_setup(w: int,h: int)",
+    "function face_gauge_six_stage_face_sample(s: int)",
+    "function face_gauge_six_stage_face_tick()",
+    "function face_gauge_six_stage_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-gauge-six-stage/preview.png",
+   "tag": "clock/face-gauge-six-stage@0.1.0"
+  },
+  {
+   "name": "clock/face-hour-lattice-indicator",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "The outer twelve-cell ring lights completed hours beside inclusive analog hands.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_hour_lattice_indicator_setup(e: el)",
+    "function face_hour_lattice_indicator_tick()",
+    "function face_hour_lattice_indicator_face_setup(w: int,h: int)",
+    "function face_hour_lattice_indicator_face_sample(s: int)",
+    "function face_hour_lattice_indicator_face_tick()",
+    "function face_hour_lattice_indicator_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-hour-lattice-indicator/preview.png",
+   "tag": "clock/face-hour-lattice-indicator@0.1.0"
+  },
+  {
+   "name": "clock/face-lunar-chord-orbit",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "A crescent chord and a separate orbital seconds terminator mark real system time.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_lunar_chord_orbit_setup(e: el)",
+    "function face_lunar_chord_orbit_tick()",
+    "function face_lunar_chord_orbit_face_setup(w: int,h: int)",
+    "function face_lunar_chord_orbit_face_sample(s: int)",
+    "function face_lunar_chord_orbit_face_tick()",
+    "function face_lunar_chord_orbit_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-lunar-chord-orbit/preview.png",
+   "tag": "clock/face-lunar-chord-orbit@0.1.0"
+  },
+  {
+   "name": "clock/face-meridiem-twin-lamp",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "Twin lamps identify the current half of the day while the hour hand remains a 12-hour hand.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_meridiem_twin_lamp_setup(e: el)",
+    "function face_meridiem_twin_lamp_tick()",
+    "function face_meridiem_twin_lamp_face_setup(w: int,h: int)",
+    "function face_meridiem_twin_lamp_face_sample(s: int)",
+    "function face_meridiem_twin_lamp_face_tick()",
+    "function face_meridiem_twin_lamp_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-meridiem-twin-lamp/preview.png",
+   "tag": "clock/face-meridiem-twin-lamp@0.1.0"
+  },
+  {
+   "name": "clock/face-minute-busway",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "A mechanical busway scale marks all sixty positions and highlights the five-minute stops.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_minute_busway_setup(e: el)",
+    "function face_minute_busway_tick()",
+    "function face_minute_busway_face_setup(w: int,h: int)",
+    "function face_minute_busway_face_sample(s: int)",
+    "function face_minute_busway_face_tick()",
+    "function face_minute_busway_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-minute-busway/preview.png",
+   "tag": "clock/face-minute-busway@0.1.0"
+  },
+  {
+   "name": "clock/face-minute-countdown-slot",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "A vertical gauge shows the seconds remaining before the next minute starts.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_minute_countdown_slot_setup(e: el)",
+    "function face_minute_countdown_slot_tick()",
+    "function face_minute_countdown_slot_face_setup(w: int,h: int)",
+    "function face_minute_countdown_slot_face_sample(s: int)",
+    "function face_minute_countdown_slot_face_tick()",
+    "function face_minute_countdown_slot_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-minute-countdown-slot/preview.png",
+   "tag": "clock/face-minute-countdown-slot@0.1.0"
+  },
+  {
+   "name": "clock/face-minute-horizon-ring",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "The outer ring measures elapsed minutes in the current hour while the hands display exact time.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_minute_horizon_ring_setup(e: el)",
+    "function face_minute_horizon_ring_tick()",
+    "function face_minute_horizon_ring_face_setup(w: int,h: int)",
+    "function face_minute_horizon_ring_face_sample(s: int)",
+    "function face_minute_horizon_ring_face_tick()",
+    "function face_minute_horizon_ring_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-minute-horizon-ring/preview.png",
+   "tag": "clock/face-minute-horizon-ring@0.1.0"
+  },
+  {
+   "name": "clock/face-museum-fob",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "A museum-fob face includes a hollow pendant bow and a pair of tapered spear hands.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_museum_fob_setup(e: el)",
+    "function face_museum_fob_tick()",
+    "function face_museum_fob_face_setup(w: int,h: int)",
+    "function face_museum_fob_face_sample(s: int)",
+    "function face_museum_fob_face_tick()",
+    "function face_museum_fob_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-museum-fob/preview.png",
+   "tag": "clock/face-museum-fob@0.1.0"
+  },
+  {
+   "name": "clock/face-nautilus-rim",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "Two changing-radius spiral guides stay outside a separate uniform twelve-hour circle.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_nautilus_rim_setup(e: el)",
+    "function face_nautilus_rim_tick()",
+    "function face_nautilus_rim_face_setup(w: int,h: int)",
+    "function face_nautilus_rim_face_sample(s: int)",
+    "function face_nautilus_rim_face_tick()",
+    "function face_nautilus_rim_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-nautilus-rim/preview.png",
+   "tag": "clock/face-nautilus-rim@0.1.0"
+  },
+  {
+   "name": "clock/face-naval-escapement",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "A nautical escapement dial divides a fine dotted rim into sixty real minute marks.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_naval_escapement_setup(e: el)",
+    "function face_naval_escapement_tick()",
+    "function face_naval_escapement_face_setup(w: int,h: int)",
+    "function face_naval_escapement_face_sample(s: int)",
+    "function face_naval_escapement_face_tick()",
+    "function face_naval_escapement_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-naval-escapement/preview.png",
+   "tag": "clock/face-naval-escapement@0.1.0"
+  },
+  {
+   "name": "clock/face-observatory-12",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "A luminous twelve-marker dial with continuously positioned hour and minute hands and a red seconds hand.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_observatory_12_setup(e: el)",
+    "function face_observatory_12_tick()",
+    "function face_observatory_12_face_setup(w: int,h: int)",
+    "function face_observatory_12_face_sample(s: int)",
+    "function face_observatory_12_face_tick()",
+    "function face_observatory_12_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-observatory-12/preview.png",
+   "tag": "clock/face-observatory-12@0.1.0"
+  },
+  {
+   "name": "clock/face-octagon-chamber",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "A faceted eight-sided chamber contains a separate genuine twelve-hour scale.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_octagon_chamber_setup(e: el)",
+    "function face_octagon_chamber_tick()",
+    "function face_octagon_chamber_face_setup(w: int,h: int)",
+    "function face_octagon_chamber_face_sample(s: int)",
+    "function face_octagon_chamber_face_tick()",
+    "function face_octagon_chamber_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-octagon-chamber/preview.png",
+   "tag": "clock/face-octagon-chamber@0.1.0"
+  },
+  {
+   "name": "clock/face-offset-lunette",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "An offset antique lunette highlights the upper right without moving any actual hour indices.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_offset_lunette_setup(e: el)",
+    "function face_offset_lunette_tick()",
+    "function face_offset_lunette_face_setup(w: int,h: int)",
+    "function face_offset_lunette_face_sample(s: int)",
+    "function face_offset_lunette_face_tick()",
+    "function face_offset_lunette_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-offset-lunette/preview.png",
+   "tag": "clock/face-offset-lunette@0.1.0"
+  },
+  {
+   "name": "clock/face-operator-keyed",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "A key-shaped twelve-hour datum makes the operator clock orientation immediately clear.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_operator_keyed_setup(e: el)",
+    "function face_operator_keyed_tick()",
+    "function face_operator_keyed_face_setup(w: int,h: int)",
+    "function face_operator_keyed_face_sample(s: int)",
+    "function face_operator_keyed_face_tick()",
+    "function face_operator_keyed_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-operator-keyed/preview.png",
+   "tag": "clock/face-operator-keyed@0.1.0"
+  },
+  {
+   "name": "clock/face-parity-pendulum",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "A short two-position pendulum below the dial changes sides on every real system second.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_parity_pendulum_setup(e: el)",
+    "function face_parity_pendulum_tick()",
+    "function face_parity_pendulum_face_setup(w: int,h: int)",
+    "function face_parity_pendulum_face_sample(s: int)",
+    "function face_parity_pendulum_face_tick()",
+    "function face_parity_pendulum_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-parity-pendulum/preview.png",
+   "tag": "clock/face-parity-pendulum@0.1.0"
+  },
+  {
+   "name": "clock/face-pocket-guilloche",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "A pocket-watch dial alternates two fine edge radii behind warm soldered quarter studs.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_pocket_guilloche_setup(e: el)",
+    "function face_pocket_guilloche_tick()",
+    "function face_pocket_guilloche_face_setup(w: int,h: int)",
+    "function face_pocket_guilloche_face_sample(s: int)",
+    "function face_pocket_guilloche_face_tick()",
+    "function face_pocket_guilloche_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-pocket-guilloche/preview.png",
+   "tag": "clock/face-pocket-guilloche@0.1.0"
+  },
+  {
+   "name": "clock/face-polar-eclipse",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "A polar eclipse face layers two offset dark bands around three independently positioned hands.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_polar_eclipse_setup(e: el)",
+    "function face_polar_eclipse_tick()",
+    "function face_polar_eclipse_face_setup(w: int,h: int)",
+    "function face_polar_eclipse_face_sample(s: int)",
+    "function face_polar_eclipse_face_tick()",
+    "function face_polar_eclipse_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-polar-eclipse/preview.png",
+   "tag": "clock/face-polar-eclipse@0.1.0"
+  },
+  {
+   "name": "clock/face-portico-louvres",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "Three louver courses form an architectural canopy over a proportional twelve-hour face.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_portico_louvres_setup(e: el)",
+    "function face_portico_louvres_tick()",
+    "function face_portico_louvres_face_setup(w: int,h: int)",
+    "function face_portico_louvres_face_sample(s: int)",
+    "function face_portico_louvres_face_tick()",
+    "function face_portico_louvres_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-portico-louvres/preview.png",
+   "tag": "clock/face-portico-louvres@0.1.0"
+  },
+  {
+   "name": "clock/face-quarters-four-windows",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "Four corner windows light the current quarter-hour while an inner dial keeps all three accurate hands.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_quarters_four_windows_setup(e: el)",
+    "function face_quarters_four_windows_tick()",
+    "function face_quarters_four_windows_face_setup(w: int,h: int)",
+    "function face_quarters_four_windows_face_sample(s: int)",
+    "function face_quarters_four_windows_face_tick()",
+    "function face_quarters_four_windows_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-quarters-four-windows/preview.png",
+   "tag": "clock/face-quarters-four-windows@0.1.0"
+  },
+  {
+   "name": "clock/face-radial-trusses",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "A triangular perimeter truss carries a separate circular hour reading path inside it.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_radial_trusses_setup(e: el)",
+    "function face_radial_trusses_tick()",
+    "function face_radial_trusses_face_setup(w: int,h: int)",
+    "function face_radial_trusses_face_sample(s: int)",
+    "function face_radial_trusses_face_tick()",
+    "function face_radial_trusses_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-radial-trusses/preview.png",
+   "tag": "clock/face-radial-trusses@0.1.0"
+  },
+  {
+   "name": "clock/face-rail-sleeper",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "Perpendicular sleeper marks on a railway clock separate two broken rail fine scales.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_rail_sleeper_setup(e: el)",
+    "function face_rail_sleeper_tick()",
+    "function face_rail_sleeper_face_setup(w: int,h: int)",
+    "function face_rail_sleeper_face_sample(s: int)",
+    "function face_rail_sleeper_face_tick()",
+    "function face_rail_sleeper_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-rail-sleeper/preview.png",
+   "tag": "clock/face-rail-sleeper@0.1.0"
+  },
+  {
+   "name": "clock/face-resonant-sectors",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "The live seconds sector lights one of four non-overlapping outer arcs beside proportional analog hands.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_resonant_sectors_setup(e: el)",
+    "function face_resonant_sectors_tick()",
+    "function face_resonant_sectors_face_setup(w: int,h: int)",
+    "function face_resonant_sectors_face_sample(s: int)",
+    "function face_resonant_sectors_face_tick()",
+    "function face_resonant_sectors_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-resonant-sectors/preview.png",
+   "tag": "clock/face-resonant-sectors@0.1.0"
+  },
+  {
+   "name": "clock/face-reticle-quarter",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "Instrument reticle arms give the four true quarter positions a short inside alignment guide.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_reticle_quarter_setup(e: el)",
+    "function face_reticle_quarter_tick()",
+    "function face_reticle_quarter_face_setup(w: int,h: int)",
+    "function face_reticle_quarter_face_sample(s: int)",
+    "function face_reticle_quarter_face_tick()",
+    "function face_reticle_quarter_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-reticle-quarter/preview.png",
+   "tag": "clock/face-reticle-quarter@0.1.0"
+  },
+  {
+   "name": "clock/face-second-bit-dock",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "Six small binary cells show the current seconds below a conventional analog dial.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_second_bit_dock_setup(e: el)",
+    "function face_second_bit_dock_tick()",
+    "function face_second_bit_dock_face_setup(w: int,h: int)",
+    "function face_second_bit_dock_face_sample(s: int)",
+    "function face_second_bit_dock_face_tick()",
+    "function face_second_bit_dock_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-second-bit-dock/preview.png",
+   "tag": "clock/face-second-bit-dock@0.1.0"
+  },
+  {
+   "name": "clock/face-seconds-comet-trail",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "The current seconds position leaves a short six-degree-stepped trail with no artificial ticking.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_seconds_comet_trail_setup(e: el)",
+    "function face_seconds_comet_trail_tick()",
+    "function face_seconds_comet_trail_face_setup(w: int,h: int)",
+    "function face_seconds_comet_trail_face_sample(s: int)",
+    "function face_seconds_comet_trail_face_tick()",
+    "function face_seconds_comet_trail_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-seconds-comet-trail/preview.png",
+   "tag": "clock/face-seconds-comet-trail@0.1.0"
+  },
+  {
+   "name": "clock/face-seconds-lower-fader",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "Analog hands sit above a short horizontal gauge of the seconds elapsed in the current minute.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_seconds_lower_fader_setup(e: el)",
+    "function face_seconds_lower_fader_tick()",
+    "function face_seconds_lower_fader_face_setup(w: int,h: int)",
+    "function face_seconds_lower_fader_face_sample(s: int)",
+    "function face_seconds_lower_fader_face_tick()",
+    "function face_seconds_lower_fader_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-seconds-lower-fader/preview.png",
+   "tag": "clock/face-seconds-lower-fader@0.1.0"
+  },
+  {
+   "name": "clock/face-six-beam-shift",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "Six luminous side indicators identify the current four-hour shift in a civil day.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_six_beam_shift_setup(e: el)",
+    "function face_six_beam_shift_tick()",
+    "function face_six_beam_shift_face_setup(w: int,h: int)",
+    "function face_six_beam_shift_face_sample(s: int)",
+    "function face_six_beam_shift_face_tick()",
+    "function face_six_beam_shift_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-six-beam-shift/preview.png",
+   "tag": "clock/face-six-beam-shift@0.1.0"
+  },
+  {
+   "name": "clock/face-split-orbit-transit",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "Four broad track breaks mark transition gates, with a bright seconds ring advancing in real time.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_split_orbit_transit_setup(e: el)",
+    "function face_split_orbit_transit_tick()",
+    "function face_split_orbit_transit_face_setup(w: int,h: int)",
+    "function face_split_orbit_transit_face_sample(s: int)",
+    "function face_split_orbit_transit_face_tick()",
+    "function face_split_orbit_transit_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-split-orbit-transit/preview.png",
+   "tag": "clock/face-split-orbit-transit@0.1.0"
+  },
+  {
+   "name": "clock/face-stairwell-dial",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "A stepped stairwell pathway frames four quadrants without moving any true time coordinates.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_stairwell_dial_setup(e: el)",
+    "function face_stairwell_dial_tick()",
+    "function face_stairwell_dial_face_setup(w: int,h: int)",
+    "function face_stairwell_dial_face_sample(s: int)",
+    "function face_stairwell_dial_face_tick()",
+    "function face_stairwell_dial_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-stairwell-dial/preview.png",
+   "tag": "clock/face-stairwell-dial@0.1.0"
+  },
+  {
+   "name": "clock/face-sunburst-optics",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "A dense sunburst uses short optical rays outside standard ticks rather than decorative moving hands.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_sunburst_optics_setup(e: el)",
+    "function face_sunburst_optics_tick()",
+    "function face_sunburst_optics_face_setup(w: int,h: int)",
+    "function face_sunburst_optics_face_sample(s: int)",
+    "function face_sunburst_optics_face_tick()",
+    "function face_sunburst_optics_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-sunburst-optics/preview.png",
+   "tag": "clock/face-sunburst-optics@0.1.0"
+  },
+  {
+   "name": "clock/face-tangent-satellites",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "Paired tangential guides outline each of twelve real stations without overpowering the hands.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_tangent_satellites_setup(e: el)",
+    "function face_tangent_satellites_tick()",
+    "function face_tangent_satellites_face_setup(w: int,h: int)",
+    "function face_tangent_satellites_face_sample(s: int)",
+    "function face_tangent_satellites_face_tick()",
+    "function face_tangent_satellites_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-tangent-satellites/preview.png",
+   "tag": "clock/face-tangent-satellites@0.1.0"
+  },
+  {
+   "name": "clock/face-turbine-datum",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "Opposed datum arcs make quadrant gates around a real twelve-point instrument scale.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_turbine_datum_setup(e: el)",
+    "function face_turbine_datum_tick()",
+    "function face_turbine_datum_face_setup(w: int,h: int)",
+    "function face_turbine_datum_face_sample(s: int)",
+    "function face_turbine_datum_face_tick()",
+    "function face_turbine_datum_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-turbine-datum/preview.png",
+   "tag": "clock/face-turbine-datum@0.1.0"
+  },
+  {
+   "name": "clock/face-westminster-apertures",
+   "kind": "clock",
+   "version": "0.1.0",
+   "description": "A circular chime-style face uses hollow square quarter studs and a stepped aperture bezel.",
+   "register": "clock",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function face_westminster_apertures_setup(e: el)",
+    "function face_westminster_apertures_tick()",
+    "function face_westminster_apertures_face_setup(w: int,h: int)",
+    "function face_westminster_apertures_face_sample(s: int)",
+    "function face_westminster_apertures_face_tick()",
+    "function face_westminster_apertures_face_paint()"
+   ],
+   "cost": null,
+   "preview": "packages/clock/face-westminster-apertures/preview.png",
+   "tag": "clock/face-westminster-apertures@0.1.0"
+  },
+  {
    "name": "clock/s3a-day-turn",
    "kind": "clock",
    "version": "0.1.0",

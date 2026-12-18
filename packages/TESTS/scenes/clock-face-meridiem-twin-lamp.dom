@@ -1,0 +1,21 @@
+<!-- dom 2.0 -->
+<!-- marks: 37 218 632 -->
+<description>
+template: {id: test-clock-face-meridiem-twin-lamp, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #190e12"></div>
+<div rect="9,16,46,2" style="background: #c18a74"></div>
+<div rect="7,23,50,14"><text style="font-family: pixel8; text-align: center; color: #f2dbaf">AM PM</text></div>
+<div rect="136,45,48,2" style="background: #ff7963"></div>
+<div rect="136,19,48,16"><text style="font-family: pixel8; text-align: center; color: #c18a74">LAMPS</text></div>
+<div rect="64,0,64,64"><canvas id="cv"></canvas></div>
+<script for="cv">
+import { face_meridiem_twin_lamp_face_setup, face_meridiem_twin_lamp_face_tick, face_meridiem_twin_lamp_face_paint } from "clock/face-meridiem-twin-lamp";
+function init() { face_meridiem_twin_lamp_face_setup(cv.w,cv.h); }
+function update(dt: time) { face_meridiem_twin_lamp_face_tick(); }
+function draw() { face_meridiem_twin_lamp_face_paint(); }
+</script>
+</scene>

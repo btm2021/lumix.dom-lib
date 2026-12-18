@@ -1,0 +1,30 @@
+{
+  "name": "clock/face-observatory-12",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A luminous twelve-marker dial with continuously positioned hour and minute hands and a red seconds hand.",
+  "script": "index.djs",
+  "native": [],
+  "params": [],
+  "register": {
+    "kind": "clock",
+    "name": "face-observatory-12",
+    "functions": [
+      "face_observatory_12_setup",
+      "face_observatory_12_tick"
+    ],
+    "setup": "face_observatory_12_setup",
+    "step": "face_observatory_12_tick",
+    "canvas": {
+      "setup": "face_observatory_12_face_setup",
+      "step": "face_observatory_12_face_tick",
+      "paint": "face_observatory_12_face_paint",
+      "canvas_args": [
+        "w",
+        "h"
+      ],
+      "preview_scene": "packages/TESTS/scenes/clock-face-observatory-12.dom"
+    }
+  },
+  "requires": {}
+}

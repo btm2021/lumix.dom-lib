@@ -1,0 +1,30 @@
+{
+  "name": "clock/face-museum-fob",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A museum-fob face includes a hollow pendant bow and a pair of tapered spear hands.",
+  "script": "index.djs",
+  "native": [],
+  "params": [],
+  "register": {
+    "kind": "clock",
+    "name": "face-museum-fob",
+    "functions": [
+      "face_museum_fob_setup",
+      "face_museum_fob_tick"
+    ],
+    "setup": "face_museum_fob_setup",
+    "step": "face_museum_fob_tick",
+    "canvas": {
+      "setup": "face_museum_fob_face_setup",
+      "step": "face_museum_fob_face_tick",
+      "paint": "face_museum_fob_face_paint",
+      "canvas_args": [
+        "w",
+        "h"
+      ],
+      "preview_scene": "packages/TESTS/scenes/clock-face-museum-fob.dom"
+    }
+  },
+  "requires": {}
+}

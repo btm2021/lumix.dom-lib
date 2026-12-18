@@ -1,0 +1,30 @@
+{
+  "name": "clock/face-octagon-chamber",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A faceted eight-sided chamber contains a separate genuine twelve-hour scale.",
+  "script": "index.djs",
+  "native": [],
+  "params": [],
+  "register": {
+    "kind": "clock",
+    "name": "face-octagon-chamber",
+    "functions": [
+      "face_octagon_chamber_setup",
+      "face_octagon_chamber_tick"
+    ],
+    "setup": "face_octagon_chamber_setup",
+    "step": "face_octagon_chamber_tick",
+    "canvas": {
+      "setup": "face_octagon_chamber_face_setup",
+      "step": "face_octagon_chamber_face_tick",
+      "paint": "face_octagon_chamber_face_paint",
+      "canvas_args": [
+        "w",
+        "h"
+      ],
+      "preview_scene": "packages/TESTS/scenes/clock-face-octagon-chamber.dom"
+    }
+  },
+  "requires": {}
+}

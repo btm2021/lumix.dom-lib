@@ -8429,6 +8429,756 @@
         }
       }
     },
+    "clock/face-arcade-pillars": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "12d5adae852ab3b42ab28a473406e8d6e5ef29d28e6e766a8e7ae63e7df4c240",
+            "lumix.json": "41f0ad02a595d786a67f350aadab75d4f9c4624eb956ffab7a6cb68db83b0fb6",
+            "preview.png": "ae61d20337c492375fbac0009be47c9e1d4bd058836cdee5becc26cfe53b83ba"
+          },
+          "path": "packages/clock/face-arcade-pillars",
+          "sha256": "61a032c8f343c5b76f12d367ea419bd436c45c0f4ff19b8722bfa3c9e719fe80",
+          "tag": "clock/face-arcade-pillars@0.1.0"
+        }
+      }
+    },
+    "clock/face-artdeco-triple-step": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "ff0e6214925fe45a0c164b6dcd2a5948fa65d5157bb979adf92b52782160dc54",
+            "lumix.json": "78a8f387990d39328115252450ef60af45713512611eb54ac5ee883b52411e5e",
+            "preview.png": "d18e86a0c997e1bc2fafe3e42b92cecaaaf6e53d272b08c3a9324d8405c652f8"
+          },
+          "path": "packages/clock/face-artdeco-triple-step",
+          "sha256": "630cc01f5b40901f38d070a89c03677608c9e0d652e22125616cf733f0d50eb5",
+          "tag": "clock/face-artdeco-triple-step@0.1.0"
+        }
+      }
+    },
+    "clock/face-beaded-orbits": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "ee4db06e13a06175c47362630dad94e35e37d7b83c77cb89b6c9f3008dcd0780",
+            "lumix.json": "f7fe307074aa7c5ee08fa2560c352fbafb7833bae70a3ab9ad8fa2e24260845e",
+            "preview.png": "24832858201a9bede94321958a04df40a53cf488ae34460d3bc14b968089a3f7"
+          },
+          "path": "packages/clock/face-beaded-orbits",
+          "sha256": "6080f3f9b13dd9731a11204a2d42c8416220c42a6a611ed5950392cfb666cf33",
+          "tag": "clock/face-beaded-orbits@0.1.0"
+        }
+      }
+    },
+    "clock/face-bench-clamp": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "ee2d6807b98e0a30fafcb469dfa52aba918e9cbfaa7d6b6685d55fcdb6340e45",
+            "lumix.json": "511332150ee743d40121dcfa5ae03f2624a272b7aedc24be43805660e36083af",
+            "preview.png": "c40aad799a24d503818db417450c13ea90990d994bd042a69d4fdcf8fc219973"
+          },
+          "path": "packages/clock/face-bench-clamp",
+          "sha256": "cdc4156a41c7e61dbc6f20ece1b63f3c958ee017739b666979c59427521d8b94",
+          "tag": "clock/face-bench-clamp@0.1.0"
+        }
+      }
+    },
+    "clock/face-block-signal": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "e5570f30d52c9ac7d6d19eeef0f5a152db89849bd8575a09fc6def032bdf0a2a",
+            "lumix.json": "caef7156f1908e57d2bf7bcd9f3bdecfcfc28aaf64e150898c3d4116eed3f356",
+            "preview.png": "28074b6e56e329752bbbce3d5825a5704cf1c72e8aaa406db516aa4dc01e151b"
+          },
+          "path": "packages/clock/face-block-signal",
+          "sha256": "3a724582bbc264e3d95697dd43669a05dced1fd8dd844d773cde448fdd93fc88",
+          "tag": "clock/face-block-signal@0.1.0"
+        }
+      }
+    },
+    "clock/face-blueprint-window": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "8cae9c61cd587c14d5bb902d234d6f630e41a6d55489658058d603870254008b",
+            "lumix.json": "d3cef7df31579293f42729f55dbf69ec3b550260124a8aedc6abd02637afbdbd",
+            "preview.png": "1adc6ca463673e0e7bc0bc59509d353471c00a5125f8a22c38d320ee3b8223a9"
+          },
+          "path": "packages/clock/face-blueprint-window",
+          "sha256": "fed09abc4ad3bef69bd4b706359e90e1a23b7d19418eed55fbf4912f437df53c",
+          "tag": "clock/face-blueprint-window@0.1.0"
+        }
+      }
+    },
+    "clock/face-brutalist-square": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "8ba9175cf31dd613d2d7bcce58d5067970182b6a851b4502be3ba86c99101ffb",
+            "lumix.json": "e93bec3f19bb88d22ab80855d96e453d006fee386df0424b20ee3883c7f7efdc",
+            "preview.png": "34cd6444562bd88e4ef8b1caefd3c231205a9b1595f09f4c857a71e1bfee7ec3"
+          },
+          "path": "packages/clock/face-brutalist-square",
+          "sha256": "ccdba605ac0404143b6de98ac51a391211b6f3a0d052c6b004139c1f1840c54d",
+          "tag": "clock/face-brutalist-square@0.1.0"
+        }
+      }
+    },
+    "clock/face-bulkhead-dial": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "09cd4ac988df644474571f146f606391447710ecbd93185d78ceb04546b0b3a6",
+            "lumix.json": "117455fe458acfaf1a1efdf1ffcedde4e5aac517a909bec1bdb64cc489e200fd",
+            "preview.png": "044f8cb2e6d79e1c68d7d16c5228751c54a4dbdd4f1720ba3951a7528e24ea64"
+          },
+          "path": "packages/clock/face-bulkhead-dial",
+          "sha256": "c7db1682b04ed088c1c9faa7a033beff52fb4b8bad113002c0afbcf411df9758",
+          "tag": "clock/face-bulkhead-dial@0.1.0"
+        }
+      }
+    },
+    "clock/face-caliper-stud": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "58415c44e9152e318f7ca12f02b4aefbccf1875d4cbf9ee0c551b8933af14f8a",
+            "lumix.json": "7c9c4206b15eb8f6776f50b771909ff4ce7d9cda94377f74c38854d15d0f072f",
+            "preview.png": "bd6995879ef28d85af3ae5d036a3f3b30997754ff3c0f644faf3303f6082af30"
+          },
+          "path": "packages/clock/face-caliper-stud",
+          "sha256": "7aee9d39de5ca6e02f8fd0c2c18adc7e03b26736d40f0f992289b2b96a802fb2",
+          "tag": "clock/face-caliper-stud@0.1.0"
+        }
+      }
+    },
+    "clock/face-catenary-cable": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "284748017e534be3551e6a00996871ed49e33f8b35f9a99600f4483bb0acdb22",
+            "lumix.json": "78764e36cbf602668b950d004fe5df063753fd425ad5ab80ca20b7c2f7d933de",
+            "preview.png": "951962224b58f7893ca39a1d12836236cd44ae6ea3414b945819d23b4c2567e0"
+          },
+          "path": "packages/clock/face-catenary-cable",
+          "sha256": "a3ef667663374396c710b8f082fc7eb14b717f5640feef48db46d6051374bf2b",
+          "tag": "clock/face-catenary-cable@0.1.0"
+        }
+      }
+    },
+    "clock/face-crown-baton": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "3f5d1fefa905297afc4f2d81c02d0bdc6c72ee43f0dbb63540ba7e066be4f30c",
+            "lumix.json": "c514b14291d80c9016d9c3551f355b8e73c45c44bbb497d759b9a679ccf2bdf5",
+            "preview.png": "fd40e87472aa21521b24984df3bb6cf5eefb6940368437d2512beff75f3a5e03"
+          },
+          "path": "packages/clock/face-crown-baton",
+          "sha256": "442c51c59a1140f0372ae06f1f681f72b867fc0834177017d50c026dff6bf74a",
+          "tag": "clock/face-crown-baton@0.1.0"
+        }
+      }
+    },
+    "clock/face-dayline-perimeter": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "6b6c9be22da2f5e8f17409275f47e1bdac91f609a907a34a3fedba95ed866877",
+            "lumix.json": "a844e61e0dd12f26b3539dce83ad1625461e3ba1b2a4606f6fa71f67da23422d",
+            "preview.png": "5a8d7dffe3bac49e35e4121cbfc99b1656b22ebc81bedb45262dbf37af70bb25"
+          },
+          "path": "packages/clock/face-dayline-perimeter",
+          "sha256": "775ada5262d06731d7ecaa8cebbefd134f1fe349044751c733bb0e31a959294e",
+          "tag": "clock/face-dayline-perimeter@0.1.0"
+        }
+      }
+    },
+    "clock/face-dual-rail-elapsed": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "70c2fb616b33d03801ad2b5a80cdb255f85d80c5220e2460c44d80fba4f42ece",
+            "lumix.json": "4524987e83b6bc52fa894dc15bafe56f79e2097f25283fd17ab1290187401fb1",
+            "preview.png": "dc527b62c19e07cf462afe0f32c0b256dfacffde532065770317b520bb9b2749"
+          },
+          "path": "packages/clock/face-dual-rail-elapsed",
+          "sha256": "4573b4d5e109d60d7663cc57ed465f12c969ed7876007d55abcd24a0a376efc9",
+          "tag": "clock/face-dual-rail-elapsed@0.1.0"
+        }
+      }
+    },
+    "clock/face-enamel-arch": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "a2ab0d34995a5f4ba9cb3d010aaeb1aa549b892c5fca6d74f02dfd5281e477bb",
+            "lumix.json": "2a73a7cef9f8839f2d11a4869ea5838c5b2c1bafb1c3243de44cff3cbb251951",
+            "preview.png": "4d8d29933683dea93dceebfecaa5ccb9245e276b311737bcb61d0dc4f68301a2"
+          },
+          "path": "packages/clock/face-enamel-arch",
+          "sha256": "baf8626d3c8e08ccca7831ca2b478a0f6a8a6003f23be5f6adb64566be579ce9",
+          "tag": "clock/face-enamel-arch@0.1.0"
+        }
+      }
+    },
+    "clock/face-facade-balconies": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "bef621d1bad3dc7d57a406403f4f394abc8021a43a4a7c4b2c7030bf8c20f311",
+            "lumix.json": "128c4777a0feda7b3194e6f329a42be4d19859423bee2c3a3eeac81eba6d8ddf",
+            "preview.png": "7c953bb2b3bd19ce195bf1abc48bd079319c2e0f491e8f4acb75d2e29385bddd"
+          },
+          "path": "packages/clock/face-facade-balconies",
+          "sha256": "c8c6ac238ba353a88e171a1675679cc752476b628f0b9eeaf52077311e7e4c74",
+          "tag": "clock/face-facade-balconies@0.1.0"
+        }
+      }
+    },
+    "clock/face-field-chronometer": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "1f0c30ac8751a5386807fc226f6605cf2034f7fc399442e583814d04be544fb4",
+            "lumix.json": "6d498543d2b2de5f74e5931197e6b73dab0d983aa0d274359c415705026fc3e1",
+            "preview.png": "eda0a56871fd376b80e8c79189af772c4736fbd5a377401f6db1a7ddd147de91"
+          },
+          "path": "packages/clock/face-field-chronometer",
+          "sha256": "bb141383696689eb771b3a1a9a5c1cf818d287692aa3645df7abc7f061c5466d",
+          "tag": "clock/face-field-chronometer@0.1.0"
+        }
+      }
+    },
+    "clock/face-foyer-keystone": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "ab61ea18e6d0e663e0bb7e28064a8f61412078cb413a6aba1184fb100359005e",
+            "lumix.json": "5c1c3b047212fbec51f110cdff287b11162b1f62903d711d48c38bc7f575f000",
+            "preview.png": "db1d6778b2b74c0ad054ba1e80ee336f079bb169697a465e70c4b07286dd7e95"
+          },
+          "path": "packages/clock/face-foyer-keystone",
+          "sha256": "da4d28364c244934130f5da00fec6bb63f5dd00014368ac00854d4f6ae0a95ba",
+          "tag": "clock/face-foyer-keystone@0.1.0"
+        }
+      }
+    },
+    "clock/face-gauge-six-stage": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "53f83f4b04d091e5e5c9b61d01a59f70f69b2d28b3a940b589942380ae01100d",
+            "lumix.json": "12bbf6a0fbfb3a0f9c56015ac4f794f4fd62e99e1a35d7ab562971904b869346",
+            "preview.png": "d005180ff5e2e5c88fbc050ea954b7b4f35f7a3ee05c3f0bf38e6ef81c87ad06"
+          },
+          "path": "packages/clock/face-gauge-six-stage",
+          "sha256": "a836741fcf762e8dd03278a1afcca57887680091e0323503bd6a7c3af86e929b",
+          "tag": "clock/face-gauge-six-stage@0.1.0"
+        }
+      }
+    },
+    "clock/face-hour-lattice-indicator": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "3ce5b18d626be5ca6c9efb3c9bcc07e8289e0ad6158dbfe31289ac17b007124b",
+            "lumix.json": "708c4ca763026aafa59ab7d03b19117a05a90d7bcc3183400b6e4c8a928c60b3",
+            "preview.png": "0e453b4f475b0420034b23b567228b4c76e421b4b96221c9bb6b644159c23448"
+          },
+          "path": "packages/clock/face-hour-lattice-indicator",
+          "sha256": "711677792c42aff25b3937970e3141f9c3bc649cdbd48d2204cccd67e96756f9",
+          "tag": "clock/face-hour-lattice-indicator@0.1.0"
+        }
+      }
+    },
+    "clock/face-lunar-chord-orbit": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "9c53247997284eacbb70eea56e825e4fb205fb981fcb29eb83614ad64dd789e8",
+            "lumix.json": "c38941a0f704f8bacb1d8eb28668d7e6a0a4ddd3e6de99a671fed575ff74c408",
+            "preview.png": "edb661fe214304ba4a52b435adad3e48334260e4e1ad7bbba59a35606d3d1058"
+          },
+          "path": "packages/clock/face-lunar-chord-orbit",
+          "sha256": "5073ce1714b23ad0e6a0d6f0be6ae9a7a93e6cad795e845d824e671e8fa5be37",
+          "tag": "clock/face-lunar-chord-orbit@0.1.0"
+        }
+      }
+    },
+    "clock/face-meridiem-twin-lamp": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "4df31e3ac068b0b09b7db9a2b3bece43d6d424a7bb68c459493be0ef2df3b4f1",
+            "lumix.json": "3c469f5123c30303c2893e036512b807215937ffc4ea38a6f3279de3597570a3",
+            "preview.png": "9d3e63c0a3752bba4b616d4b04813cd4176977ca8073866cf4427c5e56a7e9f5"
+          },
+          "path": "packages/clock/face-meridiem-twin-lamp",
+          "sha256": "d0e3aa276f8b92e3054dcd406279ffe9ea2d3b08907b5d5474ea10c9e090e9fe",
+          "tag": "clock/face-meridiem-twin-lamp@0.1.0"
+        }
+      }
+    },
+    "clock/face-minute-busway": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "6b81b1720a07809bae9570fd56108042351dd4e54aaffdc9ac23a8d6710f6829",
+            "lumix.json": "5a7b3f596ca9e7e44432bfb67aa87f3ee0c4ee7c20ae3f5a319c19ce8053927e",
+            "preview.png": "1bf78351068bed3125a3e1e44937ebd1eb5202475269be4c669a8f174b852f6f"
+          },
+          "path": "packages/clock/face-minute-busway",
+          "sha256": "8ac22a7bf27d4b652d517d42dbac4f86a1d2d20410c5165d82e994b87c76040e",
+          "tag": "clock/face-minute-busway@0.1.0"
+        }
+      }
+    },
+    "clock/face-minute-countdown-slot": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "4470d13ea276098c9d55cf6639261a0f9fe559b18a10bb1f83b0a0eae97e304b",
+            "lumix.json": "4b50ad6412b0716ab646152f7715a5fc4c56841a3e99308e18a1174bfde45bd5",
+            "preview.png": "debeb6a7f7dc531041e74ffacece9c17f2a44722125d265bbc0d7254cba345bc"
+          },
+          "path": "packages/clock/face-minute-countdown-slot",
+          "sha256": "ab10f3a758e7a1788d7cdcd012663d81193f0cc5b13fb6da9cae2e258a3327b5",
+          "tag": "clock/face-minute-countdown-slot@0.1.0"
+        }
+      }
+    },
+    "clock/face-minute-horizon-ring": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "c9ad02ae9cfa19d2605f3d8553bdc5bf74f79211720f45eedb292dde06c70915",
+            "lumix.json": "69d21e045e2988eb22459c0827c96b9ac0d7b3bed8a5deab9b8cd86ebe6d22d7",
+            "preview.png": "ca43fcca6825e913f9d9aeea9f1d821bca6b3e56dee2833158fd48f2ab1f740a"
+          },
+          "path": "packages/clock/face-minute-horizon-ring",
+          "sha256": "69f67641737562f296b9a56f933470e3254c3a2b3e27e32c7cbc47ff31880e9f",
+          "tag": "clock/face-minute-horizon-ring@0.1.0"
+        }
+      }
+    },
+    "clock/face-museum-fob": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "b98728520716863d25b02dde24e7bf13c6439d21646d8b5cd99468dfa88a7d4e",
+            "lumix.json": "995f8dc49101dca43448ad4c1226137744f9c6d9c506a0ca3baaaa47e71a5ef3",
+            "preview.png": "c3de2378faef10a4355f9f6c40fe70a2f887a18352b5c4f364cd9d427fd67869"
+          },
+          "path": "packages/clock/face-museum-fob",
+          "sha256": "b04f7e76339e3b8c759758d0dfc84a3a37cf5044212bf3c7cede3e9a80921f02",
+          "tag": "clock/face-museum-fob@0.1.0"
+        }
+      }
+    },
+    "clock/face-nautilus-rim": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "982a1d24c203d05bd0169f7a47e68ecea11f6833eb311285c70ad309c64c2811",
+            "lumix.json": "e630614bc0ef597f0a4bc64f8a635cefae17d90ded9f19b8b012e86b904d9f6d",
+            "preview.png": "6a464708a99eaa2f8762aac1fbf111dd01995ee80494bb814cd0b685446c9e07"
+          },
+          "path": "packages/clock/face-nautilus-rim",
+          "sha256": "3829e056edcd8c951945e00468ee797270e23fd616dc42dcad24ec41df76f788",
+          "tag": "clock/face-nautilus-rim@0.1.0"
+        }
+      }
+    },
+    "clock/face-naval-escapement": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "fec652cddc00d8705035494b40c7a83d45a616a7dd28d0d7621b19d89d822ee9",
+            "lumix.json": "058596d55220cc77f5ed36099071ffb7527e04923133a9ce392ff07dc003ea53",
+            "preview.png": "c19eb473b937ba6793d85f08c65231e168fc7f04cd13ccc5d68b4b0f4493a1d3"
+          },
+          "path": "packages/clock/face-naval-escapement",
+          "sha256": "9f9325079e5249fb034b6242221d17d09492284d0fbd544a2a5aef22681ef733",
+          "tag": "clock/face-naval-escapement@0.1.0"
+        }
+      }
+    },
+    "clock/face-observatory-12": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "86b36269d44303dcd41a5c65f2a6a67da884eeaece93623df4a7ec99419309b8",
+            "lumix.json": "e2d9c6256e843324307a1b339f5637c1f86a1ff9d3d68be8f9581d91795f7ffc",
+            "preview.png": "3a79b13246520055cc2205143afdd77694a7883237c1e0dc275dc2d5c396fe84"
+          },
+          "path": "packages/clock/face-observatory-12",
+          "sha256": "887201acf5e36df703c9571cef03e14539a83d55f4c287ab56e9d391bc5cb55f",
+          "tag": "clock/face-observatory-12@0.1.0"
+        }
+      }
+    },
+    "clock/face-octagon-chamber": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "0e770ad63604cf1b0f40a74273a2036292e94c80e3ba8dca2ee78e4784b1d35d",
+            "lumix.json": "f35673166181cd545b6f8957d7eadb1f4a8d6ec6b058c436b1080e206ceb1078",
+            "preview.png": "98e3b4357fd0349029613a24cee0d0994af75b96bb555870974d57bbb16501c3"
+          },
+          "path": "packages/clock/face-octagon-chamber",
+          "sha256": "1223aa055ba2aa3ffd54e3773cf4d25ac8eba7e29bf4582b687204646e28a670",
+          "tag": "clock/face-octagon-chamber@0.1.0"
+        }
+      }
+    },
+    "clock/face-offset-lunette": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "4233c059c7d3b1b1c0b3dc9dee87a33ed49067e65d26257e42cf37089926dffc",
+            "lumix.json": "de632c6352806d9f0d032d97e3d13b66f8b939e96627c553d289e0eca35a6ce0",
+            "preview.png": "ed199009586c6795a955886537815298dae9769bcea0d7ea72349c5970583615"
+          },
+          "path": "packages/clock/face-offset-lunette",
+          "sha256": "f0211eab13ee4431ce575b7658b769e2e0e0db4ec3e4832761d5719063a6b7e3",
+          "tag": "clock/face-offset-lunette@0.1.0"
+        }
+      }
+    },
+    "clock/face-operator-keyed": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "48a0e952a96330838fae019cff9299764bdfbc953f7cef58b0b94fe00e17f55b",
+            "lumix.json": "4d395e795354fa96d722173c45be1e703dc412d7a33f8677596f8144927b856b",
+            "preview.png": "829e47aa4a958433dd04429871718d22a7f1a30bc696466b8156c5d7e4cada80"
+          },
+          "path": "packages/clock/face-operator-keyed",
+          "sha256": "1370a27c6cc03f308a2ae33c31828c5094e6b7349d1752388f54b18ecb74ee4e",
+          "tag": "clock/face-operator-keyed@0.1.0"
+        }
+      }
+    },
+    "clock/face-parity-pendulum": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "8b42113d56536a736a9ebb36469611fe5fd78549699a96a66d48e1fa129c85f3",
+            "lumix.json": "fe3c29e20910a6716dacd541e7d7abf5d8404f489382d9d6008fca0677f8aa36",
+            "preview.png": "13b4b7c83f45fd9aae0497806d53c7aa655f9da4ad39738ab06e1966fef8f3a8"
+          },
+          "path": "packages/clock/face-parity-pendulum",
+          "sha256": "7f76567ecf8b52238ff388b7379e86daefecaecdc9f307734e6fc2e4ccfc5a85",
+          "tag": "clock/face-parity-pendulum@0.1.0"
+        }
+      }
+    },
+    "clock/face-pocket-guilloche": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "d6f4e966e0d8e221d11cbbd97ee45a9d5789072b0c971e3cbfec23bf1158f65b",
+            "lumix.json": "fe2ffc918cb39d179a8feb410c898d7ad052e6ba28f4a5dbdaabb7d4231d11d7",
+            "preview.png": "819f94b68c1f201a84566b1b4edfd37effec70069e68119c9c3a3ff6dc31bae7"
+          },
+          "path": "packages/clock/face-pocket-guilloche",
+          "sha256": "c15bff7378c1bbf1a4c8556d4672b1aa1b5e47effcdc9ca10e814fe619d06582",
+          "tag": "clock/face-pocket-guilloche@0.1.0"
+        }
+      }
+    },
+    "clock/face-polar-eclipse": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "13b8be890ab109e77cd78879e645331a1819b01f57f3f73b35a4d2de9123a4b1",
+            "lumix.json": "927d3edc4b77809c8fe5a21f9b13e60a1909dab499e8517ac2afd71f37dbdabc",
+            "preview.png": "21b7db50c81b40a39b2c4f38df85c036ec0f2d0d53ebeb0fdcedae943372787d"
+          },
+          "path": "packages/clock/face-polar-eclipse",
+          "sha256": "26341f3c395c085165eb812189fea969fe75c8094e2a09701667ba52b912a475",
+          "tag": "clock/face-polar-eclipse@0.1.0"
+        }
+      }
+    },
+    "clock/face-portico-louvres": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "884485df207161d65e47712af83b243ce8ed659f0cb485f8ca8cf441620ded9f",
+            "lumix.json": "957ba7fa6ce24cb6a57123b0e764746ca09b7cb44158d36db6ffab0efdc7131d",
+            "preview.png": "2d58f9e941c5b3e96682f75b7f946e2a5d5772e6ae43387a91dc9c673fead278"
+          },
+          "path": "packages/clock/face-portico-louvres",
+          "sha256": "2c507c52d45290b420e7a6fc2911a63b7544a7f1daa8ba2261e82adc910e1376",
+          "tag": "clock/face-portico-louvres@0.1.0"
+        }
+      }
+    },
+    "clock/face-quarters-four-windows": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "bc219870ecbc9b147b4b37972b34004c5526ff02c1731ee2e58e5dac2a9fa4cf",
+            "lumix.json": "f53a4a67d645fcce08d995ee6abeab0f4befe1839ae25744780f5c2c2d435186",
+            "preview.png": "97f499cb99d602402163c509b01220d5b3efba6933be14cd2d7a085585b9667e"
+          },
+          "path": "packages/clock/face-quarters-four-windows",
+          "sha256": "e12fc1d49725b5fab78f9b8164b4584d3f2ab9c6d2cc4c41542132c6630a10c7",
+          "tag": "clock/face-quarters-four-windows@0.1.0"
+        }
+      }
+    },
+    "clock/face-radial-trusses": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "a1af7b4b5b6d2d851b3961cdc8a5f7cb9e78528f4b6d7cac89bae5d917b1fe9a",
+            "lumix.json": "82c5a8b808763f421d713701e245a74a3effd96e24cd1d2d01c6755bdac056d4",
+            "preview.png": "5a187580a1e8cc742b70eedc096d6e36e68155d29ea1423a83d78a5046bdfcab"
+          },
+          "path": "packages/clock/face-radial-trusses",
+          "sha256": "b328afacdd68f7938fec8c315e7bae295c6296a9a0315381898f21df9d2e869a",
+          "tag": "clock/face-radial-trusses@0.1.0"
+        }
+      }
+    },
+    "clock/face-rail-sleeper": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "e09858d979310df5a7e97bcf5645896cf1d18e378e4b39ee58ff2a7d60f281ea",
+            "lumix.json": "75c09338774acc2be8c2fa6f3122abb4dd039a98b8d81d9fc65148b8c1d1fff1",
+            "preview.png": "f82f6e67499fd9dbf89abaed2eb09f6677a90fce4820fe4a4880c5f972297423"
+          },
+          "path": "packages/clock/face-rail-sleeper",
+          "sha256": "4d4c81e53cbe9419ded7516396ad8ca59bc074441853646f9daa5b5e11bfb4b7",
+          "tag": "clock/face-rail-sleeper@0.1.0"
+        }
+      }
+    },
+    "clock/face-resonant-sectors": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "88a029062c7c9eae20425efc94a199c0229b6c025385ad4233a634558f2c7dbf",
+            "lumix.json": "29a7977bf2d26994f35558f3d2a3b4c4ea1f1ad805ea770913350b2f7b6c96e0",
+            "preview.png": "128a84c0a688512a3c73100062dbb4914d1c308866fbf246a844576ccaa3b58d"
+          },
+          "path": "packages/clock/face-resonant-sectors",
+          "sha256": "0e5ea3bc24d39aa626105817394cada3ec205c1a7be864bb1d9143cebeac6d0e",
+          "tag": "clock/face-resonant-sectors@0.1.0"
+        }
+      }
+    },
+    "clock/face-reticle-quarter": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "a54bba3a3b37884c0a91d6fb4b9ce1c4c02888339d296d00901b269ff6fdb1ad",
+            "lumix.json": "35dd637ea18e0dfc8fe24c75c133347e38fe4c047c19d1f9efb8c97a6b16da40",
+            "preview.png": "05e25db3436014866e2c30b9069c5a28a775998fd6ba3b7f631d2d3e292cd8c1"
+          },
+          "path": "packages/clock/face-reticle-quarter",
+          "sha256": "ba48ed612ee018022b3603d5967adc88e96aa2551510a0b3a2286f27c7bb0a39",
+          "tag": "clock/face-reticle-quarter@0.1.0"
+        }
+      }
+    },
+    "clock/face-second-bit-dock": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "c3e0d96159aecb722e5bf2e236c7ace3d6a3f9880e90d2b1d3f6320f4d5b4576",
+            "lumix.json": "81f1e87a5f394f93bc344cc68198e668dbb799b98448452a0cded7d81a6b9984",
+            "preview.png": "e0a4cf845b159ecf50cef6e36b7b54c6563abef50954aab9aec3cd61db412718"
+          },
+          "path": "packages/clock/face-second-bit-dock",
+          "sha256": "29db5fda857874f1c8e13200fceb6a2a96b4902e50f88edb70b18a8938b05ade",
+          "tag": "clock/face-second-bit-dock@0.1.0"
+        }
+      }
+    },
+    "clock/face-seconds-comet-trail": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "81341b36b49ca5d8cd3b3883da79931130cfced848a13cbc5ad6a099fd833271",
+            "lumix.json": "98762acbc60846bc26a6c4655dfc9b47503064ccb2c6d0d2c644fa0fa813b935",
+            "preview.png": "447b33cb08e28b7675887e0d23f31f0e70c8237de17a898c005151a134323194"
+          },
+          "path": "packages/clock/face-seconds-comet-trail",
+          "sha256": "37489e45fdf2b513235b4f31d86aad7d75f0d5a4d1468ace6d579a1d7ad790b1",
+          "tag": "clock/face-seconds-comet-trail@0.1.0"
+        }
+      }
+    },
+    "clock/face-seconds-lower-fader": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "02a8dca2518938e8471b525d49ca0664ea13b37e78f0274a37e93750436b4f94",
+            "lumix.json": "d3d6bb7e5bafeffa6bb526cf03ed588957fcadc21abaaa5f71559e7a1115a1ad",
+            "preview.png": "289b2a01ad8114932531954b10a90b0bf712ed35ac4bcf151bb3751c1ea00f06"
+          },
+          "path": "packages/clock/face-seconds-lower-fader",
+          "sha256": "ab3c5456691328646a3ef3776098df5db84ff69ffa590ec5012b3c8302016be0",
+          "tag": "clock/face-seconds-lower-fader@0.1.0"
+        }
+      }
+    },
+    "clock/face-six-beam-shift": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "3640703f1b235efa7d3a2413fc9370eaebe1732a36bf79f90d319c3cd3f52b04",
+            "lumix.json": "5910d5c443900fad67761cd055b0593113591758aaf3403a5f8c58ea7aae6a7b",
+            "preview.png": "492f5b25100aed5ec7f204c72ae44476265f13609457e55e99da4b1a338eaa67"
+          },
+          "path": "packages/clock/face-six-beam-shift",
+          "sha256": "75a14ccb8f0b2d800e11f25a32e5504932079879742148cdcc2871e148c56e3a",
+          "tag": "clock/face-six-beam-shift@0.1.0"
+        }
+      }
+    },
+    "clock/face-split-orbit-transit": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "60895bc0269f74715ab3fdc57ef64288aa045cca3134737b056342a18710c3c9",
+            "lumix.json": "dfef8fa5d70f0183a1d8367bc2c2f0c21b0b4888155e0582f0e2b598190ddbf5",
+            "preview.png": "76904521ae00a4737a22ee402656301432b6fa87f36d34bf9ad251bbf198a78b"
+          },
+          "path": "packages/clock/face-split-orbit-transit",
+          "sha256": "8cd463113c1132add1d92bd10ba5e8f7555a4cdb0179299851f4b745ad1d1151",
+          "tag": "clock/face-split-orbit-transit@0.1.0"
+        }
+      }
+    },
+    "clock/face-stairwell-dial": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "db5d1baae600ebdbc70e0dba3cf33f8439a58b35056c768e3d1889f10f26aab2",
+            "lumix.json": "e07de852b3ca557a27b4bf748b4fa56408fba508c9fd7be6c91b06de65fea34f",
+            "preview.png": "f9c34295eb6d0e4e01f3dc08022d0522b94f19bdb1a312dd4a5b70fd740f8e49"
+          },
+          "path": "packages/clock/face-stairwell-dial",
+          "sha256": "39355a6ac0bca9a2b69bf7591da648c8db4d2bbc00ac337ba500d8f622964aba",
+          "tag": "clock/face-stairwell-dial@0.1.0"
+        }
+      }
+    },
+    "clock/face-sunburst-optics": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "2080e9ddd44480b1631ebd6552da1c602dc1aaf0f15d41376d611bf5b54da2fc",
+            "lumix.json": "ce81fbde69ba4d3010f94a25c94294a1719650cb88112c5ee3b1857d572d9754",
+            "preview.png": "59d52a7a70e09536bf1a3b85c2955e421ec0ce32b3823787ed3effe8da692014"
+          },
+          "path": "packages/clock/face-sunburst-optics",
+          "sha256": "85fd20e59177de7effb5ed148779d76f5046667d70aba45b821923a6ac6489ec",
+          "tag": "clock/face-sunburst-optics@0.1.0"
+        }
+      }
+    },
+    "clock/face-tangent-satellites": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "1af7a66c2c0a185b776cca5b73146d8ab2b5bdf50757772e13ce377dd800a2e6",
+            "lumix.json": "53965021a1625c7f6e90204e5378e2832e771dca151ef916a50110d7f9d8c920",
+            "preview.png": "e1d245152e2a14850491361b8ed043ffeaf09e3542c3f9e059432111b7209d91"
+          },
+          "path": "packages/clock/face-tangent-satellites",
+          "sha256": "c2fd5885a4f505dbcf05b17fb20267be1da1b159d067aa3e8fbea2f18545b3ae",
+          "tag": "clock/face-tangent-satellites@0.1.0"
+        }
+      }
+    },
+    "clock/face-turbine-datum": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "e07ccf9bc187ef7891ef2f0aab018dfb0a0b8dbef67e28fa9c43541d480e1217",
+            "lumix.json": "649a6ae8761a131a62fbcd0d6f9b7cca86a59cb2d4a2ade9b1cd940ac0b654b5",
+            "preview.png": "823074abd57a171a17f4a86dc8002533e75cc665da758e750b6fba13cceb7737"
+          },
+          "path": "packages/clock/face-turbine-datum",
+          "sha256": "078e785ffa47609c22c543cc23eb36e83bb17e4c263d310855c43a4dbd1395f1",
+          "tag": "clock/face-turbine-datum@0.1.0"
+        }
+      }
+    },
+    "clock/face-westminster-apertures": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "610883909e4ba43fcb91dc2f63a8326f7a9459b4f8a6fdc3060961a9001c21b8",
+            "lumix.json": "f404dfbf846dcffce7887b3f72d34a50cdde097ccf2681aa3de9c9cde3cb6ad8",
+            "preview.png": "f7bb90ede4843f8d219da3888d9111c24d449385644e9181635d52b1fc356382"
+          },
+          "path": "packages/clock/face-westminster-apertures",
+          "sha256": "2cc4ecf3e4852eff01d27271ab83f4180ced9c7b1ac96d950064b31153cf1374",
+          "tag": "clock/face-westminster-apertures@0.1.0"
+        }
+      }
+    },
     "clock/s3a-day-turn": {
       "latest": "0.1.0",
       "versions": {

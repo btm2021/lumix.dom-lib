@@ -1,0 +1,21 @@
+<!-- dom 2.0 -->
+<!-- marks: 37 218 632 -->
+<description>
+template: {id: test-clock-face-brutalist-square, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #151518"></div>
+<div rect="9,16,46,2" style="background: #a8adb3"></div>
+<div rect="7,23,50,14"><text style="font-family: pixel8; text-align: center; color: #f5f4f6">CAST</text></div>
+<div rect="136,45,48,2" style="background: #f6aa34"></div>
+<div rect="136,19,48,16"><text style="font-family: pixel8; text-align: center; color: #a8adb3">BLOCK</text></div>
+<div rect="64,0,64,64"><canvas id="cv"></canvas></div>
+<script for="cv">
+import { face_brutalist_square_face_setup, face_brutalist_square_face_tick, face_brutalist_square_face_paint } from "clock/face-brutalist-square";
+function init() { face_brutalist_square_face_setup(cv.w,cv.h); }
+function update(dt: time) { face_brutalist_square_face_tick(); }
+function draw() { face_brutalist_square_face_paint(); }
+</script>
+</scene>

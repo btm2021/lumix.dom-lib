@@ -1,0 +1,30 @@
+{
+  "name": "clock/face-hour-lattice-indicator",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "The outer twelve-cell ring lights completed hours beside inclusive analog hands.",
+  "script": "index.djs",
+  "native": [],
+  "params": [],
+  "register": {
+    "kind": "clock",
+    "name": "face-hour-lattice-indicator",
+    "functions": [
+      "face_hour_lattice_indicator_setup",
+      "face_hour_lattice_indicator_tick"
+    ],
+    "setup": "face_hour_lattice_indicator_setup",
+    "step": "face_hour_lattice_indicator_tick",
+    "canvas": {
+      "setup": "face_hour_lattice_indicator_face_setup",
+      "step": "face_hour_lattice_indicator_face_tick",
+      "paint": "face_hour_lattice_indicator_face_paint",
+      "canvas_args": [
+        "w",
+        "h"
+      ],
+      "preview_scene": "packages/TESTS/scenes/clock-face-hour-lattice-indicator.dom"
+    }
+  },
+  "requires": {}
+}

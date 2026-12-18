@@ -1,0 +1,30 @@
+{
+  "name": "clock/face-minute-busway",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A mechanical busway scale marks all sixty positions and highlights the five-minute stops.",
+  "script": "index.djs",
+  "native": [],
+  "params": [],
+  "register": {
+    "kind": "clock",
+    "name": "face-minute-busway",
+    "functions": [
+      "face_minute_busway_setup",
+      "face_minute_busway_tick"
+    ],
+    "setup": "face_minute_busway_setup",
+    "step": "face_minute_busway_tick",
+    "canvas": {
+      "setup": "face_minute_busway_face_setup",
+      "step": "face_minute_busway_face_tick",
+      "paint": "face_minute_busway_face_paint",
+      "canvas_args": [
+        "w",
+        "h"
+      ],
+      "preview_scene": "packages/TESTS/scenes/clock-face-minute-busway.dom"
+    }
+  },
+  "requires": {}
+}

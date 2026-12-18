@@ -1,0 +1,30 @@
+{
+  "name": "clock/face-westminster-apertures",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A circular chime-style face uses hollow square quarter studs and a stepped aperture bezel.",
+  "script": "index.djs",
+  "native": [],
+  "params": [],
+  "register": {
+    "kind": "clock",
+    "name": "face-westminster-apertures",
+    "functions": [
+      "face_westminster_apertures_setup",
+      "face_westminster_apertures_tick"
+    ],
+    "setup": "face_westminster_apertures_setup",
+    "step": "face_westminster_apertures_tick",
+    "canvas": {
+      "setup": "face_westminster_apertures_face_setup",
+      "step": "face_westminster_apertures_face_tick",
+      "paint": "face_westminster_apertures_face_paint",
+      "canvas_args": [
+        "w",
+        "h"
+      ],
+      "preview_scene": "packages/TESTS/scenes/clock-face-westminster-apertures.dom"
+    }
+  },
+  "requires": {}
+}

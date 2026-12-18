@@ -1,0 +1,30 @@
+{
+  "name": "clock/face-artdeco-triple-step",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Three stepped shoulders frame prominent vertical indices in an Art Deco composition.",
+  "script": "index.djs",
+  "native": [],
+  "params": [],
+  "register": {
+    "kind": "clock",
+    "name": "face-artdeco-triple-step",
+    "functions": [
+      "face_artdeco_triple_step_setup",
+      "face_artdeco_triple_step_tick"
+    ],
+    "setup": "face_artdeco_triple_step_setup",
+    "step": "face_artdeco_triple_step_tick",
+    "canvas": {
+      "setup": "face_artdeco_triple_step_face_setup",
+      "step": "face_artdeco_triple_step_face_tick",
+      "paint": "face_artdeco_triple_step_face_paint",
+      "canvas_args": [
+        "w",
+        "h"
+      ],
+      "preview_scene": "packages/TESTS/scenes/clock-face-artdeco-triple-step.dom"
+    }
+  },
+  "requires": {}
+}
