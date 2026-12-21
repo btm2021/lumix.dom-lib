@@ -1,4 +1,4 @@
-// fx/cavity-pop 0.1.0: A pan of round cavities on glowing coals; discs puff up one by one with an ease-out and a small bounce (opaque canvas, runs on the card)
+// fx/cavity-pop 0.1.1: A pan of round cavities on glowing coals; discs puff up one by one with an ease-out and a small bounce (opaque canvas, runs on the card)
 // Khuôn lỗ tròn phồng từng ô. Place the canvas behind text; the pan is dark, so it reads on any scene background.
 export enum Tint { dough, pandan, taro }
 
@@ -59,7 +59,8 @@ export function step(dt: time) {
 
 /** Draw one frame: coal bed, clay cavities, rising discs. */
 export function paint() {
-  // The canvas starts each frame black. Coals glow along the bottom edge and between the cavities, flickering out of step.
+  fill(0, 0, W, H, #2b1008);
+  // Warm dark base so the pan is never pure black. Coals glow along the bottom edge and between the cavities, flickering out of step.
   let tick = elapsed / 160;
   let ch = (H - 4) / NR;
   let cw = W / NC;

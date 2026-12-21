@@ -11655,7 +11655,7 @@
       }
     },
     "fx/cavity-pop": {
-      "latest": "0.1.0",
+      "latest": "0.1.1",
       "versions": {
         "0.1.0": {
           "files": {
@@ -11666,6 +11666,16 @@
           "path": "packages/fx/cavity-pop",
           "sha256": "e2a7d11b55ba354dde9e11b6fa11f904d2c21b06181d1f632f3ec35b8d878847",
           "tag": "fx/cavity-pop@0.1.0"
+        },
+        "0.1.1": {
+          "files": {
+            "index.djs": "b685b01dc88cd217e1a560f4e1b21f5d73fded62216996f03d91089ee45dc1c3",
+            "lumix.json": "785c42c339e5bc4046a11d4b7a44d04dea79db136b2bb4a1a6ba76312c536bd0",
+            "preview.png": "6a6ae82fde92da626082b4b9e84a79948c2c8feeffa06732dc25b0d058c17d49"
+          },
+          "path": "packages/fx/cavity-pop",
+          "sha256": "5f3aa3248e977878b395cdbcf0d20313cd249682f4d43834b07c72450321e555",
+          "tag": "fx/cavity-pop@0.1.1"
         }
       }
     },

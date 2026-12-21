@@ -1,4 +1,4 @@
-# fx/cavity-pop 0.1.0
+# fx/cavity-pop 0.1.1
 
 Khuôn lỗ tròn đặt trên than hồng: mỗi lỗ nở một đĩa bánh từ chấm nhỏ ra đầy lỗ trong 350 ms (ease-out), nảy phồng 2 px, mép đổi cam rồi dịu, giữa đĩa có lòng đỏ. Các lỗ bắt đầu lần lượt cách nhau `gapms`, quét lần lượt từng cột từ trái sang phải. Cuối chu kỳ 260 ms cuối các đĩa xẹp để vòng sau nổ lại. Canvas đục, nền khuôn luôn tối: đặt dưới chữ.
 

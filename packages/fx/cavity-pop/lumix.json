@@ -1,6 +1,6 @@
 {
   "name": "fx/cavity-pop",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "lang": "2.0",
   "description": "A pan of round cavities on glowing coals; discs puff up one by one with an ease-out and a small bounce (opaque canvas, runs on the card)",
   "script": "index.djs",
