@@ -26369,6 +26369,25 @@
    "tag": "fx/rain@1.0.0"
   },
   {
+   "name": "fx/ring-veil",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Circular veil that opens from a chosen point: cover strips retreat along a growing circle while a band of dots rides the rim.",
+   "register": "effect",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function ringveil_strip(g: int, e: el)",
+    "function ringveil_dot(g: int, e: el)",
+    "function ringveil_origin(g: int, cx: int, cy: int, rowh: int, rx: int, rw: int, side: int)",
+    "function ringveil_timing(g: int, delay: time, grow: time, period: time, offset: time, rmax: int, mist: int)",
+    "function ringveil_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/fx/ring-veil/preview.png",
+   "tag": "fx/ring-veil@0.1.0"
+  },
+  {
    "name": "fx/ripple",
    "kind": "fx",
    "version": "0.1.0",

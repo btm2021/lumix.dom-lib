@@ -1,0 +1,72 @@
+<!-- dom 2.0 -->
+<!-- Test of fx/ring-veil at its defaults: a headline is veiled, then a circle opens from the right edge and a rim of dots rides it.
+     marks: 25 40 60 -->
+<description>
+template: {id: test-fx-ring-veil, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<style>
+.c { color: #ffd040; font-family: oswald; font-size: 26; text-align: left; text-overflow: clip; }
+</style>
+<scene size="192x64">
+<div id="bg" rect="0,0,192,64" style="background: #101820"></div>
+<div id="d0" rect="6,4,150,28"><text id="t0" class="c">NEON MIST</text></div>
+<div id="d1" rect="6,34,150,28"><text id="t1" class="c">RING VEIL</text></div>
+<div id="c0" rect="6,4,150,5" style="background: #101820"></div>
+<div id="c1" rect="6,9,150,5" style="background: #101820"></div>
+<div id="c2" rect="6,14,150,5" style="background: #101820"></div>
+<div id="c3" rect="6,19,150,5" style="background: #101820"></div>
+<div id="c4" rect="6,24,150,5" style="background: #101820"></div>
+<div id="c5" rect="6,29,150,5" style="background: #101820"></div>
+<div id="c6" rect="6,34,150,5" style="background: #101820"></div>
+<div id="c7" rect="6,39,150,5" style="background: #101820"></div>
+<div id="c8" rect="6,44,150,5" style="background: #101820"></div>
+<div id="c9" rect="6,49,150,5" style="background: #101820"></div>
+<div id="c10" rect="6,54,150,5" style="background: #101820"></div>
+<div id="c11" rect="6,59,150,5" style="background: #101820"></div>
+<div id="p0" rect="0,0,2,2" style="background: #ff6ab8"></div>
+<div id="p1" rect="0,0,2,2" style="background: #ff6ab8"></div>
+<div id="p2" rect="0,0,2,2" style="background: #ff6ab8"></div>
+<div id="p3" rect="0,0,2,2" style="background: #ff6ab8"></div>
+<div id="p4" rect="0,0,2,2" style="background: #ff6ab8"></div>
+<div id="p5" rect="0,0,2,2" style="background: #ff6ab8"></div>
+<div id="p6" rect="0,0,2,2" style="background: #ff6ab8"></div>
+<div id="p7" rect="0,0,2,2" style="background: #ff6ab8"></div>
+<div id="p8" rect="0,0,2,2" style="background: #ff6ab8"></div>
+<div id="p9" rect="0,0,2,2" style="background: #ff6ab8"></div>
+<div id="p10" rect="0,0,2,2" style="background: #ff6ab8"></div>
+<div id="p11" rect="0,0,2,2" style="background: #ff6ab8"></div>
+</scene>
+<script>
+import { ringveil_strip, ringveil_dot, ringveil_origin, ringveil_timing, ringveil_step } from "fx/ring-veil";
+function init() {
+  ringveil_strip(0, #c0);
+  ringveil_strip(0, #c1);
+  ringveil_strip(0, #c2);
+  ringveil_strip(0, #c3);
+  ringveil_strip(0, #c4);
+  ringveil_strip(0, #c5);
+  ringveil_strip(0, #c6);
+  ringveil_strip(0, #c7);
+  ringveil_strip(0, #c8);
+  ringveil_strip(0, #c9);
+  ringveil_strip(0, #c10);
+  ringveil_strip(0, #c11);
+  ringveil_dot(0, #p0);
+  ringveil_dot(0, #p1);
+  ringveil_dot(0, #p2);
+  ringveil_dot(0, #p3);
+  ringveil_dot(0, #p4);
+  ringveil_dot(0, #p5);
+  ringveil_dot(0, #p6);
+  ringveil_dot(0, #p7);
+  ringveil_dot(0, #p8);
+  ringveil_dot(0, #p9);
+  ringveil_dot(0, #p10);
+  ringveil_dot(0, #p11);
+  ringveil_origin(0, 190, 32, 5, 6, 150, 1);
+  ringveil_timing(0, 300ms, 1400ms, 6000ms, 0ms, 200, 255);
+}
+function update(dt: time) { ringveil_step(dt); }
+</script>

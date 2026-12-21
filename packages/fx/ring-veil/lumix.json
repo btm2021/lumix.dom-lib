@@ -1,0 +1,20 @@
+{
+  "name": "fx/ring-veil",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Circular veil that opens from a chosen point: cover strips retreat along a growing circle while a band of dots rides the rim.",
+  "script": "index.djs",
+  "native": [],
+  "register": {
+    "kind": "effect",
+    "name": "ring-veil",
+    "functions": [
+      "ringveil_strip",
+      "ringveil_dot",
+      "ringveil_origin",
+      "ringveil_timing",
+      "ringveil_step"
+    ],
+    "step": "ringveil_step"
+  }
+}

@@ -12207,6 +12207,21 @@
         }
       }
     },
+    "fx/ring-veil": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "ba8113988ff702f21f9f25a32335e0d961dc71c046fe2ecaf3f979cd5d8a937c",
+            "lumix.json": "91c488f851c37551664e463e3f4dd74eab17f6700615fdd6d7f925a2d07f7f44",
+            "preview.png": "590e0c36ceda92ce541fae251a436ec44abcf70a41a9eb8ec4e09018943f80fc"
+          },
+          "path": "packages/fx/ring-veil",
+          "sha256": "a0f54582a946afd9182e0832ba30fadd74c590bdb89dcdf0fd904c923d024f4f",
+          "tag": "fx/ring-veil@0.1.0"
+        }
+      }
+    },
     "fx/ripple": {
       "latest": "0.1.0",
       "versions": {
