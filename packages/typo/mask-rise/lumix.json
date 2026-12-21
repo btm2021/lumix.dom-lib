@@ -1,6 +1,7 @@
 {
   "name": "typo/mask-rise",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "layers": "stacked",
   "lang": "2.0",
   "description": "Letters rise out of a hidden slot under their baseline one by one with a small overshoot, hold, then sink back (live clip)",
   "script": "index.djs",

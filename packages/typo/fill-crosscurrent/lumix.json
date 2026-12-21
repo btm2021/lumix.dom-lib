@@ -1,6 +1,7 @@
 {
   "name": "typo/fill-crosscurrent",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "layers": "stacked",
   "lang": "2.0",
   "description": "Two fills stacked in the same letters stream in opposite directions, the top one half see-through: a woven, moire shimmer inside the word (text-fill)",
   "script": "index.djs",

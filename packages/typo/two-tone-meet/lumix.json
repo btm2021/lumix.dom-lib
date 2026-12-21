@@ -1,6 +1,7 @@
 {
   "name": "typo/two-tone-meet",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "layers": "stacked",
   "lang": "2.0",
   "description": "A word in two colours: the top half drops in, the bottom half rises, they lock, then the colour seam glides down and back (live clip)",
   "script": "index.djs",

@@ -15599,7 +15599,7 @@
       }
     },
     "typo/blinds": {
-      "latest": "0.1.0",
+      "latest": "0.1.1",
       "versions": {
         "0.1.0": {
           "files": {
@@ -15610,6 +15610,16 @@
           "path": "packages/typo/blinds",
           "sha256": "f3d589cf57b2b1ffb82cbce76ea93a3183ef7930f46c9f9082a9cbc3cbfdcfb3",
           "tag": "typo/blinds@0.1.0"
+        },
+        "0.1.1": {
+          "files": {
+            "index.djs": "f56ec077897b48ecad2b9ba755f741b7741cc51fa98a482befd81369cd7a5ba8",
+            "lumix.json": "a84506bc650a185380590159959e65cb7587d7980ed91ae20ea045531fcd5385",
+            "preview.png": "3274fd7d4896fe595f9cc1b08a78b3f63bacc2829c2d5a9aa62275e9de4a1166"
+          },
+          "path": "packages/typo/blinds",
+          "sha256": "7d541a63b0c1a8bc8801b74e8ac179dfd54579bb3bd71059d7764fa9545d640f",
+          "tag": "typo/blinds@0.1.1"
         }
       }
     },
@@ -15778,7 +15788,7 @@
       }
     },
     "typo/diagonal-wipe": {
-      "latest": "0.1.0",
+      "latest": "0.1.1",
       "versions": {
         "0.1.0": {
           "files": {
@@ -15789,6 +15799,16 @@
           "path": "packages/typo/diagonal-wipe",
           "sha256": "787cce776b8289787e11d04162c595387c45acb39fdb55bd3a2f29b09cb93686",
           "tag": "typo/diagonal-wipe@0.1.0"
+        },
+        "0.1.1": {
+          "files": {
+            "index.djs": "0ad9a8a1a7ba263e96d4a159b8b6193c8e830a78f7f6aef229704b2b5bbe6fe1",
+            "lumix.json": "02867376982d5252042b44de75a26283a68ee69b83135375c86a3cc2ce06bf7e",
+            "preview.png": "0e7a0c30e084efbaed9ab1c5338af3ac7ec2441f1b3469f24603bf3e3044b054"
+          },
+          "path": "packages/typo/diagonal-wipe",
+          "sha256": "6d94205eb88490cd9e04bbba199eb00af76338fdc80c02159e3819ae80d19389",
+          "tag": "typo/diagonal-wipe@0.1.1"
         }
       }
     },
@@ -15868,7 +15888,7 @@
       }
     },
     "typo/fill-crosscurrent": {
-      "latest": "0.1.0",
+      "latest": "0.1.1",
       "versions": {
         "0.1.0": {
           "files": {
@@ -15879,6 +15899,16 @@
           "path": "packages/typo/fill-crosscurrent",
           "sha256": "465da7d5202d772b8e1cf03a4550ea8685d620dd4e3ae70c70255a81a6c99684",
           "tag": "typo/fill-crosscurrent@0.1.0"
+        },
+        "0.1.1": {
+          "files": {
+            "index.djs": "61288948f22352e111179df02d17d9f8532d78b8c68cf937761855134b2efd2d",
+            "lumix.json": "1b1834aedd3b94baaae53a611663ecc1af6541f20bd19b8697aa4943906f3c6b",
+            "preview.png": "aae5593417a5fd9f2d3b16c595607a4482a4a2a22e1b964b90f031a58f301f1d"
+          },
+          "path": "packages/typo/fill-crosscurrent",
+          "sha256": "f53d4577cd56ea0d6f8278dec4939b7fbe4b311aa0a6fa1bcd57d66c67b6d3dc",
+          "tag": "typo/fill-crosscurrent@0.1.1"
         }
       }
     },
@@ -15943,7 +15973,7 @@
       }
     },
     "typo/fill-pour": {
-      "latest": "0.1.0",
+      "latest": "0.1.1",
       "versions": {
         "0.1.0": {
           "files": {
@@ -15954,6 +15984,16 @@
           "path": "packages/typo/fill-pour",
           "sha256": "7bf14235c0153a31a65ed5fed8f4fef4240b371244139bd4b889ae0ffcf104d1",
           "tag": "typo/fill-pour@0.1.0"
+        },
+        "0.1.1": {
+          "files": {
+            "index.djs": "ef83ddfe29cd9b758ad463ac9b474bf5d727f189cbb06356e2bf468292ae52ef",
+            "lumix.json": "f560e66f5721f074141be90e24ae4fc25911a4d3356f4c60b151bb9c4f924af1",
+            "preview.png": "f554eca9302e6f9ebdc56afeaa834e2f4efcf9c104cc7343b2179ae9c44362ba"
+          },
+          "path": "packages/typo/fill-pour",
+          "sha256": "e9fd36f9b27054177371a17e58c76775f9815697e44c5d5fe74527277bb35ffc",
+          "tag": "typo/fill-pour@0.1.1"
         }
       }
     },
@@ -15973,7 +16013,7 @@
       }
     },
     "typo/fill-spotlight": {
-      "latest": "0.1.0",
+      "latest": "0.1.1",
       "versions": {
         "0.1.0": {
           "files": {
@@ -15984,6 +16024,16 @@
           "path": "packages/typo/fill-spotlight",
           "sha256": "278449ba63a3b2fda1dfde6a7793ad76a45f0ebaa420567dc0b73a090db8cc7a",
           "tag": "typo/fill-spotlight@0.1.0"
+        },
+        "0.1.1": {
+          "files": {
+            "index.djs": "34b59b3b8e25cd7f18d87d9da14cd03e32021fd37ea70a7214afff9edb944eca",
+            "lumix.json": "c6312095e868ee62e1529d50d75de48e7a56517295b4a1d18485e0e24b9570f9",
+            "preview.png": "84235d47d39dc82b689f848b18dd0bee472c9ee996f4f0f2c6564db2378cceb1"
+          },
+          "path": "packages/typo/fill-spotlight",
+          "sha256": "783ab28a392a1825f55be857553fb547e9bb55b06843cfa193e1d78292bcc04a",
+          "tag": "typo/fill-spotlight@0.1.1"
         }
       }
     },
@@ -16018,7 +16068,7 @@
       }
     },
     "typo/flap-board": {
-      "latest": "0.1.0",
+      "latest": "0.1.1",
       "versions": {
         "0.1.0": {
           "files": {
@@ -16029,6 +16079,16 @@
           "path": "packages/typo/flap-board",
           "sha256": "e41ac51d148293a941b59820214119cc07dbe0d0adee2f14943adf8c2feaa1e5",
           "tag": "typo/flap-board@0.1.0"
+        },
+        "0.1.1": {
+          "files": {
+            "index.djs": "3ffc75b0fa7f0379ef325c6ae3fe4ee96eb122d9fa6be2ed8f48625df74464f1",
+            "lumix.json": "5531b20b745c15080a9828a5000aa232563bcae906c91e0fd55cc0582cf60315",
+            "preview.png": "02d5a412fe0ef308ece32a76561f24c6e192421fd5a50293fa3b72890817be89"
+          },
+          "path": "packages/typo/flap-board",
+          "sha256": "19968a9453f2afd9ede1a211da0db121e2bb838b970cec22cf734bfa1150cfc1",
+          "tag": "typo/flap-board@0.1.1"
         }
       }
     },
@@ -16213,7 +16273,7 @@
       }
     },
     "typo/lyric-ball": {
-      "latest": "0.1.0",
+      "latest": "0.1.1",
       "versions": {
         "0.1.0": {
           "files": {
@@ -16224,11 +16284,21 @@
           "path": "packages/typo/lyric-ball",
           "sha256": "22aa485414d9fac686a43a45bb7096329f1f53cd70831fa8abf6a64fb21c38f4",
           "tag": "typo/lyric-ball@0.1.0"
+        },
+        "0.1.1": {
+          "files": {
+            "index.djs": "aa5926f38ed833374bc9a64bf0e671992dc2a5189e5f40ddf2a7dbb977864e73",
+            "lumix.json": "3c697a76b6edc498d68de6e5e6d4f578ecad998cf3aeb39693bc939824a39b12",
+            "preview.png": "ac58064f8cd354fc0c8210dfe820388ca781ea964009a68ada8aebad9638f1e8"
+          },
+          "path": "packages/typo/lyric-ball",
+          "sha256": "600fdb7426efa3880191dd70d62f45a368fe7e0046928523f05f40d65ab24537",
+          "tag": "typo/lyric-ball@0.1.1"
         }
       }
     },
     "typo/mask-rise": {
-      "latest": "0.1.0",
+      "latest": "0.1.1",
       "versions": {
         "0.1.0": {
           "files": {
@@ -16239,6 +16309,16 @@
           "path": "packages/typo/mask-rise",
           "sha256": "32dd1d8ce39a52585d7c78ff7e61bcf4d1abc1b8302bfaabb4a1d6683cb13444",
           "tag": "typo/mask-rise@0.1.0"
+        },
+        "0.1.1": {
+          "files": {
+            "index.djs": "ad7d50571478ccd5f4dc3df72236e8a51ccde267f1f6f9da47353583d356412f",
+            "lumix.json": "0ac877d3239ba0616ba1f54b3cdf24d425fafe42b6d3cbaf3386133e3f26b510",
+            "preview.png": "37c19b87f776bd5ce135f131142086d72ee4559e67d7661f7260aceb5a99667b"
+          },
+          "path": "packages/typo/mask-rise",
+          "sha256": "4463f7028aca0b23905868f4c3ce9beca185010e915121e55c384d5755fded8e",
+          "tag": "typo/mask-rise@0.1.1"
         }
       }
     },
@@ -16313,7 +16393,7 @@
       }
     },
     "typo/needle-reveal": {
-      "latest": "0.1.0",
+      "latest": "0.1.1",
       "versions": {
         "0.1.0": {
           "files": {
@@ -16324,6 +16404,16 @@
           "path": "packages/typo/needle-reveal",
           "sha256": "8716a8da4948cace988cbff818f7077e33bb005144726cbfe3736cd041c2c043",
           "tag": "typo/needle-reveal@0.1.0"
+        },
+        "0.1.1": {
+          "files": {
+            "index.djs": "ebd210aaa6b4906d8ec2446dc083be50fd633e2a58c324bc8cc33172a864b8c6",
+            "lumix.json": "078c32a6cfaecedad098dec3c2e35d812230d1671f2c977725ff60cdb6f5a0f4",
+            "preview.png": "9553552508b17c58b3782529c752395d004b90456e4d9f65c18a33657b81c5e4"
+          },
+          "path": "packages/typo/needle-reveal",
+          "sha256": "abfc6930dcc7d74a1af7039fda041e19c0dcdb4c0a049ec9fcdd86d306418a40",
+          "tag": "typo/needle-reveal@0.1.1"
         }
       }
     },
@@ -16388,7 +16478,7 @@
       }
     },
     "typo/print-head": {
-      "latest": "0.1.0",
+      "latest": "0.1.1",
       "versions": {
         "0.1.0": {
           "files": {
@@ -16399,6 +16489,16 @@
           "path": "packages/typo/print-head",
           "sha256": "3a57eedea798212515337e11a863916c08bd8e6d147a6de87ddac3d1d88f1726",
           "tag": "typo/print-head@0.1.0"
+        },
+        "0.1.1": {
+          "files": {
+            "index.djs": "28c0a7018164815f08e74125430d2929d4401cc09dd4cce5096fef9ceb612dac",
+            "lumix.json": "50209949a41a8cffbeead2c294143572fad2620839ad5ab1db4a068c21832516",
+            "preview.png": "58512344ad5f54bec0a406efaf6061dec18f43cd1bf049ee00cc3a2e237c33f2"
+          },
+          "path": "packages/typo/print-head",
+          "sha256": "131fe63e309b975b6bce8f606a0d5aaa5d0ad6568284d93cdc8decd9ee110dbb",
+          "tag": "typo/print-head@0.1.1"
         }
       }
     },
@@ -16463,7 +16563,7 @@
       }
     },
     "typo/roll-flip": {
-      "latest": "0.1.0",
+      "latest": "0.1.1",
       "versions": {
         "0.1.0": {
           "files": {
@@ -16474,6 +16574,16 @@
           "path": "packages/typo/roll-flip",
           "sha256": "4a0da8a0f92c53eb807ac4f61ec1983976b0ea31718d08ab5b63f49815cdfff4",
           "tag": "typo/roll-flip@0.1.0"
+        },
+        "0.1.1": {
+          "files": {
+            "index.djs": "0d0689d72038ecb31a274d65927f45162b42f5f8e77de14696f370180518e00c",
+            "lumix.json": "6ba24eaaa5f77ad1a44626da9b80892ef05ffbd52322cda880775962f0fce6ce",
+            "preview.png": "54278ec9491c64f349af5eae76294c51def08062b7dd0808b675bd5c86a9b290"
+          },
+          "path": "packages/typo/roll-flip",
+          "sha256": "af2691794ddbe59f07a6677cc4f918a2066da4e6f60972e86236c07076e82381",
+          "tag": "typo/roll-flip@0.1.1"
         }
       }
     },
@@ -18983,7 +19093,7 @@
       }
     },
     "typo/slit-open": {
-      "latest": "0.1.0",
+      "latest": "0.1.1",
       "versions": {
         "0.1.0": {
           "files": {
@@ -18994,6 +19104,16 @@
           "path": "packages/typo/slit-open",
           "sha256": "734b8fe9ad811e5b6befee0c681de0e7733b7c80b0579c9bbd351c0b6ed7ccf5",
           "tag": "typo/slit-open@0.1.0"
+        },
+        "0.1.1": {
+          "files": {
+            "index.djs": "6ebde09007287a12b7f15ed5978bec3bcd96e1eebfbdf5a0c7a23bf57d4f6993",
+            "lumix.json": "89ceabc9a8a80a22dc7f769d30d7a6e4d5f9c5f2957ebc4404c7dcac2b455f51",
+            "preview.png": "c9a597640fd95d6dd63964a5df51b002e4d3b662223f52f02fa239c90b9d3520"
+          },
+          "path": "packages/typo/slit-open",
+          "sha256": "1f5b80a07edf12d4c5b45c1bc778ffc27c494a079c995181437759f9a4af7498",
+          "tag": "typo/slit-open@0.1.1"
         }
       }
     },
@@ -19043,7 +19163,7 @@
       }
     },
     "typo/split-shift": {
-      "latest": "0.1.0",
+      "latest": "0.1.1",
       "versions": {
         "0.1.0": {
           "files": {
@@ -19054,6 +19174,16 @@
           "path": "packages/typo/split-shift",
           "sha256": "4506f86a9083210825a514373c99f82a1e2b14dd727cb056b40235ad2a2008ed",
           "tag": "typo/split-shift@0.1.0"
+        },
+        "0.1.1": {
+          "files": {
+            "index.djs": "b6ab7d65f2ed7c1076473658f42063195ab5ab9ded0a9dd999ceddf795023c8e",
+            "lumix.json": "38bccd531d211b54c49555e3c5ba05aac16e6919f77e79c2c825bf2dec291873",
+            "preview.png": "e8cae8dd2b11be5365e760acb59f9c81b171d531fc840e8cabf4d7c423acfbf8"
+          },
+          "path": "packages/typo/split-shift",
+          "sha256": "1da539cc729ff6510727e1e2dc562c19693a65e858ddb44e8d85ff781d1b8776",
+          "tag": "typo/split-shift@0.1.1"
         }
       }
     },
@@ -19148,7 +19278,7 @@
       }
     },
     "typo/tile-turn": {
-      "latest": "0.1.0",
+      "latest": "0.1.1",
       "versions": {
         "0.1.0": {
           "files": {
@@ -19159,6 +19289,16 @@
           "path": "packages/typo/tile-turn",
           "sha256": "2256d91ad09cad8d5e8f20d902162e38d0ecad2926f1e041ad460fe7cad012c6",
           "tag": "typo/tile-turn@0.1.0"
+        },
+        "0.1.1": {
+          "files": {
+            "index.djs": "f316a621f0f89cb52a932b987955c4f619419a3b5f7da320168aa51f8b7d6d55",
+            "lumix.json": "f0432fb418bb98cc413aaea0d84ba12f6988c481cc748853032ca57c5440c7dd",
+            "preview.png": "54278ec9491c64f349af5eae76294c51def08062b7dd0808b675bd5c86a9b290"
+          },
+          "path": "packages/typo/tile-turn",
+          "sha256": "653b5557330d09e42a649352840b2a34a7989994e4ef4d94c324f1644c5133b9",
+          "tag": "typo/tile-turn@0.1.1"
         }
       }
     },
@@ -19193,7 +19333,7 @@
       }
     },
     "typo/two-tone-meet": {
-      "latest": "0.1.0",
+      "latest": "0.1.1",
       "versions": {
         "0.1.0": {
           "files": {
@@ -19204,6 +19344,16 @@
           "path": "packages/typo/two-tone-meet",
           "sha256": "cdef1635ff422d32223db14b6a00a5326d0b5fd4c9a0bd49cf6cda4ada1df2fd",
           "tag": "typo/two-tone-meet@0.1.0"
+        },
+        "0.1.1": {
+          "files": {
+            "index.djs": "825f5c56689f677ee01f970c3bda9af2fd43b4d14df9dc2468965230df575e99",
+            "lumix.json": "412ef5385ee95b837f30643af3f8b9454177645009062a5c784efc4ba99d87cf",
+            "preview.png": "6eed095b45cdc49c9183ff64491c8a8226275ce2da545ec72d43e96a46ee15af"
+          },
+          "path": "packages/typo/two-tone-meet",
+          "sha256": "943cff5e904c382443252e1ca742181e029727083e08554a180f1e8491b38d5a",
+          "tag": "typo/two-tone-meet@0.1.1"
         }
       }
     },
@@ -19253,7 +19403,7 @@
       }
     },
     "typo/viewfinder": {
-      "latest": "0.1.0",
+      "latest": "0.1.1",
       "versions": {
         "0.1.0": {
           "files": {
@@ -19264,6 +19414,16 @@
           "path": "packages/typo/viewfinder",
           "sha256": "8beb2a778969f6fa62516db715dd93cd434e0f901c7f0da35eb3f5a66dc26ec7",
           "tag": "typo/viewfinder@0.1.0"
+        },
+        "0.1.1": {
+          "files": {
+            "index.djs": "6ba243d7559148536861ed5a7338a99f9fce7ce831b16af0eed143ade5c81911",
+            "lumix.json": "3ab8ac6758a3b2bcddd8b966d7b620f693369aca57d39df50b41d9ff218214cc",
+            "preview.png": "9ea68d11c5ceb5849f3012df4707ea1d210358bc8099f338e86dcdd1aa3f1195"
+          },
+          "path": "packages/typo/viewfinder",
+          "sha256": "56fe460b4850aefd2c0f96631be06fef1169fa795de74015e4cb10703d011247",
+          "tag": "typo/viewfinder@0.1.1"
         }
       }
     },
@@ -19282,7 +19442,7 @@
       }
     },
     "typo/wiper-bar": {
-      "latest": "0.1.0",
+      "latest": "0.1.1",
       "versions": {
         "0.1.0": {
           "files": {
@@ -19293,6 +19453,16 @@
           "path": "packages/typo/wiper-bar",
           "sha256": "cbd5ad6300e1a143e0a39429972ef73abffbe4408dc9909f2704e24367511c0e",
           "tag": "typo/wiper-bar@0.1.0"
+        },
+        "0.1.1": {
+          "files": {
+            "index.djs": "5762b1406378beadac2330412d5195188a2f895240cea9354422839f0a1e1556",
+            "lumix.json": "a38626363fab7f546e932cdb84d92279851bfb7db458526884179d9d06727278",
+            "preview.png": "0725fe7c9345935fd1f1e923ced2e6914bf84bb26f2e1fb27ee740a6e7c49ea2"
+          },
+          "path": "packages/typo/wiper-bar",
+          "sha256": "1ae44dd0628ddf59c4044db0f3fba2e24214f76f0a6e5f3174428eb3cbef4c79",
+          "tag": "typo/wiper-bar@0.1.1"
         }
       }
     },

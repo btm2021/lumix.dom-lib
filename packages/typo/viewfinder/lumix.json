@@ -1,6 +1,7 @@
 {
   "name": "typo/viewfinder",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "layers": "stacked",
   "lang": "2.0",
   "description": "A camera viewfinder frame opens from a point at the centre, its window showing the word; the frame blinks focus, fades, later closes again (live clip)",
   "script": "index.djs",

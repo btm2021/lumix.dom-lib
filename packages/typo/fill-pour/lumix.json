@@ -1,6 +1,7 @@
 {
   "name": "typo/fill-pour",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "layers": "stacked",
   "lang": "2.0",
   "description": "Letters fill up like glasses: a liquid fill rises inside an outline-coloured word with a sloshing surface, holds, drains (live clip, text-fill)",
   "script": "index.djs",

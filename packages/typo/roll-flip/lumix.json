@@ -1,6 +1,7 @@
 {
   "name": "typo/roll-flip",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "layers": "stacked",
   "lang": "2.0",
   "description": "Letters roll over on a horizontal axis in a wave, like a row of flipping slats: each squeezes to a thin line, darkens, and reopens in the other colour (live clip)",
   "script": "index.djs",

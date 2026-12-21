@@ -1,6 +1,7 @@
 {
   "name": "typo/wiper-bar",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "layers": "stacked",
   "lang": "2.0",
   "description": "A bright bar sweeps across and leaves the word behind it, holds, then sweeps again and wipes the word away (live clip)",
   "script": "index.djs",

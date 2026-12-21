@@ -1,6 +1,7 @@
 {
   "name": "typo/fill-spotlight",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "layers": "stacked",
   "lang": "2.0",
   "description": "A beam of light travels over a plain word and turns the letters it covers into the picture; at the end it opens over the whole word (live clip, text-fill)",
   "script": "index.djs",

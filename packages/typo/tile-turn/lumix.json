@@ -1,6 +1,7 @@
 {
   "name": "typo/tile-turn",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "layers": "stacked",
   "lang": "2.0",
   "description": "Letters turn like tiles on a vertical axis, one after another: each narrows edge-on, darkens, and opens again showing its other colour (live clip)",
   "script": "index.djs",

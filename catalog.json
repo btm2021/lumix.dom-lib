@@ -34770,7 +34770,7 @@
   {
    "name": "typo/blinds",
    "kind": "typo",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "description": "Venetian blinds: copies of a word, each one slat, open from thin lines one after the other, hold, then turn shut (live clip)",
    "register": "text-effect",
    "params": [
@@ -34816,7 +34816,7 @@
     "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-blinds.dom, 1000 frames"
    },
    "preview": "packages/typo/blinds/preview.png",
-   "tag": "typo/blinds@0.1.0"
+   "tag": "typo/blinds@0.1.1"
   },
   {
    "name": "typo/blink",
@@ -35185,7 +35185,7 @@
   {
    "name": "typo/diagonal-wipe",
    "kind": "typo",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "description": "A slanted wipe front builds the letters from the bottom up in pixel steps, hot white at the edge, then wipes them away top first (live clip)",
    "register": "text-effect",
    "params": [
@@ -35237,7 +35237,7 @@
     "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-diagonal-wipe.dom, 1000 frames"
    },
    "preview": "packages/typo/diagonal-wipe/preview.png",
-   "tag": "typo/diagonal-wipe@0.1.0"
+   "tag": "typo/diagonal-wipe@0.1.1"
   },
   {
    "name": "typo/echo-pairs",
@@ -35450,7 +35450,7 @@
   {
    "name": "typo/fill-crosscurrent",
    "kind": "typo",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "description": "Two fills stacked in the same letters stream in opposite directions, the top one half see-through: a woven, moire shimmer inside the word (text-fill)",
    "register": "text-effect",
    "params": [
@@ -35496,7 +35496,7 @@
     "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-fill-crosscurrent.dom, 1000 frames"
    },
    "preview": "packages/typo/fill-crosscurrent/preview.png",
-   "tag": "typo/fill-crosscurrent@0.1.0"
+   "tag": "typo/fill-crosscurrent@0.1.1"
   },
   {
    "name": "typo/fill-drift",
@@ -35731,7 +35731,7 @@
   {
    "name": "typo/fill-pour",
    "kind": "typo",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "description": "Letters fill up like glasses: a liquid fill rises inside an outline-coloured word with a sloshing surface, holds, drains (live clip, text-fill)",
    "register": "text-effect",
    "params": [
@@ -35778,7 +35778,7 @@
     "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-fill-pour.dom, 1000 frames"
    },
    "preview": "packages/typo/fill-pour/preview.png",
-   "tag": "typo/fill-pour@0.1.0"
+   "tag": "typo/fill-pour@0.1.1"
   },
   {
    "name": "typo/fill-slot",
@@ -35842,7 +35842,7 @@
   {
    "name": "typo/fill-spotlight",
    "kind": "typo",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "description": "A beam of light travels over a plain word and turns the letters it covers into the picture; at the end it opens over the whole word (live clip, text-fill)",
    "register": "text-effect",
    "params": [
@@ -35881,7 +35881,7 @@
     "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-fill-spotlight.dom, 1000 frames"
    },
    "preview": "packages/typo/fill-spotlight/preview.png",
-   "tag": "typo/fill-spotlight@0.1.0"
+   "tag": "typo/fill-spotlight@0.1.1"
   },
   {
    "name": "typo/fill-water",
@@ -35990,7 +35990,7 @@
   {
    "name": "typo/flap-board",
    "kind": "typo",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "description": "Character tiles exchange two preprinted captions with a staggered split-flap motion.",
    "register": "text-effect",
    "params": [
@@ -36012,7 +36012,7 @@
    ],
    "cost": null,
    "preview": "packages/typo/flap-board/preview.png",
-   "tag": "typo/flap-board@0.1.0"
+   "tag": "typo/flap-board@0.1.1"
   },
   {
    "name": "typo/flash",
@@ -36464,7 +36464,7 @@
   {
    "name": "typo/lyric-ball",
    "kind": "typo",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "description": "A bouncing marker arcs between syllables, touching each word in time and fading during the return.",
    "register": "text-effect",
    "params": [
@@ -36506,12 +36506,12 @@
    ],
    "cost": null,
    "preview": "packages/typo/lyric-ball/preview.png",
-   "tag": "typo/lyric-ball@0.1.0"
+   "tag": "typo/lyric-ball@0.1.1"
   },
   {
    "name": "typo/mask-rise",
    "kind": "typo",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "description": "Letters rise out of a hidden slot under their baseline one by one with a small overshoot, hold, then sink back (live clip)",
    "register": "text-effect",
    "params": [
@@ -36557,7 +36557,7 @@
     "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-mask-rise.dom, 1000 frames"
    },
    "preview": "packages/typo/mask-rise/preview.png",
-   "tag": "typo/mask-rise@0.1.0"
+   "tag": "typo/mask-rise@0.1.1"
   },
   {
    "name": "typo/menu-chips",
@@ -36736,7 +36736,7 @@
   {
    "name": "typo/needle-reveal",
    "kind": "typo",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "description": "Text is revealed in jumps behind a needle: the clip window grows one step at a time, then stays",
    "register": "text-effect",
    "params": [],
@@ -36751,7 +36751,7 @@
    ],
    "cost": null,
    "preview": "packages/typo/needle-reveal/preview.png",
-   "tag": "typo/needle-reveal@0.1.0"
+   "tag": "typo/needle-reveal@0.1.1"
   },
   {
    "name": "typo/neon-flicker",
@@ -36881,7 +36881,7 @@
   {
    "name": "typo/print-head",
    "kind": "typo",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "description": "A glowing print head moves down the word and prints it row by row in steps, holds, then the sheet feeds out upwards (live clip)",
    "register": "text-effect",
    "params": [
@@ -36928,7 +36928,7 @@
     "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-print-head.dom, 1000 frames"
    },
    "preview": "packages/typo/print-head/preview.png",
-   "tag": "typo/print-head@0.1.0"
+   "tag": "typo/print-head@0.1.1"
   },
   {
    "name": "typo/quet-nuoc-lo-chu",
@@ -37081,7 +37081,7 @@
   {
    "name": "typo/roll-flip",
    "kind": "typo",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "description": "Letters roll over on a horizontal axis in a wave, like a row of flipping slats: each squeezes to a thin line, darkens, and reopens in the other colour (live clip)",
    "register": "text-effect",
    "params": [
@@ -37131,7 +37131,7 @@
     "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-roll-flip.dom, 1000 frames"
    },
    "preview": "packages/typo/roll-flip/preview.png",
-   "tag": "typo/roll-flip@0.1.0"
+   "tag": "typo/roll-flip@0.1.1"
   },
   {
    "name": "typo/row-focus",
@@ -42659,7 +42659,7 @@
   {
    "name": "typo/slit-open",
    "kind": "typo",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "description": "A huge word seen only through a narrow moving slit with lit edges; the slit scans, then throws open to show it whole, then closes (live clip)",
    "register": "text-effect",
    "params": [
@@ -42698,7 +42698,7 @@
     "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-slit-open.dom, 1000 frames"
    },
    "preview": "packages/typo/slit-open/preview.png",
-   "tag": "typo/slit-open@0.1.0"
+   "tag": "typo/slit-open@0.1.1"
   },
   {
    "name": "typo/slot-digits",
@@ -42795,7 +42795,7 @@
   {
    "name": "typo/split-shift",
    "kind": "typo",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "description": "The top and bottom halves of a word slide in from opposite sides and lock, hold, jolt apart twice, then leave the way they came (live clip)",
    "register": "text-effect",
    "params": [
@@ -42841,7 +42841,7 @@
     "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-split-shift.dom, 1000 frames"
    },
    "preview": "packages/typo/split-shift/preview.png",
-   "tag": "typo/split-shift@0.1.0"
+   "tag": "typo/split-shift@0.1.1"
   },
   {
    "name": "typo/spread",
@@ -43033,7 +43033,7 @@
   {
    "name": "typo/tile-turn",
    "kind": "typo",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "description": "Letters turn like tiles on a vertical axis, one after another: each narrows edge-on, darkens, and opens again showing its other colour (live clip)",
    "register": "text-effect",
    "params": [
@@ -43083,7 +43083,7 @@
     "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-tile-turn.dom, 1000 frames"
    },
    "preview": "packages/typo/tile-turn/preview.png",
-   "tag": "typo/tile-turn@0.1.0"
+   "tag": "typo/tile-turn@0.1.1"
   },
   {
    "name": "typo/time-strip",
@@ -43150,7 +43150,7 @@
   {
    "name": "typo/two-tone-meet",
    "kind": "typo",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "description": "A word in two colours: the top half drops in, the bottom half rises, they lock, then the colour seam glides down and back (live clip)",
    "register": "text-effect",
    "params": [
@@ -43189,7 +43189,7 @@
     "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-two-tone-meet.dom, 1000 frames"
    },
    "preview": "packages/typo/two-tone-meet/preview.png",
-   "tag": "typo/two-tone-meet@0.1.0"
+   "tag": "typo/two-tone-meet@0.1.1"
   },
   {
    "name": "typo/typing",
@@ -43241,7 +43241,7 @@
   {
    "name": "typo/viewfinder",
    "kind": "typo",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "description": "A camera viewfinder frame opens from a point at the centre, its window showing the word; the frame blinks focus, fades, later closes again (live clip)",
    "register": "text-effect",
    "params": [
@@ -43280,7 +43280,7 @@
     "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-viewfinder.dom, 1000 frames"
    },
    "preview": "packages/typo/viewfinder/preview.png",
-   "tag": "typo/viewfinder@0.1.0"
+   "tag": "typo/viewfinder@0.1.1"
   },
   {
    "name": "typo/wave",
@@ -43309,7 +43309,7 @@
   {
    "name": "typo/wiper-bar",
    "kind": "typo",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "description": "A bright bar sweeps across and leaves the word behind it, holds, then sweeps again and wipes the word away (live clip)",
    "register": "text-effect",
    "params": [
@@ -43349,7 +43349,7 @@
     "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-wiper-bar.dom, 1000 frames"
    },
    "preview": "packages/typo/wiper-bar/preview.png",
-   "tag": "typo/wiper-bar@0.1.0"
+   "tag": "typo/wiper-bar@0.1.1"
   },
   {
    "name": "typo/word-brackets",

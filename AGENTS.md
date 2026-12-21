@@ -323,6 +323,8 @@ gói nộp khi máy duyệt chưa có (nộp lại sau). Store/Studio nên ẩn 
 | `text-fill` | `<text fill="...">`: lòng chữ là cửa sổ nhìn vào ảnh lấp; script ghi `e.fill_x`, `e.fill_y` (dời ảnh, px) | compiler có `fill=` (nhánh `fx-text` của lumix.compiler-runtime); runtime 1.7.4 vẽ được |
 | `text-warp` | `<text warp="...">`: các hàng (hoặc cột) của chữ lệch theo một bảng sóng; script ghi `e.warp_amp` (px), `e.warp_phase` (256 = một vòng bảng) | như trên |
 
+**`"layers": "stacked"`** (tuỳ chọn, trường riêng của `lumix.json`, không phải `needs`): gói dựng một hình từ nhiều lớp chữ chồng nhau (bản sao cùng một chữ, mỗi bản một lá/cửa sổ cắt/lớp lấp, hoặc hai nửa của một chữ). Xưởng (`lf look`) coi mọi phần tử `#id` đưa vào hàm của gói thành MỘT phần tử nhìn, không báo "chữ đè chữ" (D2), không báo khối sáng trên mực chữ (D6), không báo chữ biến mất khi lớp anh em còn hiện (D9). Gói không khai thì xưởng dùng phép đoán: chữ trùng nội dung và hộp chồng >= 50% cùng một màn là một phần tử. Khai khi gói lồng lớp; đổi trường này là đổi nội dung nên tăng `version`.
+
 **`fill=`** (chữ tĩnh, mọi phông; `text-split` được, các mảnh cùng nhìn một ảnh liền, gốc ảnh ở góc hộp chữ; ảnh lặp theo cỡ):
 - `assets/ten WxH`: ảnh RGB phẳng như `<img>` (cảnh/mẫu mang ảnh, gói không). Clip/GIF = các khung xếp dọc, gói nhảy `fill_y`.
 - `linear-gradient(Adeg, c1, c2, ...) [WxH]`: A bội của 45 (90deg = sang phải, 180deg = xuống), các màu xoay vòng c1..cn..c1 nên lặp liền.

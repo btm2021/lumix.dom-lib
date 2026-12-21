@@ -1,6 +1,7 @@
 {
   "name": "typo/lyric-ball",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "layers": "stacked",
   "lang": "2.0",
   "description": "A bouncing marker arcs between syllables, touching each word in time and fading during the return.",
   "script": "index.djs",

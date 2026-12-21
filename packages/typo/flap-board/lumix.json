@@ -1,6 +1,7 @@
 {
   "name": "typo/flap-board",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "layers": "stacked",
   "lang": "2.0",
   "description": "Character tiles exchange two preprinted captions with a staggered split-flap motion.",
   "script": "index.djs",

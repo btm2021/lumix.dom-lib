@@ -1,6 +1,7 @@
 {
   "name": "typo/diagonal-wipe",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "layers": "stacked",
   "lang": "2.0",
   "description": "A slanted wipe front builds the letters from the bottom up in pixel steps, hot white at the edge, then wipes them away top first (live clip)",
   "script": "index.djs",

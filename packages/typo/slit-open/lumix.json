@@ -1,6 +1,7 @@
 {
   "name": "typo/slit-open",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "layers": "stacked",
   "lang": "2.0",
   "description": "A huge word seen only through a narrow moving slit with lit edges; the slit scans, then throws open to show it whole, then closes (live clip)",
   "script": "index.djs",
