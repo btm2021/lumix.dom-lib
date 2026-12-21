@@ -1,0 +1,27 @@
+{
+  "name": "fx/rut-cam-cham-day",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A compact spoke wrench approaches a fixed point, seats its jaw, nudges the spoke, then withdraws.",
+  "script": "index.djs",
+  "native": [],
+  "params": [],
+  "register": {
+    "kind": "effect",
+    "name": "rut-cam-cham-day",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": []
+  },
+  "cost": {
+    "card_vm_steps_max": 406,
+    "scene_pdp_bytes": 2144,
+    "scene_dpv_bytes": 1080,
+    "measured": "lf fx check 2026-12-21: dpv_play (card dp + script VM on the host), 1000 frames, fx-rut-cam-cham-day.dom"
+  }
+}
