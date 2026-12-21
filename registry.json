@@ -11753,6 +11753,21 @@
         }
       }
     },
+    "fx/drum-spin": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "6aef141bfd46f359bc7fdbc2eb96b9dff21fa6fe348809a90282e07cb73b5143",
+            "lumix.json": "84a03dc210999cf42395357185d02af9101bdf72d1a94e9e452393abed0a469d",
+            "preview.png": "cbb875d12342623f0fde7c6ba0d88d3a85b54eb04827a8221027b418c9f00c62"
+          },
+          "path": "packages/fx/drum-spin",
+          "sha256": "d46e0559e8b833d132985e48757df69c6bcf45ae782798bb90cb6f1a416a5cbb",
+          "tag": "fx/drum-spin@0.1.0"
+        }
+      }
+    },
     "fx/dust": {
       "latest": "0.1.0",
       "versions": {

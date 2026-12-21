@@ -1,0 +1,50 @@
+<!-- dom 2.0 -->
+<!-- Test of fx/drum-spin at its defaults: eight dots with two tails each orbit the middle of a 192x64 board.
+     marks: 100 300 600 -->
+<description>
+template: {id: test-fx-drum-spin, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="bg" rect="0,0,192,64" style="background: #06030f"></div>
+<div id="f0" rect="95,11,3,3" style="background: #40e0ff; opacity: 0.25"></div>
+<div id="n0" rect="95,11,3,3" style="background: #40e0ff; opacity: 0.55"></div>
+<div id="h0" rect="95,11,3,3" style="background: #40e0ff"></div>
+<div id="f1" rect="95,11,3,3" style="background: #40e0ff; opacity: 0.25"></div>
+<div id="n1" rect="95,11,3,3" style="background: #40e0ff; opacity: 0.55"></div>
+<div id="h1" rect="95,11,3,3" style="background: #40e0ff"></div>
+<div id="f2" rect="95,11,3,3" style="background: #40e0ff; opacity: 0.25"></div>
+<div id="n2" rect="95,11,3,3" style="background: #40e0ff; opacity: 0.55"></div>
+<div id="h2" rect="95,11,3,3" style="background: #40e0ff"></div>
+<div id="f3" rect="95,11,3,3" style="background: #40e0ff; opacity: 0.25"></div>
+<div id="n3" rect="95,11,3,3" style="background: #40e0ff; opacity: 0.55"></div>
+<div id="h3" rect="95,11,3,3" style="background: #40e0ff"></div>
+<div id="f4" rect="95,11,3,3" style="background: #40e0ff; opacity: 0.25"></div>
+<div id="n4" rect="95,11,3,3" style="background: #40e0ff; opacity: 0.55"></div>
+<div id="h4" rect="95,11,3,3" style="background: #40e0ff"></div>
+<div id="f5" rect="95,11,3,3" style="background: #40e0ff; opacity: 0.25"></div>
+<div id="n5" rect="95,11,3,3" style="background: #40e0ff; opacity: 0.55"></div>
+<div id="h5" rect="95,11,3,3" style="background: #40e0ff"></div>
+<div id="f6" rect="95,11,3,3" style="background: #40e0ff; opacity: 0.25"></div>
+<div id="n6" rect="95,11,3,3" style="background: #40e0ff; opacity: 0.55"></div>
+<div id="h6" rect="95,11,3,3" style="background: #40e0ff"></div>
+<div id="f7" rect="95,11,3,3" style="background: #40e0ff; opacity: 0.25"></div>
+<div id="n7" rect="95,11,3,3" style="background: #40e0ff; opacity: 0.55"></div>
+<div id="h7" rect="95,11,3,3" style="background: #40e0ff"></div>
+</scene>
+<script>
+import { drumspin_add, drumspin_setup, drumspin_step } from "fx/drum-spin";
+function init() {
+  drumspin_add(#h0); drumspin_add(#n0); drumspin_add(#f0);
+  drumspin_add(#h1); drumspin_add(#n1); drumspin_add(#f1);
+  drumspin_add(#h2); drumspin_add(#n2); drumspin_add(#f2);
+  drumspin_add(#h3); drumspin_add(#n3); drumspin_add(#f3);
+  drumspin_add(#h4); drumspin_add(#n4); drumspin_add(#f4);
+  drumspin_add(#h5); drumspin_add(#n5); drumspin_add(#f5);
+  drumspin_add(#h6); drumspin_add(#n6); drumspin_add(#f6);
+  drumspin_add(#h7); drumspin_add(#n7); drumspin_add(#f7);
+  drumspin_setup(96, 32, 20, 1, 1000ms, 4000ms, 12000ms, 1000ms);
+}
+function update(dt: time) { drumspin_step(dt); }
+</script>

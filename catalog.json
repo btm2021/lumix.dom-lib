@@ -25872,6 +25872,89 @@
    "tag": "fx/double-helix@0.1.0"
   },
   {
+   "name": "fx/drum-spin",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Dots orbiting a centre that ease in to full speed, hold, then brake to a stop, each trailing two lagging dots.",
+   "register": "effect",
+   "params": [
+    {
+     "name": "cxv",
+     "type": "int",
+     "default": 96,
+     "min": 0,
+     "max": 1000,
+     "label": "Tâm ngang"
+    },
+    {
+     "name": "cyv",
+     "type": "int",
+     "default": 32,
+     "min": 0,
+     "max": 1000,
+     "label": "Tâm dọc"
+    },
+    {
+     "name": "r",
+     "type": "int",
+     "default": 20,
+     "min": 4,
+     "max": 80,
+     "label": "Bán kính quỹ đạo"
+    },
+    {
+     "name": "half",
+     "type": "int",
+     "default": 1,
+     "min": 0,
+     "max": 8,
+     "label": "Nửa cỡ chấm"
+    },
+    {
+     "name": "startms",
+     "type": "time",
+     "default": 1000,
+     "min": 0,
+     "max": 29000,
+     "label": "Bắt đầu quay (ms)"
+    },
+    {
+     "name": "accelms",
+     "type": "time",
+     "default": 4000,
+     "min": 200,
+     "max": 20000,
+     "label": "Tăng tốc (ms)"
+    },
+    {
+     "name": "holdms",
+     "type": "time",
+     "default": 12000,
+     "min": 0,
+     "max": 28000,
+     "label": "Giữ tốc độ (ms)"
+    },
+    {
+     "name": "decelms",
+     "type": "time",
+     "default": 1000,
+     "min": 200,
+     "max": 10000,
+     "label": "Giảm tốc dừng (ms)"
+    }
+   ],
+   "requires": {},
+   "needs": [],
+   "exports": [
+    "function drumspin_add(e: el)",
+    "function drumspin_setup(cxv: int, cyv: int, r: int, half: int, startms: time, accelms: time, holdms: time, decelms: time)",
+    "function drumspin_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/fx/drum-spin/preview.png",
+   "tag": "fx/drum-spin@0.1.0"
+  },
+  {
    "name": "fx/dust",
    "kind": "fx",
    "version": "0.1.0",
