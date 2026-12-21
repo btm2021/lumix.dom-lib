@@ -1,0 +1,26 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/fill-crosscurrent at its defaults (two filled copies, needs the text-fill compiler).
+     marks: 20 90 300 -->
+<description>
+template: {id: test-typo-fill-crosscurrent, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<style>
+.k { }
+.c { }
+</style>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #000000"></div>
+<div rect="0,10,192,44"><text id="ca" class="k" fill="stripes(45deg, #ff2a60, #ffd040) 24x24" style="font-family: be-vietnam; font-size: 34px; color: #ffffff; text-align: center">GIẢM 50%</text></div>
+<div rect="0,10,192,44"><text id="cb" class="k" fill="stripes(135deg, #20d0ff, #2020a0) 24x24" style="font-family: be-vietnam; font-size: 34px; color: #ffffff; text-align: center">GIẢM 50%</text></div>
+</scene>
+<script>
+import { fillcrosscurrent_add, fillcrosscurrent_setup, fillcrosscurrent_step } from "typo/fill-crosscurrent";
+function init() {
+  fillcrosscurrent_add(#ca);
+  fillcrosscurrent_add(#cb);
+  fillcrosscurrent_setup(14, 120, 24);
+}
+function update(dt: time) { fillcrosscurrent_step(dt); }
+</script>

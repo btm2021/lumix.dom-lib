@@ -1,0 +1,56 @@
+{
+  "name": "typo/fill-drift",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Ken Burns inside the letters: the picture or gradient that fills the text drifts slowly along a looping path (text-fill)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 9000,
+      "min": 2000,
+      "max": 60000,
+      "label": "Chu kỳ một vòng trôi (ms)"
+    },
+    {
+      "name": "ax",
+      "type": "int",
+      "default": 24,
+      "min": 0,
+      "max": 200,
+      "label": "Biên độ ngang (px)"
+    },
+    {
+      "name": "ay",
+      "type": "int",
+      "default": 10,
+      "min": 0,
+      "max": 200,
+      "label": "Biên độ dọc (px)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "fill-drift",
+    "setup": "filldrift_setup",
+    "step": "filldrift_step",
+    "functions": [
+      "filldrift_add",
+      "filldrift_setup",
+      "filldrift_step"
+    ]
+  },
+  "requires": {},
+  "needs": [
+    "text-fill"
+  ],
+  "cost": {
+    "card_vm_steps_max": 5,
+    "script_values": 2,
+    "scene_pdp_bytes": 30176,
+    "scene_dpv_bytes": 628,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-fill-drift.dom, 1000 frames"
+  }
+}

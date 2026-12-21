@@ -1,0 +1,24 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/fill-slot at its defaults (colour band fill, needs the text-fill compiler).
+     marks: 20 150 300 -->
+<description>
+template: {id: test-typo-fill-slot, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<style>
+.k { }
+.c { }
+</style>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #000000"></div>
+<div rect="0,10,192,44"><text id="sl" class="k" fill="stripes(180deg, #ff3040, #ffc020, #30e060, #30b0ff, #c050ff, #ffffff) 16x240" style="font-family: be-vietnam; font-size: 34px; color: #ffffff; text-align: center">GIẢM 50%</text></div>
+</scene>
+<script>
+import { fillslot_add, fillslot_setup, fillslot_step } from "typo/fill-slot";
+function init() {
+  fillslot_add(#sl);
+  fillslot_setup(40, 6, 2000ms, 1800ms);
+}
+function update(dt: time) { fillslot_step(dt); }
+</script>

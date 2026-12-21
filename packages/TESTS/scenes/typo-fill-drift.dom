@@ -1,0 +1,24 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/fill-drift at its defaults (a plasma fill, needs the text-fill compiler).
+     marks: 60 250 500 -->
+<description>
+template: {id: test-typo-fill-drift, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<style>
+.k { }
+.c { }
+</style>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #000000"></div>
+<div rect="0,10,192,44"><text id="fd" class="k" fill="plasma(#1a0a40, #6020c0, #ff40a0, #ffd060, #ff40a0, #6020c0) 96x64" style="font-family: be-vietnam; font-size: 34px; color: #ffffff; text-align: center">GIẢM 50%</text></div>
+</scene>
+<script>
+import { filldrift_add, filldrift_setup, filldrift_step } from "typo/fill-drift";
+function init() {
+  filldrift_add(#fd);
+  filldrift_setup(9000ms, 24, 10);
+}
+function update(dt: time) { filldrift_step(dt); }
+</script>

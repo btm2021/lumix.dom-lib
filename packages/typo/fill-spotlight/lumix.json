@@ -1,0 +1,49 @@
+{
+  "name": "typo/fill-spotlight",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A beam of light travels over a plain word and turns the letters it covers into the picture; at the end it opens over the whole word (live clip, text-fill)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 6000,
+      "min": 3000,
+      "max": 20000,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "beam",
+      "type": "int",
+      "default": 36,
+      "min": 8,
+      "max": 120,
+      "label": "Bề rộng vệt sáng (px)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "fill-spotlight",
+    "setup": "fillspotlight_setup",
+    "step": "fillspotlight_step",
+    "functions": [
+      "fillspotlight_add",
+      "fillspotlight_setup",
+      "fillspotlight_step"
+    ]
+  },
+  "requires": {},
+  "needs": [
+    "clip",
+    "text-fill"
+  ],
+  "cost": {
+    "card_vm_steps_max": 7,
+    "script_values": 3,
+    "scene_pdp_bytes": 30320,
+    "scene_dpv_bytes": 1116,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-fill-spotlight.dom, 1000 frames"
+  }
+}

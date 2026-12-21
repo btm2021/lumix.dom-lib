@@ -1,0 +1,25 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/fill-pour at its defaults (a shell copy and a filled split copy, needs the text-fill compiler).
+     marks: 40 100 250 -->
+<description>
+template: {id: test-typo-fill-pour, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<style>
+.k { }
+.c { }
+</style>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #000000"></div>
+<div rect="0,10,192,44"><text id="shell" class="c" style="font-family: be-vietnam; font-size: 34px; color: #26303c; text-align: center; text-split: char">GIẢM 50%</text></div>
+<div rect="0,10,192,44"><text id="liq" class="k" fill="linear-gradient(180deg, #40e0ff, #1060ff, #40e0ff) 64x16" style="font-family: be-vietnam; font-size: 34px; color: #ffffff; text-align: center; text-split: char">GIẢM 50%</text></div>
+</scene>
+<script>
+import { fillpour_add, fillpour_setup, fillpour_step } from "typo/fill-pour";
+function init() {
+  for (e, i in all(".k")) { fillpour_add(e); }
+  fillpour_setup(7000ms, 2, 10);
+}
+function update(dt: time) { fillpour_step(dt); }
+</script>

@@ -1,0 +1,57 @@
+{
+  "name": "typo/fill-water",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Underwater letters: the word bobs on a slow travelling swell while a water texture drifts and glints inside it (text-fill, text-warp)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 3200,
+      "min": 1000,
+      "max": 12000,
+      "label": "Chu kỳ sóng (ms)"
+    },
+    {
+      "name": "swell",
+      "type": "int",
+      "default": 2,
+      "min": 0,
+      "max": 6,
+      "label": "Độ nhấp nhô (px)"
+    },
+    {
+      "name": "drift",
+      "type": "int",
+      "default": 9,
+      "min": 0,
+      "max": 60,
+      "label": "Nước trôi (px/giây)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "fill-water",
+    "setup": "fillwater_setup",
+    "step": "fillwater_step",
+    "functions": [
+      "fillwater_add",
+      "fillwater_setup",
+      "fillwater_step"
+    ]
+  },
+  "requires": {},
+  "needs": [
+    "text-fill",
+    "text-warp"
+  ],
+  "cost": {
+    "card_vm_steps_max": 5,
+    "script_values": 4,
+    "scene_pdp_bytes": 23568,
+    "scene_dpv_bytes": 684,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-fill-water.dom, 1000 frames"
+  }
+}

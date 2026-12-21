@@ -1,0 +1,24 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/fill-water at its defaults (water fill and column warp, needs the text-fill / text-warp compiler).
+     marks: 20 90 300 -->
+<description>
+template: {id: test-typo-fill-water, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<style>
+.k { }
+.c { }
+</style>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #000000"></div>
+<div rect="0,10,192,45"><text id="wa" class="k" fill="plasma(#001a40, #0050c0, #10a0ff, #a0f0ff, #10a0ff, #0050c0) 96x48" warp="cols sine 40 2" style="font-family: be-vietnam; font-size: 30px; color: #ffffff; text-align: center">BIỂN XANH</text></div>
+</scene>
+<script>
+import { fillwater_add, fillwater_setup, fillwater_step } from "typo/fill-water";
+function init() {
+  fillwater_add(#wa);
+  fillwater_setup(3200ms, 2, 9);
+}
+function update(dt: time) { fillwater_step(dt); }
+</script>

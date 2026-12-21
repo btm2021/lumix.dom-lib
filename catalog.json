@@ -35233,6 +35233,494 @@
    "tag": "typo/fall-out@0.1.0"
   },
   {
+   "name": "typo/fill-crosscurrent",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Two fills stacked in the same letters stream in opposite directions, the top one half see-through: a woven, moire shimmer inside the word (text-fill)",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "speed",
+     "type": "int",
+     "default": 14,
+     "min": 1,
+     "max": 80,
+     "label": "Tốc độ (px/giây)"
+    },
+    {
+     "name": "mix",
+     "type": "int",
+     "default": 120,
+     "min": 30,
+     "max": 220,
+     "label": "Độ đậm lớp trên (0..255)"
+    },
+    {
+     "name": "tile",
+     "type": "int",
+     "default": 24,
+     "min": 1,
+     "max": 512,
+     "label": "Cỡ ảnh lấp (px, vuông)"
+    }
+   ],
+   "requires": {},
+   "needs": [
+    "text-fill"
+   ],
+   "exports": [
+    "function fillcrosscurrent_add(e: el)",
+    "function fillcrosscurrent_setup(speed: int, opacity: int, tile: int)",
+    "function fillcrosscurrent_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 0,
+    "script_values": 6,
+    "scene_pdp_bytes": 16592,
+    "scene_dpv_bytes": 856,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-fill-crosscurrent.dom, 1000 frames"
+   },
+   "preview": "packages/typo/fill-crosscurrent/preview.png",
+   "tag": "typo/fill-crosscurrent@0.1.0"
+  },
+  {
+   "name": "typo/fill-drift",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Ken Burns inside the letters: the picture or gradient that fills the text drifts slowly along a looping path (text-fill)",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "time",
+     "default": 9000,
+     "min": 2000,
+     "max": 60000,
+     "label": "Chu kỳ một vòng trôi (ms)"
+    },
+    {
+     "name": "ax",
+     "type": "int",
+     "default": 24,
+     "min": 0,
+     "max": 200,
+     "label": "Biên độ ngang (px)"
+    },
+    {
+     "name": "ay",
+     "type": "int",
+     "default": 10,
+     "min": 0,
+     "max": 200,
+     "label": "Biên độ dọc (px)"
+    }
+   ],
+   "requires": {},
+   "needs": [
+    "text-fill"
+   ],
+   "exports": [
+    "function filldrift_add(e: el)",
+    "function filldrift_setup(period: time, amp_x: int, amp_y: int)",
+    "function filldrift_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 5,
+    "script_values": 2,
+    "scene_pdp_bytes": 30176,
+    "scene_dpv_bytes": 628,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-fill-drift.dom, 1000 frames"
+   },
+   "preview": "packages/typo/fill-drift/preview.png",
+   "tag": "typo/fill-drift@0.1.0"
+  },
+  {
+   "name": "typo/fill-fire",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Burning letters: a flame texture rises fast inside the word while its rows quiver in a heat haze, flaring now and then (text-fill, text-warp)",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "rise",
+     "type": "int",
+     "default": 40,
+     "min": 5,
+     "max": 150,
+     "label": "Tốc độ lửa bốc (px/giây)"
+    },
+    {
+     "name": "haze",
+     "type": "int",
+     "default": 1,
+     "min": 0,
+     "max": 3,
+     "label": "Rung hơi nóng (px)"
+    },
+    {
+     "name": "tile_h",
+     "type": "int",
+     "default": 64,
+     "min": 1,
+     "max": 4096,
+     "label": "Bề cao ảnh lửa (px)"
+    }
+   ],
+   "requires": {},
+   "needs": [
+    "text-fill",
+    "text-warp"
+   ],
+   "exports": [
+    "function fillfire_add(e: el)",
+    "function fillfire_setup(rise: int, haze: int, tile_h: int)",
+    "function fillfire_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 1,
+    "script_values": 3,
+    "scene_pdp_bytes": 23520,
+    "scene_dpv_bytes": 760,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-fill-fire.dom, 1000 frames"
+   },
+   "preview": "packages/typo/fill-fire/preview.png",
+   "tag": "typo/fill-fire@0.1.0"
+  },
+  {
+   "name": "typo/fill-flow",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "The fill of the letters streams steadily in one of eight directions, a seamless loop for gradients, stripes and tiled pictures (text-fill)",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "dir",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 7,
+     "label": "Hướng chảy",
+     "options": [
+      "phải",
+      "chéo xuống phải",
+      "xuống",
+      "chéo xuống trái",
+      "trái",
+      "chéo lên trái",
+      "lên",
+      "chéo lên phải"
+     ]
+    },
+    {
+     "name": "speed",
+     "type": "int",
+     "default": 16,
+     "min": 1,
+     "max": 120,
+     "label": "Tốc độ (px/giây)"
+    },
+    {
+     "name": "tile_w",
+     "type": "int",
+     "default": 64,
+     "min": 1,
+     "max": 1024,
+     "label": "Bề rộng ảnh lấp (px)"
+    },
+    {
+     "name": "tile_h",
+     "type": "int",
+     "default": 32,
+     "min": 1,
+     "max": 4096,
+     "label": "Bề cao ảnh lấp (px)"
+    }
+   ],
+   "requires": {},
+   "needs": [
+    "text-fill"
+   ],
+   "exports": [
+    "enum FlowDir { right, down_right, down, down_left, left, up_left, up, up_right }",
+    "function fillflow_add(e: el)",
+    "function fillflow_setup(dir: int, speed: int, tile_w: int, tile_h: int)",
+    "function fillflow_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 1,
+    "script_values": 2,
+    "scene_pdp_bytes": 17888,
+    "scene_dpv_bytes": 756,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-fill-flow.dom, 1000 frames"
+   },
+   "preview": "packages/typo/fill-flow/preview.png",
+   "tag": "typo/fill-flow@0.1.0"
+  },
+  {
+   "name": "typo/fill-frames",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A clip plays inside the letters: frames stacked in the fill picture are stepped like a GIF, loop or ping-pong (text-fill)",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "frame_h",
+     "type": "int",
+     "default": 32,
+     "min": 1,
+     "max": 512,
+     "label": "Cao mỗi khung (px)"
+    },
+    {
+     "name": "frames",
+     "type": "int",
+     "default": 8,
+     "min": 1,
+     "max": 64,
+     "label": "Số khung"
+    },
+    {
+     "name": "fps",
+     "type": "int",
+     "default": 10,
+     "min": 1,
+     "max": 30,
+     "label": "Khung mỗi giây"
+    },
+    {
+     "name": "pingpong",
+     "type": "bool",
+     "default": false,
+     "label": "Chạy tới rồi chạy lùi"
+    }
+   ],
+   "requires": {},
+   "needs": [
+    "text-fill"
+   ],
+   "exports": [
+    "function fillframes_add(e: el)",
+    "function fillframes_setup(frame_h: int, frames: int, fps: int, pingpong: bool)",
+    "function fillframes_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 2,
+    "script_values": 1,
+    "scene_pdp_bytes": 60864,
+    "scene_dpv_bytes": 636,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-fill-frames.dom, 1000 frames"
+   },
+   "preview": "packages/typo/fill-frames/preview.png",
+   "tag": "typo/fill-frames@0.1.0"
+  },
+  {
+   "name": "typo/fill-pour",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Letters fill up like glasses: a liquid fill rises inside an outline-coloured word with a sloshing surface, holds, drains (live clip, text-fill)",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "time",
+     "default": 7000,
+     "min": 3000,
+     "max": 20000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "slosh",
+     "type": "int",
+     "default": 2,
+     "min": 0,
+     "max": 6,
+     "label": "Sóng mặt nước (px)"
+    },
+    {
+     "name": "flow",
+     "type": "int",
+     "default": 10,
+     "min": 0,
+     "max": 60,
+     "label": "Dòng chảy trong chất lỏng (px/giây)"
+    }
+   ],
+   "requires": {},
+   "needs": [
+    "clip",
+    "text-fill"
+   ],
+   "exports": [
+    "function fillpour_add(e: el)",
+    "function fillpour_setup(period: time, slosh: int, flow: int)",
+    "function fillpour_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 40,
+    "script_values": 14,
+    "scene_pdp_bytes": 16144,
+    "scene_dpv_bytes": 1408,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-fill-pour.dom, 1000 frames"
+   },
+   "preview": "packages/typo/fill-pour/preview.png",
+   "tag": "typo/fill-pour@0.1.0"
+  },
+  {
+   "name": "typo/fill-slot",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Colour roulette: a stack of colour bands spins through the letters like a slot reel, slows down and stops on the next colour (text-fill)",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "band",
+     "type": "int",
+     "default": 40,
+     "min": 4,
+     "max": 512,
+     "label": "Cao mỗi dải màu (px)"
+    },
+    {
+     "name": "bands",
+     "type": "int",
+     "default": 6,
+     "min": 2,
+     "max": 32,
+     "label": "Số dải màu"
+    },
+    {
+     "name": "spin",
+     "type": "time",
+     "default": 2000,
+     "min": 400,
+     "max": 6000,
+     "label": "Thời gian quay (ms)"
+    },
+    {
+     "name": "rest",
+     "type": "time",
+     "default": 1800,
+     "min": 300,
+     "max": 20000,
+     "label": "Thời gian dừng (ms)"
+    }
+   ],
+   "requires": {},
+   "needs": [
+    "text-fill"
+   ],
+   "exports": [
+    "function fillslot_add(e: el)",
+    "function fillslot_setup(band: int, bands: int, spin: time, rest: time)",
+    "function fillslot_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 6,
+    "script_values": 1,
+    "scene_pdp_bytes": 23232,
+    "scene_dpv_bytes": 732,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-fill-slot.dom, 1000 frames"
+   },
+   "preview": "packages/typo/fill-slot/preview.png",
+   "tag": "typo/fill-slot@0.1.0"
+  },
+  {
+   "name": "typo/fill-spotlight",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A beam of light travels over a plain word and turns the letters it covers into the picture; at the end it opens over the whole word (live clip, text-fill)",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "time",
+     "default": 6000,
+     "min": 3000,
+     "max": 20000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "beam",
+     "type": "int",
+     "default": 36,
+     "min": 8,
+     "max": 120,
+     "label": "Bề rộng vệt sáng (px)"
+    }
+   ],
+   "requires": {},
+   "needs": [
+    "clip",
+    "text-fill"
+   ],
+   "exports": [
+    "function fillspotlight_add(e: el)",
+    "function fillspotlight_setup(period: time, beam: int)",
+    "function fillspotlight_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 7,
+    "script_values": 3,
+    "scene_pdp_bytes": 30320,
+    "scene_dpv_bytes": 1116,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-fill-spotlight.dom, 1000 frames"
+   },
+   "preview": "packages/typo/fill-spotlight/preview.png",
+   "tag": "typo/fill-spotlight@0.1.0"
+  },
+  {
+   "name": "typo/fill-water",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Underwater letters: the word bobs on a slow travelling swell while a water texture drifts and glints inside it (text-fill, text-warp)",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "time",
+     "default": 3200,
+     "min": 1000,
+     "max": 12000,
+     "label": "Chu kỳ sóng (ms)"
+    },
+    {
+     "name": "swell",
+     "type": "int",
+     "default": 2,
+     "min": 0,
+     "max": 6,
+     "label": "Độ nhấp nhô (px)"
+    },
+    {
+     "name": "drift",
+     "type": "int",
+     "default": 9,
+     "min": 0,
+     "max": 60,
+     "label": "Nước trôi (px/giây)"
+    }
+   ],
+   "requires": {},
+   "needs": [
+    "text-fill",
+    "text-warp"
+   ],
+   "exports": [
+    "function fillwater_add(e: el)",
+    "function fillwater_setup(period: time, swell: int, drift: int)",
+    "function fillwater_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 5,
+    "script_values": 4,
+    "scene_pdp_bytes": 23568,
+    "scene_dpv_bytes": 684,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-fill-water.dom, 1000 frames"
+   },
+   "preview": "packages/typo/fill-water/preview.png",
+   "tag": "typo/fill-water@0.1.0"
+  },
+  {
    "name": "typo/flag-wave",
    "kind": "typo",
    "version": "0.1.0",

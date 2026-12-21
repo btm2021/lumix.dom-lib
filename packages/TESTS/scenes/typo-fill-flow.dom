@@ -1,0 +1,24 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/fill-flow at its defaults (a rainbow fill, needs the text-fill compiler).
+     marks: 30 150 400 -->
+<description>
+template: {id: test-typo-fill-flow, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<style>
+.k { }
+.c { }
+</style>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #000000"></div>
+<div rect="0,10,192,44"><text id="ff" class="k" fill="linear-gradient(45deg, #ff2a2a, #ffb020, #fff060, #30e070, #30a0ff, #a040ff) 64x32" style="font-family: be-vietnam; font-size: 34px; color: #ffffff; text-align: center">GIẢM 50%</text></div>
+</scene>
+<script>
+import { fillflow_add, fillflow_setup, fillflow_step } from "typo/fill-flow";
+function init() {
+  fillflow_add(#ff);
+  fillflow_setup(1, 16, 64, 32);
+}
+function update(dt: time) { fillflow_step(dt); }
+</script>

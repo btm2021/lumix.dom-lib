@@ -1,0 +1,57 @@
+{
+  "name": "typo/fill-pour",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Letters fill up like glasses: a liquid fill rises inside an outline-coloured word with a sloshing surface, holds, drains (live clip, text-fill)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 7000,
+      "min": 3000,
+      "max": 20000,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "slosh",
+      "type": "int",
+      "default": 2,
+      "min": 0,
+      "max": 6,
+      "label": "Sóng mặt nước (px)"
+    },
+    {
+      "name": "flow",
+      "type": "int",
+      "default": 10,
+      "min": 0,
+      "max": 60,
+      "label": "Dòng chảy trong chất lỏng (px/giây)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "fill-pour",
+    "setup": "fillpour_setup",
+    "step": "fillpour_step",
+    "functions": [
+      "fillpour_add",
+      "fillpour_setup",
+      "fillpour_step"
+    ]
+  },
+  "requires": {},
+  "needs": [
+    "clip",
+    "text-fill"
+  ],
+  "cost": {
+    "card_vm_steps_max": 40,
+    "script_values": 14,
+    "scene_pdp_bytes": 16144,
+    "scene_dpv_bytes": 1408,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-fill-pour.dom, 1000 frames"
+  }
+}

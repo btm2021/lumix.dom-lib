@@ -1,0 +1,74 @@
+{
+  "name": "typo/fill-flow",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "The fill of the letters streams steadily in one of eight directions, a seamless loop for gradients, stripes and tiled pictures (text-fill)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "dir",
+      "type": "enum",
+      "default": 1,
+      "min": 0,
+      "max": 7,
+      "label": "Hướng chảy",
+      "options": [
+        "phải",
+        "chéo xuống phải",
+        "xuống",
+        "chéo xuống trái",
+        "trái",
+        "chéo lên trái",
+        "lên",
+        "chéo lên phải"
+      ]
+    },
+    {
+      "name": "speed",
+      "type": "int",
+      "default": 16,
+      "min": 1,
+      "max": 120,
+      "label": "Tốc độ (px/giây)"
+    },
+    {
+      "name": "tile_w",
+      "type": "int",
+      "default": 64,
+      "min": 1,
+      "max": 1024,
+      "label": "Bề rộng ảnh lấp (px)"
+    },
+    {
+      "name": "tile_h",
+      "type": "int",
+      "default": 32,
+      "min": 1,
+      "max": 4096,
+      "label": "Bề cao ảnh lấp (px)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "fill-flow",
+    "setup": "fillflow_setup",
+    "step": "fillflow_step",
+    "functions": [
+      "fillflow_add",
+      "fillflow_setup",
+      "fillflow_step"
+    ]
+  },
+  "requires": {},
+  "needs": [
+    "text-fill"
+  ],
+  "cost": {
+    "card_vm_steps_max": 1,
+    "script_values": 2,
+    "scene_pdp_bytes": 17888,
+    "scene_dpv_bytes": 756,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-fill-flow.dom, 1000 frames"
+  }
+}

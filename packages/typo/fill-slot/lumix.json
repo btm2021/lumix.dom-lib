@@ -1,0 +1,64 @@
+{
+  "name": "typo/fill-slot",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Colour roulette: a stack of colour bands spins through the letters like a slot reel, slows down and stops on the next colour (text-fill)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "band",
+      "type": "int",
+      "default": 40,
+      "min": 4,
+      "max": 512,
+      "label": "Cao mỗi dải màu (px)"
+    },
+    {
+      "name": "bands",
+      "type": "int",
+      "default": 6,
+      "min": 2,
+      "max": 32,
+      "label": "Số dải màu"
+    },
+    {
+      "name": "spin",
+      "type": "time",
+      "default": 2000,
+      "min": 400,
+      "max": 6000,
+      "label": "Thời gian quay (ms)"
+    },
+    {
+      "name": "rest",
+      "type": "time",
+      "default": 1800,
+      "min": 300,
+      "max": 20000,
+      "label": "Thời gian dừng (ms)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "fill-slot",
+    "setup": "fillslot_setup",
+    "step": "fillslot_step",
+    "functions": [
+      "fillslot_add",
+      "fillslot_setup",
+      "fillslot_step"
+    ]
+  },
+  "requires": {},
+  "needs": [
+    "text-fill"
+  ],
+  "cost": {
+    "card_vm_steps_max": 6,
+    "script_values": 1,
+    "scene_pdp_bytes": 23232,
+    "scene_dpv_bytes": 732,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-fill-slot.dom, 1000 frames"
+  }
+}

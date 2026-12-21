@@ -1,0 +1,24 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/fill-frames at its defaults (8 frames of a gradient, needs the text-fill compiler).
+     marks: 20 105 307 -->
+<description>
+template: {id: test-typo-fill-frames, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<style>
+.k { }
+.c { }
+</style>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #000000"></div>
+<div rect="0,10,192,44"><text id="fr" class="k" fill="linear-gradient(135deg, #200040, #ff3080, #ffe060, #ff3080) 64x256" style="font-family: be-vietnam; font-size: 34px; color: #ffffff; text-align: center">GIẢM 50%</text></div>
+</scene>
+<script>
+import { fillframes_add, fillframes_setup, fillframes_step } from "typo/fill-frames";
+function init() {
+  fillframes_add(#fr);
+  fillframes_setup(32, 8, 10, false);
+}
+function update(dt: time) { fillframes_step(dt); }
+</script>
