@@ -274,13 +274,14 @@ Module: `import { a, b } from "loại/tên";` (gói), `from "./x.djs"` (file cù
 
 | Phần tử | Ghi được |
 |---|---|
-| `<text>` | `text` (một dòng, cắt ở hộp; không chạy, không xuống dòng), `x`, `y`, `alpha`, `color`, `visible` |
-| div không con (rect), `img` đúng cỡ hộp | `x`, `y`, `alpha`, `color` (rect), `visible` |
+| `<text>` | `text` (một dòng, cắt ở hộp; không chạy, không xuống dòng), `x`, `y`, `alpha`, `color`, `visible`; cửa sổ cắt `w`, `h`, `clip_x`, `clip_y`, `clip_w`, `clip_h` (cần `clip`, mục 7.8); chữ có `fill=`: `fill_x`, `fill_y`; chữ có `warp=`: `warp_amp`, `warp_phase` (mục 7.8) |
+| div không con (rect), `img` đúng cỡ hộp | `x`, `y`, `alpha`, `color` (rect), `visible`; cửa sổ cắt `w`, `h`, `clip_*` (cần `clip`) |
 | div có con (nhóm) | `alpha`, `visible` |
 | `<particles>` | `alpha`, `x`, `y`, `e.restart()` |
 | `<canvas>` | (đọc `cv.w`, `cv.h`) |
 
-Không ghi được: `w`, `h` (lỗi "cannot follow"), không xoay, không tỉ lệ. Một thuộc tính chỉ có một chủ: track CSS hoặc script, không
+`w`, `h` chỉ là cửa sổ cắt (không kéo dài hình: rect phải khai đủ dài rồi cắt ngắn), cần runtime có `clip` (mục 7.8);
+không xoay, không tỉ lệ. Một thuộc tính chỉ có một chủ: track CSS hoặc script, không
 cả hai. `tween(e.prop, từ, đến, T, 0)` cho card tự nội suy (0 bước/khung); `done(e.prop)`, `stop(e.prop)`.
 
 ### 7.4 Hàm có sẵn
@@ -309,6 +310,36 @@ Vẽ (chỉ trong `draw()` của script canvas): `clear fill pixel text` (mục 
 `import { clock, weekday, date, synced } from "sys/clock"`: `clock()` giây từ 00:00 địa phương, `weekday()` 0 = thứ hai.
 Trên máy (devkit, Studio, dpv_play) giờ giả cố định 08:00:00 ngày 2026-12-17 + thời gian khung, không mạng. Gói hiệu ứng
 không cần `sys/`; chỉ gói `clock` đọc giờ. `sys/net`, `sys/control`, `sys/input` không dùng trong gói.
+
+### 7.8 Hiệu ứng chữ thế hệ 2: cửa sổ cắt, chữ lồng ảnh, chữ uốn (`needs`)
+
+Ba khả năng mới, gói dùng phải khai trong `lumix.json` trường `"needs": [...]` (danh sách khoá của `tools/rules.json` `needs`).
+`packages/TESTS/run.py` bỏ qua (SKIP, không tính lỗi) cảnh của gói cần khả năng mà compiler `LUMIX_CR` chưa có; reviewer từ chối
+gói nộp khi máy duyệt chưa có (nộp lại sau). Store/Studio nên ẩn hoặc ghi chú gói có `needs` cho tới khi card/compiler đủ.
+
+| Khoá `needs` | Viết trong cảnh / gói | Cần |
+|---|---|---|
+| `clip` | script ghi `e.w`, `e.h`, `e.clip_x`, `e.clip_y`, `e.clip_w`, `e.clip_h` của chữ / rect / img: cửa sổ cắt sống, toạ độ trong phần tử (`x0 = x + max(0, clip_x)`, `x1 = x + min(w, clip_x + clip_w)`) | runtime card sau flux 1.7.4 (`DP_LF_CLIP`), compiler lumix.compiler-runtime v2 từ 62f5137 |
+| `text-fill` | `<text fill="...">`: lòng chữ là cửa sổ nhìn vào ảnh lấp; script ghi `e.fill_x`, `e.fill_y` (dời ảnh, px) | compiler có `fill=` (nhánh `fx-text` của lumix.compiler-runtime); runtime 1.7.4 vẽ được |
+| `text-warp` | `<text warp="...">`: các hàng (hoặc cột) của chữ lệch theo một bảng sóng; script ghi `e.warp_amp` (px), `e.warp_phase` (256 = một vòng bảng) | như trên |
+
+**`fill=`** (chữ tĩnh, mọi phông; `text-split` được, các mảnh cùng nhìn một ảnh liền, gốc ảnh ở góc hộp chữ; ảnh lặp theo cỡ):
+- `assets/ten WxH`: ảnh RGB phẳng như `<img>` (cảnh/mẫu mang ảnh, gói không). Clip/GIF = các khung xếp dọc, gói nhảy `fill_y`.
+- `linear-gradient(Adeg, c1, c2, ...) [WxH]`: A bội của 45 (90deg = sang phải, 180deg = xuống), các màu xoay vòng c1..cn..c1 nên lặp liền.
+- `stripes(Adeg, c1, ...) [WxH]`: dải màu cứng. `plasma(c1, ...) [WxH]`: vân plasma lặp liền (lửa, nước, cực quang).
+- `dots(Npx, c1, ...) [WxH]`: lưới bóng đèn N px (bóng N-1 px, khe tối 1 px), màu xoay theo cột.
+- Mặc định 64x64. Màu `color` của chữ bị thay; script không ghi `color` của chữ có `fill=`.
+
+**`warp="rows|cols HÌNH L [A]"`**: `rows` = mỗi hàng lệch ngang, `cols` = mỗi cột lệch dọc; HÌNH `sine` / `tri` (sóng chạy,
+gốc ở góc hộp chữ, các mảnh `text-split` cùng một sóng), `ramp` (đường thẳng qua tâm phần tử: nghiêng / xô lệch), `arc` (hai
+đầu cong), `steps` (khối 16 mục lệch ngẫu nhiên cố định: nhiễu); L = số px cho một vòng bảng (ramp/arc: L ≥ chiều của hộp, phần
+ngoài bị quấn); A = biên độ ban đầu px (-64..64). Nét lệch ra ngoài hộp chữ vẫn vẽ trong các `<div>` bao nó: cho `<div>` cao/rộng
+hơn chữ. Không dùng được với chữ động (`.text =`), chữ chạy, filter `effect:`.
+
+Một phần tử ghi qua tay nắm `el` (mảng `el[]`) nhận MỌI thuộc tính mà tay nắm đó ghi ở bất kỳ đâu trong gói: ba ô cùng một cạnh
+cửa sổ (`y` + `clip_y` + `clip_h`) là lỗi dịch. Tách vai bằng hai hàm/mảng riêng (ví dụ `typo/two-tone-meet`: `_top`, `_bottom`).
+
+Bảng gói thế hệ này: README.md của kho, mục "Hiệu ứng chữ thế hệ 2".
 
 ## 8. Canvas
 
@@ -350,7 +381,7 @@ Luật card (compiler từ chối nếu sai):
 | script mỗi cảnh | 16 |
 | màu một canvas | 255 |
 | chữ động | một dòng; nội dung, x, y, alpha, color |
-| không có | xoay, tỉ lệ, đổi w/h lúc chạy, chữ động chạy (marquee), `on("enter:…")`, `pixels()`/`fills()`, `<sprite>`, `<tilemap>` |
+| không có | xoay, tỉ lệ, chữ động chạy (marquee), `on("enter:…")`, `pixels()`/`fills()`, `<sprite>`, `<tilemap>`; cửa sổ cắt `w`/`h`/`clip_*` cần runtime sau 1.7.4 (mục 7.8) |
 | xác định | không nguồn ngẫu nhiên ngoài `rand` có hạt; cùng đầu vào = cùng khung trên máy và card |
 
 Cách đếm bước trên card: mỗi lần nhảy lùi (vòng lặp), mỗi lời gọi hàm không inline, mỗi syscall (vẽ, `text`…) và chi phí điểm
@@ -382,7 +413,9 @@ Reviewer xem `preview.png` và có quyền từ chối vì thẩm mỹ. Cái là
 | `class 'x' không có` | lớp chưa có luật CSS | thêm luật `.x { }` (rỗng cũng được) |
 | `CSS 'transform' / 'flex-direction' chưa có trong tập con` | thuộc tính CSS không hỗ trợ | đặt `rect` tay, chuyển động bằng track/script |
 | `'d1' là nhóm (không tự vẽ): đổi x không có tác dụng` | dời div có con | dời từng phần tử con (`for (e in all(".lớp"))`) |
-| `the script drives its property w, which this kind of layer cannot follow` | ghi `w`/`h` | đổi bề rộng bằng hai rect, hoặc vẽ trên canvas |
+| `the script drives its property w, which this kind of layer cannot follow` | ghi `w`/`h` của phần tử không cắt được (nhóm, canvas, hạt) | cắt phần tử con; `w`/`h` chỉ cho chữ, rect, img (mục 7.8) |
+| `the script writes y, clip_y and clip_h of this element (three cells …)` | ba ô cùng một cạnh cửa sổ (thường do mảng `el[]` dùng chung) | tách vai bằng hai mảng/hàm, mục 7.8 |
+| `the script drives fill_x of a text without fill="..."` | chữ chưa có `fill=`/`warp=` | thêm thuộc tính vào `<text>` |
 | `a text a script writes or scrolls is one clipped line (no wrap, marquee, ellipsis, shrink)` | chữ động có scroll, hoặc hộp hẹp hơn chữ ban đầu | bỏ scroll; nới hộp (rộng ≥ chữ, cao ≥ cao dòng) |
 | `marquee right/gap chỉ với font 5x7`, `animated property src_x has no lowering` | chữ chạy khác chiều trái / có gap | chỉ `text-overflow: scroll` (trái) |
 | `animated property color has no lowering` | track màu | đổi `.color` trong `update()` |

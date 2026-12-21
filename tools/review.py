@@ -13,7 +13,8 @@ touched):
   scope     the files above only; plain files (no link, no submodule, no exec bit); lumix.json, *.djs, *.dcss, README.md,
             preview.png; no sub-directory; a file <= 64 KB, preview.png <= 512 KB
   package   kind in KINDS (lumix/ is Lumix's own); lumix.json: name, semver version, description, lang 2.0, script
-            index.djs, native [] or absent, params well formed; README.md and preview.png present; the branch name matches
+            index.djs, native [] or absent, params well formed, needs a list of tools/rules.json "needs" (and the reviewer's
+            LUMIX_CR has them); README.md and preview.png present; the branch name matches
             publisher / kind / name / version
   version   newer than the latest in registry.json; a package already there belongs to the publisher of its last commit
             on main (trailer "Publisher:", none = lumix): another publisher is refused
@@ -169,6 +170,9 @@ def lumix_json(path, kind, name):
         errs += check_params(m["params"])
     if not isinstance(m.get("requires", {}), dict):
         errs.append("lumix.json: requires must be {name: version}")
+    nd = m.get("needs", [])
+    if not isinstance(nd, list) or any(x not in RULES["needs"] for x in nd):
+        errs.append("lumix.json: needs must be a list of %s" % ", ".join(sorted(RULES["needs"])))
     return m, errs
 
 
@@ -273,6 +277,11 @@ def judge(repo, wt, branch, base):
             if not re.search(r'from\s+"%s(@[0-9.]+)?"' % re.escape(full), f.read()):
                 r["reasons"].append('%s: must import from "%s"' % (scene, full))
     if r["reasons"]:
+        return r
+    miss = sorted(set(meta.get("needs") or []) - run.cr_features())
+    if miss:
+        r["reasons"].append("needs %s: the reviewer's compiler / runtime does not have it yet, submit again later"
+                            % ", ".join(miss))
         return r
     work = tempfile.mkdtemp(prefix="dom-lib-review-")
     try:

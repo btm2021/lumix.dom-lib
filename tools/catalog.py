@@ -7,7 +7,7 @@ writes a new one. Generated from registry.json + each package's lumix.json and s
     python3 -I tools/catalog.py --selftest
 
 Entry: name, kind (part before '/'), version (latest), description, kind of register (background, effect, text-effect...),
-params (lumix.json), requires, exports (the export lines of the script, signature only), cost (lumix.json, as measured),
+params (lumix.json), requires, needs (compiler / runtime features, tools/rules.json), exports (the export lines of the script, signature only), cost (lumix.json, as measured),
 preview (path in the repo, or null), tag. Packages marked "removed" in registry.json are left out.
 """
 import json
@@ -42,7 +42,7 @@ def build(root):
                 ex = exports(f.read())
         out.append({"name": name, "kind": name.split("/")[0], "version": p["latest"], "description": m.get("description", ""),
                     "register": (m.get("register") or {}).get("kind"), "params": m.get("params", []),
-                    "requires": m.get("requires", {}), "exports": ex, "cost": m.get("cost"),
+                    "requires": m.get("requires", {}), "needs": m.get("needs", []), "exports": ex, "cost": m.get("cost"),
                     "preview": v["path"] + "/preview.png" if "preview.png" in v["files"] else None, "tag": v["tag"]})
     return {"schema": 1, "packages": out}
 
@@ -72,6 +72,7 @@ def selftest():
         e = c[0]
         assert e["exports"] == ["const K", "enum E { a, b }", "function setup(w: int, h: int)", "function v(): int"], e["exports"]
         assert e["register"] == "effect" and e["preview"] == "packages/fx/a/preview.png" and e["params"][0]["name"] == "n"
+        assert e["needs"] == [], e["needs"]
     print("selftest ok")
 
 

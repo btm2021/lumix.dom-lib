@@ -9,6 +9,8 @@ Per scene packages/TESTS/scenes/*.dom (pin-* apart), importing packages by their
     natives = CR v2/web/natives.h: fake clock 2026-12-17 08:00:00 local + frame time, no network) plays FRAMES frames
     of 16 ms, twice: stopped scripts, max VM steps in a frame, budget cutoffs, hash at frames 100, FRAMES/2, FRAMES-1
     (or the scene's own <!-- marks: a b c -->), hash of all frames. Fails: a script stops, a cutoff, the runs differ.
+    A scene whose packages need a feature (lumix.json "needs": clip, text-fill, text-warp) that LUMIX_CR does not have
+    yet (cr_features: read from its sources) is listed SKIP with a note, not failed.
  3. only what is used: size-1, combo-stars-chase, size-4 (1, 2, 4 packages): the module tags of the script map
     (<tag>__name) are those of the imported packages only; .dpv size by number of packages.
  4. version pinning: pin-100 (installed version, dummy sha256) refused for its hash; a copy locked with
@@ -16,6 +18,7 @@ Per scene packages/TESTS/scenes/*.dom (pin-* apart), importing packages by their
 Prints one table; exit 1 on any failure. Products go to a fresh directory per run (under $FXTEST_BUILD when set, else
 the system temporary directory), removed at the end unless --keep. Nothing is written to the repos.
 """
+import json
 import os
 import re
 import shutil
@@ -31,6 +34,40 @@ V2 = os.path.join(CR, "v2")
 DOM2PDP = os.path.join(V2, "compiler", "dom2pdp.py")
 PLAYER = os.path.join(V2, "build", "dpv_play")
 SCENES = os.path.join(HERE, "scenes")
+
+
+NEEDS = ("clip", "text-fill", "text-warp")  # lumix.json "needs": features of the compiler / runtime (tools/rules.json)
+
+
+def cr_features():
+    """the "needs" features the compiler of LUMIX_CR has (read from its sources: no build, no run)."""
+    def text(*p):
+        try:
+            with open(os.path.join(CR, *p), encoding="utf-8") as f:
+                return f.read()
+        except OSError:
+            return ""
+    script, d2p = text("dom", "script.py"), text("v2", "compiler", "dom2pdp.py")
+    have = set()
+    if '"clip_w"' in script and "DP_LF_CLIP" in text("v2", "include", "lmx_dp.h"):
+        have.add("clip")
+    if '"fill_x"' in script and "def fill_map" in d2p:
+        have.add("text-fill")
+    if '"warp_amp"' in script and "def text_warp" in d2p:
+        have.add("text-warp")
+    return have
+
+
+def needs_of(scene):
+    """the features the packages a scene imports need (their lumix.json "needs")."""
+    out = set()
+    for n in imports_of(scene):
+        try:
+            with open(os.path.join(PKG, n, "lumix.json"), encoding="utf-8") as f:
+                out |= set(json.load(f).get("needs") or [])
+        except (OSError, ValueError):
+            pass
+    return out
 
 
 def sh(cmd, env=None):
@@ -122,6 +159,7 @@ def main():
 
 def run_all(work, frames, only):
     rows, notes, bad = [], [], 0
+    have = cr_features()
     for fn in sorted(os.listdir(SCENES)):
         if not fn.endswith(".dom") or fn.startswith("pin-"):
             continue
@@ -130,6 +168,11 @@ def run_all(work, frames, only):
             continue
         src = os.path.join(SCENES, fn)
         base = os.path.join(work, name)
+        miss = sorted(needs_of(src) - have)
+        if miss:  # a package needs a compiler / runtime feature this LUMIX_CR does not have yet: not a failure
+            rows.append(dict(scene=name, pdp="-", dpv="-", status="SKIP", max="-", cut="-", changes="-", determ="-"))
+            notes.append(f"{name}: skipped, LUMIX_CR lacks {', '.join(miss)} (lumix.json needs)")
+            continue
         ok, msg = compile_scene(src, base, work, ("--embed", "--map"))
         row = dict(scene=name, pdp=size(base + ".pdp"), dpv=size(base + ".dpv"), status="-", max="-", cut="-",
                    changes="-", determ="-")

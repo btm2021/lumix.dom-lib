@@ -41,5 +41,10 @@
     "color",
     "time",
     "fix"
-  ]
+  ],
+  "needs": {
+    "clip": "live clip window: a script writes w, h, clip_x, clip_y, clip_w, clip_h (runtime after flux 1.7.4: DP_LF_CLIP; compiler lumix.compiler-runtime v2 62f5137 or later)",
+    "text-fill": "fill= on a text and fill_x / fill_y in scripts (compiler lumix.compiler-runtime with text fill; runs on the flux 1.7.4 runtime)",
+    "text-warp": "warp= on a text and warp_amp / warp_phase in scripts (compiler lumix.compiler-runtime with text warp; runs on the flux 1.7.4 runtime)"
+  }
 }

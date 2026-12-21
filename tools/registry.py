@@ -24,6 +24,11 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKIP = {"README.md", ".DS_Store"}
 NAME = re.compile(r"^[a-z0-9][a-z0-9-]*/[a-z0-9][a-z0-9-]*$")  # <kind>/<name>, as script.py PKG_NAME
 SEMVER = re.compile(r"^(\d+)\.(\d+)\.(\d+)(?:-([0-9A-Za-z.-]+))?$")
+try:  # features a package may need from the compiler / runtime ("needs" of lumix.json)
+    with open(os.path.join(ROOT, "tools", "rules.json"), encoding="utf-8") as _f:
+        NEEDS = tuple(json.load(_f).get("needs", {}))
+except (OSError, ValueError):
+    NEEDS = ()
 
 
 def sha(b):
@@ -70,6 +75,9 @@ def scan(root):
             errs.append(f"{rel}/lumix.json: name '{name}' must be <kind>/<name> and match the directory")
         if isinstance(ver, str) and not SEMVER.match(ver):
             errs.append(f"{rel}/lumix.json: version '{ver}' is not semver")
+        nd = m.get("needs", [])
+        if not isinstance(nd, list) or any(x not in NEEDS for x in nd):
+            errs.append(f"{rel}/lumix.json: needs must be a list of {', '.join(sorted(NEEDS))} (tools/rules.json)")
         if errs and any(e.startswith(rel + "/") for e in errs):
             continue
         comb = "".join(f"{h}  {p}\n" for p, h in sorted(files.items()))
