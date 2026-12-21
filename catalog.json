@@ -36931,6 +36931,49 @@
    "tag": "typo/print-head@0.1.0"
   },
   {
+   "name": "typo/quet-nuoc-lo-chu",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Wipe-reveals text by widening its clip window from the left with ease-out, then holds until the loop restarts",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "int",
+     "default": 7200,
+     "min": 2200,
+     "max": 14000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "dur_ms",
+     "type": "int",
+     "default": 1800,
+     "min": 300,
+     "max": 6000,
+     "label": "Thời gian quét (ms)"
+    },
+    {
+     "name": "width",
+     "type": "int",
+     "default": 184,
+     "min": 8,
+     "max": 192,
+     "label": "Chiều rộng lộ (px)"
+    }
+   ],
+   "requires": {},
+   "needs": [],
+   "exports": [
+    "function quetnuoclochu_add(e: el)",
+    "function quetnuoclochu_setup(period: time, dur_ms: time, width: int)",
+    "function quetnuoclochu_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/quet-nuoc-lo-chu/preview.png",
+   "tag": "typo/quet-nuoc-lo-chu@0.1.0"
+  },
+  {
    "name": "typo/rainbow",
    "kind": "typo",
    "version": "0.1.0",

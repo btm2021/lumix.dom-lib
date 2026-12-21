@@ -1,0 +1,19 @@
+{
+  "name": "typo/quet-nuoc-lo-chu",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Wipe-reveals text by widening its clip window from the left with ease-out, then holds until the loop restarts",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {"name": "period", "type": "int", "default": 7200, "min": 2200, "max": 14000, "label": "Chu kỳ (ms)"},
+    {"name": "dur_ms", "type": "int", "default": 1800, "min": 300, "max": 6000, "label": "Thời gian quét (ms)"},
+    {"name": "width", "type": "int", "default": 184, "min": 8, "max": 192, "label": "Chiều rộng lộ (px)"}
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "quet-nuoc-lo-chu",
+    "functions": ["quetnuoclochu_add", "quetnuoclochu_setup", "quetnuoclochu_step"],
+    "step": "quetnuoclochu_step"
+  }
+}
