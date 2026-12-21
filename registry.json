@@ -11964,7 +11964,7 @@
       }
     },
     "fx/lane-signal-flip": {
-      "latest": "0.1.0",
+      "latest": "0.1.1",
       "versions": {
         "0.1.0": {
           "files": {
@@ -11975,6 +11975,16 @@
           "path": "packages/fx/lane-signal-flip",
           "sha256": "c01ce0f2d79843b76ec147c9e29b22e518a24ae3f1fed2de8b5d48f154f32bd3",
           "tag": "fx/lane-signal-flip@0.1.0"
+        },
+        "0.1.1": {
+          "files": {
+            "index.djs": "8b0565dfc67e6a4b6c4a1c878bf824fe8ee8aa9b45be27a5d72e1307dd17a2f6",
+            "lumix.json": "62c0671e913f1f49630cb9b01da55a66e0e174bd259733765e2ff850b9badf3a",
+            "preview.png": "8b87f88ef4db13133592abfe44818317ff32b668e065541e9e4831e3ff5a39e3"
+          },
+          "path": "packages/fx/lane-signal-flip",
+          "sha256": "96384bc938bc154469955c0f503274ee074f95c0cffc7b1fd60f171b7eb548a8",
+          "tag": "fx/lane-signal-flip@0.1.1"
         }
       }
     },

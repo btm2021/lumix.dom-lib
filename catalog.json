@@ -25647,15 +25647,15 @@
   {
    "name": "fx/lane-signal-flip",
    "kind": "fx",
-   "version": "0.1.0",
-   "description": "A row of 2 to 4 lane signal cells flips one by one from a red cross to a green arrow, then glows together",
+   "version": "0.1.1",
+   "description": "A row of 1 to 4 lane signal cells flips one by one from a red cross to a green arrow, then glows together",
    "register": "effect",
    "params": [
     {
      "name": "count",
      "type": "int",
      "default": 3,
-     "min": 2,
+     "min": 1,
      "max": 4,
      "label": "Số ô đèn"
     },
@@ -25721,7 +25721,7 @@
    ],
    "cost": null,
    "preview": "packages/fx/lane-signal-flip/preview.png",
-   "tag": "fx/lane-signal-flip@0.1.0"
+   "tag": "fx/lane-signal-flip@0.1.1"
   },
   {
    "name": "fx/leaves",
