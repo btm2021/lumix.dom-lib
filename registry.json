@@ -11654,6 +11654,21 @@
         }
       }
     },
+    "fx/cavity-pop": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "959dd1741dee5ec11927f94d162bcd3f1a7815f715cb56aed0500603bfd17ac9",
+            "lumix.json": "5bc4483cc5fd29a552864b948945fae68b2820fb175a377dd955532f4d0f5bbf",
+            "preview.png": "389bb88ad1f6939e01191345d3aaacca7931482b1b6fb7214b492f622ceafa05"
+          },
+          "path": "packages/fx/cavity-pop",
+          "sha256": "e2a7d11b55ba354dde9e11b6fa11f904d2c21b06181d1f632f3ec35b8d878847",
+          "tag": "fx/cavity-pop@0.1.0"
+        }
+      }
+    },
     "fx/coffee-steam": {
       "latest": "0.1.0",
       "versions": {

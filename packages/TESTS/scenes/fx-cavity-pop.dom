@@ -1,0 +1,18 @@
+<!-- dom 2.0 -->
+<!-- Test of fx/cavity-pop: A pan of round cavities on glowing coals; discs puff up one by one with an ease-out and a small bounce (opaque canvas, runs on the card)
+     marks: 30 60 100 -->
+<description>
+template: {id: test-fx-cavity-pop, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,96,44"><canvas id="cv"></canvas></div>
+<div id="d0" rect="100,10,88,30"><text id="t0" style="color: #ffffff; font-family: pixel16; text-align: left; text-overflow: clip;">POP</text></div>
+</scene>
+<script for="cv" seed="7" budget="12000">
+import { setup, step, paint } from "fx/cavity-pop";
+function init() { setup(cv.w, cv.h, 6, 2, 5000, 120, 0, 0); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>

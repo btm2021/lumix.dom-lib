@@ -1,0 +1,129 @@
+{
+  "name": "fx/cavity-pop",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A pan of round cavities on glowing coals; discs puff up one by one with an ease-out and a small bounce (opaque canvas, runs on the card)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "cols",
+      "type": "int",
+      "default": 6,
+      "min": 1,
+      "max": 12,
+      "label": "Số cột lỗ"
+    },
+    {
+      "name": "rows",
+      "type": "int",
+      "default": 2,
+      "min": 1,
+      "max": 4,
+      "label": "Số hàng lỗ"
+    },
+    {
+      "name": "period",
+      "type": "int",
+      "default": 5000,
+      "min": 2000,
+      "max": 14000,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "gapms",
+      "type": "int",
+      "default": 120,
+      "min": 40,
+      "max": 300,
+      "label": "Trễ giữa hai lỗ (ms)"
+    },
+    {
+      "name": "tint",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Màu bánh",
+      "options": [
+        "dough",
+        "pandan",
+        "taro"
+      ]
+    },
+    {
+      "name": "offset",
+      "type": "int",
+      "default": 0,
+      "min": 0,
+      "max": 13999,
+      "label": "Lệch đồng hồ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "cavity-pop",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "cols",
+        "type": "int",
+        "default": 6,
+        "min": 1,
+        "max": 12,
+        "label": "Số cột lỗ"
+      },
+      {
+        "name": "rows",
+        "type": "int",
+        "default": 2,
+        "min": 1,
+        "max": 4,
+        "label": "Số hàng lỗ"
+      },
+      {
+        "name": "period",
+        "type": "int",
+        "default": 5000,
+        "min": 2000,
+        "max": 14000,
+        "label": "Chu kỳ (ms)"
+      },
+      {
+        "name": "gapms",
+        "type": "int",
+        "default": 120,
+        "min": 40,
+        "max": 300,
+        "label": "Trễ giữa hai lỗ (ms)"
+      },
+      {
+        "name": "tint",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Màu bánh",
+        "options": [
+          "dough",
+          "pandan",
+          "taro"
+        ]
+      },
+      {
+        "name": "offset",
+        "type": "int",
+        "default": 0,
+        "min": 0,
+        "max": 13999,
+        "label": "Lệch đồng hồ (ms)"
+      }
+    ]
+  }
+}
