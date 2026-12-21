@@ -15878,7 +15878,7 @@
       }
     },
     "typo/misprint-snap": {
-      "latest": "0.1.0",
+      "latest": "0.2.0",
       "versions": {
         "0.1.0": {
           "files": {
@@ -15889,6 +15889,16 @@
           "path": "packages/typo/misprint-snap",
           "sha256": "a8223a4347a1852d7d02999fdc434dcf6917f247e52277bb07150151b635da44",
           "tag": "typo/misprint-snap@0.1.0"
+        },
+        "0.2.0": {
+          "files": {
+            "index.djs": "bbf65a0863e710239dc36826b9d23f88b547bfefb15ed58137c83754690392df",
+            "lumix.json": "ec5a3d13b5e84908820a67f45992a0b2563d52011de0e30ae0bb21cf14f7bc2f",
+            "preview.png": "588ab2470c7e4603fe1dfcc1772b370464fa539e835534c46b1334771a0934a9"
+          },
+          "path": "packages/typo/misprint-snap",
+          "sha256": "c404f1dfe30c0063f90abb2f245f33de98b8bb36386f28a4123c2af288575b10",
+          "tag": "typo/misprint-snap@0.2.0"
         }
       }
     },

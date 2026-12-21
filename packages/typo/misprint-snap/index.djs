@@ -1,10 +1,10 @@
 // typo/misprint-snap 0.1.0: three ink layers of one word slide in out of register, converge in 2 px steps, flash white, settle with 1 px fringes.
-// Contract: misprintsnap_add(e) three times (bottom layer first, top layer last), misprintsnap_mark(e) up to four registration marks,
+// Contract: misprintsnap_add(e) in groups of three (bottom layer first, top layer last; up to three words), misprintsnap_mark(e) up to four registration marks,
 // misprintsnap_setup(gap, hold, period, tint, reach) once from init(), misprintsnap_step(dt) from update().
-// Layer 0 comes from the left, layer 1 from the right, layer 2 from below. Marks blink twice at the snap.
-let es: el[3];
-let bx: int[3];
-let by: int[3];
+// Element i is layer i%3 of its word. Layer 0 comes from the left, layer 1 from the right, layer 2 from below. Marks blink twice at the snap.
+let es: el[9];
+let bx: int[9];
+let by: int[9];
 let ms: el[4];
 let n = 0;
 let nm = 0;
@@ -37,7 +37,7 @@ function main(): color {
 }
 
 export function misprintsnap_add(e: el) {
-  if (n >= 3) { return; }
+  if (n >= 9) { return; }
   es[n] = e;
   bx[n] = e.x;
   by[n] = e.y;
@@ -74,11 +74,11 @@ export function misprintsnap_step(dt: time) {
   let flash = 0;
   let i = 0;
   while (i < n) {
-    // rest offsets: 0 left, 1 right, 2 below
-    let rx = i == 0 ? 0 - gap : (i == 1 ? gap : 0);
-    let ry = i == 2 ? gap / 2 : 0;
-    let fx = i == 0 ? 0 - reach : (i == 1 ? reach : 0);
-    let fy = i == 2 ? reach : 0;
+        let ly = i % 3;
+    let rx = ly == 0 ? 0 - gap : (ly == 1 ? gap : 0);
+    let ry = ly == 2 ? gap / 2 : 0;
+    let fx = ly == 0 ? 0 - reach : (ly == 1 ? reach : 0);
+    let fy = ly == 2 ? reach : 0;
     if (t < t1) {
       let k = eout(t * 1000 / 400);
       ox = rx + fx * (1000 - k) / 1000;
@@ -92,7 +92,7 @@ export function misprintsnap_step(dt: time) {
     } else {
       // settled: bottom layers breathe 1 px in turn every 3 s
       let s = ((t - t4) / 3000) % 2;
-      let f = i == 2 ? 0 : (i == 0 ? (s == 0 ? 0 - 1 : 1) : (s == 0 ? 1 : 0 - 1));
+      let f = ly == 2 ? 0 : (ly == 0 ? (s == 0 ? 0 - 1 : 1) : (s == 0 ? 1 : 0 - 1));
       if (t < t4) { f = 0; }
       ox = f; oy = 0;
     }
@@ -100,10 +100,10 @@ export function misprintsnap_step(dt: time) {
     es[i].y = by[i] + oy;
     if (t >= t3 && t < t4) {
       es[i].color = #ffffff;
-    } else if (t >= t4 && i == 2) {
+    } else if (t >= t4 && ly == 2) {
       es[i].color = main();
     } else {
-      es[i].color = ink(i);
+      es[i].color = ink(ly);
     }
     i++;
   }

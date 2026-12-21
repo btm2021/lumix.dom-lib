@@ -34216,7 +34216,7 @@
   {
    "name": "typo/misprint-snap",
    "kind": "typo",
-   "version": "0.1.0",
+   "version": "0.2.0",
    "description": "Three ink layers slide in offset from three edges, then converge to one point in 2 px steps, flash white and settle with 1 px fringes",
    "register": "text-effect",
    "params": [
@@ -34275,7 +34275,7 @@
    ],
    "cost": null,
    "preview": "packages/typo/misprint-snap/preview.png",
-   "tag": "typo/misprint-snap@0.1.0"
+   "tag": "typo/misprint-snap@0.2.0"
   },
   {
    "name": "typo/motion-trail",
