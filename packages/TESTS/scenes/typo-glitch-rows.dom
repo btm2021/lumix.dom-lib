@@ -1,0 +1,26 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/glitch-rows at its defaults (row warp, needs the text-warp compiler).
+     marks: 60 144 151 -->
+<description>
+template: {id: test-typo-glitch-rows, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<style>
+.k { }
+.c { }
+</style>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #020206"></div>
+<div rect="0,13,192,39"><text id="gh" class="c" style="font-family: be-vietnam; font-size: 30px; color: #00e0ff; text-align: center">GIẢM 50%</text></div>
+<div rect="0,13,192,39"><text id="gt" class="k" warp="rows steps 96 0" style="font-family: be-vietnam; font-size: 30px; color: #ffffff; text-align: center">GIẢM 50%</text></div>
+</scene>
+<script seed="7">
+import { glitchrows_add, glitchrows_ghost, glitchrows_setup, glitchrows_step } from "typo/glitch-rows";
+function init() {
+  glitchrows_add(#gt);
+  glitchrows_ghost(#gh);
+  glitchrows_setup(2600ms, 6, 360ms);
+}
+function update(dt: time) { glitchrows_step(dt); }
+</script>

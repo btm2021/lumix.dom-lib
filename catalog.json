@@ -34849,6 +34849,65 @@
    "tag": "typo/breathe@0.1.0"
   },
   {
+   "name": "typo/bulb-chase",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Marquee bulb letters: the word is drawn in lamps with dark gaps and a coloured chase runs through the bulbs, pausing in a full glow (text-fill)",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "cell",
+     "type": "int",
+     "default": 3,
+     "min": 2,
+     "max": 16,
+     "label": "Bước bóng đèn (px, như dots(Npx))"
+    },
+    {
+     "name": "cycle",
+     "type": "int",
+     "default": 3,
+     "min": 1,
+     "max": 16,
+     "label": "Số màu xoay vòng (như dots)"
+    },
+    {
+     "name": "tick",
+     "type": "time",
+     "default": 120,
+     "min": 40,
+     "max": 1000,
+     "label": "Nhịp chạy (ms)"
+    },
+    {
+     "name": "run",
+     "type": "time",
+     "default": 3000,
+     "min": 500,
+     "max": 20000,
+     "label": "Thời gian chạy trước khi nghỉ (ms)"
+    }
+   ],
+   "requires": {},
+   "needs": [
+    "text-fill"
+   ],
+   "exports": [
+    "function bulbchase_add(e: el)",
+    "function bulbchase_setup(cell: int, cycle: int, tick: time, run: time)",
+    "function bulbchase_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 1,
+    "script_values": 1,
+    "scene_pdp_bytes": 14016,
+    "scene_dpv_bytes": 736,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-bulb-chase.dom, 1000 frames"
+   },
+   "preview": "packages/typo/bulb-chase/preview.png",
+   "tag": "typo/bulb-chase@0.1.0"
+  },
+  {
    "name": "typo/caret",
    "kind": "typo",
    "version": "0.1.0",
@@ -35856,6 +35915,58 @@
    "tag": "typo/glitch@0.1.0"
   },
   {
+   "name": "typo/glitch-rows",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Digital glitch by slices: now and then horizontal bands of the word tear sideways for a few frames, with a cyan ghost, then snap clean (text-warp)",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "every",
+     "type": "time",
+     "default": 2600,
+     "min": 600,
+     "max": 20000,
+     "label": "Khoảng giữa hai lần nhiễu (ms)"
+    },
+    {
+     "name": "tear",
+     "type": "int",
+     "default": 6,
+     "min": 1,
+     "max": 24,
+     "label": "Độ xé ngang (px)"
+    },
+    {
+     "name": "burst",
+     "type": "time",
+     "default": 360,
+     "min": 100,
+     "max": 1500,
+     "label": "Thời gian nhiễu (ms)"
+    }
+   ],
+   "requires": {},
+   "needs": [
+    "text-warp"
+   ],
+   "exports": [
+    "function glitchrows_add(e: el)",
+    "function glitchrows_ghost(e: el)",
+    "function glitchrows_setup(every: time, tear: int, burst: time)",
+    "function glitchrows_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 0,
+    "script_values": 4,
+    "scene_pdp_bytes": 10560,
+    "scene_dpv_bytes": 864,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-glitch-rows.dom, 1000 frames"
+   },
+   "preview": "packages/typo/glitch-rows/preview.png",
+   "tag": "typo/glitch-rows@0.1.0"
+  },
+  {
    "name": "typo/gradient-flow",
    "kind": "typo",
    "version": "0.1.0",
@@ -35918,6 +36029,58 @@
    "tag": "typo/heartbeat@0.1.0"
   },
   {
+   "name": "typo/holo-foil",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Holographic foil: as the word tilts a little back and forth, an iridescent rainbow slides across the letters like light on a foil card (text-fill, text-warp)",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "time",
+     "default": 4000,
+     "min": 1500,
+     "max": 16000,
+     "label": "Chu kỳ nghiêng (ms)"
+    },
+    {
+     "name": "tilt",
+     "type": "int",
+     "default": 2,
+     "min": 0,
+     "max": 8,
+     "label": "Độ nghiêng (px ở đỉnh/chân chữ)"
+    },
+    {
+     "name": "sweep",
+     "type": "int",
+     "default": 40,
+     "min": 4,
+     "max": 200,
+     "label": "Quãng trượt cầu vồng (px)"
+    }
+   ],
+   "requires": {},
+   "needs": [
+    "text-fill",
+    "text-warp"
+   ],
+   "exports": [
+    "function holofoil_add(e: el)",
+    "function holofoil_setup(period: time, tilt: int, sweep: int)",
+    "function holofoil_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 4,
+    "script_values": 3,
+    "scene_pdp_bytes": 18944,
+    "scene_dpv_bytes": 572,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-holo-foil.dom, 1000 frames"
+   },
+   "preview": "packages/typo/holo-foil/preview.png",
+   "tag": "typo/holo-foil@0.1.0"
+  },
+  {
    "name": "typo/hop-color",
    "kind": "typo",
    "version": "0.1.0",
@@ -35939,6 +36102,49 @@
    },
    "preview": "packages/typo/hop-color/preview.png",
    "tag": "typo/hop-color@0.1.0"
+  },
+  {
+   "name": "typo/jelly-wobble",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Jelly letters: the word drops in, lands with a squash and wobbles like jelly, the wobble dying away, then hops off (text-warp)",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "time",
+     "default": 5000,
+     "min": 2500,
+     "max": 16000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "wobble",
+     "type": "int",
+     "default": 5,
+     "min": 1,
+     "max": 16,
+     "label": "Độ rung lúc chạm (px)"
+    }
+   ],
+   "requires": {},
+   "needs": [
+    "text-warp"
+   ],
+   "exports": [
+    "function jellywobble_add(e: el)",
+    "function jellywobble_setup(period: time, wobble: int)",
+    "function jellywobble_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 10,
+    "script_values": 3,
+    "scene_pdp_bytes": 10400,
+    "scene_dpv_bytes": 900,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-jelly-wobble.dom, 1000 frames"
+   },
+   "preview": "packages/typo/jelly-wobble/preview.png",
+   "tag": "typo/jelly-wobble@0.1.0"
   },
   {
    "name": "typo/karaoke",

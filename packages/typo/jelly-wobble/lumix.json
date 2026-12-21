@@ -1,0 +1,48 @@
+{
+  "name": "typo/jelly-wobble",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Jelly letters: the word drops in, lands with a squash and wobbles like jelly, the wobble dying away, then hops off (text-warp)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 5000,
+      "min": 2500,
+      "max": 16000,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "wobble",
+      "type": "int",
+      "default": 5,
+      "min": 1,
+      "max": 16,
+      "label": "Độ rung lúc chạm (px)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "jelly-wobble",
+    "setup": "jellywobble_setup",
+    "step": "jellywobble_step",
+    "functions": [
+      "jellywobble_add",
+      "jellywobble_setup",
+      "jellywobble_step"
+    ]
+  },
+  "requires": {},
+  "needs": [
+    "text-warp"
+  ],
+  "cost": {
+    "card_vm_steps_max": 10,
+    "script_values": 3,
+    "scene_pdp_bytes": 10400,
+    "scene_dpv_bytes": 900,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-jelly-wobble.dom, 1000 frames"
+  }
+}

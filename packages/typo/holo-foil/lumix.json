@@ -1,0 +1,57 @@
+{
+  "name": "typo/holo-foil",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Holographic foil: as the word tilts a little back and forth, an iridescent rainbow slides across the letters like light on a foil card (text-fill, text-warp)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 4000,
+      "min": 1500,
+      "max": 16000,
+      "label": "Chu kỳ nghiêng (ms)"
+    },
+    {
+      "name": "tilt",
+      "type": "int",
+      "default": 2,
+      "min": 0,
+      "max": 8,
+      "label": "Độ nghiêng (px ở đỉnh/chân chữ)"
+    },
+    {
+      "name": "sweep",
+      "type": "int",
+      "default": 40,
+      "min": 4,
+      "max": 200,
+      "label": "Quãng trượt cầu vồng (px)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "holo-foil",
+    "setup": "holofoil_setup",
+    "step": "holofoil_step",
+    "functions": [
+      "holofoil_add",
+      "holofoil_setup",
+      "holofoil_step"
+    ]
+  },
+  "requires": {},
+  "needs": [
+    "text-fill",
+    "text-warp"
+  ],
+  "cost": {
+    "card_vm_steps_max": 4,
+    "script_values": 3,
+    "scene_pdp_bytes": 18944,
+    "scene_dpv_bytes": 572,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-holo-foil.dom, 1000 frames"
+  }
+}

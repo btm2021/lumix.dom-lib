@@ -1,0 +1,24 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/holo-foil at its defaults (rainbow fill and row ramp warp, needs the text-fill / text-warp compiler).
+     marks: 20 60 180 -->
+<description>
+template: {id: test-typo-holo-foil, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<style>
+.k { }
+.c { }
+</style>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #000000"></div>
+<div rect="0,10,192,44"><text id="ho" class="k" fill="linear-gradient(45deg, #ff60c0, #ffe070, #70ffb0, #60c0ff, #c070ff, #ffffff) 48x48" warp="rows ramp 64 0" style="font-family: be-vietnam; font-size: 34px; color: #ffffff; text-align: center">GIẢM 50%</text></div>
+</scene>
+<script>
+import { holofoil_add, holofoil_setup, holofoil_step } from "typo/holo-foil";
+function init() {
+  holofoil_add(#ho);
+  holofoil_setup(4000ms, 2, 40);
+}
+function update(dt: time) { holofoil_step(dt); }
+</script>

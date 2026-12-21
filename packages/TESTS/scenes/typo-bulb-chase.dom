@@ -1,0 +1,24 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/bulb-chase at its defaults (a dots fill, needs the text-fill compiler).
+     marks: 10 18 200 -->
+<description>
+template: {id: test-typo-bulb-chase, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<style>
+.k { }
+.c { }
+</style>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #000000"></div>
+<div rect="0,10,192,44"><text id="bu" class="k" fill="dots(3px, #ffd040, #ffd040, #ff4020) 24x24" style="font-family: be-vietnam; font-size: 34px; color: #ffffff; text-align: center">GIẢM 50%</text></div>
+</scene>
+<script>
+import { bulbchase_add, bulbchase_setup, bulbchase_step } from "typo/bulb-chase";
+function init() {
+  bulbchase_add(#bu);
+  bulbchase_setup(3, 3, 120ms, 3000ms);
+}
+function update(dt: time) { bulbchase_step(dt); }
+</script>

@@ -15663,6 +15663,21 @@
         }
       }
     },
+    "typo/bulb-chase": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "fbfa4d6be49ba21cd44b07143ea1fa0e2482b4dff61788ed4500ad3d66296c58",
+            "lumix.json": "cfdb74d5e0ef339e5b3569868ed1b33d5f3f161c6e459b0e711bf0c78f92ec49",
+            "preview.png": "a887ae5e0b7b9c2ac979ca70bb4dc9e090b5083f2e33f99756aeca5eebfe8f83"
+          },
+          "path": "packages/typo/bulb-chase",
+          "sha256": "68ea715cffcd9c0452fb9aa3c3c5db3f5515f5322728a10b5b6458bb6d1980b6",
+          "tag": "typo/bulb-chase@0.1.0"
+        }
+      }
+    },
     "typo/caret": {
       "latest": "0.1.0",
       "versions": {
@@ -16007,6 +16022,21 @@
         }
       }
     },
+    "typo/glitch-rows": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "913496437b5014517a9d7968bf0568d761f5a106e462edda19118eb447e94622",
+            "lumix.json": "c556365081ec939bbc7b3e915027111ab29845ab6482354a2e7b28678fe85ae2",
+            "preview.png": "c710a7456ffe46f28ee5e34136e6b3f8b39ee1a07ba9a3c787319fd25822eb66"
+          },
+          "path": "packages/typo/glitch-rows",
+          "sha256": "c4c6229037b629898113d590c6c736537c535283f910d67d0d83661d0bdc1ffa",
+          "tag": "typo/glitch-rows@0.1.0"
+        }
+      }
+    },
     "typo/gradient-flow": {
       "latest": "0.1.0",
       "versions": {
@@ -16037,6 +16067,21 @@
         }
       }
     },
+    "typo/holo-foil": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "7b4105d00fbc6d4d71a751e6db0c2dfe9dbd8e62b1ba2f31826f9467e01a98c1",
+            "lumix.json": "18c382588303640fa1c21a23d8ec636165fdc8f657b1aecc7ac8bf8298b7ef7a",
+            "preview.png": "c6e04d539078e67fef1657020e8b2a578643fec4918b9aa025cfbc4f5679ad3f"
+          },
+          "path": "packages/typo/holo-foil",
+          "sha256": "89f456cdfeb96e42ca83093333623fa6ee507976b2cfcce44f765e450456798f",
+          "tag": "typo/holo-foil@0.1.0"
+        }
+      }
+    },
     "typo/hop-color": {
       "latest": "0.1.0",
       "versions": {
@@ -16049,6 +16094,21 @@
           "path": "packages/typo/hop-color",
           "sha256": "6c2611079ce107146ef3ae46d00255924f03620ebe2422293e2f735902d426b0",
           "tag": "typo/hop-color@0.1.0"
+        }
+      }
+    },
+    "typo/jelly-wobble": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "236517402d341691c935e84bcd39447bb4798b4ca624d19d32ce9427f2ae9df2",
+            "lumix.json": "8300547ba7cab978bc73ca1b04020c4812b3ba8f2b6fcf9000f677b5e6a1b9b6",
+            "preview.png": "45485e3919174753f66cdf29e4d6319b8810870e9c4779d9f059f7f98d7c1667"
+          },
+          "path": "packages/typo/jelly-wobble",
+          "sha256": "0935b690aa48eeee00f7afc17d70fd3173f9772c7d1e351ce021558dd477e072",
+          "tag": "typo/jelly-wobble@0.1.0"
         }
       }
     },

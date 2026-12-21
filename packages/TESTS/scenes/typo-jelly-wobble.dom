@@ -1,0 +1,24 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/jelly-wobble at its defaults (row warp, needs the text-warp compiler).
+     marks: 25 40 200 -->
+<description>
+template: {id: test-typo-jelly-wobble, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<style>
+.k { }
+.c { }
+</style>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #100418"></div>
+<div rect="0,0,192,54"><div rect="0,13,192,39"><text id="jw" class="k" warp="rows sine 48 0" style="font-family: be-vietnam; font-size: 30px; color: #ff70c0; text-align: center">GIẢM 50%</text></div></div>
+</scene>
+<script>
+import { jellywobble_add, jellywobble_setup, jellywobble_step } from "typo/jelly-wobble";
+function init() {
+  jellywobble_add(#jw);
+  jellywobble_setup(5000ms, 5);
+}
+function update(dt: time) { jellywobble_step(dt); }
+</script>

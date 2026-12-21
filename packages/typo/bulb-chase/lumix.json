@@ -1,0 +1,64 @@
+{
+  "name": "typo/bulb-chase",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Marquee bulb letters: the word is drawn in lamps with dark gaps and a coloured chase runs through the bulbs, pausing in a full glow (text-fill)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "cell",
+      "type": "int",
+      "default": 3,
+      "min": 2,
+      "max": 16,
+      "label": "Bước bóng đèn (px, như dots(Npx))"
+    },
+    {
+      "name": "cycle",
+      "type": "int",
+      "default": 3,
+      "min": 1,
+      "max": 16,
+      "label": "Số màu xoay vòng (như dots)"
+    },
+    {
+      "name": "tick",
+      "type": "time",
+      "default": 120,
+      "min": 40,
+      "max": 1000,
+      "label": "Nhịp chạy (ms)"
+    },
+    {
+      "name": "run",
+      "type": "time",
+      "default": 3000,
+      "min": 500,
+      "max": 20000,
+      "label": "Thời gian chạy trước khi nghỉ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "bulb-chase",
+    "setup": "bulbchase_setup",
+    "step": "bulbchase_step",
+    "functions": [
+      "bulbchase_add",
+      "bulbchase_setup",
+      "bulbchase_step"
+    ]
+  },
+  "requires": {},
+  "needs": [
+    "text-fill"
+  ],
+  "cost": {
+    "card_vm_steps_max": 1,
+    "script_values": 1,
+    "scene_pdp_bytes": 14016,
+    "scene_dpv_bytes": 736,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-bulb-chase.dom, 1000 frames"
+  }
+}
