@@ -1,0 +1,30 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/blinds at its defaults (four copies of one word).
+     marks: 15 60 290 -->
+<description>
+template: {id: test-typo-blinds, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<style>
+.k { }
+.c { }
+</style>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #06040c"></div>
+<div rect="0,18,192,29"><text id="b0" class="k" style="font-family: be-vietnam; font-size: 23px; color: #ffffff; text-align: center">KHAI TRƯƠNG</text></div>
+<div rect="0,18,192,29"><text id="b1" class="k" style="font-family: be-vietnam; font-size: 23px; color: #ffc020; text-align: center">KHAI TRƯƠNG</text></div>
+<div rect="0,18,192,29"><text id="b2" class="k" style="font-family: be-vietnam; font-size: 23px; color: #ffffff; text-align: center">KHAI TRƯƠNG</text></div>
+<div rect="0,18,192,29"><text id="b3" class="k" style="font-family: be-vietnam; font-size: 23px; color: #ffc020; text-align: center">KHAI TRƯƠNG</text></div>
+</scene>
+<script>
+import { blinds_add, blinds_setup, blinds_step } from "typo/blinds";
+function init() {
+  blinds_add(#b0);
+  blinds_add(#b1);
+  blinds_add(#b2);
+  blinds_add(#b3);
+  blinds_setup(5600ms, 600ms, 90ms);
+}
+function update(dt: time) { blinds_step(dt); }
+</script>

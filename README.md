@@ -49,3 +49,44 @@ thiếu trường. README.md của gói không tính vào sha256.
 - **Studio**: `make -C <CR>/v2 web-packages` rồi `scripts/dp-sync.mjs` chép `packages/` vào `public/dp`; commit dom-lib ghi ở
   `public/dp/LOCK.json` (`dom_lib`). **devkit/** dùng đúng bộ đó.
 - **Store** (store.lumix.vn, Tài nguyên): đọc `registry.json` trên `main` và file của bản ở tag qua raw.githubusercontent.com.
+
+## Hiệu ứng chữ thế hệ 2 (21/12/2026)
+
+31 gói `typo/*` không dời/đổi màu từng chữ cái như các gói cũ mà dùng ba khả năng mới (AGENTS.md mục 7.8): cửa sổ cắt sống
+(`clip`), chữ lồng ảnh (`text-fill`: `<text fill="...">` + `fill_x/fill_y`), chữ uốn (`text-warp`: `<text warp="...">` +
+`warp_amp/warp_phase`). Trường `needs` trong `lumix.json` ghi khả năng gói cần; `packages/TESTS/run.py` bỏ qua cảnh của gói mà
+compiler đang dùng chưa có khả năng đó. Giá trị script: số ô cảnh thử dùng (trần 256 mỗi cảnh).
+
+| Họ | Gói | Cần | Giá trị script (cảnh thử) |
+|---|---|---|---|
+| A. Chữ lồng ảnh | `fill-drift` Ken Burns trong chữ | text-fill | 2 |
+| | `fill-flow` ảnh/dải màu chảy 8 hướng, lặp liền | text-fill | 2 |
+| | `fill-frames` clip/GIF (khung xếp dọc) trong chữ | text-fill | 1 |
+| | `fill-pour` rót chất lỏng dâng trong chữ, mặt sóng | clip, text-fill | 14 |
+| | `fill-spotlight` vệt sáng biến chữ trơn thành ảnh | clip, text-fill | 3 |
+| | `fill-crosscurrent` hai lớp ảnh chạy ngược chiều (moiré) | text-fill | 6 |
+| | `fill-fire` lửa bốc + rung hơi nóng | text-fill, text-warp | 3 |
+| | `fill-water` nước trôi + cột nhấp nhô | text-fill, text-warp | 4 |
+| | `fill-slot` vòng quay dải màu dừng đúng dải | text-fill | 1 |
+| B. Chữ 3D | `extrude-grow` khối đùn mọc ra / lún về | (card 1.7.4) | 26 |
+| | `extrude-orbit` khối đùn quay quanh, sáng tối theo góc | (card 1.7.4) | 18 |
+| | `zoom-fly` bay từ xa tới qua các cỡ nướng sẵn | (card 1.7.4) | 7 |
+| | `levitate` chữ lơ lửng trên bóng của chính nó | (card 1.7.4) | 21 |
+| | `tile-turn` lật chữ cái quanh trục dọc | clip | 21 |
+| | `roll-flip` lật chữ cái quanh trục ngang | clip | 21 |
+| | `swing-sign` biển treo đung đưa (cột nghiêng) | text-warp | 3 |
+| | `lean-brake` chạy nghiêng, phanh, lắc về thẳng | text-warp | 2 |
+| | `flag-wave` cờ bay, sáng tối theo nếp | text-fill, text-warp | 3 |
+| C. Cắt và lộ | `mask-rise` trồi lên từ khe dưới chân chữ | clip | 20 |
+| | `diagonal-wipe` đường quét xiên dựng chữ theo bậc | clip | 20 |
+| | `split-shift` cắt ngang, hai nửa trượt ngược chiều | clip | 6 |
+| | `two-tone-meet` hai nửa hai màu khớp, đường nối chạy | clip | 4 |
+| | `wiper-bar` thanh sáng lau ra chữ, lau mất chữ | clip | 6 |
+| | `slit-open` chữ khổng lồ qua khe hẹp rồi mở bung | clip | 6 |
+| | `viewfinder` khung ngắm mở từ tâm (rect đổi `w`/`h`) | clip | 24 |
+| | `print-head` đầu in in từng hàng, cuốn giấy | clip | 4 |
+| | `blinds` rèm lá sách | clip | 8 |
+| D. Tự do | `bulb-chase` chữ bóng đèn, màu chạy đuổi | text-fill | 1 |
+| | `glitch-rows` nhiễu xé chữ theo lát ngang | text-warp | 4 |
+| | `jelly-wobble` chữ thạch rơi, rung tắt dần | text-warp | 3 |
+| | `holo-foil` nhũ hologram nghiêng theo ánh cầu vồng | text-fill, text-warp | 3 |

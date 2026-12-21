@@ -1,0 +1,49 @@
+{
+  "name": "typo/slit-open",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A huge word seen only through a narrow moving slit with lit edges; the slit scans, then throws open to show it whole, then closes (live clip)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 6000,
+      "min": 3000,
+      "max": 16000,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "slit",
+      "type": "int",
+      "default": 14,
+      "min": 4,
+      "max": 64,
+      "label": "Bề rộng khe (px)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "slit-open",
+    "setup": "slitopen_setup",
+    "step": "slitopen_step",
+    "functions": [
+      "slitopen_add",
+      "slitopen_edges",
+      "slitopen_setup",
+      "slitopen_step"
+    ]
+  },
+  "requires": {},
+  "needs": [
+    "clip"
+  ],
+  "cost": {
+    "card_vm_steps_max": 7,
+    "script_values": 6,
+    "scene_pdp_bytes": 15760,
+    "scene_dpv_bytes": 1360,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-slit-open.dom, 1000 frames"
+  }
+}

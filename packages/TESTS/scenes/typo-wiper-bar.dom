@@ -1,0 +1,28 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/wiper-bar at its defaults (one text and two bars).
+     marks: 25 150 280 -->
+<description>
+template: {id: test-typo-wiper-bar, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<style>
+.k { }
+.c { }
+</style>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #020408"></div>
+<div rect="0,18,192,29"><text id="tw" class="k" style="font-family: be-vietnam; font-size: 23px; color: #ffe070; text-align: center">KHAI TRƯƠNG</text></div>
+<div id="glow" rect="0,16,12,33" style="background: #205060"></div>
+<div id="bar" rect="0,16,3,33" style="background: #e0ffff"></div>
+</scene>
+<script>
+import { wiperbar_add, wiperbar_bar, wiperbar_glow, wiperbar_setup, wiperbar_step } from "typo/wiper-bar";
+function init() {
+  wiperbar_add(#tw);
+  wiperbar_bar(#bar);
+  wiperbar_glow(#glow);
+  wiperbar_setup(5200ms, 900ms);
+}
+function update(dt: time) { wiperbar_step(dt); }
+</script>

@@ -1,0 +1,57 @@
+{
+  "name": "typo/print-head",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A glowing print head moves down the word and prints it row by row in steps, holds, then the sheet feeds out upwards (live clip)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 5600,
+      "min": 3000,
+      "max": 16000,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "rows",
+      "type": "int",
+      "default": 2,
+      "min": 1,
+      "max": 6,
+      "label": "Số hàng mỗi nhịp in"
+    },
+    {
+      "name": "tick",
+      "type": "time",
+      "default": 60,
+      "min": 20,
+      "max": 400,
+      "label": "Nhịp in (ms)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "print-head",
+    "setup": "printhead_setup",
+    "step": "printhead_step",
+    "functions": [
+      "printhead_add",
+      "printhead_head",
+      "printhead_setup",
+      "printhead_step"
+    ]
+  },
+  "requires": {},
+  "needs": [
+    "clip"
+  ],
+  "cost": {
+    "card_vm_steps_max": 2,
+    "script_values": 4,
+    "scene_pdp_bytes": 8288,
+    "scene_dpv_bytes": 704,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-print-head.dom, 1000 frames"
+  }
+}

@@ -1,0 +1,27 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/slit-open at its defaults (one big word and two edges).
+     marks: 30 160 260 -->
+<description>
+template: {id: test-typo-slit-open, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<style>
+.k { }
+.c { }
+</style>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #030308"></div>
+<div rect="0,2,192,60"><text id="big" class="k" style="font-family: be-vietnam; font-size: 50px; color: #ff5a28; text-align: center">SALE</text></div>
+<div id="el" rect="0,2,1,60" style="background: #ffffff"></div>
+<div id="er" rect="0,2,1,60" style="background: #ffffff"></div>
+</scene>
+<script>
+import { slitopen_add, slitopen_edges, slitopen_setup, slitopen_step } from "typo/slit-open";
+function init() {
+  slitopen_add(#big);
+  slitopen_edges(#el, #er);
+  slitopen_setup(6000ms, 14);
+}
+function update(dt: time) { slitopen_step(dt); }
+</script>

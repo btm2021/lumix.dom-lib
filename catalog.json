@@ -34612,6 +34612,57 @@
    "tag": "typo/bar-drop-light@0.1.0"
   },
   {
+   "name": "typo/blinds",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Venetian blinds: copies of a word, each one slat, open from thin lines one after the other, hold, then turn shut (live clip)",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "time",
+     "default": 5600,
+     "min": 3000,
+     "max": 16000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "turn",
+     "type": "time",
+     "default": 600,
+     "min": 200,
+     "max": 3000,
+     "label": "Thời gian xoay một lá (ms)"
+    },
+    {
+     "name": "stagger",
+     "type": "time",
+     "default": 90,
+     "min": 0,
+     "max": 500,
+     "label": "Trễ giữa các lá (ms)"
+    }
+   ],
+   "requires": {},
+   "needs": [
+    "clip"
+   ],
+   "exports": [
+    "function blinds_add(e: el)",
+    "function blinds_setup(period: time, turn: time, stagger: time)",
+    "function blinds_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 41,
+    "script_values": 8,
+    "scene_pdp_bytes": 8592,
+    "scene_dpv_bytes": 1004,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-blinds.dom, 1000 frames"
+   },
+   "preview": "packages/typo/blinds/preview.png",
+   "tag": "typo/blinds@0.1.0"
+  },
+  {
    "name": "typo/blink",
    "kind": "typo",
    "version": "0.1.0",
@@ -34915,6 +34966,63 @@
    "cost": null,
    "preview": "packages/typo/crossroads/preview.png",
    "tag": "typo/crossroads@0.1.0"
+  },
+  {
+   "name": "typo/diagonal-wipe",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A slanted wipe front builds the letters from the bottom up in pixel steps, hot white at the edge, then wipes them away top first (live clip)",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "base",
+     "type": "color",
+     "default": "#30d0ff",
+     "label": "Màu chữ"
+    },
+    {
+     "name": "period",
+     "type": "time",
+     "default": 5000,
+     "min": 2500,
+     "max": 16000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "slope",
+     "type": "int",
+     "default": 4,
+     "min": 1,
+     "max": 8,
+     "label": "Độ nghiêng (số chữ cái của dải chéo)"
+    },
+    {
+     "name": "step",
+     "type": "int",
+     "default": 3,
+     "min": 1,
+     "max": 8,
+     "label": "Bậc thang (px)"
+    }
+   ],
+   "requires": {},
+   "needs": [
+    "clip"
+   ],
+   "exports": [
+    "function diagonalwipe_add(e: el)",
+    "function diagonalwipe_setup(basec: color, period: time, slope: int, step: int)",
+    "function diagonalwipe_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 61,
+    "script_values": 20,
+    "scene_pdp_bytes": 9344,
+    "scene_dpv_bytes": 2740,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-diagonal-wipe.dom, 1000 frames"
+   },
+   "preview": "packages/typo/diagonal-wipe/preview.png",
+   "tag": "typo/diagonal-wipe@0.1.0"
   },
   {
    "name": "typo/echo-pairs",
@@ -35291,6 +35399,57 @@
    "tag": "typo/lyric-ball@0.1.0"
   },
   {
+   "name": "typo/mask-rise",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Letters rise out of a hidden slot under their baseline one by one with a small overshoot, hold, then sink back (live clip)",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "time",
+     "default": 5200,
+     "min": 2500,
+     "max": 16000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "stagger",
+     "type": "time",
+     "default": 70,
+     "min": 0,
+     "max": 400,
+     "label": "Trễ giữa các chữ (ms)"
+    },
+    {
+     "name": "overshoot",
+     "type": "int",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "label": "Nảy quá (px)"
+    }
+   ],
+   "requires": {},
+   "needs": [
+    "clip"
+   ],
+   "exports": [
+    "function maskrise_add(e: el)",
+    "function maskrise_setup(period: time, stagger: time, overshoot: int)",
+    "function maskrise_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 41,
+    "script_values": 20,
+    "scene_pdp_bytes": 9760,
+    "scene_dpv_bytes": 1672,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-mask-rise.dom, 1000 frames"
+   },
+   "preview": "packages/typo/mask-rise/preview.png",
+   "tag": "typo/mask-rise@0.1.0"
+  },
+  {
    "name": "typo/menu-chips",
    "kind": "typo",
    "version": "0.1.0",
@@ -35588,6 +35747,58 @@
    "cost": null,
    "preview": "packages/typo/price-tick/preview.png",
    "tag": "typo/price-tick@0.1.0"
+  },
+  {
+   "name": "typo/print-head",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A glowing print head moves down the word and prints it row by row in steps, holds, then the sheet feeds out upwards (live clip)",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "time",
+     "default": 5600,
+     "min": 3000,
+     "max": 16000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "rows",
+     "type": "int",
+     "default": 2,
+     "min": 1,
+     "max": 6,
+     "label": "Số hàng mỗi nhịp in"
+    },
+    {
+     "name": "tick",
+     "type": "time",
+     "default": 60,
+     "min": 20,
+     "max": 400,
+     "label": "Nhịp in (ms)"
+    }
+   ],
+   "requires": {},
+   "needs": [
+    "clip"
+   ],
+   "exports": [
+    "function printhead_add(e: el)",
+    "function printhead_head(e: el)",
+    "function printhead_setup(period: time, rows: int, tick: time)",
+    "function printhead_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 2,
+    "script_values": 4,
+    "scene_pdp_bytes": 8288,
+    "scene_dpv_bytes": 704,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-print-head.dom, 1000 frames"
+   },
+   "preview": "packages/typo/print-head/preview.png",
+   "tag": "typo/print-head@0.1.0"
   },
   {
    "name": "typo/rainbow",
@@ -41218,6 +41429,50 @@
    "tag": "typo/slide-in@0.1.0"
   },
   {
+   "name": "typo/slit-open",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A huge word seen only through a narrow moving slit with lit edges; the slit scans, then throws open to show it whole, then closes (live clip)",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "time",
+     "default": 6000,
+     "min": 3000,
+     "max": 16000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "slit",
+     "type": "int",
+     "default": 14,
+     "min": 4,
+     "max": 64,
+     "label": "Bề rộng khe (px)"
+    }
+   ],
+   "requires": {},
+   "needs": [
+    "clip"
+   ],
+   "exports": [
+    "function slitopen_add(e: el)",
+    "function slitopen_edges(l: el, r: el)",
+    "function slitopen_setup(period: time, slit: int)",
+    "function slitopen_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 7,
+    "script_values": 6,
+    "scene_pdp_bytes": 15760,
+    "scene_dpv_bytes": 1360,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-slit-open.dom, 1000 frames"
+   },
+   "preview": "packages/typo/slit-open/preview.png",
+   "tag": "typo/slit-open@0.1.0"
+  },
+  {
    "name": "typo/slot-digits",
    "kind": "typo",
    "version": "0.1.0",
@@ -41308,6 +41563,57 @@
    "cost": null,
    "preview": "packages/typo/split-reveal/preview.png",
    "tag": "typo/split-reveal@0.1.0"
+  },
+  {
+   "name": "typo/split-shift",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "The top and bottom halves of a word slide in from opposite sides and lock, hold, jolt apart twice, then leave the way they came (live clip)",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "time",
+     "default": 5600,
+     "min": 3000,
+     "max": 16000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "cut",
+     "type": "int",
+     "default": 50,
+     "min": 20,
+     "max": 80,
+     "label": "Đường cắt (% chiều cao)"
+    },
+    {
+     "name": "jolt",
+     "type": "int",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "label": "Độ lệch khi giật (px)"
+    }
+   ],
+   "requires": {},
+   "needs": [
+    "clip"
+   ],
+   "exports": [
+    "function splitshift_add(e: el)",
+    "function splitshift_setup(period: time, cut: int, jolt: int)",
+    "function splitshift_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 5,
+    "script_values": 6,
+    "scene_pdp_bytes": 8288,
+    "scene_dpv_bytes": 1020,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-split-shift.dom, 1000 frames"
+   },
+   "preview": "packages/typo/split-shift/preview.png",
+   "tag": "typo/split-shift@0.1.0"
   },
   {
    "name": "typo/spread",
@@ -41507,6 +41813,50 @@
    "tag": "typo/twinkle@0.1.0"
   },
   {
+   "name": "typo/two-tone-meet",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A word in two colours: the top half drops in, the bottom half rises, they lock, then the colour seam glides down and back (live clip)",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "time",
+     "default": 6400,
+     "min": 3000,
+     "max": 16000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "seam",
+     "type": "int",
+     "default": 50,
+     "min": 20,
+     "max": 80,
+     "label": "Đường nối lúc khớp (% chiều cao)"
+    }
+   ],
+   "requires": {},
+   "needs": [
+    "clip"
+   ],
+   "exports": [
+    "function twotonemeet_top(e: el)",
+    "function twotonemeet_bottom(e: el)",
+    "function twotonemeet_setup(period: time, seam: int)",
+    "function twotonemeet_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 5,
+    "script_values": 4,
+    "scene_pdp_bytes": 8288,
+    "scene_dpv_bytes": 1168,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-two-tone-meet.dom, 1000 frames"
+   },
+   "preview": "packages/typo/two-tone-meet/preview.png",
+   "tag": "typo/two-tone-meet@0.1.0"
+  },
+  {
    "name": "typo/typing",
    "kind": "typo",
    "version": "0.1.0",
@@ -41554,6 +41904,50 @@
    "tag": "typo/underline@0.1.0"
   },
   {
+   "name": "typo/viewfinder",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A camera viewfinder frame opens from a point at the centre, its window showing the word; the frame blinks focus, fades, later closes again (live clip)",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "time",
+     "default": 6000,
+     "min": 3000,
+     "max": 16000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "gap",
+     "type": "int",
+     "default": 3,
+     "min": 0,
+     "max": 12,
+     "label": "Khoảng hở khung quanh chữ (px)"
+    }
+   ],
+   "requires": {},
+   "needs": [
+    "clip"
+   ],
+   "exports": [
+    "function viewfinder_add(e: el)",
+    "function viewfinder_frame(top: el, bottom: el, left: el, right: el)",
+    "function viewfinder_setup(period: time, gap: int)",
+    "function viewfinder_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 10,
+    "script_values": 24,
+    "scene_pdp_bytes": 9664,
+    "scene_dpv_bytes": 2264,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-viewfinder.dom, 1000 frames"
+   },
+   "preview": "packages/typo/viewfinder/preview.png",
+   "tag": "typo/viewfinder@0.1.0"
+  },
+  {
    "name": "typo/wave",
    "kind": "typo",
    "version": "1.0.0",
@@ -41576,6 +41970,51 @@
    },
    "preview": null,
    "tag": "typo/wave@1.0.0"
+  },
+  {
+   "name": "typo/wiper-bar",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A bright bar sweeps across and leaves the word behind it, holds, then sweeps again and wipes the word away (live clip)",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "time",
+     "default": 5200,
+     "min": 2500,
+     "max": 16000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "sweep",
+     "type": "time",
+     "default": 900,
+     "min": 300,
+     "max": 4000,
+     "label": "Thời gian một lượt quét (ms)"
+    }
+   ],
+   "requires": {},
+   "needs": [
+    "clip"
+   ],
+   "exports": [
+    "function wiperbar_add(e: el)",
+    "function wiperbar_bar(e: el)",
+    "function wiperbar_glow(e: el)",
+    "function wiperbar_setup(period: time, sweep: time)",
+    "function wiperbar_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 5,
+    "script_values": 6,
+    "scene_pdp_bytes": 8992,
+    "scene_dpv_bytes": 1328,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-wiper-bar.dom, 1000 frames"
+   },
+   "preview": "packages/typo/wiper-bar/preview.png",
+   "tag": "typo/wiper-bar@0.1.0"
   },
   {
    "name": "typo/word-brackets",

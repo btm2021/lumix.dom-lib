@@ -1,0 +1,29 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/viewfinder at its defaults (one text and four frame lines).
+     marks: 20 80 200 -->
+<description>
+template: {id: test-typo-viewfinder, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<style>
+.k { }
+.c { }
+</style>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #04060a"></div>
+<div rect="8,17,176,29"><text id="vt" class="k" style="font-family: be-vietnam; font-size: 23px; color: #ffffff; text-align: center">KHAI TRƯƠNG</text></div>
+<div id="ft" rect="4,13,185,1" style="background: #ff3048"></div>
+<div id="fb" rect="4,13,185,1" style="background: #ff3048"></div>
+<div id="fl" rect="4,13,1,38" style="background: #ff3048"></div>
+<div id="fr" rect="4,13,1,38" style="background: #ff3048"></div>
+</scene>
+<script>
+import { viewfinder_add, viewfinder_frame, viewfinder_setup, viewfinder_step } from "typo/viewfinder";
+function init() {
+  viewfinder_add(#vt);
+  viewfinder_frame(#ft, #fb, #fl, #fr);
+  viewfinder_setup(6000ms, 3);
+}
+function update(dt: time) { viewfinder_step(dt); }
+</script>

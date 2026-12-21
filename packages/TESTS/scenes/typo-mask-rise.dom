@@ -1,0 +1,25 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/mask-rise at its defaults (text-split letters).
+     marks: 40 150 300 -->
+<description>
+template: {id: test-typo-mask-rise, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<style>
+.k { }
+.c { }
+</style>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #06070c"></div>
+<div id="ln" rect="8,47,176,1" style="background: #3a2a10"></div>
+<div rect="0,18,192,29"><text id="h" class="k" style="font-family: be-vietnam; font-size: 23px; color: #ffc830; text-align: center; text-split: char">KHAI TRƯƠNG</text></div>
+</scene>
+<script>
+import { maskrise_add, maskrise_setup, maskrise_step } from "typo/mask-rise";
+function init() {
+  for (e, i in all(".k")) { maskrise_add(e); }
+  maskrise_setup(5200ms, 70ms, 3);
+}
+function update(dt: time) { maskrise_step(dt); }
+</script>

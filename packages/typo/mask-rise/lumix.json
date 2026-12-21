@@ -1,0 +1,56 @@
+{
+  "name": "typo/mask-rise",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Letters rise out of a hidden slot under their baseline one by one with a small overshoot, hold, then sink back (live clip)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 5200,
+      "min": 2500,
+      "max": 16000,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "stagger",
+      "type": "time",
+      "default": 70,
+      "min": 0,
+      "max": 400,
+      "label": "Trễ giữa các chữ (ms)"
+    },
+    {
+      "name": "overshoot",
+      "type": "int",
+      "default": 3,
+      "min": 0,
+      "max": 8,
+      "label": "Nảy quá (px)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "mask-rise",
+    "setup": "maskrise_setup",
+    "step": "maskrise_step",
+    "functions": [
+      "maskrise_add",
+      "maskrise_setup",
+      "maskrise_step"
+    ]
+  },
+  "requires": {},
+  "needs": [
+    "clip"
+  ],
+  "cost": {
+    "card_vm_steps_max": 41,
+    "script_values": 20,
+    "scene_pdp_bytes": 9760,
+    "scene_dpv_bytes": 1672,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-mask-rise.dom, 1000 frames"
+  }
+}

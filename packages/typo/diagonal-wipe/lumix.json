@@ -1,0 +1,62 @@
+{
+  "name": "typo/diagonal-wipe",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A slanted wipe front builds the letters from the bottom up in pixel steps, hot white at the edge, then wipes them away top first (live clip)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "base",
+      "type": "color",
+      "default": "#30d0ff",
+      "label": "Màu chữ"
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 5000,
+      "min": 2500,
+      "max": 16000,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "slope",
+      "type": "int",
+      "default": 4,
+      "min": 1,
+      "max": 8,
+      "label": "Độ nghiêng (số chữ cái của dải chéo)"
+    },
+    {
+      "name": "step",
+      "type": "int",
+      "default": 3,
+      "min": 1,
+      "max": 8,
+      "label": "Bậc thang (px)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "diagonal-wipe",
+    "setup": "diagonalwipe_setup",
+    "step": "diagonalwipe_step",
+    "functions": [
+      "diagonalwipe_add",
+      "diagonalwipe_setup",
+      "diagonalwipe_step"
+    ]
+  },
+  "requires": {},
+  "needs": [
+    "clip"
+  ],
+  "cost": {
+    "card_vm_steps_max": 61,
+    "script_values": 20,
+    "scene_pdp_bytes": 9344,
+    "scene_dpv_bytes": 2740,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-diagonal-wipe.dom, 1000 frames"
+  }
+}

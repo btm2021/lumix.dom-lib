@@ -1,0 +1,56 @@
+{
+  "name": "typo/split-shift",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "The top and bottom halves of a word slide in from opposite sides and lock, hold, jolt apart twice, then leave the way they came (live clip)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 5600,
+      "min": 3000,
+      "max": 16000,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "cut",
+      "type": "int",
+      "default": 50,
+      "min": 20,
+      "max": 80,
+      "label": "Đường cắt (% chiều cao)"
+    },
+    {
+      "name": "jolt",
+      "type": "int",
+      "default": 4,
+      "min": 0,
+      "max": 12,
+      "label": "Độ lệch khi giật (px)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "split-shift",
+    "setup": "splitshift_setup",
+    "step": "splitshift_step",
+    "functions": [
+      "splitshift_add",
+      "splitshift_setup",
+      "splitshift_step"
+    ]
+  },
+  "requires": {},
+  "needs": [
+    "clip"
+  ],
+  "cost": {
+    "card_vm_steps_max": 5,
+    "script_values": 6,
+    "scene_pdp_bytes": 8288,
+    "scene_dpv_bytes": 1020,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-split-shift.dom, 1000 frames"
+  }
+}

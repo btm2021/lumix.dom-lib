@@ -1,0 +1,26 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/two-tone-meet at its defaults (two copies of one word).
+     marks: 20 160 300 -->
+<description>
+template: {id: test-typo-two-tone-meet, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<style>
+.k { }
+.c { }
+</style>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #06040a"></div>
+<div rect="0,18,192,29"><text id="ta" class="k" style="font-family: be-vietnam; font-size: 23px; color: #ffd020; text-align: center">KHAI TRƯƠNG</text></div>
+<div rect="0,18,192,29"><text id="tb" class="k" style="font-family: be-vietnam; font-size: 23px; color: #20c0ff; text-align: center">KHAI TRƯƠNG</text></div>
+</scene>
+<script>
+import { twotonemeet_top, twotonemeet_bottom, twotonemeet_setup, twotonemeet_step } from "typo/two-tone-meet";
+function init() {
+  twotonemeet_top(#ta);
+  twotonemeet_bottom(#tb);
+  twotonemeet_setup(6400ms, 50);
+}
+function update(dt: time) { twotonemeet_step(dt); }
+</script>

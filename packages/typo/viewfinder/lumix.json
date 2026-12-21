@@ -1,0 +1,49 @@
+{
+  "name": "typo/viewfinder",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A camera viewfinder frame opens from a point at the centre, its window showing the word; the frame blinks focus, fades, later closes again (live clip)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 6000,
+      "min": 3000,
+      "max": 16000,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "gap",
+      "type": "int",
+      "default": 3,
+      "min": 0,
+      "max": 12,
+      "label": "Khoảng hở khung quanh chữ (px)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "viewfinder",
+    "setup": "viewfinder_setup",
+    "step": "viewfinder_step",
+    "functions": [
+      "viewfinder_add",
+      "viewfinder_frame",
+      "viewfinder_setup",
+      "viewfinder_step"
+    ]
+  },
+  "requires": {},
+  "needs": [
+    "clip"
+  ],
+  "cost": {
+    "card_vm_steps_max": 10,
+    "script_values": 24,
+    "scene_pdp_bytes": 9664,
+    "scene_dpv_bytes": 2264,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-viewfinder.dom, 1000 frames"
+  }
+}

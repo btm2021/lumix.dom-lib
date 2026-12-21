@@ -1,0 +1,24 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/diagonal-wipe at its defaults (text-split letters).
+     marks: 30 120 260 -->
+<description>
+template: {id: test-typo-diagonal-wipe, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<style>
+.k { }
+.c { }
+</style>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #04060a"></div>
+<div rect="0,18,192,29"><text id="h" class="k" style="font-family: be-vietnam; font-size: 23px; color: #30d0ff; text-align: center; text-split: char">KHAI TRƯƠNG</text></div>
+</scene>
+<script>
+import { diagonalwipe_add, diagonalwipe_setup, diagonalwipe_step } from "typo/diagonal-wipe";
+function init() {
+  for (e, i in all(".k")) { diagonalwipe_add(e); }
+  diagonalwipe_setup(#30d0ff, 5000ms, 4, 3);
+}
+function update(dt: time) { diagonalwipe_step(dt); }
+</script>

@@ -1,0 +1,26 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/split-shift at its defaults (two copies of one word).
+     marks: 20 170 330 -->
+<description>
+template: {id: test-typo-split-shift, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<style>
+.k { }
+.c { }
+</style>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #05050a"></div>
+<div rect="0,18,192,29"><text id="ta" class="k" style="font-family: be-vietnam; font-size: 23px; color: #ffffff; text-align: center">KHAI TRƯƠNG</text></div>
+<div rect="0,18,192,29"><text id="tb" class="k" style="font-family: be-vietnam; font-size: 23px; color: #ff3050; text-align: center">KHAI TRƯƠNG</text></div>
+</scene>
+<script>
+import { splitshift_add, splitshift_setup, splitshift_step } from "typo/split-shift";
+function init() {
+  splitshift_add(#ta);
+  splitshift_add(#tb);
+  splitshift_setup(5600ms, 50, 4);
+}
+function update(dt: time) { splitshift_step(dt); }
+</script>

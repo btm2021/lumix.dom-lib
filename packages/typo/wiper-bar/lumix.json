@@ -1,0 +1,50 @@
+{
+  "name": "typo/wiper-bar",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A bright bar sweeps across and leaves the word behind it, holds, then sweeps again and wipes the word away (live clip)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 5200,
+      "min": 2500,
+      "max": 16000,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "sweep",
+      "type": "time",
+      "default": 900,
+      "min": 300,
+      "max": 4000,
+      "label": "Thời gian một lượt quét (ms)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "wiper-bar",
+    "setup": "wiperbar_setup",
+    "step": "wiperbar_step",
+    "functions": [
+      "wiperbar_add",
+      "wiperbar_bar",
+      "wiperbar_glow",
+      "wiperbar_setup",
+      "wiperbar_step"
+    ]
+  },
+  "requires": {},
+  "needs": [
+    "clip"
+  ],
+  "cost": {
+    "card_vm_steps_max": 5,
+    "script_values": 6,
+    "scene_pdp_bytes": 8992,
+    "scene_dpv_bytes": 1328,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-wiper-bar.dom, 1000 frames"
+  }
+}

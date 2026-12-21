@@ -1,0 +1,49 @@
+{
+  "name": "typo/two-tone-meet",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A word in two colours: the top half drops in, the bottom half rises, they lock, then the colour seam glides down and back (live clip)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 6400,
+      "min": 3000,
+      "max": 16000,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "seam",
+      "type": "int",
+      "default": 50,
+      "min": 20,
+      "max": 80,
+      "label": "Đường nối lúc khớp (% chiều cao)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "two-tone-meet",
+    "setup": "twotonemeet_setup",
+    "step": "twotonemeet_step",
+    "functions": [
+      "twotonemeet_top",
+      "twotonemeet_bottom",
+      "twotonemeet_setup",
+      "twotonemeet_step"
+    ]
+  },
+  "requires": {},
+  "needs": [
+    "clip"
+  ],
+  "cost": {
+    "card_vm_steps_max": 5,
+    "script_values": 4,
+    "scene_pdp_bytes": 8288,
+    "scene_dpv_bytes": 1168,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-two-tone-meet.dom, 1000 frames"
+  }
+}

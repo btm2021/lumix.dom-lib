@@ -1,0 +1,26 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/print-head at its defaults (one text and a print head).
+     marks: 10 30 330 -->
+<description>
+template: {id: test-typo-print-head, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<style>
+.k { }
+.c { }
+</style>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #050505"></div>
+<div rect="0,18,192,29"><text id="pt" class="k" style="font-family: be-vietnam; font-size: 23px; color: #7cff6a; text-align: center">KHAI TRƯƠNG</text></div>
+<div id="hd" rect="4,18,184,1" style="background: #ffffff"></div>
+</scene>
+<script>
+import { printhead_add, printhead_head, printhead_setup, printhead_step } from "typo/print-head";
+function init() {
+  printhead_add(#pt);
+  printhead_head(#hd);
+  printhead_setup(5600ms, 2, 60ms);
+}
+function update(dt: time) { printhead_step(dt); }
+</script>
