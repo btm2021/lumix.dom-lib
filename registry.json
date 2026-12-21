@@ -11708,6 +11708,21 @@
         }
       }
     },
+    "fx/dice-bounce": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "8920b11eec55d272abb9be2baa9ce1312d950548623238046b960503cac881f7",
+            "lumix.json": "b5c6b2852a2d139d55c334cfa33cf012c61afc9cc33ee5f59bb63c71eb88ebf3",
+            "preview.png": "aaba54b935b70e742c88b3f9ff54be9ab0050bc7c28a5d815ab6264ffa2114fa"
+          },
+          "path": "packages/fx/dice-bounce",
+          "sha256": "71841f912a5a88567adfff22698c6c634b8bd21618250623c74a38720cf18ca4",
+          "tag": "fx/dice-bounce@0.1.0"
+        }
+      }
+    },
     "fx/double-helix": {
       "latest": "0.1.0",
       "versions": {

@@ -1,0 +1,86 @@
+{
+  "name": "fx/dice-bounce",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A square dice with pips hops three times across the floor, changing face on each landing, with a shrinking shadow and a spark ring on the last landing",
+  "script": "index.djs",
+  "native": [],
+  "register": {
+    "kind": "effect",
+    "name": "dice-bounce",
+    "functions": [
+      "dicebounce_add",
+      "dicebounce_setup",
+      "dicebounce_cycle",
+      "dicebounce_step",
+      "dicebounce_dent"
+    ],
+    "step": "dicebounce_step"
+  },
+  "params": [
+    {
+      "name": "x_from",
+      "type": "int",
+      "default": 200,
+      "min": -64,
+      "max": 512,
+      "label": "Mép trái lúc xuất phát"
+    },
+    {
+      "name": "x_to",
+      "type": "int",
+      "default": 40,
+      "min": 0,
+      "max": 512,
+      "label": "Mép trái lúc nằm yên"
+    },
+    {
+      "name": "floor",
+      "type": "int",
+      "default": 56,
+      "min": 8,
+      "max": 256,
+      "label": "Dòng sàn (y)"
+    },
+    {
+      "name": "size",
+      "type": "int",
+      "default": 24,
+      "min": 12,
+      "max": 40,
+      "label": "Cạnh xúc xắc"
+    },
+    {
+      "name": "hop",
+      "type": "int",
+      "default": 20,
+      "min": 6,
+      "max": 40,
+      "label": "Độ cao nảy đầu"
+    },
+    {
+      "name": "roll",
+      "type": "int",
+      "default": 1600,
+      "min": 600,
+      "max": 4000,
+      "label": "Thời gian lăn (ms)"
+    },
+    {
+      "name": "start",
+      "type": "int",
+      "default": 0,
+      "min": 0,
+      "max": 60000,
+      "label": "Giờ bắt đầu (ms)"
+    },
+    {
+      "name": "dent",
+      "type": "int",
+      "default": 4,
+      "min": 0,
+      "max": 8,
+      "label": "Độ lún mục tiêu"
+    }
+  ]
+}

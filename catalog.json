@@ -24895,6 +24895,90 @@
    "tag": "fx/confetti@1.0.0"
   },
   {
+   "name": "fx/dice-bounce",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "A square dice with pips hops three times across the floor, changing face on each landing, with a shrinking shadow and a spark ring on the last landing",
+   "register": "effect",
+   "params": [
+    {
+     "name": "x_from",
+     "type": "int",
+     "default": 200,
+     "min": -64,
+     "max": 512,
+     "label": "Mép trái lúc xuất phát"
+    },
+    {
+     "name": "x_to",
+     "type": "int",
+     "default": 40,
+     "min": 0,
+     "max": 512,
+     "label": "Mép trái lúc nằm yên"
+    },
+    {
+     "name": "floor",
+     "type": "int",
+     "default": 56,
+     "min": 8,
+     "max": 256,
+     "label": "Dòng sàn (y)"
+    },
+    {
+     "name": "size",
+     "type": "int",
+     "default": 24,
+     "min": 12,
+     "max": 40,
+     "label": "Cạnh xúc xắc"
+    },
+    {
+     "name": "hop",
+     "type": "int",
+     "default": 20,
+     "min": 6,
+     "max": 40,
+     "label": "Độ cao nảy đầu"
+    },
+    {
+     "name": "roll",
+     "type": "int",
+     "default": 1600,
+     "min": 600,
+     "max": 4000,
+     "label": "Thời gian lăn (ms)"
+    },
+    {
+     "name": "start",
+     "type": "int",
+     "default": 0,
+     "min": 0,
+     "max": 60000,
+     "label": "Giờ bắt đầu (ms)"
+    },
+    {
+     "name": "dent",
+     "type": "int",
+     "default": 4,
+     "min": 0,
+     "max": 8,
+     "label": "Độ lún mục tiêu"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function dicebounce_add(e: el)",
+    "function dicebounce_setup(x_from: int, x_to: int, floor: int, size: int, hop: int, roll: int, start: int, dent: int)",
+    "function dicebounce_cycle(ms: int)",
+    "function dicebounce_step(dt: time)",
+    "function dicebounce_dent(): int"
+   ],
+   "cost": null,
+   "preview": "packages/fx/dice-bounce/preview.png",
+   "tag": "fx/dice-bounce@0.1.0"
+  },
+  {
    "name": "fx/double-helix",
    "kind": "fx",
    "version": "0.1.0",

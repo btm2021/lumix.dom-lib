@@ -1,0 +1,46 @@
+<!-- dom 2.0 -->
+<!-- Test of fx/dice-bounce: a dice hops three times onto a plate that sinks on the last landing.
+     marks: 70 125 140 -->
+<description>
+template: {id: test-fx-dice-bounce, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div id="bg" rect="0,0,192,64" style="background: #0b3a24"></div>
+<div id="plate" rect="20,40,80,20" style="background: #ffd23f"></div>
+<div id="body" rect="40,16,24,24" style="background: #fff3d6"></div>
+<div id="sh1" rect="39,40,26,2" style="background: #04160d"></div>
+<div id="sh2" rect="46,40,12,2" style="background: #04160d"></div>
+<div id="p0" rect="43,19,4,4" style="background: #d02020"></div>
+<div id="p1" rect="57,19,4,4" style="background: #d02020"></div>
+<div id="p2" rect="43,26,4,4" style="background: #d02020"></div>
+<div id="p3" rect="50,26,4,4" style="background: #d02020"></div>
+<div id="p4" rect="57,26,4,4" style="background: #d02020"></div>
+<div id="p5" rect="43,33,4,4" style="background: #d02020"></div>
+<div id="p6" rect="57,33,4,4" style="background: #d02020"></div>
+<div id="k0" rect="0,0,2,2" style="background: #fff3d6"></div>
+<div id="k1" rect="0,0,2,2" style="background: #fff3d6"></div>
+<div id="k2" rect="0,0,2,2" style="background: #fff3d6"></div>
+<div id="k3" rect="0,0,2,2" style="background: #fff3d6"></div>
+<div id="k4" rect="0,0,2,2" style="background: #fff3d6"></div>
+<div id="k5" rect="0,0,2,2" style="background: #fff3d6"></div>
+<div id="k6" rect="0,0,2,2" style="background: #fff3d6"></div>
+<div id="k7" rect="0,0,2,2" style="background: #fff3d6"></div>
+</scene>
+<script>
+import { dicebounce_add, dicebounce_setup, dicebounce_cycle, dicebounce_step, dicebounce_dent } from "fx/dice-bounce";
+function init() {
+  dicebounce_add(#body); dicebounce_add(#sh1); dicebounce_add(#sh2);
+  dicebounce_add(#p0); dicebounce_add(#p1); dicebounce_add(#p2); dicebounce_add(#p3);
+  dicebounce_add(#p4); dicebounce_add(#p5); dicebounce_add(#p6);
+  dicebounce_add(#k0); dicebounce_add(#k1); dicebounce_add(#k2); dicebounce_add(#k3);
+  dicebounce_add(#k4); dicebounce_add(#k5); dicebounce_add(#k6); dicebounce_add(#k7);
+  dicebounce_setup(200, 48, 40, 24, 20, 1600, 300, 4);
+  dicebounce_cycle(4000);
+}
+function update(dt: time) {
+  dicebounce_step(dt);
+  plate.y = 40 + dicebounce_dent();
+}
+</script>
