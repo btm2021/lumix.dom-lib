@@ -25561,6 +25561,85 @@
    "tag": "fx/kite-tail@0.1.0"
   },
   {
+   "name": "fx/lane-signal-flip",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "A row of 2 to 4 lane signal cells flips one by one from a red cross to a green arrow, then glows together",
+   "register": "effect",
+   "params": [
+    {
+     "name": "count",
+     "type": "int",
+     "default": 3,
+     "min": 2,
+     "max": 4,
+     "label": "Số ô đèn"
+    },
+    {
+     "name": "dir",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "label": "Hướng mũi tên",
+     "options": [
+      "down",
+      "right",
+      "up",
+      "left"
+     ]
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bộ màu",
+     "options": [
+      "classic",
+      "amber",
+      "violet"
+     ]
+    },
+    {
+     "name": "start",
+     "type": "time",
+     "default": 600,
+     "min": 0,
+     "max": 20000,
+     "label": "Lúc ô đầu lật (ms)"
+    },
+    {
+     "name": "pause",
+     "type": "time",
+     "default": 0,
+     "min": 0,
+     "max": 10000,
+     "label": "Chờ thêm sau ô đầu (ms)"
+    },
+    {
+     "name": "period",
+     "type": "time",
+     "default": 6000,
+     "min": 2000,
+     "max": 60000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "enum Dir { down, right, up, left }",
+    "enum Tint { classic, amber, violet }",
+    "function setup(w: int, h: int, count: int, dirv: int, tintv: int, start: int, pause: int, period: int)",
+    "function step(dt: time)",
+    "function paint()"
+   ],
+   "cost": null,
+   "preview": "packages/fx/lane-signal-flip/preview.png",
+   "tag": "fx/lane-signal-flip@0.1.0"
+  },
+  {
    "name": "fx/leaves",
    "kind": "fx",
    "version": "0.1.0",

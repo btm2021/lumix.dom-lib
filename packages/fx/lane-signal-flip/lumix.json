@@ -1,0 +1,86 @@
+{
+  "name": "fx/lane-signal-flip",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A row of 2 to 4 lane signal cells flips one by one from a red cross to a green arrow, then glows together",
+  "script": "index.djs",
+  "native": [],
+  "register": {
+    "kind": "effect",
+    "name": "lane-signal-flip",
+    "functions": [
+      "setup",
+      "step",
+      "paint"
+    ],
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ]
+  },
+  "params": [
+    {
+      "name": "count",
+      "type": "int",
+      "default": 3,
+      "min": 2,
+      "max": 4,
+      "label": "Số ô đèn"
+    },
+    {
+      "name": "dir",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 3,
+      "label": "Hướng mũi tên",
+      "options": [
+        "down",
+        "right",
+        "up",
+        "left"
+      ]
+    },
+    {
+      "name": "tint",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Bộ màu",
+      "options": [
+        "classic",
+        "amber",
+        "violet"
+      ]
+    },
+    {
+      "name": "start",
+      "type": "time",
+      "default": 600,
+      "min": 0,
+      "max": 20000,
+      "label": "Lúc ô đầu lật (ms)"
+    },
+    {
+      "name": "pause",
+      "type": "time",
+      "default": 0,
+      "min": 0,
+      "max": 10000,
+      "label": "Chờ thêm sau ô đầu (ms)"
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 6000,
+      "min": 2000,
+      "max": 60000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "requires": {}
+}

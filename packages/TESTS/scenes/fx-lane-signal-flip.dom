@@ -1,0 +1,17 @@
+<!-- dom 2.0 -->
+<!-- Test of fx/lane-signal-flip at its defaults on a full 192x64 canvas.
+     marks: 40 150 54 -->
+<description>
+template: {id: test-fx-lane-signal-flip, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64"><canvas id="cv"></canvas></div>
+</scene>
+<script for="cv" seed="7">
+import { setup, step, paint } from "fx/lane-signal-flip";
+function init() { setup(cv.w, cv.h, 3, 0, 0, 600, 0, 6000); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>
