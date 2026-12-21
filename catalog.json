@@ -31457,6 +31457,23 @@
    "tag": "fx/spotlight@0.1.0"
   },
   {
+   "name": "fx/sun-glaze",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "Translucent warm band that glides over existing elements such as a photo by driving element alpha and position, easing out, repeating after a pause",
+   "register": "effect",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function sunglaze_add(e: el)",
+    "function sunglaze_setup(from: int, to: int, ms: time, pause: time, opacity: int, axis: int, stagger: time, linear: int)",
+    "function sunglaze_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/fx/sun-glaze/preview.png",
+   "tag": "fx/sun-glaze@0.1.0"
+  },
+  {
    "name": "fx/sweep",
    "kind": "fx",
    "version": "0.1.0",

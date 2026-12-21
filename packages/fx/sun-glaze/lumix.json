@@ -1,0 +1,18 @@
+{
+  "name": "fx/sun-glaze",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Translucent warm band that glides over existing elements such as a photo by driving element alpha and position, easing out, repeating after a pause",
+  "script": "index.djs",
+  "native": [],
+  "register": {
+    "kind": "effect",
+    "name": "sun-glaze",
+    "functions": [
+      "sunglaze_add",
+      "sunglaze_setup",
+      "sunglaze_step"
+    ],
+    "step": "sunglaze_step"
+  }
+}

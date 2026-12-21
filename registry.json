@@ -14816,6 +14816,21 @@
         }
       }
     },
+    "fx/sun-glaze": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "bc58d75ae7e21f5551080ef5b732340047e2e79ef94aaa9764ebba7ce22e0d80",
+            "lumix.json": "576224b2cba26a74bf4993a3bcd7670adfc9d1382f6eb95d37d9a4ecaa976e4b",
+            "preview.png": "794bfaaadd4de5dee4f079a6b1702cae3655e28613a7a14b4021ea78bd24b889"
+          },
+          "path": "packages/fx/sun-glaze",
+          "sha256": "b49d2a84b953d156fdb6ec997e8d8987e9804b1166e2d5ad9e41f4e649fd9928",
+          "tag": "fx/sun-glaze@0.1.0"
+        }
+      }
+    },
     "fx/sweep": {
       "latest": "0.1.0",
       "versions": {

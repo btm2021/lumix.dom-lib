@@ -1,0 +1,25 @@
+<!-- dom 2.0 -->
+<!-- Test of fx/sun-glaze: a translucent band glides over a panel and a text, easing out, then rests and repeats.
+     marks: 40 100 160 -->
+<description>
+template: {id: test-fx-sun-glaze, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<style>
+.c { color: #ffd040; font-family: pixel16; text-align: center; }
+</style>
+<scene size="192x64">
+<div id="bg" rect="0,0,192,64" style="background: #3a1808"></div>
+<div id="pn" rect="12,12,168,40" style="background: #7a3a0c"></div>
+<div id="d0" rect="20,19,152,28"><text id="t0" class="c">FX/SUN-GLAZE</text></div>
+<div id="b0" rect="-40,0,22,64" style="background: #ffe08a"></div>
+</scene>
+<script>
+import { sunglaze_add, sunglaze_setup, sunglaze_step } from "fx/sun-glaze";
+function init() {
+  sunglaze_add(#b0);
+  sunglaze_setup(-40, 200, 2400, 600, 90, 0, 0, 0);
+}
+function update(dt: time) { sunglaze_step(dt); }
+</script>
