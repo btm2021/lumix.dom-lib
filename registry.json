@@ -15503,6 +15503,21 @@
         }
       }
     },
+    "typo/bar-drop-light": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "5a7d6040ee83b3732ef2da15acbeac3bb8762c435329abdb66b0492b8f715945",
+            "lumix.json": "6ce18d5b57ae725b90532749596ab5a95653a517d9931ce417e80a178c066603",
+            "preview.png": "effde22b37d11eb35af13d52f5709506402f6f99ce8dcf4296ca3e9528bcf482"
+          },
+          "path": "packages/typo/bar-drop-light",
+          "sha256": "72b6cf1b4f08a73b4fec31d12bb02b319895e81b6390673827b1c8047e20e2ba",
+          "tag": "typo/bar-drop-light@0.1.0"
+        }
+      }
+    },
     "typo/blink": {
       "latest": "0.1.0",
       "versions": {

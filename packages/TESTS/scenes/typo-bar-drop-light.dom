@@ -1,0 +1,31 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/bar-drop-light: bars fall one by one, bounce and light the word above each bar.
+     marks: 700 1200 2400 -->
+<description>
+template: {id: test-typo-bar-drop-light, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<style>
+.w { color: #ffd34d; font-family: oswald; font-size: 16; text-align: center; text-overflow: clip; }
+</style>
+<scene size="192x64">
+<div id="bg" rect="0,0,192,64" style="background: #1a0505"></div>
+<div id="body" rect="20,40,152,14" style="background: #d8c8a0"></div>
+<div id="dw0" rect="20,8,38,22"><text id="w0" class="w">ĐEM</text></div>
+<div id="dw1" rect="58,8,38,22"><text id="w1" class="w">MÓN</text></div>
+<div id="dw2" rect="96,8,38,22"><text id="w2" class="w">TÌM</text></div>
+<div id="dw3" rect="134,8,38,22"><text id="w3" class="w">KHỚP</text></div>
+<div id="b0" rect="34,38,10,18" style="background: #6b3a1e"></div>
+<div id="b1" rect="72,38,10,18" style="background: #d02020"></div>
+<div id="b2" rect="110,38,10,18" style="background: #ff8a20"></div>
+<div id="b3" rect="148,38,10,18" style="background: #ffcc33"></div>
+</scene>
+<script>
+import { bardroplight_add, bardroplight_setup, bardroplight_step } from "typo/bar-drop-light";
+function init() {
+  bardroplight_add(#b0, #w0); bardroplight_add(#b1, #w1); bardroplight_add(#b2, #w2); bardroplight_add(#b3, #w3);
+  bardroplight_setup(400, 450, 280, 220, 5, 40, 120, 4000);
+}
+function update(dt: time) { bardroplight_step(dt); }
+</script>

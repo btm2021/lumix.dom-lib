@@ -33468,6 +33468,23 @@
    "tag": "typo/anaglyph@0.1.0"
   },
   {
+   "name": "typo/bar-drop-light",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Coloured bars fall one by one onto a line, bounce once and settle; each landing flashes the word linked to that bar white, then leaves it lit",
+   "register": "text-effect",
+   "params": [],
+   "requires": {},
+   "exports": [
+    "function bardroplight_add(bar: el, word: el)",
+    "function bardroplight_setup(startms: int, stagger: int, fallms: int, settlems: int, hoppx: int, dropd: int, flashms: int, period: int)",
+    "function bardroplight_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/bar-drop-light/preview.png",
+   "tag": "typo/bar-drop-light@0.1.0"
+  },
+  {
    "name": "typo/blink",
    "kind": "typo",
    "version": "0.1.0",
