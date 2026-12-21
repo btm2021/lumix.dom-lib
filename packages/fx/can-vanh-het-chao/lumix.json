@@ -1,0 +1,55 @@
+{
+  "name": "fx/can-vanh-het-chao",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "A spinning bicycle wheel wobbles against fixed truing gauges, settles after adjustment, and rolls out of the stand.",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "tint",
+      "type": "enum",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "label": "Bộ màu",
+      "options": [
+        "Thép lam",
+        "Thép đồng",
+        "Thép lục"
+      ]
+    }
+  ],
+  "register": {
+    "kind": "effect",
+    "name": "can-vanh-het-chao",
+    "setup": "setup",
+    "step": "step",
+    "paint": "paint",
+    "canvas_args": [
+      "w",
+      "h"
+    ],
+    "params": [
+      {
+        "name": "tint",
+        "type": "enum",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "label": "Bộ màu",
+        "options": [
+          "Thép lam",
+          "Thép đồng",
+          "Thép lục"
+        ]
+      }
+    ]
+  },
+  "cost": {
+    "card_vm_steps_max": 1145,
+    "scene_pdp_bytes": 2144,
+    "scene_dpv_bytes": 2228,
+    "measured": "lf fx check 2026-12-21: dpv_play (card dp + script VM on the host), 1000 frames, fx-can-vanh-het-chao.dom"
+  }
+}

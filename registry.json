@@ -11639,6 +11639,21 @@
         }
       }
     },
+    "fx/can-vanh-het-chao": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "9c5700e190436984934f644b5f5cd1272e94e805778e45ed235424d3db3cdbd7",
+            "lumix.json": "522da672aff9ae39eaa821f5dfe2f9deb17f7021b573fb7a730c89658771d495",
+            "preview.png": "3e9c9448e1f69dbd92e1b989f3af9d793491f407d1886cd480900cddf820ceb1"
+          },
+          "path": "packages/fx/can-vanh-het-chao",
+          "sha256": "afc84ee580b9243f9fb550faf1f55cecb4616f5811fd6dcdcced505345777b9e",
+          "tag": "fx/can-vanh-het-chao@0.1.0"
+        }
+      }
+    },
     "fx/card-carousel": {
       "latest": "0.1.0",
       "versions": {
@@ -12274,6 +12289,21 @@
           "path": "packages/fx/ripple",
           "sha256": "5e6382c5f4f3d71de10fde55ffe4bd15cfa860dd64464f5467d74599b844cb64",
           "tag": "fx/ripple@0.1.0"
+        }
+      }
+    },
+    "fx/rut-cam-cham-day": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "883b9924eab6f70901bd3c88a65eae285473e4dafbd7b5adeeb635604dbaf856",
+            "lumix.json": "70f71ee322e88f17dfbcfc31d30995669a1ad68ae3dad6888e7c81b2b1e2be1a",
+            "preview.png": "2725ad2a4d052cd75e984bd18cec847ffd62b4dc79f65fc6c6e22f38f4e26841"
+          },
+          "path": "packages/fx/rut-cam-cham-day",
+          "sha256": "9a758937dc9a2012b13d541d42344eaa3be2632aef637a17b8b110d3c71de9e1",
+          "tag": "fx/rut-cam-cham-day@0.1.0"
         }
       }
     },

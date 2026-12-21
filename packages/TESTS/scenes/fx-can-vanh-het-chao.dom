@@ -1,0 +1,17 @@
+<!-- dom 2.0 -->
+<!-- marks: 70 148 449 551 701 948 -->
+<description>
+template: {id: test-fx-can-vanh-het-chao, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background:#293644"></div>
+<div rect="47,0,98,64"><canvas id="cv"></canvas></div>
+<script for="cv" seed="7">
+import { setup, step, paint } from "fx/can-vanh-het-chao";
+function init() { setup(cv.w, cv.h, 0); }
+function update(dt: time) { step(dt); }
+function draw() { paint(); }
+</script>
+</scene>

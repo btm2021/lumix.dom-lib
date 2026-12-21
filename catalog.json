@@ -25497,6 +25497,45 @@
    "tag": "fx/bubbles@0.1.0"
   },
   {
+   "name": "fx/can-vanh-het-chao",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "A spinning bicycle wheel wobbles against fixed truing gauges, settles after adjustment, and rolls out of the stand.",
+   "register": "effect",
+   "params": [
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bộ màu",
+     "options": [
+      "Thép lam",
+      "Thép đồng",
+      "Thép lục"
+     ]
+    }
+   ],
+   "requires": {},
+   "needs": [],
+   "exports": [
+    "function wheel_setup(w: int, h: int, cx: int, cy: int, r: int, tint: int)",
+    "function setup(w: int, h: int, tint: int)",
+    "function step(dt: time)",
+    "function wheel_paint(t: int)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 1145,
+    "scene_pdp_bytes": 2144,
+    "scene_dpv_bytes": 2228,
+    "measured": "lf fx check 2026-12-21: dpv_play (card dp + script VM on the host), 1000 frames, fx-can-vanh-het-chao.dom"
+   },
+   "preview": "packages/fx/can-vanh-het-chao/preview.png",
+   "tag": "fx/can-vanh-het-chao@0.1.0"
+  },
+  {
    "name": "fx/card-carousel",
    "kind": "fx",
    "version": "0.1.0",
@@ -27408,6 +27447,31 @@
    "cost": null,
    "preview": "packages/fx/ripple/preview.png",
    "tag": "fx/ripple@0.1.0"
+  },
+  {
+   "name": "fx/rut-cam-cham-day",
+   "kind": "fx",
+   "version": "0.1.0",
+   "description": "A compact spoke wrench approaches a fixed point, seats its jaw, nudges the spoke, then withdraws.",
+   "register": "effect",
+   "params": [],
+   "requires": {},
+   "needs": [],
+   "exports": [
+    "function wrench_setup(w: int, h: int, cx: int, cy: int, r: int)",
+    "function setup(w: int, h: int)",
+    "function step(dt: time)",
+    "function wrench_paint(t: int)",
+    "function paint()"
+   ],
+   "cost": {
+    "card_vm_steps_max": 406,
+    "scene_pdp_bytes": 2144,
+    "scene_dpv_bytes": 1080,
+    "measured": "lf fx check 2026-12-21: dpv_play (card dp + script VM on the host), 1000 frames, fx-rut-cam-cham-day.dom"
+   },
+   "preview": "packages/fx/rut-cam-cham-day/preview.png",
+   "tag": "fx/rut-cam-cham-day@0.1.0"
   },
   {
    "name": "fx/s3a-crosswalk-timer",
