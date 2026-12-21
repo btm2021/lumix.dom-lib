@@ -16312,6 +16312,21 @@
         }
       }
     },
+    "typo/needle-reveal": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "ebd210aaa6b4906d8ec2446dc083be50fd633e2a58c324bc8cc33172a864b8c6",
+            "lumix.json": "e2a6769d057e7971c15e6b134c71bb0d0c5b0cb2de321c975894453c10439718",
+            "preview.png": "9553552508b17c58b3782529c752395d004b90456e4d9f65c18a33657b81c5e4"
+          },
+          "path": "packages/typo/needle-reveal",
+          "sha256": "8716a8da4948cace988cbff818f7077e33bb005144726cbfe3736cd041c2c043",
+          "tag": "typo/needle-reveal@0.1.0"
+        }
+      }
+    },
     "typo/neon-flicker": {
       "latest": "0.1.0",
       "versions": {

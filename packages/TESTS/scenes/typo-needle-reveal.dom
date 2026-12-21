@@ -1,0 +1,24 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/needle-reveal: two lines appear in jumps behind a needle, the second line starts later.
+     marks: 70 110 200 -->
+<description>
+template: {id: test-typo-needle-reveal, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<style>
+.t { font-family: oswald; font-size: 20; color: #ffd040; text-align: center; text-overflow: clip; }
+</style>
+<scene size="192x64">
+<div id="c0" rect="4,2,184,29"><text id="w0" class="t">SỬA GỌN,</text></div>
+<div id="c1" rect="4,33,184,29"><text id="w1" class="t">DÙNG BỀN</text></div>
+</scene>
+<script>
+import { needlereveal_add, needlereveal_setup, needlereveal_step } from "typo/needle-reveal";
+function init() {
+  needlereveal_add(#w0, 184, 14, 300, 140);
+  needlereveal_add(#w1, 184, 14, 1200, 140);
+  needlereveal_setup(30s);
+}
+function update(dt: time) { needlereveal_step(dt); }
+</script>

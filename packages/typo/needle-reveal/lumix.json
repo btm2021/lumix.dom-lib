@@ -1,0 +1,21 @@
+{
+  "name": "typo/needle-reveal",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Text is revealed in jumps behind a needle: the clip window grows one step at a time, then stays",
+  "script": "index.djs",
+  "native": [],
+  "register": {
+    "kind": "text-effect",
+    "name": "needle-reveal",
+    "functions": [
+      "needlereveal_add",
+      "needlereveal_setup",
+      "needlereveal_step"
+    ],
+    "step": "needlereveal_step"
+  },
+  "needs": [
+    "clip"
+  ]
+}

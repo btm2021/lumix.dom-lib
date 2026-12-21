@@ -36734,6 +36734,26 @@
    "tag": "typo/motion-trail@0.1.0"
   },
   {
+   "name": "typo/needle-reveal",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Text is revealed in jumps behind a needle: the clip window grows one step at a time, then stays",
+   "register": "text-effect",
+   "params": [],
+   "requires": {},
+   "needs": [
+    "clip"
+   ],
+   "exports": [
+    "function needlereveal_add(e: el, w: int, count: int, start: int, interval: int)",
+    "function needlereveal_setup(period: time)",
+    "function needlereveal_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/needle-reveal/preview.png",
+   "tag": "typo/needle-reveal@0.1.0"
+  },
+  {
    "name": "typo/neon-flicker",
    "kind": "typo",
    "version": "0.1.0",
