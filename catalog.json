@@ -34118,6 +34118,70 @@
    "tag": "typo/meter-type@0.1.0"
   },
   {
+   "name": "typo/misprint-snap",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Three ink layers slide in offset from three edges, then converge to one point in 2 px steps, flash white and settle with 1 px fringes",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "gap",
+     "type": "int",
+     "default": 8,
+     "min": 2,
+     "max": 16,
+     "label": "Độ lệch giữa các lớp (px)"
+    },
+    {
+     "name": "hold",
+     "type": "int",
+     "default": 600,
+     "min": 0,
+     "max": 20000,
+     "label": "Thời gian đứng lệch (ms)"
+    },
+    {
+     "name": "period",
+     "type": "int",
+     "default": 30000,
+     "min": 4000,
+     "max": 60000,
+     "label": "Chu kỳ vòng lặp (ms)"
+    },
+    {
+     "name": "tint",
+     "type": "enum",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "label": "Bộ mực",
+     "options": [
+      "magenta-blue-yellow",
+      "orange-green-yellow",
+      "cyan-magenta-yellow"
+     ]
+    },
+    {
+     "name": "reach",
+     "type": "int",
+     "default": 96,
+     "min": 16,
+     "max": 160,
+     "label": "Quãng lao vào (px)"
+    }
+   ],
+   "requires": {},
+   "exports": [
+    "function misprintsnap_add(e: el)",
+    "function misprintsnap_mark(e: el)",
+    "function misprintsnap_setup(g: int, h: int, period: int, tn: int, r: int)",
+    "function misprintsnap_step(dt: time)"
+   ],
+   "cost": null,
+   "preview": "packages/typo/misprint-snap/preview.png",
+   "tag": "typo/misprint-snap@0.1.0"
+  },
+  {
    "name": "typo/motion-trail",
    "kind": "typo",
    "version": "0.1.0",

@@ -15847,6 +15847,21 @@
         }
       }
     },
+    "typo/misprint-snap": {
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "files": {
+            "index.djs": "fddafa0f2c320d8a9e043361d1e84c6aceae4c633b9ab47bef096edae68c8a53",
+            "lumix.json": "ac7a7fdd48e0badad13834b6cb2303bb3c8427b5ef61caebca6d1f1e31c94b19",
+            "preview.png": "588ab2470c7e4603fe1dfcc1772b370464fa539e835534c46b1334771a0934a9"
+          },
+          "path": "packages/typo/misprint-snap",
+          "sha256": "a8223a4347a1852d7d02999fdc434dcf6917f247e52277bb07150151b635da44",
+          "tag": "typo/misprint-snap@0.1.0"
+        }
+      }
+    },
     "typo/motion-trail": {
       "latest": "0.1.0",
       "versions": {

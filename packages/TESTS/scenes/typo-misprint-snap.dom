@@ -1,0 +1,33 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/misprint-snap at its defaults: three ink layers of one word slide in, converge in 2 px steps, flash and settle.
+     marks: 10 45 175 -->
+<description>
+template: {id: test-typo-misprint-snap, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<style>
+.c0 { color: #ff2d95; font-family: oswald; font-size: 44; text-align: center; text-overflow: clip; }
+.c1 { color: #3d7bff; font-family: oswald; font-size: 44; text-align: center; text-overflow: clip; }
+.c2 { color: #ffe030; font-family: oswald; font-size: 44; text-align: center; text-overflow: clip; }
+.m { color: #ffffff; font-family: pixel8; text-align: center; text-overflow: clip; }
+</style>
+<scene size="192x64">
+<div id="bg" rect="0,0,192,64" style="background: #3a0a5a"></div>
+<div id="d0" rect="0,6,192,52"><text id="t0" class="c0">IN LUA</text></div>
+<div id="d1" rect="0,6,192,52"><text id="t1" class="c1">IN LUA</text></div>
+<div id="d2" rect="0,6,192,52"><text id="t2" class="c2">IN LUA</text></div>
+<div id="k0" rect="2,1,8,14"><text id="m0" class="m">+</text></div>
+<div id="k1" rect="182,1,8,14"><text id="m1" class="m">+</text></div>
+<div id="k2" rect="2,49,8,14"><text id="m2" class="m">+</text></div>
+<div id="k3" rect="182,49,8,14"><text id="m3" class="m">+</text></div>
+</scene>
+<script>
+import { misprintsnap_add, misprintsnap_mark, misprintsnap_setup, misprintsnap_step } from "typo/misprint-snap";
+function init() {
+  misprintsnap_add(#t0); misprintsnap_add(#t1); misprintsnap_add(#t2);
+  misprintsnap_mark(#m0); misprintsnap_mark(#m1); misprintsnap_mark(#m2); misprintsnap_mark(#m3);
+  misprintsnap_setup(8, 600, 30000, 0, 96);
+}
+function update(dt: time) { misprintsnap_step(dt); }
+</script>
