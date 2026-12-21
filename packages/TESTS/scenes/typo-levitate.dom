@@ -1,0 +1,26 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/levitate at its defaults (a shadow copy and the letters, both text-split).
+     marks: 10 40 80 -->
+<description>
+template: {id: test-typo-levitate, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<style>
+.k { }
+.c { }
+</style>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #0a0614"></div>
+<div rect="0,12,192,47"><text id="sd" class="c" style="font-family: be-vietnam; font-size: 30px; color: #6a3a90; text-align: center; text-split: char">GIẢM 50%</text></div>
+<div rect="0,9,192,47"><text id="lv" class="k" style="font-family: be-vietnam; font-size: 30px; color: #ffe0ff; text-align: center; text-split: char">GIẢM 50%</text></div>
+</scene>
+<script>
+import { levitate_add, levitate_shadow, levitate_setup, levitate_step } from "typo/levitate";
+function init() {
+  for (e, i in all(".c")) { levitate_shadow(e); }
+  for (e, i in all(".k")) { levitate_add(e); }
+  levitate_setup(2400ms, 5, 40);
+}
+function update(dt: time) { levitate_step(dt); }
+</script>

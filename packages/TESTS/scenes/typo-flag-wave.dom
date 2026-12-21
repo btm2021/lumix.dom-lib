@@ -1,0 +1,24 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/flag-wave at its defaults (shading fill and column wave, needs the text-fill / text-warp compiler).
+     marks: 10 40 80 -->
+<description>
+template: {id: test-typo-flag-wave, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<style>
+.k { }
+.c { }
+</style>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #04040a"></div>
+<div rect="0,9,192,47"><text id="fw" class="k" fill="linear-gradient(90deg, #ff3030, #ffb0a0, #ff3030, #700000) 64x8" warp="cols sine 64 3" style="font-family: be-vietnam; font-size: 30px; color: #ffffff; text-align: center">GIẢM 50%</text></div>
+</scene>
+<script>
+import { flagwave_add, flagwave_setup, flagwave_step } from "typo/flag-wave";
+function init() {
+  flagwave_add(#fw);
+  flagwave_setup(1800ms, 64, 3);
+}
+function update(dt: time) { flagwave_step(dt); }
+</script>

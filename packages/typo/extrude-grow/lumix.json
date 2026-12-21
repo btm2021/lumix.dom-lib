@@ -1,0 +1,65 @@
+{
+  "name": "typo/extrude-grow",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "3D block letters: the word pops out of the panel as an extruded slab grows behind it with shaded sides, holds, then sinks back flat",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "side",
+      "type": "color",
+      "default": "#c03000",
+      "label": "Màu mặt bên (gần)"
+    },
+    {
+      "name": "deep",
+      "type": "color",
+      "default": "#200400",
+      "label": "Màu mặt bên (xa)"
+    },
+    {
+      "name": "dir",
+      "type": "enum",
+      "default": 1,
+      "min": 0,
+      "max": 3,
+      "label": "Hướng đùn",
+      "options": [
+        "xuống phải",
+        "xuống trái",
+        "lên phải",
+        "lên trái"
+      ]
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 5200,
+      "min": 2500,
+      "max": 16000,
+      "label": "Chu kỳ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "extrude-grow",
+    "setup": "extrudegrow_setup",
+    "step": "extrudegrow_step",
+    "functions": [
+      "extrudegrow_face",
+      "extrudegrow_add",
+      "extrudegrow_setup",
+      "extrudegrow_step"
+    ]
+  },
+  "requires": {},
+  "needs": [],
+  "cost": {
+    "card_vm_steps_max": 38,
+    "script_values": 26,
+    "scene_pdp_bytes": 11712,
+    "scene_dpv_bytes": 1948,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-extrude-grow.dom, 1000 frames"
+  }
+}

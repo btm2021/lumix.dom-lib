@@ -1,0 +1,46 @@
+{
+  "name": "typo/zoom-fly",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Depth zoom: the word flies in from far away through baked sizes, brightening as it nears, lands with a tiny bounce, then recedes into the distance",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 5000,
+      "min": 2500,
+      "max": 16000,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "fly",
+      "type": "time",
+      "default": 700,
+      "min": 200,
+      "max": 3000,
+      "label": "Thời gian bay tới (ms)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "zoom-fly",
+    "setup": "zoomfly_setup",
+    "step": "zoomfly_step",
+    "functions": [
+      "zoomfly_add",
+      "zoomfly_setup",
+      "zoomfly_step"
+    ]
+  },
+  "requires": {},
+  "needs": [],
+  "cost": {
+    "card_vm_steps_max": 11,
+    "script_values": 7,
+    "scene_pdp_bytes": 39088,
+    "scene_dpv_bytes": 1580,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-zoom-fly.dom, 1000 frames"
+  }
+}

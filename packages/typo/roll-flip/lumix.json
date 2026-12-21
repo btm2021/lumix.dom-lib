@@ -1,0 +1,60 @@
+{
+  "name": "typo/roll-flip",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Letters roll over on a horizontal axis in a wave, like a row of flipping slats: each squeezes to a thin line, darkens, and reopens in the other colour (live clip)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "front",
+      "type": "color",
+      "default": "#ffffff",
+      "label": "Màu mặt trước"
+    },
+    {
+      "name": "back",
+      "type": "color",
+      "default": "#30d0ff",
+      "label": "Màu mặt sau"
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 6000,
+      "min": 2500,
+      "max": 20000,
+      "label": "Chu kỳ (ms, hai lần lật)"
+    },
+    {
+      "name": "turn",
+      "type": "time",
+      "default": 420,
+      "min": 150,
+      "max": 2000,
+      "label": "Thời gian lật một chữ (ms)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "roll-flip",
+    "setup": "rollflip_setup",
+    "step": "rollflip_step",
+    "functions": [
+      "rollflip_add",
+      "rollflip_setup",
+      "rollflip_step"
+    ]
+  },
+  "requires": {},
+  "needs": [
+    "clip"
+  ],
+  "cost": {
+    "card_vm_steps_max": 33,
+    "script_values": 21,
+    "scene_pdp_bytes": 10768,
+    "scene_dpv_bytes": 1516,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-roll-flip.dom, 1000 frames"
+  }
+}

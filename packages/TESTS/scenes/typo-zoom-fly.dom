@@ -1,0 +1,36 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/zoom-fly at its defaults (seven baked sizes of one word).
+     marks: 15 40 200 -->
+<description>
+template: {id: test-typo-zoom-fly, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<style>
+.k { }
+.c { }
+</style>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #030308"></div>
+<div rect="0,27,192,10"><text id="z0" class="c" style="font-family: be-vietnam; font-size: 8px; color: #ffffff; text-align: center">GIẢM 50%</text></div>
+<div rect="0,24,192,15"><text id="z1" class="c" style="font-family: be-vietnam; font-size: 12px; color: #ffffff; text-align: center">GIẢM 50%</text></div>
+<div rect="0,22,192,20"><text id="z2" class="c" style="font-family: be-vietnam; font-size: 16px; color: #ffffff; text-align: center">GIẢM 50%</text></div>
+<div rect="0,18,192,27"><text id="z3" class="c" style="font-family: be-vietnam; font-size: 21px; color: #ffffff; text-align: center">GIẢM 50%</text></div>
+<div rect="0,15,192,33"><text id="z4" class="c" style="font-family: be-vietnam; font-size: 26px; color: #ffffff; text-align: center">GIẢM 50%</text></div>
+<div rect="0,12,192,39"><text id="z5" class="c" style="font-family: be-vietnam; font-size: 30px; color: #ffffff; text-align: center">GIẢM 50%</text></div>
+<div rect="0,11,192,42"><text id="z6" class="c" style="font-family: be-vietnam; font-size: 33px; color: #ffffff; text-align: center">GIẢM 50%</text></div>
+</scene>
+<script>
+import { zoomfly_add, zoomfly_setup, zoomfly_step } from "typo/zoom-fly";
+function init() {
+  zoomfly_add(#z0);
+  zoomfly_add(#z1);
+  zoomfly_add(#z2);
+  zoomfly_add(#z3);
+  zoomfly_add(#z4);
+  zoomfly_add(#z5);
+  zoomfly_add(#z6);
+  zoomfly_setup(5000ms, 700ms);
+}
+function update(dt: time) { zoomfly_step(dt); }
+</script>

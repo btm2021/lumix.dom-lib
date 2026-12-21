@@ -1,0 +1,24 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/lean-brake at its defaults (row ramp warp, needs the text-warp compiler).
+     marks: 10 30 300 -->
+<description>
+template: {id: test-typo-lean-brake, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<style>
+.k { }
+.c { }
+</style>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #06060a"></div>
+<div rect="0,13,192,39"><text id="lb" class="k" warp="rows ramp 47 0" style="font-family: be-vietnam; font-size: 30px; color: #ff5040; text-align: center">GIẢM 50%</text></div>
+</scene>
+<script>
+import { leanbrake_add, leanbrake_setup, leanbrake_step } from "typo/lean-brake";
+function init() {
+  leanbrake_add(#lb);
+  leanbrake_setup(5200ms, 8);
+}
+function update(dt: time) { leanbrake_step(dt); }
+</script>

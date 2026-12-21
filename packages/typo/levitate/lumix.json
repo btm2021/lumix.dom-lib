@@ -1,0 +1,55 @@
+{
+  "name": "typo/levitate",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Floating letters: each letter hovers and bobs above its own soft shadow, which drifts and fades as the letter rises, like objects levitating",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 2400,
+      "min": 1000,
+      "max": 10000,
+      "label": "Một nhịp bồng bềnh (ms)"
+    },
+    {
+      "name": "height",
+      "type": "int",
+      "default": 5,
+      "min": 1,
+      "max": 12,
+      "label": "Độ bay lên (px)"
+    },
+    {
+      "name": "phase",
+      "type": "int",
+      "default": 40,
+      "min": 0,
+      "max": 180,
+      "label": "Lệch pha giữa các chữ (độ)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "levitate",
+    "setup": "levitate_setup",
+    "step": "levitate_step",
+    "functions": [
+      "levitate_add",
+      "levitate_shadow",
+      "levitate_setup",
+      "levitate_step"
+    ]
+  },
+  "requires": {},
+  "needs": [],
+  "cost": {
+    "card_vm_steps_max": 23,
+    "script_values": 21,
+    "scene_pdp_bytes": 11664,
+    "scene_dpv_bytes": 1524,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-levitate.dom, 1000 frames"
+  }
+}

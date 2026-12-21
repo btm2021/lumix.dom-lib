@@ -35072,6 +35072,121 @@
    "tag": "typo/echo-pairs@0.1.0"
   },
   {
+   "name": "typo/extrude-grow",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "3D block letters: the word pops out of the panel as an extruded slab grows behind it with shaded sides, holds, then sinks back flat",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "side",
+     "type": "color",
+     "default": "#c03000",
+     "label": "Màu mặt bên (gần)"
+    },
+    {
+     "name": "deep",
+     "type": "color",
+     "default": "#200400",
+     "label": "Màu mặt bên (xa)"
+    },
+    {
+     "name": "dir",
+     "type": "enum",
+     "default": 1,
+     "min": 0,
+     "max": 3,
+     "label": "Hướng đùn",
+     "options": [
+      "xuống phải",
+      "xuống trái",
+      "lên phải",
+      "lên trái"
+     ]
+    },
+    {
+     "name": "period",
+     "type": "time",
+     "default": 5200,
+     "min": 2500,
+     "max": 16000,
+     "label": "Chu kỳ (ms)"
+    }
+   ],
+   "requires": {},
+   "needs": [],
+   "exports": [
+    "enum ExtrudeDir { down_right, down_left, up_right, up_left }",
+    "function extrudegrow_add(e: el)",
+    "function extrudegrow_face(e: el)",
+    "function extrudegrow_setup(side: color, deep: color, dir: int, period: time)",
+    "function extrudegrow_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 38,
+    "script_values": 26,
+    "scene_pdp_bytes": 11712,
+    "scene_dpv_bytes": 1948,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-extrude-grow.dom, 1000 frames"
+   },
+   "preview": "packages/typo/extrude-grow/preview.png",
+   "tag": "typo/extrude-grow@0.1.0"
+  },
+  {
+   "name": "typo/extrude-orbit",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "3D block letters seen from a slowly circling camera: the extrusion swings around the word and its sides brighten as they face the light",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "side",
+     "type": "color",
+     "default": "#2a80ff",
+     "label": "Màu mặt bên khi đón sáng"
+    },
+    {
+     "name": "shade",
+     "type": "color",
+     "default": "#06103a",
+     "label": "Màu mặt bên khi khuất sáng"
+    },
+    {
+     "name": "period",
+     "type": "time",
+     "default": 8000,
+     "min": 3000,
+     "max": 30000,
+     "label": "Một vòng quay (ms)"
+    },
+    {
+     "name": "depth",
+     "type": "int",
+     "default": 6,
+     "min": 2,
+     "max": 12,
+     "label": "Bề dày (px, ≤ số bản)"
+    }
+   ],
+   "requires": {},
+   "needs": [],
+   "exports": [
+    "function extrudeorbit_add(e: el)",
+    "function extrudeorbit_face(e: el)",
+    "function extrudeorbit_setup(side: color, shade: color, period: time, depth: int)",
+    "function extrudeorbit_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 29,
+    "script_values": 18,
+    "scene_pdp_bytes": 11264,
+    "scene_dpv_bytes": 1452,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-extrude-orbit.dom, 1000 frames"
+   },
+   "preview": "packages/typo/extrude-orbit/preview.png",
+   "tag": "typo/extrude-orbit@0.1.0"
+  },
+  {
    "name": "typo/fade-in",
    "kind": "typo",
    "version": "0.1.0",
@@ -35116,6 +35231,58 @@
    },
    "preview": "packages/typo/fall-out/preview.png",
    "tag": "typo/fall-out@0.1.0"
+  },
+  {
+   "name": "typo/flag-wave",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A word printed on a flag: columns ripple in a travelling wave and a matching light and shadow rolls with the folds (text-fill, text-warp)",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "time",
+     "default": 1800,
+     "min": 600,
+     "max": 8000,
+     "label": "Một nhịp sóng (ms)"
+    },
+    {
+     "name": "len",
+     "type": "int",
+     "default": 64,
+     "min": 16,
+     "max": 256,
+     "label": "Bước sóng (px, bằng warp và ảnh bóng)"
+    },
+    {
+     "name": "amp",
+     "type": "int",
+     "default": 3,
+     "min": 1,
+     "max": 8,
+     "label": "Độ gợn (px)"
+    }
+   ],
+   "requires": {},
+   "needs": [
+    "text-fill",
+    "text-warp"
+   ],
+   "exports": [
+    "function flagwave_add(e: el)",
+    "function flagwave_setup(period: time, wave_len: int, amp: int)",
+    "function flagwave_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 3,
+    "script_values": 3,
+    "scene_pdp_bytes": 11952,
+    "scene_dpv_bytes": 644,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-flag-wave.dom, 1000 frames"
+   },
+   "preview": "packages/typo/flag-wave/preview.png",
+   "tag": "typo/flag-wave@0.1.0"
   },
   {
    "name": "typo/flap-board",
@@ -35325,6 +35492,49 @@
    "tag": "typo/karaoke@0.1.0"
   },
   {
+   "name": "typo/lean-brake",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Cartoon brakes: the word speeds in leaning forward, skids to a stop with its top swinging past and back upright, holds, then dashes off (text-warp)",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "time",
+     "default": 5200,
+     "min": 2500,
+     "max": 16000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "lean",
+     "type": "int",
+     "default": 8,
+     "min": 1,
+     "max": 20,
+     "label": "Độ nghiêng khi chạy (px ở đỉnh)"
+    }
+   ],
+   "requires": {},
+   "needs": [
+    "text-warp"
+   ],
+   "exports": [
+    "function leanbrake_add(e: el)",
+    "function leanbrake_setup(period: time, lean: int)",
+    "function leanbrake_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 8,
+    "script_values": 2,
+    "scene_pdp_bytes": 10384,
+    "scene_dpv_bytes": 828,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-lean-brake.dom, 1000 frames"
+   },
+   "preview": "packages/typo/lean-brake/preview.png",
+   "tag": "typo/lean-brake@0.1.0"
+  },
+  {
    "name": "typo/letter-glow",
    "kind": "typo",
    "version": "0.1.0",
@@ -35350,6 +35560,56 @@
    "cost": null,
    "preview": "packages/typo/letter-glow/preview.png",
    "tag": "typo/letter-glow@0.1.0"
+  },
+  {
+   "name": "typo/levitate",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Floating letters: each letter hovers and bobs above its own soft shadow, which drifts and fades as the letter rises, like objects levitating",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "time",
+     "default": 2400,
+     "min": 1000,
+     "max": 10000,
+     "label": "Một nhịp bồng bềnh (ms)"
+    },
+    {
+     "name": "height",
+     "type": "int",
+     "default": 5,
+     "min": 1,
+     "max": 12,
+     "label": "Độ bay lên (px)"
+    },
+    {
+     "name": "phase",
+     "type": "int",
+     "default": 40,
+     "min": 0,
+     "max": 180,
+     "label": "Lệch pha giữa các chữ (độ)"
+    }
+   ],
+   "requires": {},
+   "needs": [],
+   "exports": [
+    "function levitate_add(e: el)",
+    "function levitate_shadow(e: el)",
+    "function levitate_setup(period: time, height: int, phase: int)",
+    "function levitate_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 23,
+    "script_values": 21,
+    "scene_pdp_bytes": 11664,
+    "scene_dpv_bytes": 1524,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-levitate.dom, 1000 frames"
+   },
+   "preview": "packages/typo/levitate/preview.png",
+   "tag": "typo/levitate@0.1.0"
   },
   {
    "name": "typo/lyric-ball",
@@ -35904,6 +36164,61 @@
    "cost": null,
    "preview": "packages/typo/rise-fade/preview.png",
    "tag": "typo/rise-fade@0.1.0"
+  },
+  {
+   "name": "typo/roll-flip",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Letters roll over on a horizontal axis in a wave, like a row of flipping slats: each squeezes to a thin line, darkens, and reopens in the other colour (live clip)",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "front",
+     "type": "color",
+     "default": "#ffffff",
+     "label": "Màu mặt trước"
+    },
+    {
+     "name": "back",
+     "type": "color",
+     "default": "#30d0ff",
+     "label": "Màu mặt sau"
+    },
+    {
+     "name": "period",
+     "type": "time",
+     "default": 6000,
+     "min": 2500,
+     "max": 20000,
+     "label": "Chu kỳ (ms, hai lần lật)"
+    },
+    {
+     "name": "turn",
+     "type": "time",
+     "default": 420,
+     "min": 150,
+     "max": 2000,
+     "label": "Thời gian lật một chữ (ms)"
+    }
+   ],
+   "requires": {},
+   "needs": [
+    "clip"
+   ],
+   "exports": [
+    "function rollflip_add(e: el)",
+    "function rollflip_setup(front: color, back: color, period: time, turn: time)",
+    "function rollflip_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 33,
+    "script_values": 21,
+    "scene_pdp_bytes": 10768,
+    "scene_dpv_bytes": 1516,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-roll-flip.dom, 1000 frames"
+   },
+   "preview": "packages/typo/roll-flip/preview.png",
+   "tag": "typo/roll-flip@0.1.0"
   },
   {
    "name": "typo/row-focus",
@@ -41724,6 +42039,58 @@
    "tag": "typo/sway@0.1.0"
   },
   {
+   "name": "typo/swing-sign",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "A hanging sign: the word tilts back and forth on its chains like a board in the wind, swings settle, then a new gust (text-warp)",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "gust",
+     "type": "time",
+     "default": 6000,
+     "min": 2000,
+     "max": 30000,
+     "label": "Khoảng giữa hai cơn gió (ms)"
+    },
+    {
+     "name": "tilt",
+     "type": "int",
+     "default": 9,
+     "min": 1,
+     "max": 24,
+     "label": "Độ nghiêng lớn nhất (px ở hai đầu hộp chữ)"
+    },
+    {
+     "name": "swing",
+     "type": "time",
+     "default": 1300,
+     "min": 500,
+     "max": 4000,
+     "label": "Một nhịp đung đưa (ms)"
+    }
+   ],
+   "requires": {},
+   "needs": [
+    "text-warp"
+   ],
+   "exports": [
+    "function swingsign_add(e: el)",
+    "function swingsign_chains(l: el, r: el)",
+    "function swingsign_setup(gust: time, tilt: int, swing: time)",
+    "function swingsign_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 7,
+    "script_values": 3,
+    "scene_pdp_bytes": 10848,
+    "scene_dpv_bytes": 808,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-swing-sign.dom, 1000 frames"
+   },
+   "preview": "packages/typo/swing-sign/preview.png",
+   "tag": "typo/swing-sign@0.1.0"
+  },
+  {
    "name": "typo/ticker-swap",
    "kind": "typo",
    "version": "0.1.0",
@@ -41749,6 +42116,61 @@
    "cost": null,
    "preview": "packages/typo/ticker-swap/preview.png",
    "tag": "typo/ticker-swap@0.1.0"
+  },
+  {
+   "name": "typo/tile-turn",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Letters turn like tiles on a vertical axis, one after another: each narrows edge-on, darkens, and opens again showing its other colour (live clip)",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "front",
+     "type": "color",
+     "default": "#ffffff",
+     "label": "Màu mặt trước"
+    },
+    {
+     "name": "back",
+     "type": "color",
+     "default": "#ff3a6a",
+     "label": "Màu mặt sau"
+    },
+    {
+     "name": "period",
+     "type": "time",
+     "default": 6000,
+     "min": 2500,
+     "max": 20000,
+     "label": "Chu kỳ (ms, hai lần lật)"
+    },
+    {
+     "name": "turn",
+     "type": "time",
+     "default": 420,
+     "min": 150,
+     "max": 2000,
+     "label": "Thời gian lật một chữ (ms)"
+    }
+   ],
+   "requires": {},
+   "needs": [
+    "clip"
+   ],
+   "exports": [
+    "function tileturn_add(e: el)",
+    "function tileturn_setup(front: color, back: color, period: time, turn: time)",
+    "function tileturn_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 33,
+    "script_values": 21,
+    "scene_pdp_bytes": 10768,
+    "scene_dpv_bytes": 1516,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-tile-turn.dom, 1000 frames"
+   },
+   "preview": "packages/typo/tile-turn/preview.png",
+   "tag": "typo/tile-turn@0.1.0"
   },
   {
    "name": "typo/time-strip",
@@ -42073,6 +42495,47 @@
    },
    "preview": "packages/typo/zipper/preview.png",
    "tag": "typo/zipper@0.1.0"
+  },
+  {
+   "name": "typo/zoom-fly",
+   "kind": "typo",
+   "version": "0.1.0",
+   "description": "Depth zoom: the word flies in from far away through baked sizes, brightening as it nears, lands with a tiny bounce, then recedes into the distance",
+   "register": "text-effect",
+   "params": [
+    {
+     "name": "period",
+     "type": "time",
+     "default": 5000,
+     "min": 2500,
+     "max": 16000,
+     "label": "Chu kỳ (ms)"
+    },
+    {
+     "name": "fly",
+     "type": "time",
+     "default": 700,
+     "min": 200,
+     "max": 3000,
+     "label": "Thời gian bay tới (ms)"
+    }
+   ],
+   "requires": {},
+   "needs": [],
+   "exports": [
+    "function zoomfly_add(e: el)",
+    "function zoomfly_setup(period: time, fly: time)",
+    "function zoomfly_step(dt: time)"
+   ],
+   "cost": {
+    "card_vm_steps_max": 11,
+    "script_values": 7,
+    "scene_pdp_bytes": 39088,
+    "scene_dpv_bytes": 1580,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-zoom-fly.dom, 1000 frames"
+   },
+   "preview": "packages/typo/zoom-fly/preview.png",
+   "tag": "typo/zoom-fly@0.1.0"
   }
  ]
 }

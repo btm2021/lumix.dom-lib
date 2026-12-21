@@ -1,0 +1,48 @@
+{
+  "name": "typo/lean-brake",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Cartoon brakes: the word speeds in leaning forward, skids to a stop with its top swinging past and back upright, holds, then dashes off (text-warp)",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "period",
+      "type": "time",
+      "default": 5200,
+      "min": 2500,
+      "max": 16000,
+      "label": "Chu kỳ (ms)"
+    },
+    {
+      "name": "lean",
+      "type": "int",
+      "default": 8,
+      "min": 1,
+      "max": 20,
+      "label": "Độ nghiêng khi chạy (px ở đỉnh)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "lean-brake",
+    "setup": "leanbrake_setup",
+    "step": "leanbrake_step",
+    "functions": [
+      "leanbrake_add",
+      "leanbrake_setup",
+      "leanbrake_step"
+    ]
+  },
+  "requires": {},
+  "needs": [
+    "text-warp"
+  ],
+  "cost": {
+    "card_vm_steps_max": 8,
+    "script_values": 2,
+    "scene_pdp_bytes": 10384,
+    "scene_dpv_bytes": 828,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-lean-brake.dom, 1000 frames"
+  }
+}

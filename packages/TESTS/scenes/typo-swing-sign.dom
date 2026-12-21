@@ -1,0 +1,27 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/swing-sign at its defaults (column ramp warp, needs the text-warp compiler).
+     marks: 20 60 300 -->
+<description>
+template: {id: test-typo-swing-sign, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<style>
+.k { }
+.c { }
+</style>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #05070a"></div>
+<div id="cl" rect="48,0,1,21" style="background: #8a8a8a"></div>
+<div id="cr" rect="144,0,1,21" style="background: #8a8a8a"></div>
+<div rect="0,11,192,53"><text id="sg" class="k" warp="cols ramp 192 0" style="font-family: be-vietnam; font-size: 30px; color: #ffcc33; text-align: center">GIẢM 50%</text></div>
+</scene>
+<script>
+import { swingsign_add, swingsign_chains, swingsign_setup, swingsign_step } from "typo/swing-sign";
+function init() {
+  swingsign_add(#sg);
+  swingsign_chains(#cl, #cr);
+  swingsign_setup(6000ms, 9, 1300ms);
+}
+function update(dt: time) { swingsign_step(dt); }
+</script>

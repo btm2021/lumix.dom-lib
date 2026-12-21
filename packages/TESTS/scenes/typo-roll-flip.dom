@@ -1,0 +1,24 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/roll-flip at its defaults (text-split letters).
+     marks: 30 60 200 -->
+<description>
+template: {id: test-typo-roll-flip, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<style>
+.k { }
+.c { }
+</style>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #06060c"></div>
+<div rect="0,13,192,39"><text id="rf" class="k" style="font-family: be-vietnam; font-size: 30px; color: #ffffff; text-align: center; text-split: char">GIẢM 50%</text></div>
+</scene>
+<script>
+import { rollflip_add, rollflip_setup, rollflip_step } from "typo/roll-flip";
+function init() {
+  for (e, i in all(".k")) { rollflip_add(e); }
+  rollflip_setup(#ffffff, #30d0ff, 6000ms, 420ms);
+}
+function update(dt: time) { rollflip_step(dt); }
+</script>

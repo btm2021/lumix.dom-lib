@@ -1,0 +1,59 @@
+{
+  "name": "typo/extrude-orbit",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "3D block letters seen from a slowly circling camera: the extrusion swings around the word and its sides brighten as they face the light",
+  "script": "index.djs",
+  "native": [],
+  "params": [
+    {
+      "name": "side",
+      "type": "color",
+      "default": "#2a80ff",
+      "label": "Màu mặt bên khi đón sáng"
+    },
+    {
+      "name": "shade",
+      "type": "color",
+      "default": "#06103a",
+      "label": "Màu mặt bên khi khuất sáng"
+    },
+    {
+      "name": "period",
+      "type": "time",
+      "default": 8000,
+      "min": 3000,
+      "max": 30000,
+      "label": "Một vòng quay (ms)"
+    },
+    {
+      "name": "depth",
+      "type": "int",
+      "default": 6,
+      "min": 2,
+      "max": 12,
+      "label": "Bề dày (px, ≤ số bản)"
+    }
+  ],
+  "register": {
+    "kind": "text-effect",
+    "name": "extrude-orbit",
+    "setup": "extrudeorbit_setup",
+    "step": "extrudeorbit_step",
+    "functions": [
+      "extrudeorbit_face",
+      "extrudeorbit_add",
+      "extrudeorbit_setup",
+      "extrudeorbit_step"
+    ]
+  },
+  "requires": {},
+  "needs": [],
+  "cost": {
+    "card_vm_steps_max": 29,
+    "script_values": 18,
+    "scene_pdp_bytes": 11264,
+    "scene_dpv_bytes": 1452,
+    "measured": "dpv_play (cr-fx fx-text) 2026-12-21, typo-extrude-orbit.dom, 1000 frames"
+  }
+}

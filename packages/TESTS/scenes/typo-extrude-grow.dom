@@ -1,0 +1,40 @@
+<!-- dom 2.0 -->
+<!-- Test of typo/extrude-grow at its defaults (eight depth copies and a face).
+     marks: 6 95 300 -->
+<description>
+template: {id: test-typo-extrude-grow, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<style>
+.k { }
+.c { }
+</style>
+<scene size="192x64">
+<div rect="0,0,192,64" style="background: #06080c"></div>
+<div rect="0,7,192,51"><text id="d0" class="c" style="font-family: be-vietnam; font-size: 30px; color: #c03000; text-align: center">GIẢM 50%</text></div>
+<div rect="0,7,192,51"><text id="d1" class="c" style="font-family: be-vietnam; font-size: 30px; color: #c03000; text-align: center">GIẢM 50%</text></div>
+<div rect="0,7,192,51"><text id="d2" class="c" style="font-family: be-vietnam; font-size: 30px; color: #c03000; text-align: center">GIẢM 50%</text></div>
+<div rect="0,7,192,51"><text id="d3" class="c" style="font-family: be-vietnam; font-size: 30px; color: #c03000; text-align: center">GIẢM 50%</text></div>
+<div rect="0,7,192,51"><text id="d4" class="c" style="font-family: be-vietnam; font-size: 30px; color: #c03000; text-align: center">GIẢM 50%</text></div>
+<div rect="0,7,192,51"><text id="d5" class="c" style="font-family: be-vietnam; font-size: 30px; color: #c03000; text-align: center">GIẢM 50%</text></div>
+<div rect="0,7,192,51"><text id="d6" class="c" style="font-family: be-vietnam; font-size: 30px; color: #c03000; text-align: center">GIẢM 50%</text></div>
+<div rect="0,7,192,51"><text id="d7" class="c" style="font-family: be-vietnam; font-size: 30px; color: #c03000; text-align: center">GIẢM 50%</text></div>
+<div rect="0,7,192,51"><text id="face" class="k" style="font-family: be-vietnam; font-size: 30px; color: #ffd84a; text-align: center">GIẢM 50%</text></div>
+</scene>
+<script>
+import { extrudegrow_add, extrudegrow_face, extrudegrow_setup, extrudegrow_step } from "typo/extrude-grow";
+function init() {
+  extrudegrow_add(#d0);
+  extrudegrow_add(#d1);
+  extrudegrow_add(#d2);
+  extrudegrow_add(#d3);
+  extrudegrow_add(#d4);
+  extrudegrow_add(#d5);
+  extrudegrow_add(#d6);
+  extrudegrow_add(#d7);
+  extrudegrow_face(#face);
+  extrudegrow_setup(#c03000, #200400, 0, 5200ms);
+}
+function update(dt: time) { extrudegrow_step(dt); }
+</script>
