@@ -1,0 +1,178 @@
+<!-- dom 2.0 -->
+<!-- Test of lumix/data. Self-test runs one group per frame and emits "fN" for a failed check, then "done".
+     The fields below are the lumix.json expressions; "gia" is pushed as data. -->
+<description>
+template: {id: test-lumix-data, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,12"><text id="title">----------------</text></div>
+<div rect="0,16,96,12"><text id="so">{{ d_has(0) ? (d_last(0) < 0 ? "-" : "") + vnd(d_whole(d_last(0), d_scale(0))) + (d_scale(0) > 1 ? "," + sub(str(d_dec(d_last(0), d_scale(0))), 1, 6) : "") : "--" }}</text></div>
+<div rect="96,16,96,12"><text id="so2">{{ d_has(1) ? (d_last(1) < 0 ? "-" : "") + vnd(d_whole(d_last(1), d_scale(1))) + (d_scale(1) > 1 ? "," + sub(str(d_dec(d_last(1), d_scale(1))), 1, 6) : "") : "--" }}</text></div>
+<div rect="0,30,96,12"><text id="so_gon">{{ d_has(0) ? vnd(d_whole_s(d_last(0) / d_scale(0))) + (d_tenth_s(d_last(0) / d_scale(0)) != 0 ? "," + str(d_tenth_s(d_last(0) / d_scale(0))) : "") + (d_unit(d_last(0) / d_scale(0)) == 2 ? " Tỷ" : d_unit(d_last(0) / d_scale(0)) == 1 ? " Tr" : "") : "--" }}</text></div>
+<div rect="96,30,96,12"><text id="so_pt">{{ d_has(0) ? (d_change(0) > 0 ? "+" : d_change(0) < 0 ? "-" : "") + str(abs(d_change(0)) / 10) + "," + str(abs(d_change(0)) % 10) + "%" : "--" }}</text></div>
+<div rect="0,44,96,12"><text id="so_huong">{{ d_has(0) ? (d_trend(0) > 0 ? "+" : d_trend(0) < 0 ? "-" : "=") : "--" }}</text></div>
+</scene>
+<script budget="50000">
+import { d_fetch, d_fails, d_code, d_age_s, d_old, d_num, d_ok, d_push, d_feed, d_has, d_last, d_prev, d_scale,
+  d_count, d_at, d_bar, d_trend, d_change, d_unit, d_whole_s, d_tenth_s, d_whole, d_dec, d_pages, d_page,
+  d_item } from "lumix/data";
+import { emit } from "sys/control";
+import { subscribe } from "sys/data";
+data gia: str(96) = "" stale 10min;
+data web: str(96) = "";
+let s: str(48) = "";
+let s100: str(4) = "100";
+let junk: str(4) = "n/a";
+let raw: str(48) = "";
+let x: int = 0;
+let good: bool = false;
+let step: int = 0;
+let seen: int = 0;
+function t0() {
+  s = "85.5"; x = d_num(s, 10); good = d_ok();
+  if (!good || x != 855) { emit("f1", x); }
+  s = "85,5"; x = d_num(s, 10); good = d_ok();
+  if (!good || x != 855) { emit("f2", x); }
+  s = "85.500"; x = d_num(s, 1); good = d_ok();
+  if (!good || x != 85500) { emit("f3", x); }
+  s = "85,500"; x = d_num(s, 1); good = d_ok();
+  if (!good || x != 85500) { emit("f4", x); }
+  s = "1.234.567"; x = d_num(s, 1); good = d_ok();
+  if (!good || x != 1234567) { emit("f5", x); }
+  s = "1.234,5"; x = d_num(s, 10); good = d_ok();
+  if (!good || x != 12345) { emit("f6", x); }
+  s = "1,234.5"; x = d_num(s, 10); good = d_ok();
+  if (!good || x != 12345) { emit("f7", x); }
+  s = "0.125"; x = d_num(s, 1000); good = d_ok();
+  if (!good || x != 125) { emit("f8", x); }
+  s = "1234.567"; x = d_num(s, 10); good = d_ok();
+  if (!good || x != 12346) { emit("f9", x); }
+  s = "-0,05"; x = d_num(s, 10); good = d_ok();
+  if (!good || x != -1) { emit("f10", x); }
+  s = "  +42 % "; x = d_num(s, 1); good = d_ok();
+  if (!good || x != 42) { emit("f11", x); }
+  s = ".5"; x = d_num(s, 10); good = d_ok();
+  if (!good || x != 5) { emit("f12", x); }
+  s = "007"; x = d_num(s, 1); good = d_ok();
+  if (!good || x != 7) { emit("f13", x); }
+  s = "0"; x = d_num(s, 100); good = d_ok();
+  if (!good || x != 0) { emit("f14", x); }
+  s = "3.14159265358979"; x = d_num(s, 100); good = d_ok();
+  if (!good || x != 314) { emit("f15", x); }
+}
+function t1() {
+  s = "2147483647"; x = d_num(s, 1); good = d_ok();
+  if (!good || x != 2147483647) { emit("f16", x); }
+  s = "-2147483647"; x = d_num(s, 1); good = d_ok();
+  if (!good || x != -2147483647) { emit("f17", x); }
+  s = "214748364.7"; x = d_num(s, 10); good = d_ok();
+  if (!good || x != 2147483647) { emit("f18", x); }
+  s = "2.147.483.647"; x = d_num(s, 1); good = d_ok();
+  if (!good || x != 2147483647) { emit("f19", x); }
+  s = "2147483648"; x = d_num(s, 1); good = d_ok();
+  if (good || x != 0) { emit("f20", x); }
+  s = "99999999999"; x = d_num(s, 1); good = d_ok();
+  if (good || x != 0) { emit("f21", x); }
+  s = "214748364.8"; x = d_num(s, 10); good = d_ok();
+  if (good || x != 0) { emit("f22", x); }
+  s = "3000000"; x = d_num(s, 1000); good = d_ok();
+  if (good || x != 0) { emit("f23", x); }
+  s = ""; x = d_num(s, 1); good = d_ok();
+  if (good || x != 0) { emit("f24", x); }
+  s = "   "; x = d_num(s, 1); good = d_ok();
+  if (good || x != 0) { emit("f25", x); }
+  s = "abc"; x = d_num(s, 1); good = d_ok();
+  if (good || x != 0) { emit("f26", x); }
+  s = "12a"; x = d_num(s, 1); good = d_ok();
+  if (good || x != 0) { emit("f27", x); }
+  s = "1.2.3"; x = d_num(s, 1); good = d_ok();
+  if (good || x != 0) { emit("f28", x); }
+  s = "1,23,456"; x = d_num(s, 1); good = d_ok();
+  if (good || x != 0) { emit("f29", x); }
+  s = "5."; x = d_num(s, 1); good = d_ok();
+  if (good || x != 0) { emit("f30", x); }
+  s = "-"; x = d_num(s, 1); good = d_ok();
+  if (good || x != 0) { emit("f31", x); }
+  s = "%"; x = d_num(s, 1); good = d_ok();
+  if (good || x != 0) { emit("f32", x); }
+  s = "1 000"; x = d_num(s, 1); good = d_ok();
+  if (good || x != 0) { emit("f33", x); }
+  s = "1e5"; x = d_num(s, 1); good = d_ok();
+  if (good || x != 0) { emit("f34", x); }
+  s = "1.234,5,6"; x = d_num(s, 1); good = d_ok();
+  if (good || x != 0) { emit("f35", x); }
+  s = "--5"; x = d_num(s, 1); good = d_ok();
+  if (good || x != 0) { emit("f36", x); }
+  s = "null"; x = d_num(s, 1); good = d_ok();
+  if (good || x != 0) { emit("f37", x); }
+}
+function t2() {
+  if (!(d_whole(855, 10) == 85 && d_dec(855, 10) == 15)) { emit("p1", 1); }
+  if (!(d_whole(5, 100) == 0 && d_dec(5, 100) == 105)) { emit("p2", 2); }
+  if (!(d_whole(-5, 10) == 0 && d_dec(-5, 10) == 15)) { emit("p3", 3); }
+  if (!(d_whole(1234567, 1) == 1234567 && d_dec(1234567, 1) == 1)) { emit("p4", 4); }
+  if (!(d_whole(2147483647, 10) == 214748364 && d_dec(2147483647, 10) == 17)) { emit("p5", 5); }
+  if (!(d_whole(-2147483647, 1) == 2147483647 && d_dec(-2147483647, 1) == 1)) { emit("p6", 6); }
+  if (!(d_whole_s(0) == 0 && d_tenth_s(0) == 0 && d_unit(0) == 0)) { emit("p7", 7); }
+  if (!(d_whole_s(999999) == 999999 && d_tenth_s(999999) == 0 && d_unit(999999) == 0)) { emit("p8", 8); }
+  if (!(d_whole_s(1000000) == 1 && d_tenth_s(1000000) == 0 && d_unit(1000000) == 1)) { emit("p9", 9); }
+  if (!(d_whole_s(1200000) == 1 && d_tenth_s(1200000) == 2 && d_unit(1200000) == 1)) { emit("p10", 10); }
+  if (!(d_whole_s(-1250000) == -1 && d_tenth_s(-1250000) == 3 && d_unit(-1250000) == 1)) { emit("p11", 11); }
+  if (!(d_whole_s(999949999) == 999 && d_tenth_s(999949999) == 9 && d_unit(999949999) == 1)) { emit("p12", 12); }
+  if (!(d_whole_s(999950000) == 1 && d_tenth_s(999950000) == 0 && d_unit(999950000) == 2)) { emit("p13", 13); }
+  if (!(d_whole_s(2147483647) == 2 && d_tenth_s(2147483647) == 1 && d_unit(2147483647) == 2)) { emit("p14", 14); }
+  if (!(d_whole_s(-2147483647) == -2 && d_tenth_s(-2147483647) == 1 && d_unit(-2147483647) == 2)) { emit("p15", 15); }
+}
+function t3() {
+  if (!(!d_has(0) && d_count(0) == 0 && d_bar(0, 0) == -1 && d_at(0, 5) == 0 && d_trend(0) == 0 && d_change(0) == 0)) { emit("f58", 58); }
+  if (!(d_feed(0, s100, 1) && d_has(0) && d_last(0) == 100 && d_trend(0) == 0 && d_bar(0, 0) == 500)) { emit("f59", 59); }
+  d_push(0, 112);
+  if (!(d_trend(0) == 1 && d_change(0) == 120 && d_bar(0, 0) == 0 && d_bar(0, 1) == 1000)) { emit("f60", 60); }
+  d_push(0, 112);
+  if (!(d_trend(0) == 1 && d_prev(0) == 100 && d_count(0) == 3)) { emit("f61", 61); }
+  d_push(0, 106);
+  if (!(d_trend(0) == -1 && d_change(0) == -53 && d_bar(0, 3) == 500)) { emit("f62", 62); }
+  if (!(!d_feed(0, junk, 1) && !d_has(0) && d_last(0) == 106 && d_count(0) == 4)) { emit("f63", 63); }
+  for (let i = 0; i < 40; i++) { d_push(1, i); }
+  if (!(d_count(1) == 32 && d_at(1, 0) == 8 && d_at(1, 31) == 39 && d_bar(1, 0) == 0 && d_bar(1, 31) == 1000)) { emit("f64", 64); }
+  d_push(2, -2147483647); d_push(2, 2147483647);
+  if (!(d_bar(2, 0) == 0 && d_bar(2, 1) >= 999 && d_change(2) == 99999)) { emit("f65", 65); }
+  d_push(3, 1); d_push(3, 2000000000);
+  if (!(d_change(3) == 99999)) { emit("f66", 66); }
+  d_push(3, 0); d_push(3, 5);
+  if (!(d_change(3) == 0 && d_trend(3) == 1)) { emit("f67", 67); }
+}
+function t4() {
+  if (!(d_pages(10, 3) == 4 && d_pages(9, 3) == 3 && d_pages(0, 3) == 1 && d_pages(5, 0) == 1)) { emit("f68", 68); }
+  if (!(d_item(10, 3, 3, 0) == 9 && d_item(10, 3, 3, 1) == -1 && d_item(10, 3, 0, 3) == -1 && d_page(10, 3, 5) == 0)) { emit("f69", 69); }
+  if (!(d_age_s(gia) == -1 && d_old(gia, 60))) { emit("f70", 70); }
+}
+function init() { let r: int = subscribe(gia, "gold.sjc"); }
+function update(dt: time) {
+  if (step < 5) {
+    switch (step) {
+      case 0: t0();
+      case 1: t1();
+      case 2: t2();
+      case 3: t3();
+      case 4: t4();
+    }
+  } else if (step == 5) {
+    // hand slot 0 and 1 back empty for the live part
+    emit("done", 65);
+  }
+  step++;
+  let got: bool = d_fetch(0, web, "http://192.168.1.9/api#gia.sjc[0]", 300);
+  if (got) { emit("got", 1); }
+  if (d_fails(0) != seen) { seen = d_fails(0); let c: int = d_code(0); emit("fail", c); }
+}
+on("data:gia", on_gia);
+function on_gia() {
+  raw = gia;
+  let good2: bool = d_feed(0, raw, 10);
+  let v: int = d_last(0) / d_scale(0);
+  #title.text = vnd(d_whole_s(v)) + "," + str(d_tenth_s(v)) + " u" + str(d_unit(v));
+}
+</script>

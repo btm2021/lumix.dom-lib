@@ -1,0 +1,21 @@
+{
+ "name": "lumix/game",
+ "version": "1.0.0",
+ "lang": "2.0",
+ "script": "index.djs",
+ "description": "Khung game nhỏ trên card: vật chữ nhật có vận tốc, lưới ô, va chạm, phím, điểm, mạng, bước vật lý 16 ms (lib không vẽ)",
+ "fields": {
+  "diem": {
+   "expr": "g_ok() ? str(g_score()) : \"--\"",
+   "widest": "888888",
+   "chars": "0123456789-",
+   "name": "Điểm"
+  },
+  "mang": {
+   "expr": "g_ok() ? str(g_lives()) : \"--\"",
+   "widest": "88",
+   "chars": "0123456789-",
+   "name": "Số mạng còn"
+  }
+ }
+}

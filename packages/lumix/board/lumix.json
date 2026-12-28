@@ -1,0 +1,64 @@
+{
+ "name": "lumix/board",
+ "version": "1.0.0",
+ "lang": "2.0",
+ "script": "index.djs",
+ "description": "Thông số của card (firmware, nhiệt độ, độ sáng, sóng, thời gian chạy, cỡ màn) và lệnh màn hình.",
+ "fields": {
+  "firmware": {
+   "expr": "b_ok(b_fw()) ? str(b_fw() / 10000) + \".\" + str(b_fw() / 100 % 100) + \".\" + str(b_fw() % 100) : \"--\"",
+   "widest": "88.88.88",
+   "chars": "0123456789.-",
+   "name": "Bản firmware"
+  },
+  "nhiet_do": {
+   "expr": "b_ok(b_temp()) ? str(b_temp()) : \"--\"",
+   "widest": "888",
+   "chars": "0123456789-",
+   "name": "Nhiệt độ (°C)"
+  },
+  "do_sang": {
+   "expr": "b_ok(b_brightness()) ? str(b_brightness()) : \"--\"",
+   "widest": "100",
+   "chars": "0123456789-",
+   "name": "Độ sáng (%)"
+  },
+  "song": {
+   "expr": "b_ok(b_rssi()) ? str(b_rssi()) : \"--\"",
+   "widest": "-100",
+   "chars": "0123456789-",
+   "name": "Sóng Wi-Fi (dBm)"
+  },
+  "chay_duoc": {
+   "expr": "!b_ok(b_uptime()) ? \"--\" : b_uptime() >= 86400 ? str(b_uptime() / 86400) + \" ngày \" + str(b_uptime() / 3600 % 24) + \" giờ\" : b_uptime() >= 3600 ? str(b_uptime() / 3600) + \" giờ \" + str(b_uptime() / 60 % 60) + \" phút\" : str(b_uptime() / 60) + \" phút\"",
+   "widest": "8888 ngày 23 giờ",
+   "chars": "0123456789- ngàyiờphút",
+   "name": "Thời gian đã chạy"
+  },
+  "man_hinh": {
+   "expr": "b_ok(b_width()) && b_ok(b_height()) ? str(b_width()) + \"x\" + str(b_height()) : \"--\"",
+   "widest": "888x888",
+   "chars": "0123456789x-",
+   "name": "Cỡ màn hình"
+  },
+  "ten_card": {
+   "data": "str(48)",
+   "ask": "b_ask_name",
+   "widest": "Lumix One - A188",
+   "name": "Tên card"
+  },
+  "ip": {
+   "data": "str(16)",
+   "ask": "b_ask_ip",
+   "widest": "888.888.888.888",
+   "chars": "0123456789.-",
+   "name": "Địa chỉ IP"
+  },
+  "wifi": {
+   "data": "str(40)",
+   "ask": "b_ask_wifi",
+   "widest": "TEN WIFI 12345678",
+   "name": "Tên Wi-Fi"
+  }
+ }
+}

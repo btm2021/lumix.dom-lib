@@ -1,0 +1,26 @@
+<!-- dom 2.0 -->
+<!-- marks: 0 1500 -->
+<description>
+template: {id: test-lumix-time, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,13"><text id="l1" style="font-family: pixel8; color: #ffffff">------------------------------</text></div>
+<div rect="0,13,192,13"><text id="l2" style="font-family: pixel8; color: #ffffff">------------------------------</text></div>
+<div rect="0,26,192,13"><text id="l3" style="font-family: pixel8; color: #ffffff">------------------------------</text></div>
+<div rect="0,39,192,13"><text id="l4" style="font-family: pixel8; color: #ffffff">------------------------------</text></div>
+</scene>
+<script>
+import { t_ms, t_hour, t_min, t_sec, t_weekday, t_day, t_month, t_year, t_lunar_day, t_lunar_month, t_left_days, t_left_secs, t_hh, t_mm, t_ss, t_open } from "lumix/time";
+
+function update(dt: time) {
+  let ms = t_ms(int(dt));
+  l1.text = (t_hour() < 0 ? "--" : pad(t_hour(), 2)) + ":" + (t_min() < 0 ? "--" : pad(t_min(), 2)) + ":" + (t_sec() < 0 ? "--" : pad(t_sec(), 2)) + "." + str(ms / 100) + (t_open(7, 30, 22, 0) ? " MỞ " : " ĐÓNG ") + (t_hour() < 0 ? "--" : t_hour() < 12 ? "SA" : "CH");
+  l2.text = t_weekday() == 0 ? "Thứ hai" : t_weekday() == 1 ? "Thứ ba" : t_weekday() == 2 ? "Thứ tư" : t_weekday() == 3 ? "Thứ năm" : t_weekday() == 4 ? "Thứ sáu" : t_weekday() == 5 ? "Thứ bảy" : t_weekday() == 6 ? "Chủ nhật" : "--";
+  l3.text = (t_day() < 0 ? "--" : pad(t_day(), 2)) + "/" + (t_month() < 0 ? "--" : pad(t_month(), 2)) + "/" + (t_year() < 0 ? "--" : pad(t_year(), 2)) + " âm " + (t_lunar_day() < 0 ? "--" : pad(t_lunar_day(), 2)) + "/" + (t_lunar_month() < 0 ? "--" : pad(t_lunar_month(), 2));
+  let n = t_left_days(2027, 1, 1, 0, 0);
+  let s = t_left_secs(2027, 1, 1, 0, 0);
+  l4.text = "Tết: " + str(n) + "n " + str(t_hh(s)) + "g " + str(t_mm(s)) + "p " + str(t_ss(s)) + "s";
+}
+</script>

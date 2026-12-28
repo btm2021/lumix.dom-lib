@@ -1,11 +1,9 @@
 # CLAUDE.md
 
-Kho lib giao diện DOM script (xem README.md). Quy tắc cho agent:
+Kho 5 lib hệ thống (README.md). Quy tắc cho agent:
 
-- Bản đã phát hành không sửa: đổi nội dung một gói thì tăng `version` trong `lumix.json`. `tools/registry.py --check` bắt lỗi này.
-- Test trước khi báo xong: `LUMIX_CR=/Users/baotm/Desktop/lumix.compiler-runtime python3 -I -B packages/TESTS/run.py` (exit 0; dom2pdp + dpv_play của CR), `python3 -I -B examples/build.py --check` (và `--dir examples/cookbook --check`), `python3 -I tools/registry.py --selftest`, `--write`, `--check`, `python3 -I tools/catalog.py --selftest`, `--write`, `--check`, `LUMIX_CR=... python3 -I -B tools/review.py --selftest`. Không sửa test cho qua.
-- Không bí mật, token, khoá trong repo. Build/tạm ra ngoài repo (`FXTEST_BUILD`), không commit.
-- Tài liệu tiếng Việt; code, tên gói, commit tiếng Anh.
-- Không đổi tên gói sang `@lumix/` trước khi compiler hỗ trợ.
-- Gói ngoài chỉ vào `main` qua `tools/review.py` (`REVIEWER.md`); không sửa tay `catalog.json`, `reviews/log.jsonl`. Đổi gói/tool thì cập nhật `AGENTS.md` nếu luật đổi.
-- Lib hệ thống `sys/` là việc của runtime/firmware, không thêm ở đây.
+- Chỉ có `packages/lumix/{time,board,data,interact,game}`. Thêm lib thứ sáu: hỏi Bao. Không đặt `lumix/base`, `lumix/qr` ở đây.
+- Không import, chép hay sửa gì trong `out_date/`.
+- Luật hàm, trường, giá trị thiếu: `HOP-DONG.md`. Đổi trường trong `lumix.json` thì chạy thêm `lumix.ads-factory/engine/thu_song.py`.
+- Trước khi báo xong: `python3 -B test.py` thoát 0. Không sửa test cho qua.
+- Tài liệu tiếng Việt; code, commit tiếng Anh. Không bí mật trong repo.

@@ -1,0 +1,14 @@
+{
+  "name": "lumix/interact",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "Audience interaction: vote (8 options, percent, leader, eased bars) and lucky draw (seeded, no repeats, reel with ease-out landing on the winner)",
+  "script": "index.djs",
+  "native": [],
+  "cost": {
+    "steps_per_frame_avg": 1826,
+    "steps_per_frame_max": 2537,
+    "pdom_bytes_added": 11838,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (one step per tree node), 1000 frames, 192x64, interact-vote.dom; avg of interact-vote.dom, max over the scenes; bytes = interact-vote.pdom minus an empty canvas scene (548 B), test code included"
+  }
+}

@@ -1,0 +1,75 @@
+{
+ "name": "lumix/time",
+ "version": "1.0.0",
+ "lang": "2.0",
+ "script": "index.djs",
+ "description": "Giờ, ngày, thứ, âm lịch, đếm ngược và khung giờ mở cửa theo đồng hồ của card.",
+ "fields": {
+  "gio": {
+   "expr": "t_hour() < 0 ? \"--\" : pad(t_hour(), 2)",
+   "widest": "88",
+   "chars": "0123456789-",
+   "name": "Giờ (00-23)"
+  },
+  "gio12": {
+   "expr": "t_hour12() < 0 ? \"--\" : pad(t_hour12(), 2)",
+   "widest": "88",
+   "chars": "0123456789-",
+   "name": "Giờ (01-12)"
+  },
+  "buoi": {
+   "expr": "t_hour() < 0 ? \"--\" : t_hour() < 12 ? \"SA\" : \"CH\"",
+   "widest": "CH",
+   "chars": "SACH-",
+   "name": "Sáng (SA) / chiều (CH)"
+  },
+  "phut": {
+   "expr": "t_min() < 0 ? \"--\" : pad(t_min(), 2)",
+   "widest": "88",
+   "chars": "0123456789-",
+   "name": "Phút"
+  },
+  "giay": {
+   "expr": "t_sec() < 0 ? \"--\" : pad(t_sec(), 2)",
+   "widest": "88",
+   "chars": "0123456789-",
+   "name": "Giây"
+  },
+  "ngay": {
+   "expr": "t_day() < 0 ? \"--\" : pad(t_day(), 2)",
+   "widest": "88",
+   "chars": "0123456789-",
+   "name": "Ngày"
+  },
+  "thang": {
+   "expr": "t_month() < 0 ? \"--\" : pad(t_month(), 2)",
+   "widest": "88",
+   "chars": "0123456789-",
+   "name": "Tháng"
+  },
+  "nam": {
+   "expr": "t_year() < 0 ? \"--\" : pad(t_year(), 2)",
+   "widest": "8888",
+   "chars": "0123456789-",
+   "name": "Năm"
+  },
+  "thu": {
+   "expr": "t_weekday() == 0 ? \"Thứ hai\" : t_weekday() == 1 ? \"Thứ ba\" : t_weekday() == 2 ? \"Thứ tư\" : t_weekday() == 3 ? \"Thứ năm\" : t_weekday() == 4 ? \"Thứ sáu\" : t_weekday() == 5 ? \"Thứ bảy\" : t_weekday() == 6 ? \"Chủ nhật\" : \"--\"",
+   "widest": "Chủ nhật",
+   "chars": "Thứ aibtưnămsáuảyCủậ-",
+   "name": "Thứ"
+  },
+  "am_ngay": {
+   "expr": "t_lunar_day() < 0 ? \"--\" : pad(t_lunar_day(), 2)",
+   "widest": "88",
+   "chars": "0123456789-",
+   "name": "Ngày âm lịch"
+  },
+  "am_thang": {
+   "expr": "t_lunar_month() < 0 ? \"--\" : pad(t_lunar_month(), 2)",
+   "widest": "88",
+   "chars": "0123456789-",
+   "name": "Tháng âm lịch"
+  }
+ }
+}

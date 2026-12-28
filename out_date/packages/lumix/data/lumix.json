@@ -1,0 +1,14 @@
+{
+  "name": "lumix/data",
+  "version": "0.1.0",
+  "lang": "2.0",
+  "description": "User data into a scene: HTTP/HTTPS fetch jobs over sys/net (schedule, one request at a time, card rate limit kept, capped retry with growing wait, status, age), typed values with NaN and defaults (ADR-0156)",
+  "script": "index.djs",
+  "native": [],
+  "cost": {
+    "steps_per_frame_avg": 342,
+    "steps_per_frame_max": 601,
+    "pdom_bytes_added": null,
+    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (rt_script, one step per tree node), 1000 frames, 192x64, data-fetch.dom (3 jobs, 5 texts per frame) via .lsb with fake sys/net; dt_step+dt_due+dt_sent 1 job 36 avg / 122 max, 8 jobs 72 avg / ~500 max; .dpv of the test scene 3980 B"
+  }
+}

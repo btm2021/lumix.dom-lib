@@ -1,75 +1,55 @@
-# lumix/data 0.1.0
+# lumix/data
 
-Lib hệ thống: cửa vào dữ liệu người dùng (ADR-0156). Việc của lib: **lịch fetch** HTTP/HTTPS qua `sys/net` (mỗi job một chu
-kỳ, một yêu cầu mỗi lúc, giữ trần tần suất của card ở phía script nên cảnh không bao giờ nhận `E_RATE`/`E_BUSY` do chính nó,
-thử lại có trần với thời gian chờ tăng gấp đôi, trạng thái, tuổi dữ liệu); **giá trị có kiểu** với NaN và mặc định; lỗi
-không bao giờ làm dừng cảnh (mọi chỉ số job ngoài miền được chặn, không chia, không tràn mảng).
+Đưa số liệu thật vào mẫu. Toàn int 32 bit. Mỗi script có một bản lib riêng (trạng thái không chia sẻ), nên tải, đọc và hiện số trong **cùng một script**.
 
-Phần ở lại cảnh: lời gọi nhận **tên data** hay **chuỗi** (`get`, `post`, `pick`, `add`, `subscribe`, `age`, `request`,
-`board.text`). Lý do: module `.djs` không khai `data` (chỉ mẫu được), hàm `.dpv` không nhận chuỗi (`sref: not lowered yet`).
-Lib nhận kết quả số của chúng (`dt_sent(j, get(...))`).
-
-## API
-
-| Hàm | Ghi chú |
-|---|---|
-| `DT_NAN` | -2147483648: chưa có số / không đổi được (cũng là `NA_VALUE` của `sys/board`) |
-| `DT_E_NA` .. `DT_E_PATH` | -1..-10, mã lỗi mục 2 ADR-0156 |
-| `dt_job(period, tries, backoff)` → id | ≤ 8 job; tới hạn ngay; `period` 0 = một lần; sau lỗi thử lại sau `backoff`, 2×, 4×... (trần = chu kỳ, 60 s với job một lần), `tries` lần liên tiếp rồi chờ kỳ sau (job một lần: dừng) |
-| `dt_step()` | gọi **một lần mỗi khung, trước** `dt_due`: đọc kết quả yêu cầu đang chạy (`status()`), chọn job được gửi |
-| `dt_due(j)` | `true` ở khung job `j` được gửi: gọi `get/post` rồi `dt_sent(j, kết quả)` |
-| `dt_sent(j, rc)` | `rc` = trả về của `get/post`; 0 = card nhận việc, âm = lỗi ngay (tính là một lần thử) |
-| `dt_done(j)` | `true` đúng một khung khi job xong 2xx: `pick()` thêm trường từ cùng phản hồi ở đây |
-| `dt_ok(j)` `dt_status(j)` `dt_fails(j)` | lần xong cuối là 2xx; mã HTTP / lỗi âm / `DT_NAN` chưa có; số lần lỗi liên tiếp |
-| `dt_age(j)` `dt_fresh(j, max)` | thời gian từ lần thành công cuối (-1ms chưa có); thành công trong `max` |
-| `dt_busy()` `dt_running(j)` | có yêu cầu trên card; của job `j` |
-| `dt_kick(j)` `dt_pause(j, on)` | gửi ngay (nút làm mới, `command`), đánh thức job một lần đã xong; tạm dừng / chạy lại |
-| `dt_isnan(v)` `dt_or(v, def)` `dt_check(v, lo, hi)` | NaN?; `v` hoặc mặc định; `v` trong miền hoặc `DT_NAN` |
-
-**Kiểu theo khai báo.** Khai `data x: int = -2147483648` (hay `fix`): cửa dữ liệu của card đổi chuỗi sang số **chặt** (cả chuỗi
-phải là số; `fix` nhận phần lẻ); chuỗi không phải số thì giữ giá trị cũ. Vậy `dt_isnan(x)` = chưa từng có số hợp lệ, và giá trị
-cuối được giữ khi fetch lỗi hay nguồn gửi rác (cache giá trị cuối có sẵn trong trường `data`). Khai `str(n)` khi cần chữ;
-`num(s)` của lõi đọc lỏng (dừng ở ký tự không phải số): kiểm chặt trong cảnh bằng `str(num(s)) == s ? num(s) : DT_NAN`.
-
-**Giới hạn firmware được tôn trọng:** 1 kết nối toàn card (lib chỉ cho một job bay mỗi lúc, chờ `status()` ≠ 0; quá 12 s thì
-`cancel()`, tính `E_TIMEOUT`); xô 4, nạp 1 / 5 s (lib nạp 1 / 5,2 s, `E_RATE` từ card thì xô về 0); thân 16 KB và chuỗi ≤ 95 B
-vào `data` là việc của card (`pick` theo đường `a.b[2].c` hoặc mảnh `#đường` trong URL); `add(url|header|body)` gọi ngay trước
-`get/post` trong cùng khung. Kênh đẩy xuống (`subscribe`) không cần job, không tốn lượt fetch: dùng `stale()` / `age()` trên
-trường đó.
-
-## Ví dụ
+## Cảnh phải khai
 
 ```
-import { get, pick } from "sys/net";
-import { subscribe } from "sys/data";
-import { dt_job, dt_step, dt_due, dt_sent, dt_done, dt_fresh, dt_isnan } from "lumix/data";
-param url_gia: str(96) = "https://api.example.com/gold.json#sjc.ban" "URL giá vàng";
-data ban: int = -2147483648;           // DT_NAN tới khi có số hợp lệ; chữ không phải số: giữ giá trị cũ
-data mua: int = -2147483648;
-data tin: str(96) = "" stale 30min;    // kênh đẩy xuống, không cần fetch
-let jg = -1;
-function init() {
-  jg = dt_job(5min, 3, 10s);           // mỗi 5 phút; lỗi thì thử lại sau 10 s, 20 s, rồi chờ kỳ sau
-  subscribe(tin, "tin");
-}
+import { d_fetch, d_feed, d_old, d_set_old } from "lumix/data";
+data vang: str(96) = "" stale 15min;   // để "", không để số mẫu
+let vang_s: str(32) = "";              // hàm nhận str không nhận thẳng tên data
 function update(dt: time) {
-  dt_step();
-  if (dt_due(jg)) { dt_sent(jg, get(ban, url_gia)); }
-  if (dt_done(jg)) { pick(mua, "sjc.mua"); }      // trường thứ hai từ cùng phản hồi
-  gia.text = dt_isnan(ban) ? "--" : vnd(ban) + (dt_fresh(jg, 15min) ? "" : " *");
-  dong.text = stale(tin) ? "" : tin;
+  d_fetch(0, vang, "https://.../gia#data.sjc", 300);
+  d_set_old(0, d_old(vang, 900));
 }
+on("data:vang", co_vang);
+function co_vang() { vang_s = vang; d_feed(0, vang_s, 1); }
 ```
+Đẩy xuống (REST/LRT2): thêm `import { subscribe } from "sys/data";` và trong `init()` của mẫu viết `let r: int = subscribe(vang, "gold.sjc");` (compiler bắt buộc gọi ngay trong `init`, lib không bọc được). Không `subscribe`/`d_fetch` thì không có tuổi (`d_age_s` = -1).
 
-## Chi phí (192x64, runtime host `rt_script`, một nút cây một bước)
+## Hàm (k = 0..3)
 
-| Gì | Bước |
+| Hàm | Việc |
 |---|---|
-| `dt_step()` + `dt_due` + `dt_sent`, 1 job | 36 tb / 122 tối đa |
-| như trên, 8 job | 72 tb / ~500 tối đa (khung kết thúc yêu cầu + chọn job) |
-| cảnh thử `data-fetch.dom` (3 job, ghi 5 chữ mỗi khung) | 342 tb / 601 tối đa |
-| `data-rate.dom` / `data-retry.dom` | 159 / 353; 91 / 198 |
+| `d_fetch(k, d, url, every_s): bool` | gọi mỗi khung; true ở khung nhận mã 2xx. Một yêu cầu một lúc, cách nhau ≥ 5 s (≤ 12/phút), `every_s` kẹp 5..86400, lỗi thì thử lại sau 10, 20, 40... tối đa 600 s; `E_RATE`/`E_BUSY` thử lại sau 5 s |
+| `d_fails(k)`, `d_code(k)` | số lần lỗi liền nhau (tối đa 7); mã HTTP hoặc lỗi `sys/net` gần nhất |
+| `d_age_s(d)`, `d_old(d, max_s)` | giây từ lần đổi cuối (-1 chưa có); cờ cũ |
+| `d_num(s, scale): int`, `d_ok()` | đọc chữ thành số nguyên × scale; luôn kiểm `d_ok()` |
+| `d_feed(k, s, scale): bool`, `d_push(k, v)` | đọc rồi thêm vào chuỗi k / thêm số sẵn có |
+| `d_has(k)`, `d_set_old(k, bool)` | có số dùng được; đánh dấu cũ |
+| `d_last(k)`, `d_prev(k)`, `d_scale(k)` | số hiện tại, số khác gần nhất trước đó, hệ số |
+| `d_trend(k)`, `d_change(k)` | -1/0/1; thay đổi theo phần mười phần trăm (12 = +1,2%), kẹp ±99999, trước đó là 0 thì 0 |
+| `d_count(k)`, `d_at(k, i)`, `d_bar(k, i)` | tối đa 32 số, i = 0 cũ nhất; `d_bar` chia 0..1000 (phẳng = 500, ngoài chuỗi = -1). Lib không vẽ |
+| `d_whole(v, scale)`, `d_dec(v, scale)` | phần nguyên (không dấu); `scale + phần lẻ`. Scale là luỹ thừa của 10 |
+| `d_unit(v)`, `d_whole_s(v)`, `d_tenth_s(v)` | dạng rút gọn: 0 / 1 Tr / 2 Tỷ, phần nguyên (có dấu), một số lẻ |
+| `d_pages(n, per)`, `d_page(n, per, hold_s)`, `d_item(n, per, page, row)` | lật trang; `d_item` trả -1 cho dòng trống |
 
-Đo bằng `packages/TESTS/run.py` (1000 khung) với `sys/net` giả tất định (bản sao runtime của agent: `clock()` = 10:00:00 +
-now; yêu cầu k xong sau 300 ms: 200, 503, hết giờ 10 s, 200...; URL có "fast" luôn 200, "fail" luôn 503). Card (`.dpv`) rẻ hơn;
-chưa đo trên card. `.dpv` của `data-fetch.dom`: 3 980 B. Chỉ hàm được dùng vào `.pdom`.
+Định dạng: hàm script không trả được str, nên ghép bằng hàm có sẵn (xem `fields` trong `lumix.json`): `vnd(v)` cho 1.234.567. Trường có sẵn: `so`, `so2`, `so_gon`, `so_pt`, `so_huong` (`+ - =`).
+
+## Đọc số
+- Có cả `.` và `,`: dấu cuối là dấu thập phân. Một loại lặp lại: dấu nghìn.
+- Đúng một dấu, sau nó 3 chữ số, trước nó 1..3 chữ số khác "0..": dấu nghìn (`85.500` = 85500; `85.5` = 85,5; `0.125` = 0,125). API trả số lẻ đúng 3 chữ số (`1.234`) sẽ bị đọc là 1234.
+- Cho phép dấu `+ -`, khoảng trắng hai đầu, `%` cuối. Rác, rỗng, `1e5`, ngoài ±2147483647 sau khi nhân: không hợp lệ.
+- Số lẻ dư được làm tròn (tính tối đa 6 chữ số lẻ).
+
+## Lưu ý
+- `data` nhận giá trị **giống hệt** lần trước thì không gọi `on("data:…")`: chuỗi số là các lần **đổi** giá, không phải mỗi lần tải.
+- URL ≤ 96 byte. Thêm trường từ cùng phản hồi: `pick` của `sys/net` khi `d_fetch` trả true.
+- Trình dịch không cho kết quả gọi hàm làm đối số của `emit`/hàm `sys/`: gán biến tạm trước.
+
+## Đề xuất khai nguồn trong bản ghép của xưởng (chưa làm trong engine)
+
+```json
+{"nguon": {"vang": {"url": "https://.../gia#data.sjc", "kenh": "gold.sjc", "moi": 300, "cu": 900, "he_so": 1, "mau": "85.500"}}}
+```
+Mỗi nguồn (tối đa 4, k theo thứ tự) sinh đúng đoạn khai ở trên: `data`, biến `_s`, `d_fetch` nếu có `url`, `subscribe` nếu có `kenh`, `on("data:…")` với `he_so`, `d_set_old` nếu có `cu`. `mau` chỉ để dàn chữ và xem trước, không làm giá trị mặc định trên card.

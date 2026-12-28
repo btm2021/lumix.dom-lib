@@ -1,14 +1,81 @@
 {
-  "name": "lumix/interact",
-  "version": "0.1.0",
-  "lang": "2.0",
-  "description": "Audience interaction: vote (8 options, percent, leader, eased bars) and lucky draw (seeded, no repeats, reel with ease-out landing on the winner)",
-  "script": "index.djs",
-  "native": [],
-  "cost": {
-    "steps_per_frame_avg": 1826,
-    "steps_per_frame_max": 2537,
-    "pdom_bytes_added": 11838,
-    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (one step per tree node), 1000 frames, 192x64, interact-vote.dom; avg of interact-vote.dom, max over the scenes; bytes = interact-vote.pdom minus an empty canvas scene (548 B), test code included"
+ "name": "lumix/interact",
+ "version": "1.0.0",
+ "lang": "2.0",
+ "script": "index.djs",
+ "description": "Bình chọn tới 8 mục, quay thưởng không trùng, máy trạng thái có hẹn giờ, đếm và báo sự kiện có giới hạn nhịp",
+ "fields": {
+  "phieu": {
+   "expr": "i_poll_ok() ? str(i_total()) : \"--\"",
+   "widest": "8888888",
+   "chars": "0123456789-",
+   "name": "Tổng số phiếu"
+  },
+  "pc1": {
+   "expr": "i_poll_ok() ? str(i_pct(0)) : \"--\"",
+   "widest": "888",
+   "chars": "0123456789-",
+   "name": "Phần trăm mục 1"
+  },
+  "pc2": {
+   "expr": "i_poll_ok() ? str(i_pct(1)) : \"--\"",
+   "widest": "888",
+   "chars": "0123456789-",
+   "name": "Phần trăm mục 2"
+  },
+  "pc3": {
+   "expr": "i_poll_ok() ? str(i_pct(2)) : \"--\"",
+   "widest": "888",
+   "chars": "0123456789-",
+   "name": "Phần trăm mục 3"
+  },
+  "pc4": {
+   "expr": "i_poll_ok() ? str(i_pct(3)) : \"--\"",
+   "widest": "888",
+   "chars": "0123456789-",
+   "name": "Phần trăm mục 4"
+  },
+  "pc5": {
+   "expr": "i_poll_ok() ? str(i_pct(4)) : \"--\"",
+   "widest": "888",
+   "chars": "0123456789-",
+   "name": "Phần trăm mục 5"
+  },
+  "pc6": {
+   "expr": "i_poll_ok() ? str(i_pct(5)) : \"--\"",
+   "widest": "888",
+   "chars": "0123456789-",
+   "name": "Phần trăm mục 6"
+  },
+  "pc7": {
+   "expr": "i_poll_ok() ? str(i_pct(6)) : \"--\"",
+   "widest": "888",
+   "chars": "0123456789-",
+   "name": "Phần trăm mục 7"
+  },
+  "pc8": {
+   "expr": "i_poll_ok() ? str(i_pct(7)) : \"--\"",
+   "widest": "888",
+   "chars": "0123456789-",
+   "name": "Phần trăm mục 8"
+  },
+  "dan_dau": {
+   "expr": "i_lead() >= 0 ? str(i_lead() + 1) : \"--\"",
+   "widest": "8",
+   "chars": "12345678-",
+   "name": "Mục dẫn đầu (1-8)"
+  },
+  "so_quay": {
+   "expr": "i_wheel() > 0 ? str(i_wheel()) : \"--\"",
+   "widest": "888",
+   "chars": "0123456789-",
+   "name": "Số trên vòng quay"
+  },
+  "so_con": {
+   "expr": "i_draw_ok() ? str(i_left()) : \"--\"",
+   "widest": "888",
+   "chars": "0123456789-",
+   "name": "Số còn lại chưa trúng"
   }
+ }
 }

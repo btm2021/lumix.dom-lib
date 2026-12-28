@@ -1,0 +1,38 @@
+<!-- dom 2.0 -->
+<!-- marks: 0 1500 -->
+<description>
+template: {id: test-lumix-board, version: 1.0.0, lang: "2.0", target: led}
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,13"><text id="l1" style="font-family: pixel8; color: #ffffff">------------------------------</text></div>
+<div rect="0,13,192,13"><text id="l2" style="font-family: pixel8; color: #ffffff">------------------------------</text></div>
+<div rect="0,26,192,13"><text id="l3" style="font-family: pixel8; color: #ffffff">------------------------------</text></div>
+<div rect="0,39,192,13"><text id="l4" style="font-family: pixel8; color: #ffffff">------------------------------</text></div>
+</scene>
+<script>
+import { b_ok, b_width, b_height, b_fw, b_temp, b_brightness, b_rssi, b_uptime, b_ask_name, b_ask_ip, b_brightness_cap, b_screen, b_next, b_hold } from "lumix/board";
+import { emit } from "sys/util";
+
+data ten: str(48) = "--";
+data ip_card: str(48) = "--";
+
+// the script VM refuses an inlined call as a native argument: every value goes through a local
+function init() {
+  let v = b_ok(b_temp()) ? 1 : 0; emit("temp_ok", v);
+  v = b_ask_name(ten); emit("name", v);
+  v = b_ask_ip(ip_card); emit("ip", v);
+  v = b_brightness_cap(50); emit("cap", v);
+  v = b_screen(true); emit("screen", v);
+  v = b_next(); emit("next", v);
+  v = b_hold(false); emit("hold", v);
+}
+
+function update(dt: time) {
+  l1.text = (b_ok(b_width()) && b_ok(b_height()) ? str(b_width()) + "x" + str(b_height()) : "--") + " fw " + (b_ok(b_fw()) ? str(b_fw() / 10000) + "." + str(b_fw() / 100 % 100) + "." + str(b_fw() % 100) : "--");
+  l2.text = (b_ok(b_temp()) ? str(b_temp()) : "--") + "°C " + (b_ok(b_brightness()) ? str(b_brightness()) : "--") + "% " + (b_ok(b_rssi()) ? str(b_rssi()) : "--") + "dBm";
+  l3.text = !b_ok(b_uptime()) ? "--" : b_uptime() >= 86400 ? str(b_uptime() / 86400) + " ngày " + str(b_uptime() / 3600 % 24) + " giờ" : b_uptime() >= 3600 ? str(b_uptime() / 3600) + " giờ " + str(b_uptime() / 60 % 60) + " phút" : str(b_uptime() / 60) + " phút";
+  l4.text = ten + " " + ip_card;
+}
+</script>

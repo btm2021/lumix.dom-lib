@@ -1,14 +1,39 @@
 {
-  "name": "lumix/data",
-  "version": "0.1.0",
-  "lang": "2.0",
-  "description": "User data into a scene: HTTP/HTTPS fetch jobs over sys/net (schedule, one request at a time, card rate limit kept, capped retry with growing wait, status, age), typed values with NaN and defaults (ADR-0156)",
-  "script": "index.djs",
-  "native": [],
-  "cost": {
-    "steps_per_frame_avg": 342,
-    "steps_per_frame_max": 601,
-    "pdom_bytes_added": null,
-    "measured": "packages/TESTS/run.py 2026-12-17, host runtime (rt_script, one step per tree node), 1000 frames, 192x64, data-fetch.dom (3 jobs, 5 texts per frame) via .lsb with fake sys/net; dt_step+dt_due+dt_sent 1 job 36 avg / 122 max, 8 jobs 72 avg / ~500 max; .dpv of the test scene 3980 B"
+ "name": "lumix/data",
+ "version": "1.0.0",
+ "lang": "2.0",
+ "script": "index.djs",
+ "description": "Đưa số liệu thật (HTTP hoặc đẩy xuống) vào mẫu: đọc số, định dạng, hướng tăng giảm, chuỗi cho biểu đồ, lật trang.",
+ "fields": {
+  "so": {
+   "expr": "d_has(0) ? (d_last(0) < 0 ? \"-\" : \"\") + vnd(d_whole(d_last(0), d_scale(0))) + (d_scale(0) > 1 ? \",\" + sub(str(d_dec(d_last(0), d_scale(0))), 1, 6) : \"\") : \"--\"",
+   "widest": "-888.888.888",
+   "chars": "0123456789.,-",
+   "name": "Số nguồn 0"
+  },
+  "so2": {
+   "expr": "d_has(1) ? (d_last(1) < 0 ? \"-\" : \"\") + vnd(d_whole(d_last(1), d_scale(1))) + (d_scale(1) > 1 ? \",\" + sub(str(d_dec(d_last(1), d_scale(1))), 1, 6) : \"\") : \"--\"",
+   "widest": "-888.888.888",
+   "chars": "0123456789.,-",
+   "name": "Số nguồn 1"
+  },
+  "so_gon": {
+   "expr": "d_has(0) ? vnd(d_whole_s(d_last(0) / d_scale(0))) + (d_tenth_s(d_last(0) / d_scale(0)) != 0 ? \",\" + str(d_tenth_s(d_last(0) / d_scale(0))) : \"\") + (d_unit(d_last(0) / d_scale(0)) == 2 ? \" Tỷ\" : d_unit(d_last(0) / d_scale(0)) == 1 ? \" Tr\" : \"\") : \"--\"",
+   "widest": "-888,8 Tr",
+   "chars": "0123456789.,- Trỷ",
+   "name": "Số nguồn 0 rút gọn (Tr, Tỷ)"
+  },
+  "so_pt": {
+   "expr": "d_has(0) ? (d_change(0) > 0 ? \"+\" : d_change(0) < 0 ? \"-\" : \"\") + str(abs(d_change(0)) / 10) + \",\" + str(abs(d_change(0)) % 10) + \"%\" : \"--\"",
+   "widest": "+8888,8%",
+   "chars": "0123456789,+-%",
+   "name": "Phần trăm thay đổi nguồn 0"
+  },
+  "so_huong": {
+   "expr": "d_has(0) ? (d_trend(0) > 0 ? \"+\" : d_trend(0) < 0 ? \"-\" : \"=\") : \"--\"",
+   "widest": "--",
+   "chars": "+-=",
+   "name": "Hướng nguồn 0 (+ - =)"
   }
+ }
 }

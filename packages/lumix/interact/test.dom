@@ -1,0 +1,69 @@
+<!-- dom 2.0 -->
+<!-- lumix/interact test scene: keys k1..k4 vote, ok draws a number (1..50). With no key for 3 s it votes and
+     draws by itself. -->
+<description>
+template: {id: test-interact, version: 1.0.0, lang: "2.0", target: led}
+kind: interactive
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64"><canvas id="cv" style="background:#08080c"></canvas></div>
+</scene>
+<script for="cv">
+import { i_poll, i_vote, i_pct, i_bar, i_total, i_lead, i_raffle, i_spin, i_wheel, i_spinning, i_left, i_step,
+  i_report, i_state, i_goto, i_after, i_entered } from "lumix/interact";
+import { key } from "sys/input";
+
+let idle = 3000;
+let tick = 0;
+
+function init() {
+  i_poll(4);
+  i_raffle(50, 11);
+  i_goto(0);
+  i_after(1s, 1);
+}
+
+function vote(k: int) { i_vote(k); i_report("vote", k + 1); }
+function draw_one() { if (i_spin(2500ms) != 0) { i_report("draw", i_left()); } }
+
+function pressed(code: int) {
+  idle = 0;
+  if (code <= 4) { vote(code - 1); }
+  else { draw_one(); }
+}
+
+function update(dt: time) {
+  i_step(dt);
+  idle = min(idle + int(dt), 100000);
+  if (i_entered()) {
+    if (i_state() == 1) {
+      if (idle >= 3000) { vote(rand(4)); }
+      tick++;
+      if (tick % 12 == 0 && idle >= 3000) { draw_one(); }
+      i_after(300ms, 2);
+    } else {
+      i_after(300ms, 1);
+    }
+  }
+}
+
+function hue(k: int): color {
+  return k == 0 ? #e63946 : (k == 1 ? #f4a261 : (k == 2 ? #2a9d8f : #4895ef));
+}
+
+function draw() {
+  clear(#08080c);
+  for (let k = 0; k < 4; k++) { fill(2, 3 + k * 15, i_bar(k) * 100 / 1000, 11, hue(k)); }
+  for (let k = 0; k < 4; k++) { text(106, 5 + k * 15, str(i_pct(k)) + "%", i_lead() == k ? #ffffff : #888888); }
+  text(146, 8, str(i_total()), #888888);
+  if (i_wheel() > 0) { text(160, 30, str(i_wheel()), i_spinning() ? #ffd54a : #06d6a0); }
+}
+
+key(k1, pressed);
+key(k2, pressed);
+key(k3, pressed);
+key(k4, pressed);
+key(ok, pressed);
+</script>

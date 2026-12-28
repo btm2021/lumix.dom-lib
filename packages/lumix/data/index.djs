@@ -1,188 +1,281 @@
-// lumix/data 0.1.0: the way user data comes into a scene. Fetch jobs over sys/net (HTTP and HTTPS, ADR-0156):
-// schedule, one request at a time, the card's rate limit kept on this side (never E_RATE / E_BUSY from the lib's own
-// traffic), retry with a cap and a growing wait, status and age of each job; push channels (sys/data subscribe) need
-// no job; typed values with NaN and defaults; an error never stops the scene.
-// The calls that name a data field or a string (get, post, pick, add, subscribe, age, request, text) stay in the
-// scene: a .dpv function cannot take a data name or a string, and a module cannot declare data (README, "scene side").
-import { status, cancel } from "sys/net";
+// lumix/data: real numbers for templates. int32 only; every script gets its own copy of this state.
+// Series slots k and fetch slots k are both 0..3.
+import { get, status } from "sys/net";
+import { age } from "sys/data";
 
-/** "Not a number": a value that never arrived or did not convert (also sys/board's NA_VALUE). */
-export const DT_NAN = -2147483647 - 1;
-/** Results below 0 (ADR-0156 section 2), as dt_status() gives them. */
-export const DT_E_NA = -1;
-export const DT_E_ARG = -2;
-export const DT_E_RATE = -3;
-export const DT_E_BUSY = -4;
-export const DT_E_NONET = -5;
-export const DT_E_BIG = -6;
-export const DT_E_TIMEOUT = -7;
-export const DT_E_TLS = -8;
-export const DT_E_IO = -9;
-export const DT_E_PATH = -10;
+const LIMIT = 2147483647;
+const HIST = 32;
+const GAP_MS = 5000;   // card limit is 12 requests a minute per scene (ADR-0156 section 5)
 
-let nj = 0;
-let jper: int[8];      // period ms; 0: once (until dt_kick)
-let jtry: int[8];      // attempts in a row before waiting for the next period
-let jbk: int[8];       // first wait after a failure, ms (doubles each retry, capped at the period / 60 s)
-let jnext: int[8];     // now() at which the job is due
-let jfail: int[8];     // failures in a row
-let jst: int[8];       // last finished result: HTTP code, < 0 error; DT_NAN none yet
-let jok: int[8];       // now() of the last success; DT_NAN never
-let jidle: bool[8];    // paused, or a one-shot job that is done / gave up
-let fly = -1;          // job whose request is on the card
-let tsent = 0;
-let turn = -1;         // job that may send in this frame
-let fin = -1;          // job that finished OK in this frame
-let tok = 4;           // mirror of the card's fetch bucket (4, one more each 5 s; here each 5.2 s)
-let ttok = 0;
-let wake = 0;          // earliest jnext of the jobs that are not idle
-let tlast = 0;
+// ---------------------------------------------------------------- fetch
+let f_last: int[4];    // now() of the last attempt
+let f_wait: int[4];    // ms to wait after it
+let f_fails: int[4];
+let f_code: int[4];    // last status(): HTTP code, < 0 card error, 0 nothing yet
+let f_busy: int = 0;   // slot + 1 of the request in flight
+let f_any: int = 0;    // now() of the last get() of any slot
+let f_sent: int = 0;   // 1 once any get() was made
 
-function wake_up() {
-  wake = 2147483647;
-  let i = 0;
-  while (i < nj) {
-    if (!jidle[i] && jnext[i] < wake) { wake = jnext[i]; }
-    i = i + 1;
+function f_done(k: int, code: int) {
+  f_busy = 0;
+  f_code[k] = code;
+  if (code >= 200 && code < 300) {
+    f_fails[k] = 0;
+  } else {
+    f_fails[k] = min(f_fails[k] + 1, 7);
+    f_wait[k] = min(10000 << (f_fails[k] - 1), 600000);
   }
 }
 
-/** New fetch job: due at once, then every period (0: once); tries attempts in a row (1..8) after a failure, the first
- * retry after backoff, then 2x, 4x... (capped at the period, 60 s for a one-shot job). Returns the job id 0..7, -1 full. */
-export function dt_job(period: time, tries: int, backoff: time): int {
-  if (nj >= 8) { return -1; }
-  let j = nj;
-  nj = nj + 1;
-  jper[j] = max(int(period), 0);
-  jtry[j] = clamp(tries, 1, 8);
-  jbk[j] = clamp(int(backoff), 500, 600000);
-  jnext[j] = now();
-  jfail[j] = 0;
-  jst[j] = DT_NAN;
-  jok[j] = DT_NAN;
-  jidle[j] = false;
-  wake_up();
-  return j;
+// Call every frame from update(). Starts GET url (a "#a.b[2].c" fragment picks the field into d) when slot k is due.
+// Returns true on the one frame a 2xx answer arrived.
+export function d_fetch(k: int, d: data, url: str, every_s: int): bool {
+  let t: int = now();
+  if (f_busy == k + 1) {
+    let st: int = status();
+    if (st == 0 && ((t - f_last[k]) & LIMIT) < 30000) { return false; }
+    f_done(k, st == 0 ? -7 : st);
+    return f_fails[k] == 0;
+  }
+  if (f_busy != 0 || ((t - f_last[k]) & LIMIT) < f_wait[k]) { return false; }
+  if (f_sent == 1 && ((t - f_any) & LIMIT) < GAP_MS) { return false; }
+  f_last[k] = t;
+  f_any = t;
+  f_sent = 1;
+  f_wait[k] = clamp(every_s, 5, 86400) * 1000;
+  let r: int = get(d, url);
+  if (r == 0) {
+    f_busy = k + 1;
+  } else if (r == -3 || r == -4) {
+    f_wait[k] = GAP_MS;          // rate / busy: not a failure, try again soon
+  } else {
+    f_done(k, r);
+  }
+  return false;
 }
 
-function finish(j: int, s: int, t: int) {
-  jst[j] = s;
-  if (s >= 200 && s < 300) {
-    jfail[j] = 0;
-    jok[j] = t;
-    fin = j;
-    jnext[j] = t + jper[j];
-    jidle[j] = jper[j] == 0;
-  } else {
-    jfail[j] = jfail[j] + 1;
-    let capw = jper[j] > 0 ? jper[j] : 60000;
-    let r = (jfail[j] - 1) % jtry[j];
-    if (r + 1 < jtry[j]) {
-      jnext[j] = t + min(jbk[j] << min(r, 10), capw);
+export function d_fails(k: int): int { return f_fails[k]; }
+export function d_code(k: int): int { return f_code[k]; }
+
+// ---------------------------------------------------------------- age
+// Seconds since d last changed, -1 when never or not tracked (tracked: sys/data subscribe in the scene's init(),
+// d_fetch, pick).
+export function d_age_s(d: data): int {
+  let a: int = int(age(d));
+  return a < 0 ? -1 : a / 1000;
+}
+export function d_old(d: data, max_s: int): bool {
+  let a: int = int(age(d));
+  return a < 0 || a / 1000 > max_s;
+}
+
+// ---------------------------------------------------------------- text to integer
+let p_val: int = 0;
+let p_good: bool = false;
+
+// "85.5" at scale 10 is 855. Accepts "85,5", "1.234.567", "1.234,5", "1,234.5", a sign, spaces, a trailing %.
+// One separator followed by exactly 3 digits after 1..3 digits ("85.500") is a thousands separator.
+// Returns 0 and d_ok() false for anything else or a result outside +-2147483647.
+export function d_num(s: str, scale: int): int {
+  p_val = 0;
+  p_good = false;
+  let n: int = len(s);
+  let i: int = 0;
+  let end: int = n;
+  while (i < end && sub(s, i, 1) == " ") { i++; }
+  while (end > i && sub(s, end - 1, 1) == " ") { end--; }
+  if (end > i && sub(s, end - 1, 1) == "%") { end--; }
+  while (end > i && sub(s, end - 1, 1) == " ") { end--; }
+  let neg: bool = false;
+  if (i < end && (sub(s, i, 1) == "-" || sub(s, i, 1) == "+")) {
+    neg = sub(s, i, 1) == "-";
+    i++;
+  }
+  // pass 1: check the shape and find the decimal separator
+  let start: int = i;
+  let group: int = 0;      // digits in the current group
+  let first: int = 0;      // digits in the first group
+  let dots: int = 0;
+  let commas: int = 0;
+  let last: int = -1;      // index of the last separator
+  let last_dot: bool = false;
+  let mid3: bool = true;   // every group closed after the first has 3 digits
+  let digits: int = 0;
+  for (; i < end; i++) {
+    if (sub(s, i, 1) == "." || sub(s, i, 1) == ",") {
+      if (dots + commas == 0) { first = group; }
+      else if (group != 3) { mid3 = false; }
+      last_dot = sub(s, i, 1) == ".";
+      if (last_dot) { dots++; } else { commas++; }
+      last = i;
+      group = 0;
     } else {
-      jnext[j] = t + capw;          // gave up for this round: wait a period (one-shot: stop)
-      jidle[j] = jper[j] == 0;
+      if (num(sub(s, i, 1)) == 0 && sub(s, i, 1) != "0") { return 0; }
+      group++;
+      digits++;
     }
   }
-  if (s == DT_E_RATE) { tok = 0; ttok = t; }
-  wake_up();
-}
-
-/** Once per frame, before dt_due(): reads the result of the request on the card and picks the job that may send.
- * About 15 steps when nothing is due, 40..70 on a frame that ends a request or picks a job (8 jobs). */
-export function dt_step() {
-  let t = now();
-  fin = -1;
-  turn = -1;
-  if (t < tlast) {                  // now() restarted at 0 (every 2^31 ms): move every stored time with it
-    let d = t - tlast;
-    let i = 0;
-    while (i < nj) {
-      jnext[i] = jnext[i] + d;
-      if (jok[i] != DT_NAN) { jok[i] = jok[i] + d; }
-      i = i + 1;
+  if (digits == 0 || (last >= 0 && group == 0)) { return 0; }
+  let seps: int = dots + commas;
+  let grouped: bool = first >= 1 && first <= 3 && mid3;
+  let dec: int = end;      // index of the decimal separator
+  if (dots > 0 && commas > 0) {
+    if ((last_dot ? dots : commas) != 1 || !grouped) { return 0; }
+    dec = last;
+  } else if (seps == 1) {
+    if (!(group == 3 && grouped && sub(s, start, 1) != "0")) { dec = last; }
+  } else if (seps > 1) {
+    if (!grouped || group != 3) { return 0; }
+  }
+  // pass 2: the value
+  let ip: int = 0;
+  let fv: int = 0;         // up to 6 decimals
+  let fd: int = 1;
+  for (i = start; i < end; i++) {
+    let c: int = num(sub(s, i, 1));
+    if (c == 0 && sub(s, i, 1) != "0") { continue; }
+    if (i < dec) {
+      if (ip > 214748364 || (ip == 214748364 && c > 7)) { return 0; }
+      ip = ip * 10 + c;
+    } else if (fd < 1000000) {
+      fv = fv * 10 + c;
+      fd = fd * 10;
     }
-    tsent = tsent + d;
-    ttok = ttok + d;
-    wake_up();
   }
-  tlast = t;
-  while (tok < 4 && t - ttok >= 5200) { tok = tok + 1; ttok = ttok + 5200; }
-  if (fly >= 0) {
-    let s = status();
-    if (s == 0 && t - tsent < 12000) { return; }   // the card ends every request within 10 s
-    if (s == 0) { cancel(); s = DT_E_TIMEOUT; }
-    let j = fly;
-    fly = -1;
-    finish(j, s, t);
+  let sc: int = clamp(scale, 1, 1000000);
+  let fr: int = (muldiv(fv, sc * 2, fd) + 1) / 2;
+  if (ip > (LIMIT - fr) / sc) { return 0; }
+  p_val = ip * sc + fr;
+  if (neg) { p_val = -p_val; }
+  p_good = true;
+  return p_val;
+}
+export function d_ok(): bool { return p_good; }
+
+// ---------------------------------------------------------------- series: history, change, chart scale
+let h: int[128];       // 4 rings of HIST
+let h_n: int[4];
+let h_head: int[4];    // next write position
+let h_lo: int[4];
+let h_hi: int[4];
+let h_cur: int[4];
+let h_ref: int[4];     // last value that differed from the current one
+let h_sc: int[4];
+let h_bad: int[4];
+let h_old: int[4];
+
+export function d_push(k: int, v: int) {
+  if (v < -LIMIT) { v = -LIMIT; }
+  if (h_n[k] == 0) { h_ref[k] = v; }
+  else if (v != h_cur[k]) { h_ref[k] = h_cur[k]; }
+  h_cur[k] = v;
+  h_bad[k] = 0;
+  h[k * HIST + h_head[k]] = v;
+  h_head[k] = (h_head[k] + 1) % HIST;
+  if (h_n[k] < HIST) { h_n[k] = h_n[k] + 1; }
+  let lo: int = v;
+  let hi: int = v;
+  for (let i = 0; i < h_n[k]; i++) {
+    lo = min(lo, h[k * HIST + i]);
+    hi = max(hi, h[k * HIST + i]);
   }
-  if (tok <= 0 || t < wake) { return; }
-  let k = 0;
-  while (k < nj) {
-    if (!jidle[k] && jnext[k] <= t && (turn < 0 || jnext[k] < jnext[turn])) { turn = k; }
-    k = k + 1;
+  h_lo[k] = lo;
+  h_hi[k] = hi;
+}
+// Parse s and push it. A bad value keeps the history but d_has(k) goes false until a good one.
+export function d_feed(k: int, s: str, scale: int): bool {
+  h_sc[k] = clamp(scale, 1, 1000000);
+  let v: int = d_num(s, scale);
+  if (!p_good) { h_bad[k] = 1; return false; }
+  d_push(k, v);
+  return true;
+}
+// The caller marks the series too old to show: d_set_old(0, d_old(vang, 900)) in update().
+export function d_set_old(k: int, old: bool) { h_old[k] = old ? 1 : 0; }
+export function d_has(k: int): bool { return h_n[k] > 0 && h_bad[k] == 0 && h_old[k] == 0; }
+export function d_last(k: int): int { return h_cur[k]; }
+export function d_prev(k: int): int { return h_ref[k]; }
+export function d_scale(k: int): int { return h_sc[k] > 1 ? h_sc[k] : 1; }
+export function d_count(k: int): int { return h_n[k]; }
+// i = 0 is the oldest kept value.
+export function d_at(k: int, i: int): int {
+  if (i < 0 || i >= h_n[k]) { return 0; }
+  return h[k * HIST + (h_head[k] - h_n[k] + i + HIST) % HIST];
+}
+// d_at scaled to 0..1000 between the lowest and highest kept value (flat series: 500), -1 outside.
+export function d_bar(k: int, i: int): int {
+  if (i < 0 || i >= h_n[k]) { return -1; }
+  let v: int = h[k * HIST + (h_head[k] - h_n[k] + i + HIST) % HIST];
+  let lo: int = h_lo[k];
+  let span: int = h_hi[k] - lo;
+  if (span == 0) { return 500; }
+  if (span < 0) {      // wider than int32: halve both ends
+    v = v >> 1;
+    lo = lo >> 1;
+    span = (h_hi[k] >> 1) - lo;
   }
+  return muldiv(v - lo, 1000, span);
+}
+// +1 up, -1 down, 0 unchanged since the start.
+export function d_trend(k: int): int {
+  return h_cur[k] > h_ref[k] ? 1 : h_cur[k] < h_ref[k] ? -1 : 0;
+}
+// Change from d_prev in tenths of a percent (12 = +1,2%), clamped to +-99999; 0 when d_prev is 0.
+export function d_change(k: int): int {
+  let a: int = h_cur[k];
+  let b: int = h_ref[k];
+  if (b == 0 || a == b) { return 0; }
+  let diff: int = a - b;
+  let up: bool = a > b;
+  if ((up && diff < 0) || (!up && diff > 0) || abs(diff) / 100 >= abs(b)) { return up ? 99999 : -99999; }
+  return clamp(muldiv(diff, 1000, abs(b)), -99999, 99999);
 }
 
-/** true in the frame where job j may send: call get()/post() for it then, and give the result to dt_sent(). */
-export function dt_due(j: int): bool { return j == turn && j >= 0; }
-
-/** The result of the get()/post() call made for job j (0: the card took it). */
-export function dt_sent(j: int, rc: int) {
-  if (j < 0 || j >= nj) { return; }
-  let t = now();
-  turn = -1;
-  if (tok >= 4) { ttok = t; }
-  tok = tok - 1;
-  if (rc == 0) {
-    fly = j;
-    tsent = t;
-  } else {
-    finish(j, rc, t);
-  }
+// ---------------------------------------------------------------- formatting
+// A script function cannot return a str: these give the int parts, the caller joins them with vnd / str / sub.
+// v / scale (power of ten): sign is (v < 0), integer part d_whole, decimals sub(str(d_dec(v, scale)), 1, 6).
+export function d_whole(v: int, scale: int): int {
+  return abs(max(v, -LIMIT)) / clamp(scale, 1, 1000000);
+}
+// scale + remainder, so that dropping the first character keeps the leading zeros.
+export function d_dec(v: int, scale: int): int {
+  let sc: int = clamp(scale, 1, 1000000);
+  return sc + abs(max(v, -LIMIT)) % sc;
+}
+// Short form of v ("1,2 Tr"): d_whole_s (signed), d_tenth_s, d_unit 0 none, 1 million, 2 billion.
+function short10(v: int, u: int): int {   // |v| in tenths of the unit, rounded
+  let step: int = u == 2 ? 100000000 : 100000;
+  let a: int = abs(max(v, -LIMIT));
+  return a / step + ((a % step) * 2 >= step ? 1 : 0);
+}
+export function d_unit(v: int): int {
+  let a: int = abs(max(v, -LIMIT));
+  if (a >= 1000000000 || (a >= 1000000 && short10(v, 1) >= 10000)) { return 2; }
+  return a >= 1000000 ? 1 : 0;
+}
+export function d_whole_s(v: int): int {
+  let u: int = d_unit(v);
+  if (u == 0) { return v; }
+  let w: int = short10(v, u) / 10;
+  return v < 0 ? -w : w;
+}
+export function d_tenth_s(v: int): int {
+  let u: int = d_unit(v);
+  return u == 0 ? 0 : short10(v, u) % 10;
 }
 
-/** true in the one frame where job j ended with a 2xx: extra pick() calls on the same body go here. */
-export function dt_done(j: int): bool { return j == fin && j >= 0; }
-/** The last finished attempt of job j succeeded (2xx); a request running again does not clear it. */
-export function dt_ok(j: int): bool { return j >= 0 && j < nj && jst[j] >= 200 && jst[j] < 300; }
-/** Last finished result of job j: HTTP code, < 0 an error DT_E_*, DT_NAN none yet (or no such job). */
-export function dt_status(j: int): int { return j >= 0 && j < nj ? jst[j] : DT_NAN; }
-/** Failures in a row of job j. */
-export function dt_fails(j: int): int { return j >= 0 && j < nj ? jfail[j] : 0; }
-/** Time since the last success of job j; -1 ms never. */
-export function dt_age(j: int): time {
-  if (j < 0 || j >= nj || jok[j] == DT_NAN) { return -1ms; }
-  return 1ms * (now() - jok[j]);
+// ---------------------------------------------------------------- paging
+export function d_pages(n: int, per: int): int {
+  if (n <= 0 || per <= 0) { return 1; }
+  return (n - 1) / per + 1;
 }
-/** Job j succeeded within the last max. */
-export function dt_fresh(j: int, max_age: time): bool {
-  return j >= 0 && j < nj && jok[j] != DT_NAN && now() - jok[j] <= int(max_age);
+// Page shown now when each page is held hold_s seconds.
+export function d_page(n: int, per: int, hold_s: int): int {
+  return now() / (clamp(hold_s, 1, 86400) * 1000) % d_pages(n, per);
 }
-/** A request is on the card; for job j. */
-export function dt_busy(): bool { return fly >= 0; }
-export function dt_running(j: int): bool { return j == fly && j >= 0; }
-/** Job j is due now (a "refresh" button, a command); also wakes a finished one-shot job. */
-export function dt_kick(j: int) {
-  if (j < 0 || j >= nj || fly == j) { return; }
-  jnext[j] = now();
-  jfail[j] = 0;
-  jidle[j] = false;
-  wake_up();
+// Index of the item on row (0..per-1) of page, -1 when the row is empty.
+export function d_item(n: int, per: int, page: int, row: int): int {
+  if (row < 0 || row >= per || page < 0) { return -1; }
+  let i: int = page * per + row;
+  return i < n ? i : -1;
 }
-/** Pauses (true) or resumes (false, due at once) job j. */
-export function dt_pause(j: int, on: bool) {
-  if (j < 0 || j >= nj) { return; }
-  jidle[j] = on;
-  if (!on) { jnext[j] = now(); }
-  wake_up();
-}
-
-// ------------------------------------------------------------------ typed values
-
-/** v is DT_NAN. */
-export function dt_isnan(v: int): bool { return v == DT_NAN; }
-/** v, or def when v is DT_NAN. */
-export function dt_or(v: int, def: int): int { return v == DT_NAN ? def : v; }
-/** v when it is a number within lo..hi, DT_NAN otherwise. */
-export function dt_check(v: int, lo: int, hi: int): int { return v == DT_NAN || v < lo || v > hi ? DT_NAN : v; }

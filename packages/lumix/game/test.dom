@@ -1,0 +1,117 @@
+<!-- dom 2.0 -->
+<!-- lumix/game test scene, a playable brick breaker. left / right move the paddle (held), ok serves. With no key for
+     5 s the game plays itself. Each broken brick drops a piece of debris (gravity), up to 22 of them: 24 boxes. -->
+<description>
+template: {id: test-game, version: 1.0.0, lang: "2.0", target: led}
+kind: game
+frames: [K3]
+license: "Lumix, test"
+</description>
+<scene size="192x64">
+<div rect="0,0,192,64"><canvas id="cv" style="background:#000010"></canvas></div>
+</scene>
+<script for="cv" budget="6000">
+import { g_reset, g_rand, g_spawn, g_alive, g_mode, g_pos, g_vel, g_gravity, g_x, g_y, g_vx, g_vy, g_edges, g_ticks, g_tick,
+  g_bounce, g_grid, g_cell, g_set, g_cells, g_grid_hit, g_key, g_held, g_pressed, g_idle, g_start, g_play, g_wait, g_state,
+  g_score, g_add, g_lives, g_lose, g_report, G_STOP, G_GONE, G_BOTTOM, G_KLEFT, G_KRIGHT, G_KOK, G_WAIT, G_PLAY,
+  G_OVER, G_MAX } from "lumix/game";
+import { key } from "sys/input";
+
+const COLS = 16;
+const ROWS = 4;
+let bar = 0;
+let ball = 0;
+let pause = 0;       // ticks in the current waiting / over screen
+let level = 1;
+
+function bricks() {
+  g_grid(0, 10, COLS, ROWS, 12, 5);
+  for (let r = 0; r < ROWS; r++) {
+    for (let c = 0; c < COLS; c++) { g_set(c, r, r + 1); }
+  }
+}
+
+function init() {
+  g_reset(192, 64, 7);
+  g_gravity(0, 120);
+  bricks();
+  bar = g_spawn(84, 61, 24, 2);
+  g_mode(bar, G_STOP, false);
+  ball = g_spawn(95, 58, 2, 2);
+}
+
+function serve() {
+  g_pos(ball, g_x(bar) + 11, 58);
+  g_vel(ball, (g_rand(0, 1) * 2 - 1) * g_rand(35, 60), -55 - level * 5);
+}
+
+function step() {
+  g_tick();
+  let dir = (g_held(G_KRIGHT) ? 1 : 0) - (g_held(G_KLEFT) ? 1 : 0);
+  if (g_idle() > 5000) {
+    let d = g_x(ball) + 1 - (g_x(bar) + 12);
+    dir = d > 2 ? 1 : (d < -2 ? -1 : 0);
+  }
+  g_vel(bar, dir * 110, 0);
+  if (g_state() != G_PLAY) {
+    g_pos(ball, g_x(bar) + 11, 58);
+    g_vel(ball, 0, 0);
+    pause++;
+    if (g_pressed(G_KOK) || (g_idle() > 5000 && pause > 60)) {
+      pause = 0;
+      if (g_state() == G_OVER || g_lives() == 0) { level = 1; bricks(); g_start(3); }
+      else { g_play(); }
+      serve();
+    }
+    return;
+  }
+  if (g_bounce(ball, bar) != 0) {
+    g_vel(ball, clamp(g_vx(ball) + (g_x(ball) + 1 - g_x(bar) - 12) * 3, -90, 90), -55 - level * 5);
+  }
+  let i = g_grid_hit(ball);
+  if (i >= 0) {
+    let c = i % COLS;
+    let r = i / COLS;
+    g_set(c, r, 0);
+    g_add(10);
+    let p = g_spawn(c * 12 + 5, 10 + r * 5, 2, 2);
+    if (p >= 0) {
+      g_mode(p, G_GONE, true);
+      g_vel(p, g_rand(-30, 30), g_rand(-20, 10));
+    }
+    if (g_cells() == 0) { level++; bricks(); serve(); }
+  }
+  if (g_edges(ball) & G_BOTTOM) {
+    g_vel(ball, 0, 0);
+    if (g_lose() > 0) { g_wait(); } else { g_report(); }
+    pause = 0;
+  }
+}
+
+function update(dt: time) {
+  let n = g_ticks(dt);
+  while (n > 0) { step(); n--; }
+}
+
+function draw() {
+  clear(#000010);
+  for (let r = 0; r < ROWS; r++) {
+    for (let c = 0; c < COLS; c++) {
+      let v = g_cell(c, r);
+      if (v != 0) { fill(c * 12, 10 + r * 5, 11, 4, v == 1 ? #e63946 : (v == 2 ? #f4a261 : (v == 3 ? #ffd54a : #2a9d8f))); }
+    }
+  }
+  for (let i = 0; i < G_MAX; i++) {
+    if (i != bar && i != ball && g_alive(i)) { fill(g_x(i), g_y(i), 2, 2, #8888aa); }
+  }
+  fill(g_x(bar), g_y(bar), 24, 2, #e9c46a);
+  fill(g_x(ball), g_y(ball), 2, 2, #ffffff);
+  text(2, 1, str(g_score()), #ffd54a);
+  text(174, 1, "x" + str(g_lives()), #ef476f);
+  if (g_state() == G_OVER) { text(72, 40, "THUA", #ff3030); }
+}
+
+key(left, g_key);
+key(right, g_key);
+key(ok, g_key);
+</script>
